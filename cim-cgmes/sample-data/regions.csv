@@ -1,0 +1,5 @@
+mRID,name,kind,parentRegionMRID
+524ed908-7dea-517e-94a0-56487b3c573c,Eastmark,GeographicalRegion,
+f3b42083-3d9f-59a9-ab23-9f2be6c0cd12,Eastmark North,SubGeographicalRegion,524ed908-7dea-517e-94a0-56487b3c573c
+1c103562-e688-589f-be80-95be41331fea,Eastmark South,SubGeographicalRegion,524ed908-7dea-517e-94a0-56487b3c573c
+c8f3e1c0-6886-5018-a216-9148d8a2abd4,Eastmark Coast,SubGeographicalRegion,524ed908-7dea-517e-94a0-56487b3c573c

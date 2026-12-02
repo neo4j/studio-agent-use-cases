@@ -1,0 +1,13 @@
+mRID,name,shortName,description,address,latitude,longitude,regionMRID
+3dc9f26e-33ed-52b8-8a18-6f0684b541b1,Kestrel Moor,KSM,Substation of the Kestrel Moor power station,"Moor Road, Kestrel Moor",55.412,-2.071,f3b42083-3d9f-59a9-ab23-9f2be6c0cd12
+6444b757-4fa0-5458-9211-7add584d272b,Harlow Cross,HLX,,"Harlow Cross Lane, Harlow",55.118,-1.884,f3b42083-3d9f-59a9-ab23-9f2be6c0cd12
+71ab8d3f-f794-5e6c-bbf2-be368aa46f9c,Tarn Valley,TRV,Substation of the Tarn Valley hydro station,,,,f3b42083-3d9f-59a9-ab23-9f2be6c0cd12
+1e2168d1-ae81-53d8-b1ce-1c3568eab7b6,Ashcombe,ASC,,"Station Road, Ashcombe",55.021,-2.215,f3b42083-3d9f-59a9-ab23-9f2be6c0cd12
+d05b6336-e581-5fbe-80fe-65a5d9a55202,Greystone,GRY,400 kV switching station and interconnector landing point,Greystone Fell,54.802,-1.623,1c103562-e688-589f-be80-95be41331fea
+3f7e6128-4508-52bd-8946-0b9cd3550734,Fenwick,FNW,,Fenwick Industrial Estate,54.703,-1.958,1c103562-e688-589f-be80-95be41331fea
+3e383185-39e6-5680-8d3e-fe6ffbc76a1c,Brindle,BRD,,Brindle Common,54.561,-2.143,1c103562-e688-589f-be80-95be41331fea
+a85a9a2c-1ef6-5b5c-ac6a-5f2a02041cd2,Oakhurst,OAK,,Oakhurst Way,54.689,-1.402,c8f3e1c0-6886-5018-a216-9148d8a2abd4
+18de7377-3deb-55d8-8e74-69e0ee1fc20e,Merrow Bay,MRB,Substation of the Merrow Bay nuclear power station,Merrow Bay Point,54.912,-1.214,c8f3e1c0-6886-5018-a216-9148d8a2abd4
+6bed057e-ec20-5302-8524-f81916e8c091,Saltmarsh,SLM,Collector substation of the Saltmarsh wind farm,,,,c8f3e1c0-6886-5018-a216-9148d8a2abd4
+6ca33897-53b8-544b-abe6-4bbad9d23f15,Calder,CLD,,Calder Bridge,54.498,-1.336,c8f3e1c0-6886-5018-a216-9148d8a2abd4
+719ba012-9c7e-5716-8604-7c0939cd4c16,Wexley,WXL,,Wexley Lane,54.602,-1.268,c8f3e1c0-6886-5018-a216-9148d8a2abd4

@@ -317,6 +317,26 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "cim-cgmes",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/buses.csv",
+          "sample-data/equipment.csv",
+          "sample-data/limits.csv",
+          "sample-data/lines.csv",
+          "sample-data/regions.csv",
+          "sample-data/substations.csv",
+          "sample-data/terminals.csv",
+          "sample-data/voltage_levels.csv",
+          "human_description.md",
+          "QUERIES.md",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }
