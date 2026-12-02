@@ -10,7 +10,20 @@
           "sample-data/transactions.csv",
           "human_description.md",
           "QUERIES.cypher",
-          "TESTS.md"
+          "TESTS.md",
+          "sample-data/account_holders.csv",
+          "sample-data/addresses.csv",
+          "sample-data/countries.csv",
+          "sample-data/customer_addresses.csv",
+          "sample-data/customer_driving_licenses.csv",
+          "sample-data/customer_emails.csv",
+          "sample-data/customer_passports.csv",
+          "sample-data/customer_phones.csv",
+          "sample-data/customers.csv",
+          "sample-data/devices.csv",
+          "sample-data/ip_addresses.csv",
+          "sample-data/sessions.csv",
+          "NOTICE.md"
         ],
         "markdown": "SKILL.md"
       }
@@ -184,6 +197,123 @@
           "QUERIES.cypher",
           "TESTS.md",
           "NOTICE.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "business-entities",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/addresses.csv",
+          "sample-data/direct_parents.csv",
+          "sample-data/directorships.csv",
+          "sample-data/entity_ownership.csv",
+          "sample-data/entity_trustees.csv",
+          "sample-data/jurisdictions.csv",
+          "sample-data/legal_entities.csv",
+          "sample-data/officers.csv",
+          "sample-data/person_ownership.csv",
+          "sample-data/person_trustees.csv",
+          "sample-data/persons.csv",
+          "sample-data/trust_beneficiaries.csv",
+          "sample-data/trust_ownership.csv",
+          "sample-data/trustors.csv",
+          "sample-data/trusts.csv",
+          "sample-data/ultimate_parents.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "competitive-intelligence",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/companies.csv",
+          "sample-data/company_drugs.csv",
+          "sample-data/diseases.csv",
+          "sample-data/drug_targets.csv",
+          "sample-data/drugs.csv",
+          "sample-data/patent_indications.csv",
+          "sample-data/patent_owners.csv",
+          "sample-data/patent_targets.csv",
+          "sample-data/patents.csv",
+          "sample-data/phases.csv",
+          "sample-data/proteins.csv",
+          "sample-data/trials.csv",
+          "human_description.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "securities-reference-data",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/conversions.csv",
+          "sample-data/depositary_receipts.csv",
+          "sample-data/entity_parents.csv",
+          "sample-data/exchanges.csv",
+          "sample-data/fund_units.csv",
+          "sample-data/funds.csv",
+          "sample-data/holdings.csv",
+          "sample-data/identifiers.csv",
+          "sample-data/legal_entities.csv",
+          "sample-data/listings.csv",
+          "sample-data/offering_securities.csv",
+          "sample-data/offering_underwriters.csv",
+          "sample-data/offerings.csv",
+          "sample-data/securities.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "multi-omics",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/comparison_diseases.csv",
+          "sample-data/comparison_experiments.csv",
+          "sample-data/comparison_samples.csv",
+          "sample-data/comparisons.csv",
+          "sample-data/disease_pathways.csv",
+          "sample-data/diseases.csv",
+          "sample-data/experiment_samples.csv",
+          "sample-data/experiments.csv",
+          "sample-data/gene_differentials.csv",
+          "sample-data/gene_diseases.csv",
+          "sample-data/gene_values.csv",
+          "sample-data/genes.csv",
+          "sample-data/go_terms.csv",
+          "sample-data/pathways.csv",
+          "sample-data/phenotypes.csv",
+          "sample-data/projects.csv",
+          "sample-data/protein_differentials.csv",
+          "sample-data/protein_go.csv",
+          "sample-data/protein_interactions.csv",
+          "sample-data/protein_pathways.csv",
+          "sample-data/protein_values.csv",
+          "sample-data/proteins.csv",
+          "sample-data/sample_phenotypes.csv",
+          "sample-data/samples.csv",
+          "sample-data/tissues.csv",
+          "human_description.md",
+          "QUERIES.cypher",
+          "TESTS.md"
         ],
         "markdown": "SKILL.md"
       }
