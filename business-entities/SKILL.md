@@ -46,7 +46,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 - Conventions: `percentage` is economic ownership, not voting rights. "Control" in the queries is a chain of `OWNS` links each above `$controlPct` (50 by default) or a `general partner interest`, plus board seats and offices. `jurisdictionId` is ISO 3166-1 alpha-2, or ISO 3166-2 where company law sits below the national level (`US-DE`). `isOffshoreCentre` and `isPoliticallyExposed` are flags the user's own policy and screening set, not FIBO concepts. `lei` is empty when an entity has none. Every date is a `ZONED DATETIME` at midnight UTC (Import does not accept `DATE` for local CSV files), so only the calendar date carries meaning — compare with `datetime(...)`, not `date(...)`, and wrap values in `date()` for display.
 - How it departs from FIBO: roles (shareholder, LLC member, partner, board member, officer, trustor, trustee, beneficiary) are relationships, not classes; FIBO's legal-form and trust class hierarchies are coded properties using FIBO's labels; ownership situations are a single `OWNS` relationship carrying FIBO's ownership percentage; jurisdictions and addresses are plain nodes. Left out for the demo: government entities, functional entities, organisational sub-units, constitutional documents, and voting versus economic share classes.
 - Every node, relationship and property the queries use is loaded by Import; no query creates anything.
-- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.md`.
+- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data model" or "ontology" — treat these as the same thing.
 - Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`, `pattern`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias such as `Settlor` or `Registered office` often names the user's equivalent), and never contradict them.
 
@@ -63,7 +63,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 
 `DIRECTLY_CONSOLIDATED_BY` and `ULTIMATELY_CONSOLIDATED_BY` matter only to the reported-parent comparison; any reported parent field in the user's data will do.
 
-When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.md`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit.
+When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.cypher`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit.
 
 ## Supporting files
 

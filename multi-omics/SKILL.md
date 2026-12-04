@@ -38,7 +38,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 - Identifiers are the standard ones for each concept — Ensembl, HGNC and NCBI Gene for genes, UniProtKB for proteins, MONDO for diseases (which uses current names, so NAFLD is MASLD and NASH is MASH), UBERON for tissues, EFO or HP for phenotypes, GO and Reactome — so a user's own data maps on by identifier, not by name.
 - How it departs from the source use case: phenotypes and GO terms have readable labels (`Phenotype`, `GOTerm`) rather than `EFO` and `GO`; NCBI and HGNC cross-references are properties on `Gene` rather than separate nodes; case and control membership is one `INCLUDES` relationship with a `group`; `FOUND_DIFFERENTIAL` drops the `data_type`, `regulated` and `significance` properties, which the end label and the sign and adjusted p-value of `logFC` already carry; `HAS_VALUE` holds what an experiment detected rather than repeating fold changes; pathway membership is direct from protein to pathway, as Reactome publishes it; and every relationship, including the many-to-many ones, loads through Import.
 - Every node, relationship and property the queries use is loaded by Import; no query creates anything.
-- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.md`.
+- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data model" or "ontology" — treat these as the same thing.
 - Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`, `pattern`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias such as `Contrast`, `Assay` or `DE result` often names the user's equivalent), and never contradict them.
 
@@ -53,7 +53,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 | Study context | `Sample`, `INCLUDES`, `Tissue`, `Phenotype`, `STUDIES_DISEASE` | Contrast membership by case or control, each sample's tissue and traits, and the disease the contrast studies |
 | Prior knowledge | `RELATED_TO`, `INTERACTS_WITH`, `ASSOCIATED_WITH`, `PARTICIPATES_IN` | Scored gene-disease links, a scored protein interaction network, and protein annotations to processes and pathways |
 
-When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.md`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit.
+When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.cypher`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit.
 
 ## Operational Constraints
 

@@ -221,7 +221,7 @@ def test_package(pkg, out, args):
         vocab = ontology_vocab(pkg)
         skill_text = (pkg / "SKILL.md").read_text(encoding="utf-8") if (pkg / "SKILL.md").exists() else ""
         setup = [s for s in parse_statements(pkg / "SETUP.md") if s["annotated"]]
-        queries = [s for s in parse_statements(pkg / "QUERIES.md") if s["annotated"]]
+        queries = [s for s in parse_statements(pkg / "QUERIES.cypher") if s["annotated"]]
         all_writes = {}
         for s in setup + queries:
             for n in writes(s["cypher"]) - vocab:

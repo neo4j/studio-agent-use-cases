@@ -1,13 +1,13 @@
 # Life Sciences Competitive Intelligence — Tests
 
-What each query in `QUERIES.md` should return on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it. Unless a section says otherwise, every figure below was derived from the CSVs in `sample-data/` by recomputing the query's logic in Python, independently of any database.
+What each query in `QUERIES.cypher` should return on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it. Unless a section says otherwise, every figure below was derived from the CSVs in `sample-data/` by recomputing the query's logic in Python, independently of any database.
 
 ## How to run
 
 1. Use a disposable Neo4j 5.x database — the import writes the whole sample.
 2. Import the CSVs in `sample-data/` through the Import flow, using `ONTOLOGY.json` as the import definition. This also creates the node-key and existence constraints.
 3. No `SETUP.md` statements are needed.
-4. Run each query in `QUERIES.md` with the parameters given in its section below, and compare the result with the Invariant first and the Expected values second.
+4. Run each query in `QUERIES.cypher` with the parameters given in its section below, and compare the result with the Invariant first and the Expected values second.
 5. No query writes, so the queries can run in any order.
 
 ## Sample-data profile
