@@ -1,0 +1,866 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "cim-cgmes",
+  "version": "1",
+  "name": "Transmission Grid: IEC CIM and CGMES",
+  "description": "A transmission grid as the IEC Common Information Model (CIM) describes it and CGMES (IEC 61970-600) exchanges it, in its bus-branch form: the view a power flow works on. Substations, in regions, hold voltage levels; equipment (line segments, transformers, generators, loads, switches, busbar sections and compensators, told apart by `kind`) sits in a voltage level, a substation or a line, and connects through its terminals to buses. The power flow solution is on the buses (voltage and angle) and terminals (active and reactive power), and operational limits on equipment are checked at a terminal. It answers where equipment is, how it connects, how loaded it is against its limits, and what is out of service or out of its normal state.",
+  "nodes": {
+    "Region": {
+      "label": "Region",
+      "description": "A geographical area of the grid, such as a transmission system operator's area of responsibility, or a part of one. Regions organise substations and lines; a part of a region points to the region it belongs to.",
+      "aliases": ["GeographicalRegion", "SubGeographicalRegion"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L5399",
+      "properties": {
+        "mRID": {
+          "type": "STRING",
+          "description": "Master resource identifier: the object's identity, unique within the grid model and stable across exchanges of it; a UUID is recommended. e.g. `f3b42083-3d9f-59a9-ab23-9f2be6c0cd12`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "A free, human-readable name; not necessarily unique. e.g. `Eastmark North`.",
+          "must_exist": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "Whether the region is a top-level region (`GeographicalRegion`) or a part of one (`SubGeographicalRegion`). e.g. `SubGeographicalRegion`.",
+          "must_exist": true,
+          "one_of": ["GeographicalRegion", "SubGeographicalRegion"]
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": -130}}
+    },
+    "Substation": {
+      "label": "Substation",
+      "description": "A site where equipment is switched and transformed, made up of one or more voltage levels; a power station's grid connection is a substation too.",
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L7556",
+      "properties": {
+        "mRID": {
+          "type": "STRING",
+          "description": "Master resource identifier: the object's identity, unique within the grid model and stable across exchanges of it; a UUID is recommended. e.g. `6444b757-4fa0-5458-9211-7add584d272b`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "A free, human-readable name; not necessarily unique. e.g. `Harlow Cross`.",
+          "must_exist": true
+        },
+        "shortName": {
+          "type": "STRING",
+          "description": "A short human-readable name of at most 12 characters, as used on operator displays. e.g. `HLX`.",
+          "pattern": "^.{1,12}$"
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Free text describing the substation, such as the power station it serves."
+        },
+        "address": {
+          "type": "STRING",
+          "description": "The substation's postal or site address, as free text. e.g. `Harlow Cross Lane, Harlow`."
+        },
+        "latitude": {
+          "type": "FLOAT",
+          "description": "The substation's latitude in decimal degrees, WGS 84, north positive. e.g. `55.118`."
+        },
+        "longitude": {
+          "type": "FLOAT",
+          "description": "The substation's longitude in decimal degrees, WGS 84, east positive. e.g. `-1.884`."
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": -130}}
+    },
+    "VoltageLevel": {
+      "label": "VoltageLevel",
+      "description": "The part of a substation at one nominal voltage: its busbars, switches and the buses they form, operated together as one switchyard. Generators, loads and switches sit in a voltage level.",
+      "aliases": ["Switchyard"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L8172",
+      "properties": {
+        "mRID": {
+          "type": "STRING",
+          "description": "Master resource identifier: the object's identity, unique within the grid model and stable across exchanges of it; a UUID is recommended. e.g. `c01a6dd3-d7e8-50ff-964f-82b9aaca4837`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "A free, human-readable name; not necessarily unique. e.g. `Harlow Cross 220 kV`.",
+          "must_exist": true
+        },
+        "nominalVoltage": {
+          "type": "FLOAT",
+          "description": "The voltage level's nominal (base) voltage, phase to phase, in kV. e.g. `220.0`.",
+          "must_exist": true
+        },
+        "lowVoltageLimit": {
+          "type": "FLOAT",
+          "description": "The lowest voltage, in kV phase to phase, that buses in this level may operate at; an operational voltage limit takes precedence where one is given. e.g. `198.0`."
+        },
+        "highVoltageLimit": {
+          "type": "FLOAT",
+          "description": "The highest voltage, in kV phase to phase, that buses in this level may operate at; an operational voltage limit takes precedence where one is given. e.g. `245.0`."
+        }
+      },
+      "extensions": {"display": {"x": 130, "y": -130}}
+    },
+    "Line": {
+      "label": "Line",
+      "description": "A transmission line between substations, holding the line segments that make it up: one per circuit, so a double-circuit line holds two.",
+      "aliases": ["Transmission line"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L5720",
+      "properties": {
+        "mRID": {
+          "type": "STRING",
+          "description": "Master resource identifier: the object's identity, unique within the grid model and stable across exchanges of it; a UUID is recommended. e.g. `44b8bffc-528a-5434-869d-4c1d09c02ce9`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "A free, human-readable name; not necessarily unique. e.g. `Harlow Cross - Ashcombe 1`.",
+          "must_exist": true
+        },
+        "eic": {
+          "type": "STRING",
+          "description": "The line's Energy Identification Code (EIC): 16 characters, a two-digit issuing office, an object-type letter (`T` for a line), twelve characters and a check character. e.g. `10T-EM-HLX-ASC-3`.",
+          "pattern": "^[0-9]{2}[A-Z][0-9A-Z-]{12}[0-9A-Z]$",
+          "aliases": ["Energy Identification Code", "EIC"]
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": 0}}
+    },
+    "Equipment": {
+      "label": "Equipment",
+      "description": "A piece of the grid's conducting equipment, told apart by its `kind`: a line segment, transformer, generator, load, switch, busbar section, compensator or external injection. One label carries the properties of every kind, so most are empty on any one piece. A generator also carries its generating unit's operating range, and a transformer its tap changer's position and target.",
+      "aliases": ["ConductingEquipment", "Network element"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L3675",
+      "properties": {
+        "mRID": {
+          "type": "STRING",
+          "description": "Master resource identifier: the object's identity, unique within the grid model and stable across exchanges of it; a UUID is recommended. e.g. `291de613-80f7-5861-bb33-c34800eeb702`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "A free, human-readable name; not necessarily unique. e.g. `Harlow Cross - Ashcombe 1`.",
+          "must_exist": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "The CIM class of the equipment, which decides which other properties apply: line segments carry `length`, `r` and `x`; switches (`Breaker`, `Disconnector`, `LoadBreakSwitch`) carry `open`, `normalOpen` and `ratedCurrent`; generators (`SynchronousMachine`, `AsynchronousMachine`, `PowerElectronicsConnection`) carry `ratedS`, `ratedU`, `generationType`, `maxP` and `minP`; transformers carry `ratedS`, `tapStep` and `targetVoltage`. e.g. `ACLineSegment`.",
+          "must_exist": true,
+          "one_of": [
+            "ACLineSegment",
+            "PowerTransformer",
+            "SynchronousMachine",
+            "AsynchronousMachine",
+            "ConformLoad",
+            "NonConformLoad",
+            "EnergyConsumer",
+            "Breaker",
+            "Disconnector",
+            "LoadBreakSwitch",
+            "BusbarSection",
+            "LinearShuntCompensator",
+            "NonlinearShuntCompensator",
+            "StaticVarCompensator",
+            "SeriesCompensator",
+            "ExternalNetworkInjection",
+            "EquivalentInjection",
+            "PowerElectronicsConnection"
+          ]
+        },
+        "nominalVoltage": {
+          "type": "FLOAT",
+          "description": "The equipment's nominal voltage, phase to phase, in kV. Empty on a transformer, whose terminals each carry their winding's rated voltage instead. e.g. `220.0`."
+        },
+        "inService": {
+          "type": "BOOLEAN",
+          "description": "Whether the equipment is available to network applications such as the power flow; false means it is treated as absent from the grid, for example during a planned outage. e.g. `true`."
+        },
+        "open": {
+          "type": "BOOLEAN",
+          "description": "Whether a switch is open in the state the power flow solved. Switches only. e.g. `false`."
+        },
+        "normalOpen": {
+          "type": "BOOLEAN",
+          "description": "Whether a switch is open in the grid's normal configuration; a switch whose `open` differs from `normalOpen` is in an abnormal state. Switches only. e.g. `false`."
+        },
+        "ratedCurrent": {
+          "type": "FLOAT",
+          "description": "The current a switch is rated to carry continuously, in A. Switches only. e.g. `3150.0`."
+        },
+        "length": {"type": "FLOAT", "description": "A line segment's length, in km. e.g. `31.0`."},
+        "r": {
+          "type": "FLOAT",
+          "description": "A line segment's positive-sequence series resistance for its whole length, in ohms. e.g. `1.86`."
+        },
+        "x": {
+          "type": "FLOAT",
+          "description": "A line segment's positive-sequence series reactance for its whole length, in ohms. e.g. `12.4`."
+        },
+        "ratedS": {
+          "type": "FLOAT",
+          "description": "The rated apparent power of a generator or transformer, in MVA. e.g. `1000.0`."
+        },
+        "ratedU": {"type": "FLOAT", "description": "A generator's rated voltage, phase to phase, in kV. e.g. `24.0`."},
+        "p": {
+          "type": "FLOAT",
+          "description": "The active power set point of a generator, load or external injection, in MW, in the load sign convention: positive is consumption, negative is generation. An input to the power flow, not its result. e.g. `520.0`."
+        },
+        "q": {
+          "type": "FLOAT",
+          "description": "The reactive power set point of a generator, load or external injection, in Mvar, in the load sign convention: positive is absorbed, negative is produced. e.g. `105.0`."
+        },
+        "generationType": {
+          "type": "STRING",
+          "description": "The primary energy source of a generator's unit. Generators only. e.g. `nuclear`.",
+          "one_of": ["thermal", "hydro", "nuclear", "wind", "solar", "other"]
+        },
+        "maxP": {
+          "type": "FLOAT",
+          "description": "The most active power a generator's unit can produce in operation, in MW, as a positive number. e.g. `1150.0`.",
+          "aliases": ["Maximum operating P"]
+        },
+        "minP": {
+          "type": "FLOAT",
+          "description": "The least active power a generator's unit can run at while in operation, in MW, as a positive number. e.g. `700.0`.",
+          "aliases": ["Minimum operating P", "Minimum stable generation"]
+        },
+        "tapStep": {
+          "type": "FLOAT",
+          "description": "The position of a transformer's tap changer, as a step number. The neutral step and the voltage change per step are not part of the reference ontology. Transformers with a tap changer only. e.g. `3.0`."
+        },
+        "targetVoltage": {
+          "type": "FLOAT",
+          "description": "The voltage, in kV phase to phase, that a transformer's tap changer regulates to, measured at the terminal the transformer `REGULATES_AT`. e.g. `225.0`."
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": 0}}
+    },
+    "Terminal": {
+      "label": "Terminal",
+      "description": "A point where a piece of equipment connects to the grid. A line segment, transformer or switch has two; a generator, load, busbar section or compensator has one. Power flow results for branches are read at terminals.",
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L7908",
+      "properties": {
+        "mRID": {
+          "type": "STRING",
+          "description": "Master resource identifier: the object's identity, unique within the grid model and stable across exchanges of it; a UUID is recommended. e.g. `cf0d273d-d984-54b4-b4ae-90eafbfd358e`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "A free, human-readable name; not necessarily unique. e.g. `Harlow Cross - Ashcombe 1 T1`."
+        },
+        "sequenceNumber": {
+          "type": "INTEGER",
+          "description": "The terminal's position among its equipment's terminals, numbered from 1. For a line segment or transformer, terminal 1 is the starting end. e.g. `1`.",
+          "must_exist": true
+        },
+        "connected": {
+          "type": "BOOLEAN",
+          "description": "Whether the terminal is connected to its bus. False means the equipment is disconnected at this end without changing the rest of the topology. e.g. `true`."
+        },
+        "phases": {
+          "type": "STRING",
+          "description": "The phases the terminal connects, as a CIM phase code; `ABC` (three-phase) is assumed when empty. e.g. `ABC`.",
+          "one_of": [
+            "ABCN",
+            "ABC",
+            "ABN",
+            "ACN",
+            "BCN",
+            "AB",
+            "AC",
+            "BC",
+            "AN",
+            "BN",
+            "CN",
+            "A",
+            "B",
+            "C",
+            "N",
+            "s1N",
+            "s2N",
+            "s12N",
+            "s1",
+            "s2",
+            "s12",
+            "none",
+            "X",
+            "XY",
+            "XN",
+            "XYN"
+          ]
+        },
+        "ratedU": {
+          "type": "FLOAT",
+          "description": "For a transformer's terminal, the rated voltage of the winding behind it, phase to phase, in kV. Empty on other terminals. e.g. `400.0`."
+        },
+        "p": {
+          "type": "FLOAT",
+          "description": "The active power flowing from the bus into the equipment at this terminal, in MW, from the power flow solution: positive into the equipment, negative out of it. Empty where no flow was solved, such as on switches, busbar sections and de-energised equipment. e.g. `159.4`.",
+          "aliases": ["SvPowerFlow.p"]
+        },
+        "q": {
+          "type": "FLOAT",
+          "description": "The reactive power flowing from the bus into the equipment at this terminal, in Mvar, from the power flow solution, with the same sign convention as `p`. e.g. `42.1`.",
+          "aliases": ["SvPowerFlow.q"]
+        }
+      },
+      "extensions": {"display": {"x": 130, "y": 130}}
+    },
+    "Bus": {
+      "label": "Bus",
+      "description": "An electrical node of the grid as the power flow sees it: the set of terminals joined by closed switches, as computed by a topology processor. An open switch can split one voltage level into several buses. The power flow solves each bus's voltage.",
+      "aliases": ["TopologicalNode", "Electrical node"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Topology-AP-Voc-RDFS2020.rdf#L340",
+      "properties": {
+        "mRID": {
+          "type": "STRING",
+          "description": "Master resource identifier: the object's identity, unique within the grid model and stable across exchanges of it; a UUID is recommended. e.g. `45f3f262-a269-52a9-8cbe-46d1361e33cf`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "A free, human-readable name; not necessarily unique. e.g. `HARLOW2`.",
+          "must_exist": true
+        },
+        "nominalVoltage": {
+          "type": "FLOAT",
+          "description": "The bus's nominal voltage, phase to phase, in kV; normally its voltage level's. e.g. `220.0`."
+        },
+        "v": {
+          "type": "FLOAT",
+          "description": "The solved voltage magnitude at the bus, phase to phase, in kV, from the power flow. Empty when the bus is de-energised. e.g. `224.3`.",
+          "aliases": ["SvVoltage.v"]
+        },
+        "angle": {
+          "type": "FLOAT",
+          "description": "The solved voltage angle at the bus, in degrees, relative to the power flow's reference bus. Empty when the bus is de-energised. e.g. `-6.46`.",
+          "aliases": ["SvVoltage.angle"]
+        },
+        "island": {
+          "type": "STRING",
+          "description": "The name of the electrically connected island the bus belongs to in the power flow solution. Empty when the bus is de-energised. e.g. `Eastmark main island`."
+        }
+      },
+      "extensions": {"display": {"x": 260, "y": 0}}
+    },
+    "Limit": {
+      "label": "Limit",
+      "description": "An operational limit on a piece of equipment, checked at one of its terminals: for example the current a line may carry permanently, or for 20 minutes. A line usually has a set of limits at each end.",
+      "aliases": ["OperationalLimit", "Rating"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L6103",
+      "properties": {
+        "mRID": {
+          "type": "STRING",
+          "description": "Master resource identifier: the object's identity, unique within the grid model and stable across exchanges of it; a UUID is recommended. e.g. `09116a88-33d4-5fc4-b057-013ae7a912f9`.",
+          "key": true
+        },
+        "name": {"type": "STRING", "description": "A free, human-readable name; not necessarily unique. e.g. `PATL`."},
+        "quantity": {
+          "type": "STRING",
+          "description": "What the limit bounds, which fixes the unit of `value`: `current` in A, `activePower` in MW, `apparentPower` in MVA, `voltage` in kV. e.g. `current`.",
+          "must_exist": true,
+          "one_of": ["current", "activePower", "apparentPower", "voltage"]
+        },
+        "value": {
+          "type": "FLOAT",
+          "description": "The limit's value, zero or positive, in the unit its `quantity` fixes. e.g. `1800.0`.",
+          "must_exist": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "The kind of limit: `patl` is the permanently admissible limit and `tatl` a temporarily admissible one, allowed for `acceptableDuration`; `patlt` and `tct` are the thresholds at which those apply, `tc` a tripping current; the voltage kinds bound bus voltages and `stability` a stability limit. e.g. `patl`.",
+          "one_of": [
+            "patl",
+            "patlt",
+            "tatl",
+            "tc",
+            "tct",
+            "highVoltage",
+            "lowVoltage",
+            "operationalVoltageLimit",
+            "alarmVoltage",
+            "warningVoltage",
+            "stability"
+          ]
+        },
+        "acceptableDuration": {
+          "type": "FLOAT",
+          "description": "How long a temporary limit may be reached, in seconds. Empty for a permanent limit. e.g. `1200.0`."
+        },
+        "direction": {
+          "type": "STRING",
+          "description": "Which way the limit applies: `high` bounds from above, `low` from below, and `absoluteValue` bounds the magnitude regardless of the direction of flow. e.g. `absoluteValue`.",
+          "one_of": ["high", "low", "absoluteValue"]
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": 130}}
+    }
+  },
+  "relationships": {
+    "regionPartOf": {
+      "type": "PART_OF",
+      "description": "Links a part of a region to the region it belongs to. A region is part of at most one larger region; a region may have many parts, or none.",
+      "aliases": ["SubGeographicalRegion.Region"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L5417",
+      "from": {"node": "Region", "max_count": 1},
+      "to": {"node": "Region"}
+    },
+    "substationInRegion": {
+      "type": "IN_REGION",
+      "description": "Places a substation in the region it belongs to. Exactly one region per substation; a region may hold many substations, or none.",
+      "aliases": ["Substation.Region"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L7538",
+      "from": {"node": "Substation", "count": 1},
+      "to": {"node": "Region"}
+    },
+    "lineInRegion": {
+      "type": "IN_REGION",
+      "description": "Places a line in the region it belongs to. At most one region per line, and a line crossing a regional boundary may have none; a region may hold many lines.",
+      "aliases": ["Line.Region"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L5738",
+      "from": {"node": "Line", "max_count": 1},
+      "to": {"node": "Region"}
+    },
+    "voltageLevelInSubstation": {
+      "type": "IN_SUBSTATION",
+      "description": "Places a voltage level in its substation. Exactly one substation per voltage level; a substation holds one or more voltage levels.",
+      "aliases": ["VoltageLevel.Substation"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L7574",
+      "from": {"node": "VoltageLevel", "count": 1},
+      "to": {"node": "Substation"}
+    },
+    "equipmentInVoltageLevel": {
+      "type": "LOCATED_IN",
+      "description": "Places a piece of equipment that works at one voltage, such as a switch, busbar section, generator, load or compensator, in its voltage level. Every piece of equipment is located in exactly one container in all: a voltage level, a substation or a line. A voltage level holds many pieces of equipment.",
+      "aliases": ["Equipment.EquipmentContainer"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L3711",
+      "from": {"node": "Equipment", "max_count": 1},
+      "to": {"node": "VoltageLevel"}
+    },
+    "equipmentInSubstation": {
+      "type": "LOCATED_IN",
+      "description": "Places a piece of equipment that joins voltage levels, normally a transformer, in its substation. Every piece of equipment is located in exactly one container in all; a substation may hold many transformers, or none.",
+      "aliases": ["Equipment.EquipmentContainer"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L3711",
+      "from": {"node": "Equipment", "max_count": 1},
+      "to": {"node": "Substation"}
+    },
+    "equipmentInLine": {
+      "type": "LOCATED_IN",
+      "description": "Places a line segment in the line it belongs to. Every piece of equipment is located in exactly one container in all; a line holds one or more segments, one per circuit.",
+      "aliases": ["Equipment.EquipmentContainer"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L3711",
+      "from": {"node": "Equipment", "max_count": 1},
+      "to": {"node": "Line"}
+    },
+    "terminalOfEquipment": {
+      "type": "OF_EQUIPMENT",
+      "description": "Attaches a terminal to the equipment it belongs to. Exactly one piece of equipment per terminal; every piece of equipment has at least one terminal, and two-ended equipment such as a line segment, transformer or switch has two.",
+      "aliases": ["Terminal.ConductingEquipment"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L2366",
+      "from": {"node": "Terminal", "count": 1},
+      "to": {"node": "Equipment", "min_count": 1}
+    },
+    "terminalConnectedToBus": {
+      "type": "CONNECTED_TO",
+      "description": "Connects a terminal to the bus it lands on in the solved topology. At most one bus per terminal; a bus joins many terminals. Both terminals of a closed switch land on the same bus.",
+      "aliases": ["Terminal.TopologicalNode"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Topology-AP-Voc-RDFS2020.rdf#L330",
+      "from": {"node": "Terminal", "max_count": 1},
+      "to": {"node": "Bus"}
+    },
+    "busInVoltageLevel": {
+      "type": "IN_VOLTAGE_LEVEL",
+      "description": "Places a bus in the voltage level it is part of. Exactly one voltage level per bus; a voltage level holds one or more buses, several when an open switch splits it.",
+      "aliases": ["TopologicalNode.ConnectivityNodeContainer"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Topology-AP-Voc-RDFS2020.rdf#L129",
+      "from": {"node": "Bus", "count": 1},
+      "to": {"node": "VoltageLevel"}
+    },
+    "limitOnEquipment": {
+      "type": "LIMITS",
+      "description": "Applies a limit to the equipment it bounds. Exactly one piece of equipment per limit; a piece of equipment may have many limits, or none.",
+      "aliases": ["OperationalLimitSet.Equipment"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L6122",
+      "from": {"node": "Limit", "count": 1},
+      "to": {"node": "Equipment"}
+    },
+    "limitMonitoredAt": {
+      "type": "MONITORED_AT",
+      "description": "Names the terminal at which a limit is checked, such as one end of a line; the terminal belongs to the equipment the limit `LIMITS`. At most one terminal per limit; a terminal may carry many limits, or none.",
+      "aliases": ["OperationalLimitSet.Terminal"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L1436",
+      "from": {"node": "Limit", "max_count": 1},
+      "to": {"node": "Terminal"}
+    },
+    "equipmentRegulatesAt": {
+      "type": "REGULATES_AT",
+      "description": "Names the terminal whose voltage a transformer's tap changer regulates to its `targetVoltage`. At most one terminal per transformer; a terminal is regulated by at most one transformer, normally one of its own.",
+      "aliases": ["RegulatingControl.Terminal"],
+      "reference": "https://github.com/entsoe/application-profiles-library/blob/8eff738bda72dc3a97fc24bf021dc78773814111/CGMES/RDFS/61970-600-2_Equipment-AP-Voc-RDFS2020.rdf#L7065",
+      "from": {"node": "Equipment", "max_count": 1},
+      "to": {"node": "Terminal", "max_count": 1}
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "regions.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "mRID", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "parentRegionMRID", "type": "string"}
+        ]
+      },
+      "substations.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "mRID", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "shortName", "type": "string"},
+          {"name": "description", "type": "string"},
+          {"name": "address", "type": "string"},
+          {"name": "latitude", "type": "string"},
+          {"name": "longitude", "type": "string"},
+          {"name": "regionMRID", "type": "string"}
+        ]
+      },
+      "voltage_levels.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "mRID", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "nominalVoltage", "type": "string"},
+          {"name": "lowVoltageLimit", "type": "string"},
+          {"name": "highVoltageLimit", "type": "string"},
+          {"name": "substationMRID", "type": "string"}
+        ]
+      },
+      "lines.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "mRID", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "eic", "type": "string"},
+          {"name": "regionMRID", "type": "string"}
+        ]
+      },
+      "equipment.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "mRID", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "nominalVoltage", "type": "string"},
+          {"name": "inService", "type": "string"},
+          {"name": "open", "type": "string"},
+          {"name": "normalOpen", "type": "string"},
+          {"name": "ratedCurrent", "type": "string"},
+          {"name": "length", "type": "string"},
+          {"name": "r", "type": "string"},
+          {"name": "x", "type": "string"},
+          {"name": "ratedS", "type": "string"},
+          {"name": "ratedU", "type": "string"},
+          {"name": "p", "type": "string"},
+          {"name": "q", "type": "string"},
+          {"name": "generationType", "type": "string"},
+          {"name": "maxP", "type": "string"},
+          {"name": "minP", "type": "string"},
+          {"name": "tapStep", "type": "string"},
+          {"name": "targetVoltage", "type": "string"},
+          {"name": "voltageLevelMRID", "type": "string"},
+          {"name": "substationMRID", "type": "string"},
+          {"name": "lineMRID", "type": "string"},
+          {"name": "regulatedTerminalMRID", "type": "string"}
+        ]
+      },
+      "terminals.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "mRID", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "sequenceNumber", "type": "string"},
+          {"name": "connected", "type": "string"},
+          {"name": "phases", "type": "string"},
+          {"name": "ratedU", "type": "string"},
+          {"name": "p", "type": "string"},
+          {"name": "q", "type": "string"},
+          {"name": "equipmentMRID", "type": "string"},
+          {"name": "busMRID", "type": "string"}
+        ]
+      },
+      "buses.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "mRID", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "nominalVoltage", "type": "string"},
+          {"name": "v", "type": "string"},
+          {"name": "angle", "type": "string"},
+          {"name": "island", "type": "string"},
+          {"name": "voltageLevelMRID", "type": "string"}
+        ]
+      },
+      "limits.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "mRID", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "quantity", "type": "string"},
+          {"name": "value", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "acceptableDuration", "type": "string"},
+          {"name": "direction", "type": "string"},
+          {"name": "equipmentMRID", "type": "string"},
+          {"name": "terminalMRID", "type": "string"}
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Region",
+          "table": "regions.csv",
+          "mode": "MERGE",
+          "key": ["mRID"],
+          "properties": {"mRID": {"column": "mRID"}, "name": {"column": "name"}, "kind": {"column": "kind"}}
+        },
+        {
+          "type": "NODE",
+          "node": "Substation",
+          "table": "substations.csv",
+          "mode": "MERGE",
+          "key": ["mRID"],
+          "properties": {
+            "mRID": {"column": "mRID"},
+            "name": {"column": "name"},
+            "shortName": {"column": "shortName"},
+            "description": {"column": "description"},
+            "address": {"column": "address"},
+            "latitude": {"column": "latitude"},
+            "longitude": {"column": "longitude"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "VoltageLevel",
+          "table": "voltage_levels.csv",
+          "mode": "MERGE",
+          "key": ["mRID"],
+          "properties": {
+            "mRID": {"column": "mRID"},
+            "name": {"column": "name"},
+            "nominalVoltage": {"column": "nominalVoltage"},
+            "lowVoltageLimit": {"column": "lowVoltageLimit"},
+            "highVoltageLimit": {"column": "highVoltageLimit"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Line",
+          "table": "lines.csv",
+          "mode": "MERGE",
+          "key": ["mRID"],
+          "properties": {"mRID": {"column": "mRID"}, "name": {"column": "name"}, "eic": {"column": "eic"}}
+        },
+        {
+          "type": "NODE",
+          "node": "Equipment",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": ["mRID"],
+          "properties": {
+            "mRID": {"column": "mRID"},
+            "name": {"column": "name"},
+            "kind": {"column": "kind"},
+            "nominalVoltage": {"column": "nominalVoltage"},
+            "inService": {"column": "inService"},
+            "open": {"column": "open"},
+            "normalOpen": {"column": "normalOpen"},
+            "ratedCurrent": {"column": "ratedCurrent"},
+            "length": {"column": "length"},
+            "r": {"column": "r"},
+            "x": {"column": "x"},
+            "ratedS": {"column": "ratedS"},
+            "ratedU": {"column": "ratedU"},
+            "p": {"column": "p"},
+            "q": {"column": "q"},
+            "generationType": {"column": "generationType"},
+            "maxP": {"column": "maxP"},
+            "minP": {"column": "minP"},
+            "tapStep": {"column": "tapStep"},
+            "targetVoltage": {"column": "targetVoltage"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Terminal",
+          "table": "terminals.csv",
+          "mode": "MERGE",
+          "key": ["mRID"],
+          "properties": {
+            "mRID": {"column": "mRID"},
+            "name": {"column": "name"},
+            "sequenceNumber": {"column": "sequenceNumber"},
+            "connected": {"column": "connected"},
+            "phases": {"column": "phases"},
+            "ratedU": {"column": "ratedU"},
+            "p": {"column": "p"},
+            "q": {"column": "q"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Bus",
+          "table": "buses.csv",
+          "mode": "MERGE",
+          "key": ["mRID"],
+          "properties": {
+            "mRID": {"column": "mRID"},
+            "name": {"column": "name"},
+            "nominalVoltage": {"column": "nominalVoltage"},
+            "v": {"column": "v"},
+            "angle": {"column": "angle"},
+            "island": {"column": "island"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Limit",
+          "table": "limits.csv",
+          "mode": "MERGE",
+          "key": ["mRID"],
+          "properties": {
+            "mRID": {"column": "mRID"},
+            "name": {"column": "name"},
+            "quantity": {"column": "quantity"},
+            "value": {"column": "value"},
+            "kind": {"column": "kind"},
+            "acceptableDuration": {"column": "acceptableDuration"},
+            "direction": {"column": "direction"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "regionPartOf",
+          "table": "regions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Region", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Region", "properties": {"mRID": {"column": "parentRegionMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "substationInRegion",
+          "table": "substations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Substation", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Region", "properties": {"mRID": {"column": "regionMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "lineInRegion",
+          "table": "lines.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Line", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Region", "properties": {"mRID": {"column": "regionMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "voltageLevelInSubstation",
+          "table": "voltage_levels.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "VoltageLevel", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Substation", "properties": {"mRID": {"column": "substationMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "equipmentInVoltageLevel",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Equipment", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "VoltageLevel", "properties": {"mRID": {"column": "voltageLevelMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "equipmentInSubstation",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Equipment", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Substation", "properties": {"mRID": {"column": "substationMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "equipmentInLine",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Equipment", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Line", "properties": {"mRID": {"column": "lineMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "terminalOfEquipment",
+          "table": "terminals.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Terminal", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Equipment", "properties": {"mRID": {"column": "equipmentMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "terminalConnectedToBus",
+          "table": "terminals.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Terminal", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Bus", "properties": {"mRID": {"column": "busMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "busInVoltageLevel",
+          "table": "buses.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Bus", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "VoltageLevel", "properties": {"mRID": {"column": "voltageLevelMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "limitOnEquipment",
+          "table": "limits.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Limit", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Equipment", "properties": {"mRID": {"column": "equipmentMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "limitMonitoredAt",
+          "table": "limits.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Limit", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Terminal", "properties": {"mRID": {"column": "terminalMRID"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "equipmentRegulatesAt",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Equipment", "properties": {"mRID": {"column": "mRID"}}},
+          "to_node": {"label": "Terminal", "properties": {"mRID": {"column": "regulatedTerminalMRID"}}}
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,225 @@
+mRID,name,sequenceNumber,connected,phases,ratedU,p,q,equipmentMRID,busMRID
+41f6735b-e074-5a74-b992-da6b1dce3382,Kestrel Moor 21 kV busbar 1 T1,1,true,ABC,,,,a520ca2d-9af8-55d0-ab23-c9c1f7068b17,e812fc4a-428a-5fd4-b08e-3cb090ba951e
+cb3673ff-3973-50d8-9e2e-eb64c226d625,Kestrel Moor 400 kV busbar 1 T1,1,true,ABC,,,,4d8932b7-679a-5b38-bddb-e7611ed51be6,621ada12-50e3-5605-bd4a-eebb1a742215
+25d3e3c1-d276-54ad-a006-a014da0cc9b6,Harlow Cross 400 kV busbar 1 T1,1,true,ABC,,,,297e2abc-41cd-557f-9abe-f173b71cda1e,3c9d21b5-5bfe-56af-9fd3-ada663847240
+deb78a29-1186-5cab-a6ff-0baf52f3e376,Harlow Cross 220 kV busbar 1 T1,1,true,ABC,,,,aab287b7-4506-5740-b826-9426e4ecf39c,45f3f262-a269-52a9-8cbe-46d1361e33cf
+829e9479-9d44-5aa2-80ff-b1979e881259,Tarn Valley 13.8 kV busbar 1 T1,1,true,ABC,,,,539735c8-918d-5940-86df-5c96c0c6b15e,35ccbad2-fd1a-547a-b4b4-a6dc8e570002
+ac9404cd-467e-501b-9ef1-958391fdee46,Tarn Valley 220 kV busbar 1 T1,1,true,ABC,,,,d9c0aefb-0752-5d7c-8700-03b833269734,44549408-8cbc-514c-97b0-1b9318dab29b
+40827321-71e2-5ab8-b9ba-458b47d6142b,Ashcombe 220 kV busbar 1 T1,1,true,ABC,,,,c348e630-9511-5294-ab82-0b68457a0954,debada57-af1a-5973-8851-251c860acf65
+ac1169c1-da3f-5e9f-b40d-10d246113a1c,Greystone 400 kV busbar 1 T1,1,true,ABC,,,,e027c34a-85ee-52ab-8f15-9f2aed574766,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+a15cabf6-a802-559f-8711-d0ecc73fb16f,Fenwick 400 kV busbar A T1,1,true,ABC,,,,f99987e2-ac2b-5569-bdb3-28dcc8b53b11,494ee26d-4212-5f2a-8ce8-35653c9c3c9b
+85156be7-efc3-516c-b5f7-88d21a8a920b,Fenwick 400 kV busbar B T1,1,true,ABC,,,,4b0099ab-5dc8-57e6-b381-4d41722311b3,51ec7900-f481-52b6-bef8-6600e8b6f675
+956cf678-852b-5a23-bc3a-5948e3ffc276,Fenwick 220 kV busbar 1 T1,1,true,ABC,,,,87038d22-a03d-5428-a819-296d0bc758b2,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+00ad71db-bfcc-53e4-96b9-4986b177e8ab,Brindle 220 kV busbar 1 T1,1,true,ABC,,,,d340de2e-828f-58c5-ad57-b60ad14b4c62,385eed5d-d75c-5727-ae29-4cc4a686f871
+77b2b672-fa18-597d-b149-8bfa595e3c1c,Oakhurst 400 kV busbar 1 T1,1,true,ABC,,,,2cdd2b43-a648-510f-a00a-60334ed06c47,518c522b-c427-5358-8dbf-751d0a87d32f
+662ee148-1bc7-5238-91da-e409981d47b5,Oakhurst 220 kV busbar 1 T1,1,true,ABC,,,,b7594d76-3b37-5cf3-8d7e-cf90cbaa1de7,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+0880b3e2-b9b2-550c-956e-d8b3fd3d05db,Merrow Bay 24 kV busbar 1 T1,1,true,ABC,,,,03ecda64-2bc3-5262-97ec-90bc450e96e6,aabd3403-3bc3-5cd0-bf9a-9cac47315b70
+444148e1-5086-50a7-8815-cc5318dcb761,Merrow Bay 24 kV busbar 1 T1,1,true,ABC,,,,26419dc6-3276-514d-9474-9fb29bd3cd04,e2e0734b-6e3e-5c22-9de5-71dc7cc5ae10
+f192b138-fbe1-5806-8952-60fa2ba76cf8,Merrow Bay 400 kV busbar 1 T1,1,true,ABC,,,,4e70e773-7ea3-5abf-b5bb-901893d8c26d,19d35510-802b-56dc-b423-e42d8a0c43d4
+06e2f5ba-eb58-5068-ab3f-6800e68794ee,Saltmarsh 33 kV busbar 1 T1,1,true,ABC,,,,986b8bcf-27b8-576f-983d-2a93be297ba1,bf4c474f-6be3-5fad-a8f2-0cafeb46c362
+f4e91805-f092-5492-989d-ef1d0ca5d1d3,Saltmarsh 220 kV busbar 1 T1,1,true,ABC,,,,59c7febe-a6e2-5a8a-aced-65cbf37a62be,9f243b1c-4f7c-5827-b3e0-bd321fec4f1f
+d82eb056-a249-5220-acd1-d021a43ef8fc,Calder 220 kV busbar 1 T1,1,true,ABC,,,,51df4a81-c721-51ca-84a6-9c90a1fedf6c,665e5134-819b-5f4e-b8e3-a3183e27af03
+383117e9-0dc0-5bc2-a034-b166b2c48c37,Wexley 220 kV busbar 1 T1,1,true,ABC,,,,8ee1c24a-1026-5f4e-95d3-31abbe63d9ec,1c67c33c-f395-574f-b42f-8595302d1564
+0ce030e0-a1ee-5885-a9d7-ec4e5d86cf2b,FNW 400 bus coupler T1,1,true,ABC,,,,518c0d1a-bef0-5ef6-8d58-d42ed6409b39,494ee26d-4212-5f2a-8ce8-35653c9c3c9b
+07079005-7093-50ea-965e-0646c5b0d53a,FNW 400 bus coupler T2,2,true,ABC,,,,518c0d1a-bef0-5ef6-8d58-d42ed6409b39,51ec7900-f481-52b6-bef8-6600e8b6f675
+19b7915c-2630-5c37-937f-55f9de254207,Kestrel Moor - Harlow Cross circuit 1 T1,1,true,ABC,,124.9,47.5,db4ddf09-4094-5ec4-9eb8-f842538ea33c,621ada12-50e3-5605-bd4a-eebb1a742215
+75043b06-b4fd-5d13-8fb9-b230b9789b34,KSM 400 HLX L1C1 breaker T1,1,true,ABC,,,,bf973a70-f45e-5905-b6fe-664f5e4d89b6,621ada12-50e3-5605-bd4a-eebb1a742215
+f856bf03-7fd1-5123-8d21-e971770b5168,KSM 400 HLX L1C1 breaker T2,2,true,ABC,,,,bf973a70-f45e-5905-b6fe-664f5e4d89b6,621ada12-50e3-5605-bd4a-eebb1a742215
+f24e7889-a270-51be-9622-ebb6a4f45da3,Kestrel Moor - Harlow Cross circuit 1 T2,2,true,ABC,,-124.7,-70.3,db4ddf09-4094-5ec4-9eb8-f842538ea33c,3c9d21b5-5bfe-56af-9fd3-ada663847240
+009b3ffa-6d21-5ac3-a318-8b1d5d412010,HLX 400 KSM L1C1 breaker T1,1,true,ABC,,,,0014e753-b641-51af-ad2d-3112c6b74a0a,3c9d21b5-5bfe-56af-9fd3-ada663847240
+f4bc9c37-b956-5248-bb28-dc065b74cb70,HLX 400 KSM L1C1 breaker T2,2,true,ABC,,,,0014e753-b641-51af-ad2d-3112c6b74a0a,3c9d21b5-5bfe-56af-9fd3-ada663847240
+d8f485a9-25e4-59a4-9e81-7c79dc05985c,Kestrel Moor - Harlow Cross circuit 2 T1,1,true,ABC,,124.9,47.5,bd536a15-a043-5846-aa55-70352694bb45,621ada12-50e3-5605-bd4a-eebb1a742215
+4923ccd5-6918-5b24-8c3b-28684de70f1a,KSM 400 HLX L1C2 breaker T1,1,true,ABC,,,,44fabe66-46f8-570f-b16e-938350281670,621ada12-50e3-5605-bd4a-eebb1a742215
+ab1e9981-f9f1-57ad-8ede-d006753dd21d,KSM 400 HLX L1C2 breaker T2,2,true,ABC,,,,44fabe66-46f8-570f-b16e-938350281670,621ada12-50e3-5605-bd4a-eebb1a742215
+5521c2a5-5a44-5f91-8420-f470c81d7bd8,Kestrel Moor - Harlow Cross circuit 2 T2,2,true,ABC,,-124.7,-70.3,bd536a15-a043-5846-aa55-70352694bb45,3c9d21b5-5bfe-56af-9fd3-ada663847240
+1d8c7709-205d-5ed2-8f02-983bc2a345bc,HLX 400 KSM L1C2 breaker T1,1,true,ABC,,,,e5e9ce2e-792a-5b03-9dca-58b4a9ee712e,3c9d21b5-5bfe-56af-9fd3-ada663847240
+208a5f64-1dd1-56a1-bbc9-eae49ea555f8,HLX 400 KSM L1C2 breaker T2,2,true,ABC,,,,e5e9ce2e-792a-5b03-9dca-58b4a9ee712e,3c9d21b5-5bfe-56af-9fd3-ada663847240
+12a6fe85-8670-5723-a2ea-f85a48cd0956,Harlow Cross - Greystone 1 T1,1,true,ABC,,-355.4,-121.9,0eb8d7a4-3fa6-5df2-817f-06769092adc0,3c9d21b5-5bfe-56af-9fd3-ada663847240
+0f8837dd-49bb-53ec-a00b-1945ba840334,HLX 400 GRY L2 breaker T1,1,true,ABC,,,,81de65e4-4929-53c3-a683-da630f5bd125,3c9d21b5-5bfe-56af-9fd3-ada663847240
+2263e44a-41c1-5997-9433-918402552a93,HLX 400 GRY L2 breaker T2,2,true,ABC,,,,81de65e4-4929-53c3-a683-da630f5bd125,3c9d21b5-5bfe-56af-9fd3-ada663847240
+ec3a501e-d8e1-5201-a3d5-bdb1fa3a600d,Harlow Cross - Greystone 1 T2,2,true,ABC,,357.0,100.5,0eb8d7a4-3fa6-5df2-817f-06769092adc0,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+ffb82daa-ba7c-5ab9-acf1-fe9e20fb7181,GRY 400 HLX L2 breaker T1,1,true,ABC,,,,4440fef0-2e48-5ec7-954b-5bcca0428b2f,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+558b2bcf-5896-5a62-b0a0-f8264f70e57e,GRY 400 HLX L2 breaker T2,2,true,ABC,,,,4440fef0-2e48-5ec7-954b-5bcca0428b2f,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+aa5a6d02-be9c-56e6-bc94-30a4565092bf,Greystone - Fenwick 1 T1,1,true,ABC,,547.7,255.9,517fda37-dde6-55fb-b0ea-af80e1230dc8,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+8452ef35-5517-58f3-b063-38761c36ac3a,GRY 400 FNW L3 breaker T1,1,true,ABC,,,,3c4fe673-cab4-5250-aa7a-8e1d1cb7a5a3,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+c9934321-ee3a-5eb3-a9be-bec7e1d1520e,GRY 400 FNW L3 breaker T2,2,true,ABC,,,,3c4fe673-cab4-5250-aa7a-8e1d1cb7a5a3,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+207e363f-161a-5779-9911-1d0e54b753ad,Greystone - Fenwick 1 T2,2,true,ABC,,-544.3,-248.3,517fda37-dde6-55fb-b0ea-af80e1230dc8,494ee26d-4212-5f2a-8ce8-35653c9c3c9b
+b2cbac9e-ceff-547d-8ed5-6b757d8dc05d,FNW 400 GRY L3 breaker T1,1,true,ABC,,,,1e0bf6f6-9d45-5e2b-9da9-61ad8486333b,494ee26d-4212-5f2a-8ce8-35653c9c3c9b
+7fa55dfc-0f19-5753-b4e4-fa3d7b761c1c,FNW 400 GRY L3 breaker T2,2,true,ABC,,,,1e0bf6f6-9d45-5e2b-9da9-61ad8486333b,494ee26d-4212-5f2a-8ce8-35653c9c3c9b
+1f96369d-b438-53a0-b92d-d1f81fac5944,Harlow Cross - Fenwick 1 T1,1,true,ABC,,14.4,93.5,ec3aa2dc-614c-5a7c-b15d-f78581fee7de,3c9d21b5-5bfe-56af-9fd3-ada663847240
+d5aef186-6e9b-5e13-9b16-0924e85df922,HLX 400 FNW L4 breaker T1,1,true,ABC,,,,ce307747-02ec-5711-94d7-235c87a8f99a,3c9d21b5-5bfe-56af-9fd3-ada663847240
+705c3ae0-36ae-5400-9a84-e3194dfec6f9,HLX 400 FNW L4 breaker T2,2,true,ABC,,,,ce307747-02ec-5711-94d7-235c87a8f99a,3c9d21b5-5bfe-56af-9fd3-ada663847240
+db62c555-031e-518b-beeb-34b0c99995be,Harlow Cross - Fenwick 1 T2,2,true,ABC,,-14.2,-144.3,ec3aa2dc-614c-5a7c-b15d-f78581fee7de,51ec7900-f481-52b6-bef8-6600e8b6f675
+6ebf62fd-d13a-58d8-8328-982a48c2aeec,FNW 400 HLX L4 breaker T1,1,true,ABC,,,,f4105640-113b-5b9b-8ccf-cfd262284eb6,51ec7900-f481-52b6-bef8-6600e8b6f675
+df8e386d-a3ba-5276-ac17-fb14e307aab3,FNW 400 HLX L4 breaker T2,2,true,ABC,,,,f4105640-113b-5b9b-8ccf-cfd262284eb6,51ec7900-f481-52b6-bef8-6600e8b6f675
+a2736449-d2f0-5c88-b80a-417806ad7689,Fenwick - Oakhurst 1 T1,1,true,ABC,,-616.1,-15.9,2500c203-1dba-5f6d-95a6-366bf4f83bda,51ec7900-f481-52b6-bef8-6600e8b6f675
+6c71714d-3c9d-53b3-a3b6-9ca9c1409fc1,FNW 400 OAK L5 breaker T1,1,true,ABC,,,,98675b35-f6ae-59a6-baac-6fb501550be7,51ec7900-f481-52b6-bef8-6600e8b6f675
+e16e98ce-c74d-57e2-9e41-ff2058ea2df7,FNW 400 OAK L5 breaker T2,2,true,ABC,,,,98675b35-f6ae-59a6-baac-6fb501550be7,51ec7900-f481-52b6-bef8-6600e8b6f675
+505dadbf-7cf6-5727-8550-77a26de1c806,Fenwick - Oakhurst 1 T2,2,true,ABC,,621.3,33.5,2500c203-1dba-5f6d-95a6-366bf4f83bda,518c522b-c427-5358-8dbf-751d0a87d32f
+08865bba-d711-50b7-9c91-93e0cb7645c5,OAK 400 FNW L5 breaker T1,1,true,ABC,,,,051c65b9-3927-5b57-aec9-b585b93f743e,518c522b-c427-5358-8dbf-751d0a87d32f
+9bf601a9-9aa8-56bb-8a8b-81ff45d9ad28,OAK 400 FNW L5 breaker T2,2,true,ABC,,,,051c65b9-3927-5b57-aec9-b585b93f743e,518c522b-c427-5358-8dbf-751d0a87d32f
+46169af0-ac94-587d-a5c6-f9a1fce63057,Merrow Bay - Oakhurst circuit 1 T1,1,true,ABC,,783.0,168.6,7367448f-fe65-5ee4-a099-74f7ed33b62c,19d35510-802b-56dc-b423-e42d8a0c43d4
+540458e2-5d38-5c13-8d2e-e686cdbd7998,MRB 400 OAK L6C1 breaker T1,1,true,ABC,,,,f43d0ece-c087-5078-a66d-5b5cce96b732,19d35510-802b-56dc-b423-e42d8a0c43d4
+aae60bc5-d131-5393-a9d5-2c65705c6c5f,MRB 400 OAK L6C1 breaker T2,2,true,ABC,,,,f43d0ece-c087-5078-a66d-5b5cce96b732,19d35510-802b-56dc-b423-e42d8a0c43d4
+0270e650-b901-5898-8773-f732b5a6ef74,Merrow Bay - Oakhurst circuit 1 T2,2,true,ABC,,-778.7,-142.0,7367448f-fe65-5ee4-a099-74f7ed33b62c,518c522b-c427-5358-8dbf-751d0a87d32f
+f23d362d-7087-58f9-81af-8b991b246114,OAK 400 MRB L6C1 breaker T1,1,true,ABC,,,,3a5a9898-9794-551a-86ea-cca989ed15d1,518c522b-c427-5358-8dbf-751d0a87d32f
+eed7fb9a-02c0-5bcb-82ee-1187ea1b4899,OAK 400 MRB L6C1 breaker T2,2,true,ABC,,,,3a5a9898-9794-551a-86ea-cca989ed15d1,518c522b-c427-5358-8dbf-751d0a87d32f
+efd86075-3533-5619-af97-8b749d27958d,Merrow Bay - Oakhurst circuit 2 T1,1,true,ABC,,783.0,168.6,521fc23c-7077-5b9e-9769-7ed710adebdf,19d35510-802b-56dc-b423-e42d8a0c43d4
+0fd00ca8-95d0-526e-bd1d-323449019546,MRB 400 OAK L6C2 breaker T1,1,true,ABC,,,,dd1c5a79-b8da-569c-966e-31409e1798a5,19d35510-802b-56dc-b423-e42d8a0c43d4
+43fa16ee-4be1-5d68-b394-e4ce4bbaa5d9,MRB 400 OAK L6C2 breaker T2,2,true,ABC,,,,dd1c5a79-b8da-569c-966e-31409e1798a5,19d35510-802b-56dc-b423-e42d8a0c43d4
+e65ce41b-bcea-5405-8252-6ea963a028fc,Merrow Bay - Oakhurst circuit 2 T2,2,true,ABC,,-778.7,-142.0,521fc23c-7077-5b9e-9769-7ed710adebdf,518c522b-c427-5358-8dbf-751d0a87d32f
+8f384d39-cb48-5c45-9927-4139e19be4a4,OAK 400 MRB L6C2 breaker T1,1,true,ABC,,,,d2953233-3069-53ce-b3d3-726794b3cfed,518c522b-c427-5358-8dbf-751d0a87d32f
+b09a2e63-dece-59bd-b5ff-7a207660d516,OAK 400 MRB L6C2 breaker T2,2,true,ABC,,,,d2953233-3069-53ce-b3d3-726794b3cfed,518c522b-c427-5358-8dbf-751d0a87d32f
+291291a2-7436-54c0-8f64-80fd501f1cba,Merrow Bay - Greystone 1 T1,1,true,ABC,,609.4,-123.2,2dfb1ff9-db81-59ec-b3e3-31905903995c,19d35510-802b-56dc-b423-e42d8a0c43d4
+9a9095f0-60c6-5d27-9377-e063f610d77f,MRB 400 GRY L7 breaker T1,1,true,ABC,,,,5bf0e54f-f799-596a-b309-6082d21a2d67,19d35510-802b-56dc-b423-e42d8a0c43d4
+59e9003c-c3c8-56ba-8cf9-f4b7ae47ffdc,MRB 400 GRY L7 breaker T2,2,true,ABC,,,,5bf0e54f-f799-596a-b309-6082d21a2d67,19d35510-802b-56dc-b423-e42d8a0c43d4
+fb317f92-cade-5b13-978a-9c325f0a2919,Merrow Bay - Greystone 1 T2,2,true,ABC,,-603.6,137.4,2dfb1ff9-db81-59ec-b3e3-31905903995c,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+9835921c-20d7-50d4-9d86-409995a86a95,GRY 400 MRB L7 breaker T1,1,true,ABC,,,,1cc689cb-9a20-58a6-b7cb-817dedabfd01,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+81183b9b-09e0-50bd-8fcd-d4d41832d84c,GRY 400 MRB L7 breaker T2,2,true,ABC,,,,1cc689cb-9a20-58a6-b7cb-817dedabfd01,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+cf0d273d-d984-54b4-b4ae-90eafbfd358e,Harlow Cross - Ashcombe 1 T1,1,true,ABC,,159.4,42.1,291de613-80f7-5861-bb33-c34800eeb702,45f3f262-a269-52a9-8cbe-46d1361e33cf
+48f11f5d-38d9-57be-a368-14cce14ce312,HLX 220 ASC L8 breaker T1,1,true,ABC,,,,afa4ea59-1e6e-5aca-914b-01ed6f66d119,45f3f262-a269-52a9-8cbe-46d1361e33cf
+37b8f3c4-2b76-56f7-8097-fb2f4d9a7ba0,HLX 220 ASC L8 breaker T2,2,true,ABC,,,,afa4ea59-1e6e-5aca-914b-01ed6f66d119,45f3f262-a269-52a9-8cbe-46d1361e33cf
+da76fccf-cb34-5de4-bf77-f622e4255c87,Harlow Cross - Ashcombe 1 T2,2,true,ABC,,-158.4,-39.6,291de613-80f7-5861-bb33-c34800eeb702,debada57-af1a-5973-8851-251c860acf65
+eb299ca0-0725-523d-bd19-834dbfab5b35,ASC 220 HLX L8 breaker T1,1,true,ABC,,,,fee0f204-6a59-5144-9673-999c4f18f9d5,debada57-af1a-5973-8851-251c860acf65
+a02fde4d-a23f-5d05-8dad-1c943889b2a3,ASC 220 HLX L8 breaker T2,2,true,ABC,,,,fee0f204-6a59-5144-9673-999c4f18f9d5,debada57-af1a-5973-8851-251c860acf65
+e6525c95-e129-5b33-bab7-c415878db19c,Fenwick - Ashcombe 1 T1,1,true,ABC,,102.8,63.5,1fa43bca-4af3-5b00-a631-868b89671007,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+620246ff-68d3-5858-8b2e-614d7a18b110,FNW 220 ASC L9 breaker T1,1,true,ABC,,,,a0d735d6-1958-5e23-a51c-f801b589a5d1,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+f2c211f9-e038-5003-bbaa-692cfd0e286d,FNW 220 ASC L9 breaker T2,2,true,ABC,,,,a0d735d6-1958-5e23-a51c-f801b589a5d1,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+b60f646c-4092-5663-82be-22405b9ec706,Fenwick - Ashcombe 1 T2,2,true,ABC,,-77.0,-64.7,1fa43bca-4af3-5b00-a631-868b89671007,debada57-af1a-5973-8851-251c860acf65
+63540d27-2c2d-5c62-b647-c4916422fce9,ASC 220 FNW L9 breaker T1,1,true,ABC,,,,309fb043-d71f-57ea-b0be-aa3551e252a1,debada57-af1a-5973-8851-251c860acf65
+47702b2f-a540-5414-abbb-90892884ca4c,ASC 220 FNW L9 breaker T2,2,true,ABC,,,,309fb043-d71f-57ea-b0be-aa3551e252a1,debada57-af1a-5973-8851-251c860acf65
+cab762a3-9214-5024-a849-ba6076645a7b,Fenwick - Brindle 1 T1,1,true,ABC,,449.7,296.0,9b575395-cd43-582b-8ba6-5bb549711052,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+2f664c4b-e3af-5f97-a67f-68abe1fe9f55,FNW 220 BRD L10 breaker T1,1,true,ABC,,,,f6d64b04-1178-5f5f-9f58-00fedce33363,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+27086504-e2ec-5d2c-9831-76b40c49cce5,FNW 220 BRD L10 breaker T2,2,true,ABC,,,,f6d64b04-1178-5f5f-9f58-00fedce33363,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+6e295806-288f-5ab0-bfb0-1737ca882896,Fenwick - Brindle 1 T2,2,true,ABC,,-430.0,-172.0,9b575395-cd43-582b-8ba6-5bb549711052,385eed5d-d75c-5727-ae29-4cc4a686f871
+72c60102-62ca-5da3-844c-69818bb059a6,BRD 220 FNW L10 breaker T1,1,true,ABC,,,,ddb90aed-8ff1-5a08-a545-e5893a715581,385eed5d-d75c-5727-ae29-4cc4a686f871
+dff52d51-ce75-582c-941c-05a4bc525ecf,BRD 220 FNW L10 breaker T2,2,true,ABC,,,,ddb90aed-8ff1-5a08-a545-e5893a715581,385eed5d-d75c-5727-ae29-4cc4a686f871
+1636e9a1-8b02-5ddd-9c16-8104e2e81984,Tarn Valley - Ashcombe 1 T1,1,true,ABC,,261.4,9.9,bfdcdf54-2ed8-5c83-95eb-660d08bd83a8,44549408-8cbc-514c-97b0-1b9318dab29b
+f00b3b48-020c-578f-aeef-d3dbd1cb79c1,TRV 220 ASC L11 breaker T1,1,true,ABC,,,,1b25a38f-7522-5d98-ae7d-ad4db82823c9,44549408-8cbc-514c-97b0-1b9318dab29b
+01a5a9fb-fd62-5e3e-afe2-cb20854e7d52,TRV 220 ASC L11 breaker T2,2,true,ABC,,,,1b25a38f-7522-5d98-ae7d-ad4db82823c9,44549408-8cbc-514c-97b0-1b9318dab29b
+4f3c8c09-216b-503e-b4d2-8eda301be932,Tarn Valley - Ashcombe 1 T2,2,true,ABC,,-259.6,-0.7,bfdcdf54-2ed8-5c83-95eb-660d08bd83a8,debada57-af1a-5973-8851-251c860acf65
+dcf129fd-0af1-5d97-926c-12b806cf928a,ASC 220 TRV L11 breaker T1,1,true,ABC,,,,67426681-fb85-5e4a-9922-84aa3ad99cf4,debada57-af1a-5973-8851-251c860acf65
+ca949572-96f5-51e1-a1a3-89fd623e0231,ASC 220 TRV L11 breaker T2,2,true,ABC,,,,67426681-fb85-5e4a-9922-84aa3ad99cf4,debada57-af1a-5973-8851-251c860acf65
+db6d5ca8-82de-574f-a33c-a88473f6fd6f,Saltmarsh - Calder 1 T1,1,true,ABC,,309.2,161.2,c6a77e7b-9c1f-5cbb-9a5e-d9ae1a542639,9f243b1c-4f7c-5827-b3e0-bd321fec4f1f
+04c522e1-0a6a-5ce5-bd30-4b1e71f4ff65,SLM 220 CLD L12 breaker T1,1,true,ABC,,,,4cc1c81d-d7de-539d-9fd4-3990621f7284,9f243b1c-4f7c-5827-b3e0-bd321fec4f1f
+54cb3435-4a66-500b-8113-6bf9976e17a6,SLM 220 CLD L12 breaker T2,2,true,ABC,,,,4cc1c81d-d7de-539d-9fd4-3990621f7284,9f243b1c-4f7c-5827-b3e0-bd321fec4f1f
+bd86f6d6-d5f8-5957-bc30-682dc1f9aac2,Saltmarsh - Calder 1 T2,2,true,ABC,,-306.1,-143.1,c6a77e7b-9c1f-5cbb-9a5e-d9ae1a542639,665e5134-819b-5f4e-b8e3-a3183e27af03
+9c104574-edbb-59b9-a33e-ade433377e3f,CLD 220 SLM L12 breaker T1,1,true,ABC,,,,1e73e303-7ff2-504e-83a8-a6cc5b694114,665e5134-819b-5f4e-b8e3-a3183e27af03
+e6f71f24-f12a-5ba0-ad06-9d3fd2cd1515,CLD 220 SLM L12 breaker T2,2,true,ABC,,,,1e73e303-7ff2-504e-83a8-a6cc5b694114,665e5134-819b-5f4e-b8e3-a3183e27af03
+15b6923b-2b1b-5c6f-99ce-b312bdcf38bf,Oakhurst - Calder 1 T1,1,true,ABC,,483.9,165.5,cfacad99-bff2-5578-ba07-751b8e12fdfd,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+5502fa23-54fb-5c10-9dd4-a06ce4ca8630,OAK 220 CLD L13 breaker T1,1,true,ABC,,,,9c300cf4-a683-5515-875b-c746d40555c7,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+65e949c0-3ae3-5653-9ddc-4cb75e907314,OAK 220 CLD L13 breaker T2,2,true,ABC,,,,9c300cf4-a683-5515-875b-c746d40555c7,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+c272412c-20ad-5de7-8695-39c42f49e48a,Oakhurst - Calder 1 T2,2,true,ABC,,-473.9,-101.9,cfacad99-bff2-5578-ba07-751b8e12fdfd,665e5134-819b-5f4e-b8e3-a3183e27af03
+d495e9fc-5492-5ac7-9efa-bb5a459e09a5,CLD 220 OAK L13 breaker T1,1,true,ABC,,,,c00cd3d6-d4ee-5d02-8d00-66fd43330375,665e5134-819b-5f4e-b8e3-a3183e27af03
+e336f154-7215-564c-94e0-a6c36516dedf,CLD 220 OAK L13 breaker T2,2,true,ABC,,,,c00cd3d6-d4ee-5d02-8d00-66fd43330375,665e5134-819b-5f4e-b8e3-a3183e27af03
+8b3d26b0-1fcb-5ced-adf6-d8e70a2147dd,Oakhurst - Wexley 1 T1,1,false,ABC,,,,54e6e5e9-9a10-581e-b1fb-53bf6eff80e0,0a367920-6a1e-5c55-a41e-ec7957b582ac
+e7905b5f-13b5-51df-b8f9-8a3b8ad1c8a1,OAK 220 WXL L14 breaker T1,1,true,ABC,,,,4f820ca7-afc8-581f-91ea-6a5b27bc34f9,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+ecd813c4-22ad-5559-92da-2c6a40c5624c,OAK 220 WXL L14 breaker T2,2,true,ABC,,,,4f820ca7-afc8-581f-91ea-6a5b27bc34f9,0a367920-6a1e-5c55-a41e-ec7957b582ac
+1a2e210d-6be1-53a9-89cb-01fcf5a00189,Oakhurst - Wexley 1 T2,2,true,ABC,,,,54e6e5e9-9a10-581e-b1fb-53bf6eff80e0,1c67c33c-f395-574f-b42f-8595302d1564
+6ff9a550-857d-516c-9025-23a7e19ab45a,WXL 220 OAK L14 breaker T1,1,true,ABC,,,,a81c661b-4f5d-5e87-9cfe-bc343955ade5,1c67c33c-f395-574f-b42f-8595302d1564
+e2b07164-32ef-5c27-bf4e-f4ab237dfbb8,WXL 220 OAK L14 breaker T2,2,true,ABC,,,,a81c661b-4f5d-5e87-9cfe-bc343955ade5,1c67c33c-f395-574f-b42f-8595302d1564
+933044f8-e203-5c2a-bd0a-a6856ca48c51,Kestrel Moor GT1 T1,1,true,ABC,410.0,-249.7,-95.1,87b28b23-e22b-572e-8670-7fc07854caea,621ada12-50e3-5605-bd4a-eebb1a742215
+b7ea1b84-b210-5aab-a6f2-301f89c8da67,Kestrel Moor GT1 T2,2,true,ABC,21.0,250.0,107.4,87b28b23-e22b-572e-8670-7fc07854caea,e812fc4a-428a-5fd4-b08e-3cb090ba951e
+0c881ab5-a92b-5ade-8238-7e73c2817776,KSM 400 GT1 HV breaker T1,1,true,ABC,,,,b2fc1354-1bfc-59a6-aa05-da55fb8eff74,621ada12-50e3-5605-bd4a-eebb1a742215
+278953f0-4082-591c-9eb4-430c98a640c8,KSM 400 GT1 HV breaker T2,2,true,ABC,,,,b2fc1354-1bfc-59a6-aa05-da55fb8eff74,621ada12-50e3-5605-bd4a-eebb1a742215
+40d62998-965b-5b93-8342-f6ba23c61624,KSM 21 GT1 LV breaker T1,1,true,ABC,,,,81d5c013-66c8-53e7-a9d4-7b5a7c52594b,e812fc4a-428a-5fd4-b08e-3cb090ba951e
+ca8965e9-d3f5-58cd-9b4d-0d2c9f4d9fad,KSM 21 GT1 LV breaker T2,2,true,ABC,,,,81d5c013-66c8-53e7-a9d4-7b5a7c52594b,e812fc4a-428a-5fd4-b08e-3cb090ba951e
+73bae245-eb98-51dd-aa70-de6c823fdf64,Harlow Cross SGT1 T1,1,true,ABC,400.0,590.4,169.0,c597066e-be92-590e-a5a0-aa4399e13857,3c9d21b5-5bfe-56af-9fd3-ada663847240
+76778214-a0a2-5fe5-9ee6-ba099d4adb61,Harlow Cross SGT1 T2,2,true,ABC,225.0,-589.4,-127.1,c597066e-be92-590e-a5a0-aa4399e13857,45f3f262-a269-52a9-8cbe-46d1361e33cf
+def223fa-6790-5f10-9f2c-d581c9623d2d,HLX 400 SGT1 HV breaker T1,1,true,ABC,,,,69551e2b-caa3-51c4-baad-675afabb9a1d,3c9d21b5-5bfe-56af-9fd3-ada663847240
+9d403945-8255-523c-bafc-3aa7e0137137,HLX 400 SGT1 HV breaker T2,2,true,ABC,,,,69551e2b-caa3-51c4-baad-675afabb9a1d,3c9d21b5-5bfe-56af-9fd3-ada663847240
+38a39fe5-24b9-5633-99a1-dcf6406ef843,HLX 220 SGT1 LV breaker T1,1,true,ABC,,,,68fb8d1a-4f14-52c8-b51e-e327666790fa,45f3f262-a269-52a9-8cbe-46d1361e33cf
+dd67ab3d-80a5-5e1a-bfa5-db5fa5cc2e43,HLX 220 SGT1 LV breaker T2,2,true,ABC,,,,68fb8d1a-4f14-52c8-b51e-e327666790fa,45f3f262-a269-52a9-8cbe-46d1361e33cf
+0267b480-70b7-581e-9c3c-39b6dff4bb6c,Tarn Valley GT1 T1,1,true,ABC,230.0,-261.4,-9.9,732b15b4-3bfe-5d0d-afa4-0028686dfab2,44549408-8cbc-514c-97b0-1b9318dab29b
+d3793261-d065-583e-9a1f-c4a2520b2d66,Tarn Valley GT1 T2,2,true,ABC,13.8,262.0,32.2,732b15b4-3bfe-5d0d-afa4-0028686dfab2,35ccbad2-fd1a-547a-b4b4-a6dc8e570002
+92a080e6-b50d-5a51-be07-a617924d6438,TRV 220 GT1 HV breaker T1,1,true,ABC,,,,d2025248-7a3e-5607-90ee-1a04273b4a60,44549408-8cbc-514c-97b0-1b9318dab29b
+7871d178-8e7d-5306-b36f-177ea23e8ebd,TRV 220 GT1 HV breaker T2,2,true,ABC,,,,d2025248-7a3e-5607-90ee-1a04273b4a60,44549408-8cbc-514c-97b0-1b9318dab29b
+7deb01e7-a340-5937-8c09-4e560f622c7d,TRV 13.8 GT1 LV breaker T1,1,true,ABC,,,,06ec2196-1a1d-5e23-b8f2-1d09cb8beb34,35ccbad2-fd1a-547a-b4b4-a6dc8e570002
+c6223f42-5aac-5692-a290-3907cf3e2116,TRV 13.8 GT1 LV breaker T2,2,true,ABC,,,,06ec2196-1a1d-5e23-b8f2-1d09cb8beb34,35ccbad2-fd1a-547a-b4b4-a6dc8e570002
+061ebb45-2abe-580d-b857-99e98b94e88f,Fenwick SGT1 T1,1,true,ABC,400.0,544.3,248.3,13c065df-1ff9-535c-9570-f6501e7868b0,494ee26d-4212-5f2a-8ce8-35653c9c3c9b
+3857e83a-59b1-57fe-aead-3c2809e26721,Fenwick SGT1 T2,2,true,ABC,225.0,-543.3,-210.1,13c065df-1ff9-535c-9570-f6501e7868b0,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+fd96cc37-296e-5fba-a1a5-fbf2d480d9d4,FNW 400 SGT1 HV breaker T1,1,true,ABC,,,,77bd1da5-adb4-5c6a-bf10-737eb7f49fcc,494ee26d-4212-5f2a-8ce8-35653c9c3c9b
+44ab675b-4723-5948-bb15-9c8b45b3602f,FNW 400 SGT1 HV breaker T2,2,true,ABC,,,,77bd1da5-adb4-5c6a-bf10-737eb7f49fcc,494ee26d-4212-5f2a-8ce8-35653c9c3c9b
+af0fda07-42d6-52df-9831-863c759b38b9,FNW 220 SGT1 LV breaker T1,1,true,ABC,,,,d8137a4b-9e1c-5f43-8685-ef17986f31c8,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+b8da98aa-0a43-5ba6-9857-a9f785da2341,FNW 220 SGT1 LV breaker T2,2,true,ABC,,,,d8137a4b-9e1c-5f43-8685-ef17986f31c8,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+6b9581d5-2662-545f-b41d-215532b26b10,Fenwick SGT2 T1,1,true,ABC,400.0,630.3,160.2,247acc12-0bac-5075-9dc1-e3b0977d4d97,51ec7900-f481-52b6-bef8-6600e8b6f675
+6bcc2315-7fc0-55a3-8712-9aa99d584748,Fenwick SGT2 T2,2,true,ABC,225.0,-629.2,-114.3,247acc12-0bac-5075-9dc1-e3b0977d4d97,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+1b04a01c-d10e-56f5-98a5-9b5c1ace33b4,FNW 400 SGT2 HV breaker T1,1,true,ABC,,,,53fde22e-a91b-5eba-a8f2-b1850c54c369,51ec7900-f481-52b6-bef8-6600e8b6f675
+cff77ae2-6a15-5de0-a7f5-a35082c90e73,FNW 400 SGT2 HV breaker T2,2,true,ABC,,,,53fde22e-a91b-5eba-a8f2-b1850c54c369,51ec7900-f481-52b6-bef8-6600e8b6f675
+4dc6676e-9ef0-5160-a449-bfad7264d5c4,FNW 220 SGT2 LV breaker T1,1,true,ABC,,,,d8e0a193-316b-5ddf-978b-0de02267bb2e,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+b8a90254-7e2a-5751-b0ed-eaf318b0d293,FNW 220 SGT2 LV breaker T2,2,true,ABC,,,,d8e0a193-316b-5ddf-978b-0de02267bb2e,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+67d5c182-fe6b-5b07-8605-4b3770fd32df,Oakhurst SGT1 T1,1,true,ABC,400.0,936.2,250.4,7f516ceb-4484-5e64-9886-fd899ece6e78,518c522b-c427-5358-8dbf-751d0a87d32f
+dc6c9d82-9d23-56cd-a0fb-d4d4f4f9dfca,Oakhurst SGT1 T2,2,true,ABC,225.0,-933.9,-161.9,7f516ceb-4484-5e64-9886-fd899ece6e78,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+b8049787-77f2-5e30-b871-bd03879edf53,OAK 400 SGT1 HV breaker T1,1,true,ABC,,,,b17b903d-742d-57b9-abca-85901c3960b4,518c522b-c427-5358-8dbf-751d0a87d32f
+4e70d32a-b3a0-596c-bfbb-521f69e03bfe,OAK 400 SGT1 HV breaker T2,2,true,ABC,,,,b17b903d-742d-57b9-abca-85901c3960b4,518c522b-c427-5358-8dbf-751d0a87d32f
+68345f36-dda3-504f-bbcf-7ad5324179cb,OAK 220 SGT1 LV breaker T1,1,true,ABC,,,,320c1099-abb9-5e22-816f-8c00cf052167,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+1b50b27a-9fa6-5e2c-ab48-20af15bfa5e3,OAK 220 SGT1 LV breaker T2,2,true,ABC,,,,320c1099-abb9-5e22-816f-8c00cf052167,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+7e5f96f4-a926-5065-95d5-6ec87351fe88,Merrow Bay GT1 T1,1,true,ABC,410.0,-1097.6,-105.7,0ba4d40e-e0d3-5dae-8d0a-32f62b4cff29,19d35510-802b-56dc-b423-e42d8a0c43d4
+057f586b-b8f8-5f87-9ad7-47d1945940c7,Merrow Bay GT1 T2,2,true,ABC,24.0,1100.0,225.7,0ba4d40e-e0d3-5dae-8d0a-32f62b4cff29,aabd3403-3bc3-5cd0-bf9a-9cac47315b70
+b894e66e-ee18-504a-aced-f05b841aa634,MRB 400 GT1 HV breaker T1,1,true,ABC,,,,81548d40-c297-5df6-b66e-0c07e4551502,19d35510-802b-56dc-b423-e42d8a0c43d4
+c490adc6-2fb7-5315-8955-714a05760ffd,MRB 400 GT1 HV breaker T2,2,true,ABC,,,,81548d40-c297-5df6-b66e-0c07e4551502,19d35510-802b-56dc-b423-e42d8a0c43d4
+99ed6358-4e5c-5454-99d9-911dd68dbd03,MRB 24 GT1 LV breaker T1,1,true,ABC,,,,cd068a6f-616f-5582-af1f-deb3284e97ce,aabd3403-3bc3-5cd0-bf9a-9cac47315b70
+cf333a5a-3730-5306-a99e-de116379940f,MRB 24 GT1 LV breaker T2,2,true,ABC,,,,cd068a6f-616f-5582-af1f-deb3284e97ce,aabd3403-3bc3-5cd0-bf9a-9cac47315b70
+6ea8a94d-f6e3-5670-8d50-b07e2bbcc3c2,Merrow Bay GT2 T1,1,true,ABC,410.0,-1077.7,-108.2,b1f025c3-cbe9-5dc3-b40e-db4d8c7ab4e5,19d35510-802b-56dc-b423-e42d8a0c43d4
+a2969c95-d081-5465-b4ac-4db6bc4588f0,Merrow Bay GT2 T2,2,true,ABC,24.0,1080.0,224.0,b1f025c3-cbe9-5dc3-b40e-db4d8c7ab4e5,e2e0734b-6e3e-5c22-9de5-71dc7cc5ae10
+32b12b8b-ed28-566f-971d-792258316f2d,MRB 400 GT2 HV breaker T1,1,true,ABC,,,,dd6b10a6-d1e9-5bec-a85b-6da834db277c,19d35510-802b-56dc-b423-e42d8a0c43d4
+46d933cc-f209-5e26-91ae-001fbf92325d,MRB 400 GT2 HV breaker T2,2,true,ABC,,,,dd6b10a6-d1e9-5bec-a85b-6da834db277c,19d35510-802b-56dc-b423-e42d8a0c43d4
+b0180078-0915-518c-b25c-5cb0844601b6,MRB 24 GT2 LV breaker T1,1,true,ABC,,,,473b4286-5ae9-5b01-b666-fdd392ca112b,e2e0734b-6e3e-5c22-9de5-71dc7cc5ae10
+f2593efd-ce46-53cd-a3fb-ab55f41f133f,MRB 24 GT2 LV breaker T2,2,true,ABC,,,,473b4286-5ae9-5b01-b666-fdd392ca112b,e2e0734b-6e3e-5c22-9de5-71dc7cc5ae10
+ca687904-4ba4-5939-89d3-dd64d74dad94,Saltmarsh GT1 T1,1,true,ABC,225.0,-309.2,-161.2,eab310c5-fe35-5ffa-bdab-e3178072c57d,9f243b1c-4f7c-5827-b3e0-bd321fec4f1f
+9e272ebf-947f-5955-9b55-1d7ccf06d2cf,Saltmarsh GT1 T2,2,true,ABC,33.0,310.0,195.0,eab310c5-fe35-5ffa-bdab-e3178072c57d,bf4c474f-6be3-5fad-a8f2-0cafeb46c362
+db8a2315-a8cb-582a-ae1a-8d1b6b7686a5,SLM 220 GT1 HV breaker T1,1,true,ABC,,,,06e015de-1112-59ea-b005-ce6e4638a982,9f243b1c-4f7c-5827-b3e0-bd321fec4f1f
+d57c5a85-c995-51ac-be96-44db842afeef,SLM 220 GT1 HV breaker T2,2,true,ABC,,,,06e015de-1112-59ea-b005-ce6e4638a982,9f243b1c-4f7c-5827-b3e0-bd321fec4f1f
+d2a7cbb1-6e49-5d12-be43-9fdb9ade8f7e,SLM 33 GT1 LV breaker T1,1,true,ABC,,,,f82b9070-c90c-5e4c-9f15-7c2cfa5f3157,bf4c474f-6be3-5fad-a8f2-0cafeb46c362
+08fe361a-b7e7-56f3-a2f2-7a07c6135d3c,SLM 33 GT1 LV breaker T2,2,true,ABC,,,,f82b9070-c90c-5e4c-9f15-7c2cfa5f3157,bf4c474f-6be3-5fad-a8f2-0cafeb46c362
+16b23b70-2b84-55e7-aa57-587709a49ab3,Kestrel Moor G1 T1,1,true,ABC,,-250.0,-107.4,056e6066-c8bd-5cbb-993f-2fc518c8c96c,e812fc4a-428a-5fd4-b08e-3cb090ba951e
+b70f62ef-1067-5d9a-91b5-5922746cc8b6,KSM 21 G1 breaker T1,1,true,ABC,,,,aee654b8-f27b-5d1a-bdab-3110eac839da,e812fc4a-428a-5fd4-b08e-3cb090ba951e
+c1ca8696-dfa2-51f2-9f05-fe0c0348dfed,KSM 21 G1 breaker T2,2,true,ABC,,,,aee654b8-f27b-5d1a-bdab-3110eac839da,e812fc4a-428a-5fd4-b08e-3cb090ba951e
+dcb75c81-160b-559c-80d5-1686c2f00b82,Tarn Valley G1 T1,1,true,ABC,,-262.0,-32.2,e20b25b8-17dc-549c-913c-ded9a9157fd9,35ccbad2-fd1a-547a-b4b4-a6dc8e570002
+30ab390f-77fb-52d7-8d4a-7cbdcda5d398,TRV 13.8 G1 breaker T1,1,true,ABC,,,,31815db4-0f9e-551e-b05a-878343fc7d15,35ccbad2-fd1a-547a-b4b4-a6dc8e570002
+3212314d-c0fa-55d9-bb98-3fc852db63ca,TRV 13.8 G1 breaker T2,2,true,ABC,,,,31815db4-0f9e-551e-b05a-878343fc7d15,35ccbad2-fd1a-547a-b4b4-a6dc8e570002
+04601363-7f4a-5857-ae4a-75562f0dbea3,Merrow Bay U1 T1,1,true,ABC,,-1100.0,-225.7,b6c7a672-2b75-515c-9697-cc9d00a7e5d0,aabd3403-3bc3-5cd0-bf9a-9cac47315b70
+7c73c52a-9267-58bd-acae-c4f5a4776615,MRB 24 U1 breaker T1,1,true,ABC,,,,a0a967bc-8b29-584a-bf65-1f41a02b6529,aabd3403-3bc3-5cd0-bf9a-9cac47315b70
+850c6460-ec13-5d12-adb8-a1ae6af4901d,MRB 24 U1 breaker T2,2,true,ABC,,,,a0a967bc-8b29-584a-bf65-1f41a02b6529,aabd3403-3bc3-5cd0-bf9a-9cac47315b70
+caff201b-4e64-5309-9007-548f7a468f1f,Merrow Bay U2 T1,1,true,ABC,,-1080.0,-224.0,738b9249-e665-5b89-b6c0-4d270ed793fb,e2e0734b-6e3e-5c22-9de5-71dc7cc5ae10
+eb766132-cfc9-527f-8006-50ba48b50cb3,MRB 24 U2 breaker T1,1,true,ABC,,,,305d235a-686c-576a-8bd7-16815df2c366,e2e0734b-6e3e-5c22-9de5-71dc7cc5ae10
+e8aebac6-4886-549f-a29a-4813f3cc87e1,MRB 24 U2 breaker T2,2,true,ABC,,,,305d235a-686c-576a-8bd7-16815df2c366,e2e0734b-6e3e-5c22-9de5-71dc7cc5ae10
+6cecaa67-1db6-5075-8ff9-570887940999,Saltmarsh wind farm T1,1,true,ABC,,-310.0,-195.0,af1e6362-e89f-5b4f-a767-0bcb3978be9f,bf4c474f-6be3-5fad-a8f2-0cafeb46c362
+19fd5fb7-f1f2-5230-9f61-f943ea4eded1,SLM 33 WF breaker T1,1,true,ABC,,,,804aa824-7f76-568c-97e5-1ccda16fc0ab,bf4c474f-6be3-5fad-a8f2-0cafeb46c362
+18faaf1f-2c5c-5f43-a0ec-76932a0b4c15,SLM 33 WF breaker T2,2,true,ABC,,,,804aa824-7f76-568c-97e5-1ccda16fc0ab,bf4c474f-6be3-5fad-a8f2-0cafeb46c362
+ae66e3a7-e2d3-596d-885e-82a97c4dac0d,Greystone interconnector T1,1,true,ABC,,-301.2,-493.8,9a306193-1adc-5ca8-b72c-496676e9c572,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+6fb382c2-4c6d-5100-b13c-f240f2676cb7,GRY 400 IC breaker T1,1,true,ABC,,,,dd60bade-e5c9-5701-9d49-229f41ed1e52,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+5fc0dc6f-e564-5e95-9bdc-5cb6aadaecf4,GRY 400 IC breaker T2,2,true,ABC,,,,dd60bade-e5c9-5701-9d49-229f41ed1e52,18dfbddd-bc8c-5d1e-9925-fe58cee18bd8
+47b2e1e9-5a53-5776-99e6-1094b38fda43,Ashcombe grid supply point T1,1,true,ABC,,520.0,105.0,dcbc4728-b01e-5fcf-b44d-59774ab1847a,debada57-af1a-5973-8851-251c860acf65
+f94f0b6e-48aa-508a-8971-dc74e97e620e,ASC 220 LD breaker T1,1,true,ABC,,,,f0b11373-4055-5109-9b92-9121d8c4cc0a,debada57-af1a-5973-8851-251c860acf65
+1b271f29-40df-5d9b-8fff-b51e13c8e4fa,ASC 220 LD breaker T2,2,true,ABC,,,,f0b11373-4055-5109-9b92-9121d8c4cc0a,debada57-af1a-5973-8851-251c860acf65
+ccfc04d0-a268-5069-b1d7-d3d3a16953b6,Harlow Cross grid supply point T1,1,true,ABC,,430.0,85.0,5781483c-d36c-56f4-9b9d-61b8f573c3a9,45f3f262-a269-52a9-8cbe-46d1361e33cf
+f35c6c85-ee37-522c-9b3e-efaefac97b12,HLX 220 LD breaker T1,1,true,ABC,,,,4e5f93f0-8ce1-5cec-99f2-5a3531def8d9,45f3f262-a269-52a9-8cbe-46d1361e33cf
+333b01d5-e4de-5cf4-a615-18515e5b13e2,HLX 220 LD breaker T2,2,true,ABC,,,,4e5f93f0-8ce1-5cec-99f2-5a3531def8d9,45f3f262-a269-52a9-8cbe-46d1361e33cf
+16b9d408-5fe9-5821-bca2-60d07c4ee7ec,Fenwick grid supply point T1,1,true,ABC,,620.0,125.0,5d716946-eb02-5e32-966e-70771b5f6fe9,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+a5549c1a-33fa-5dbb-bda8-93e8dee9d3c7,FNW 220 LD breaker T1,1,true,ABC,,,,e4da59c7-cbf7-5e8f-aa13-1ce249ffe827,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+6f8a367e-8c87-55a1-82c0-192cf7b63552,FNW 220 LD breaker T2,2,true,ABC,,,,e4da59c7-cbf7-5e8f-aa13-1ce249ffe827,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+60cb654a-1daa-5438-87e7-df7cf610a348,Brindle grid supply point T1,1,true,ABC,,430.0,172.0,06148b62-edc7-5eff-884c-a3622e8e6f55,385eed5d-d75c-5727-ae29-4cc4a686f871
+68fae7a2-394e-5358-beb2-559f65342b58,BRD 220 LD breaker T1,1,true,ABC,,,,e8f26601-c26f-5dbb-8bd6-a066673dff11,385eed5d-d75c-5727-ae29-4cc4a686f871
+bb9bf53f-69a2-5978-87fe-1a595f0b15bc,BRD 220 LD breaker T2,2,true,ABC,,,,e8f26601-c26f-5dbb-8bd6-a066673dff11,385eed5d-d75c-5727-ae29-4cc4a686f871
+5af1f148-595b-5344-b3fc-d314509c0eb9,Oakhurst grid supply point T1,1,true,ABC,,450.0,90.0,34ebbe7f-85ca-530e-be4e-3bbe3ee02952,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+66654a30-8589-54d1-ac98-f1af8d2dc1b3,OAK 220 LD breaker T1,1,true,ABC,,,,6b73eb0e-5b12-5e82-9d7a-fec5bcdb43ca,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+3212b8e1-0dd7-5c1c-9038-66a2878743b6,OAK 220 LD breaker T2,2,true,ABC,,,,6b73eb0e-5b12-5e82-9d7a-fec5bcdb43ca,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+c1ad9283-b8f2-5ed9-bb24-32468e2ceaec,Calder grid supply point T1,1,true,ABC,,620.0,150.0,c4c2661b-7b4b-5258-86a9-b6bd4a65ff90,665e5134-819b-5f4e-b8e3-a3183e27af03
+e32a18ea-e7e8-5097-b0ed-eca2e951139e,CLD 220 LD breaker T1,1,true,ABC,,,,24ef1acc-9091-5b52-bb0d-601891df0783,665e5134-819b-5f4e-b8e3-a3183e27af03
+48166af3-eb70-5532-8984-81e28fa2f5e3,CLD 220 LD breaker T2,2,true,ABC,,,,24ef1acc-9091-5b52-bb0d-601891df0783,665e5134-819b-5f4e-b8e3-a3183e27af03
+0b4d577d-dc22-5837-8faa-bce14f5893a4,Calder steelworks T1,1,true,ABC,,160.0,95.0,ae0eca90-5e18-5cfc-8c89-d6a8afad3161,665e5134-819b-5f4e-b8e3-a3183e27af03
+84e44a13-6dda-5ac2-b0a6-0d420e5a07c1,CLD 220 SW breaker T1,1,true,ABC,,,,d463e731-62ea-53d8-9d04-cae4c8034214,665e5134-819b-5f4e-b8e3-a3183e27af03
+e2bb8aef-e5cf-5e57-8ed9-9a817e7638c8,CLD 220 SW breaker T2,2,true,ABC,,,,d463e731-62ea-53d8-9d04-cae4c8034214,665e5134-819b-5f4e-b8e3-a3183e27af03
+c64a88b8-950b-5682-b3d0-85dcf583691f,Wexley grid supply point T1,1,true,ABC,,,,1f764f64-12f3-5c58-abb9-c0a008785b28,1c67c33c-f395-574f-b42f-8595302d1564
+b41edc75-d7d7-5e3c-96ad-5859eb062069,WXL 220 LD breaker T1,1,true,ABC,,,,7a0b815a-84ce-5f9c-9ebd-a7c255eedd88,1c67c33c-f395-574f-b42f-8595302d1564
+d0aea3f1-5a5e-598e-aff0-a071ccbdfd70,WXL 220 LD breaker T2,2,true,ABC,,,,7a0b815a-84ce-5f9c-9ebd-a7c255eedd88,1c67c33c-f395-574f-b42f-8595302d1564
+cb532812-f5df-5ff0-89d8-8291e9883758,Brindle MSC1 T1,1,true,ABC,,,,e8d6a5ab-e0d2-59b1-a9ac-6abc3b1b6852,385eed5d-d75c-5727-ae29-4cc4a686f871
+9521ad42-35d6-5fea-934e-f2f4afd15d68,BRD 220 SC1 breaker T1,1,true,ABC,,,,fcb402ff-8040-5b04-b64e-7d4816917d44,385eed5d-d75c-5727-ae29-4cc4a686f871
+0f1299b9-4089-5db9-892f-c609c2c237ec,BRD 220 SC1 breaker T2,2,true,ABC,,,,fcb402ff-8040-5b04-b64e-7d4816917d44,385eed5d-d75c-5727-ae29-4cc4a686f871
+53310470-51a2-5089-b925-4dedf6784942,Fenwick MSC1 T1,1,true,ABC,,0.0,-160.2,b7412de0-1b22-5363-8220-bc4cec47991d,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+8a5e5992-7be9-5f72-8c6c-7f987e4626f2,FNW 220 SC1 breaker T1,1,true,ABC,,,,a0333e75-eff3-54ef-aae9-277c63e5b2c9,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+c9a84c7e-4e5a-5a9a-b1ef-ab4843eb69bd,FNW 220 SC1 breaker T2,2,true,ABC,,,,a0333e75-eff3-54ef-aae9-277c63e5b2c9,c98dcf6e-7748-5ffa-aa96-ca804caafe84
+99f7f80d-075e-566f-b682-e76e990c1bb4,Oakhurst MSC1 T1,1,true,ABC,,0.0,-93.7,087b4bb7-e3fd-5041-ac26-4bae7b52ab75,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+b4572386-43a0-5a8e-9a60-ab5a98fdc185,OAK 220 SC1 breaker T1,1,true,ABC,,,,a90bdd01-03ae-5cab-8596-f5bc4eda1da3,15dc2628-0f1a-5c05-aba9-2200c3ba0011
+7a8e3972-60c4-569e-83c4-177ab46a92d8,OAK 220 SC1 breaker T2,2,true,ABC,,,,a90bdd01-03ae-5cab-8596-f5bc4eda1da3,15dc2628-0f1a-5c05-aba9-2200c3ba0011
