@@ -58,7 +58,7 @@ These rules are what `scripts/relate_cli.py` does. Each one rests on a probe cas
   Relate also adds `planCache` and `timings` (per-phase milliseconds), which test mode does not read. Keys inside a row are sorted, so read `columns` for the order. A failure prints `{"error": {...}}` on stdout. Its `code`, `kind`, `message` and `exit_code` are what test mode records (`cli.envelope`).
 - **Row cap:** always pass `--max-rows 0`. Under an agent harness the CLI otherwise stops at 100 rows, sets `truncated`, and warns on stderr (`cli.row_cap`).
 - **Parameters:** pass each value as JSON with `--param name=<json>`. A bare `123` binds an INTEGER, so a string must be quoted. Lists and maps work (`cli.params`).
-- **Comments and semicolons:** a `;` inside a `/* … */` annotation block, a `//` comment or a string literal does not split the statement. A trailing `;` is fine. So a QUERIES.md block can be run whole, annotation included (`cli.*_semicolon`).
+- **Comments and semicolons:** a `;` inside a `/* … */` annotation block, a `//` comment or a string literal does not split the statement. A trailing `;` is fine. So a QUERIES.cypher statement can be run whole, annotation included (`cli.*_semicolon`).
 - **Timeouts:** `--timeout 60s` per statement. Exit code 7 means a timeout (`cli.exit_timeout`). A statement that would build one huge value, such as `range(1, 1000000000)`, is refused first: exit 1, kind `capacity`, "a safety limit protecting against memory exhaustion".
 - **Exit codes:**
   - **0** success;
@@ -124,7 +124,7 @@ Every other observation is the same apart from timings. The 1.0.1 release notes 
 
 ### Every package statement, planned
 
-The probe EXPLAINs all 119 annotated statements in the ten packages' QUERIES.md and SETUP.md.
+The probe EXPLAINs all 119 annotated statements in the ten packages' QUERIES.cypher and SETUP.md.
 
 - **107 plan.**
 - **12 do not**, all APOC or GDS:
@@ -142,7 +142,7 @@ The probe greps every package's Cypher, with comments and strings removed, and m
 
 | Construct | Uses | Status |
 | --------- | ---- | ------ |
-| `IS NODE KEY` (QUERIES.md reference sections) | 53 | SUPPORTED |
+| `IS NODE KEY` (QUERIES.cypher reference sections) | 53 | SUPPORTED |
 | `COLLECT {}` / `COUNT {}` / `EXISTS {}` | 11 / 6 / 11 | SUPPORTED |
 | `CALL {}` (importing `WITH`, unit) / `CALL (x) {}` | 2 / 1 | SUPPORTED |
 | Legacy `shortestPath` / `allShortestPaths` | 5 / 1 | SUPPORTED |

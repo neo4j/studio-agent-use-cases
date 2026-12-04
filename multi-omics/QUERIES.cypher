@@ -1,27 +1,26 @@
-# Multi-Omics Data Integration — Queries
+// # Multi-Omics Data Integration — Queries
 
-Runnable Cypher for the reference ontology in `ONTOLOGY.json`, simplest first.
+// Runnable Cypher for the reference ontology in `ONTOLOGY.json`, simplest first.
 
-## Prerequisites
+// ## Prerequisites
 
-- Neo4j 5.6 or later (including Aura and 2025.x releases), Cypher 5. The queries use `COUNT {}`, `COLLECT {}` and `EXISTS {}` subqueries. No APOC or GDS.
-- The reference ontology imported through the Import flow, either from the bundled sample CSVs or from the user's own data mapped onto it. No post-import setup is needed, and no query writes to the database.
-- A `FOUND_DIFFERENTIAL` relationship records a result that reached a nominal p-value below 0.05. Every query applies its own stricter cutoff on `adjPValue` (Benjamini-Hochberg false discovery rate) and on `logFC` (log2 fold change, cases over controls). Direction is the sign of `logFC`.
-- The omics layer of a result is the label at its far end: `Gene` for transcriptomics, `Protein` for proteomics. A gene and its protein meet through `CODES`.
-- A `HAS_VALUE` relationship exists only where an experiment detected a gene or protein, so its absence means "not measured", never "unchanged".
-- `INTERACTS_WITH` is symmetric and stored once per pair, so every query traverses it without a direction.
+// - Neo4j 5.6 or later (including Aura and 2025.x releases), Cypher 5. The queries use `COUNT {}`, `COLLECT {}` and `EXISTS {}` subqueries. No APOC or GDS.
+// - The reference ontology imported through the Import flow, either from the bundled sample CSVs or from the user's own data mapped onto it. No post-import setup is needed, and no query writes to the database.
+// - A `FOUND_DIFFERENTIAL` relationship records a result that reached a nominal p-value below 0.05. Every query applies its own stricter cutoff on `adjPValue` (Benjamini-Hochberg false discovery rate) and on `logFC` (log2 fold change, cases over controls). Direction is the sign of `logFC`.
+// - The omics layer of a result is the label at its far end: `Gene` for transcriptomics, `Protein` for proteomics. A gene and its protein meet through `CODES`.
+// - A `HAS_VALUE` relationship exists only where an experiment detected a gene or protein, so its absence means "not measured", never "unchanged".
+// - `INTERACTS_WITH` is symmetric and stored once per pair, so every query traverses it without a direction.
 
-## Adapting these queries
+// ## Adapting these queries
 
-These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
+// These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
 
-1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
-2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit. A database that stores only differential results, with no record of what each experiment measured, still supports concordance but not the post-transcriptional check, which must tell "unchanged" from "not measured".
-3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
+// 1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
+// 2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit. A database that stores only differential results, with no record of what each experiment measured, still supports concordance but not the post-transcriptional check, which must tell "unchanged" from "not measured".
+// 3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
 
-## Comparison overview
+// ## Comparison overview
 
-```cypher
 /*
  * @name           Comparison overview
  * @description    Lists every comparison with its design, tissue, studied
@@ -59,12 +58,10 @@ RETURN c.comparisonId AS comparisonId, c.name AS comparison, c.comparisonType AS
        COUNT { (c)-[:INCLUDES {group: 'control'}]->(:Sample) } AS controls,
        COUNT { (c)-[r:FOUND_DIFFERENTIAL]->(:Gene) WHERE r.adjPValue <= $maxAdjP AND abs(r.logFC) >= $minAbsLogFC } AS changedGenes,
        COUNT { (c)-[r:FOUND_DIFFERENTIAL]->(:Protein) WHERE r.adjPValue <= $maxAdjP AND abs(r.logFC) >= $minAbsLogFC } AS changedProteins
-ORDER BY comparisonId
-```
+ORDER BY comparisonId;
 
-## Comparisons whose cases carry a phenotype
+// ## Comparisons whose cases carry a phenotype
 
-```cypher
 /*
  * @name           Comparisons whose cases carry a phenotype
  * @description    For a phenotype, finds every comparison whose case group
@@ -101,12 +98,10 @@ WHERE casesWith > 0
 RETURN ph.name AS phenotype, c.comparisonId AS comparisonId, c.name AS comparison,
        casesWith, cases, round(toFloat(casesWith) / cases, 3) AS caseFraction,
        controlsWith, controls, round(toFloat(controlsWith) / controls, 3) AS controlFraction
-ORDER BY caseFraction DESC, comparisonId
-```
+ORDER BY caseFraction DESC, comparisonId;
 
-## Disease associations of a gene
+// ## Disease associations of a gene
 
-```cypher
 /*
  * @name           Disease associations of a gene
  * @description    Lists every disease a gene is associated with, with the
@@ -144,12 +139,10 @@ RETURN g.symbol AS gene, d.mondoId AS mondoId, d.name AS disease, r.score AS sco
          RETURN c.comparisonId + CASE WHEN f:Gene THEN ' transcript ' ELSE ' protein ' END + toString(fd.logFC) AS change
          ORDER BY change
        } AS changes
-ORDER BY score DESC, disease
-```
+ORDER BY score DESC, disease;
 
-## Concordant transcript and protein changes
+// ## Concordant transcript and protein changes
 
-```cypher
 /*
  * @name           Concordant transcript and protein changes
  * @description    Finds genes whose transcript and protein both changed
@@ -187,12 +180,10 @@ WHERE rna.adjPValue <= $maxAdjP AND prot.adjPValue <= $maxAdjP
 RETURN g.symbol AS gene, p.uniprotId AS protein, CASE WHEN rna.logFC > 0 THEN 'up' ELSE 'down' END AS direction,
        rna.logFC AS transcriptLogFC, prot.logFC AS proteinLogFC,
        rna.adjPValue AS transcriptAdjP, prot.adjPValue AS proteinAdjP
-ORDER BY abs(transcriptLogFC + proteinLogFC) DESC, gene
-```
+ORDER BY abs(transcriptLogFC + proteinLogFC) DESC, gene;
 
-## Post-transcriptional candidates
+// ## Post-transcriptional candidates
 
-```cypher
 /*
  * @name           Post-transcriptional candidates
  * @description    Finds proteins that changed beyond the cutoffs in a
@@ -237,12 +228,10 @@ WHERE pattern IS NOT NULL
 RETURN g.symbol AS gene, p.uniprotId AS protein, pattern,
        prot.logFC AS proteinLogFC, prot.adjPValue AS proteinAdjP,
        rna.logFC AS transcriptLogFC, rna.adjPValue AS transcriptAdjP, hv.baseMean AS transcriptBaseMean
-ORDER BY abs(proteinLogFC) DESC, gene
-```
+ORDER BY abs(proteinLogFC) DESC, gene;
 
-## Novel targets among concordant changes
+// ## Novel targets among concordant changes
 
-```cypher
 /*
  * @name           Novel targets among concordant changes
  * @description    Finds genes concordantly changed in a comparison, in both
@@ -287,12 +276,10 @@ WHERE r IS NULL OR r.score < $minScore
 RETURN g.symbol AS gene, d.name AS disease, rna.logFC AS transcriptLogFC, prot.logFC AS proteinLogFC,
        r.score AS existingScore,
        COLLECT { MATCH (g)-[o:RELATED_TO]->(od:Disease) WHERE o.score >= $minScore RETURN od.name AS name ORDER BY name } AS otherDiseases
-ORDER BY abs(transcriptLogFC + proteinLogFC) DESC, gene
-```
+ORDER BY abs(transcriptLogFC + proteinLogFC) DESC, gene;
 
-## Concordant changes shared across tissues
+// ## Concordant changes shared across tissues
 
-```cypher
 /*
  * @name           Concordant changes shared across tissues
  * @description    Finds genes concordantly changed, in both transcript and
@@ -329,12 +316,10 @@ WITH g, collect(DISTINCT t.name) AS tissues,
      collect(DISTINCT c.comparisonId + CASE WHEN rna.logFC > 0 THEN ' (up)' ELSE ' (down)' END) AS comparisons
 WHERE size(tissues) >= $minTissues
 RETURN g.symbol AS gene, size(tissues) AS tissueCount, tissues, comparisons
-ORDER BY tissueCount DESC, size(comparisons) DESC, gene
-```
+ORDER BY tissueCount DESC, size(comparisons) DESC, gene;
 
-## Protein changes replicated across platforms
+// ## Protein changes replicated across platforms
 
-```cypher
 /*
  * @name           Protein changes replicated across platforms
  * @description    For a disease, finds proteins that changed beyond the
@@ -371,12 +356,10 @@ WITH g, p, CASE WHEN fd.logFC > 0 THEN 'up' ELSE 'down' END AS direction,
      collect(DISTINCT e.platform) AS platforms, collect(DISTINCT c.comparisonId + ': ' + toString(fd.logFC)) AS results
 WHERE size(platforms) >= $minPlatforms
 RETURN g.symbol AS gene, p.uniprotId AS protein, direction, platforms, results
-ORDER BY gene, direction
-```
+ORDER BY gene, direction;
 
-## Evidence trail for a gene in a comparison
+// ## Evidence trail for a gene in a comparison
 
-```cypher
 /*
  * @name           Evidence trail for a gene in a comparison
  * @description    Shows, layer by layer, the evidence behind a gene's result
@@ -418,12 +401,10 @@ RETURN DISTINCT c.comparisonId AS comparisonId, e.experimentId AS experimentId, 
        COUNT { (c)-[:INCLUDES {group: 'control'}]->(:Sample)-[:HAS_EXPERIMENT]->(e) } AS controlsAssayed,
        hv IS NOT NULL AS measured, hv.baseMean AS baseMean, hv.intensity AS intensity, hv.peptides AS peptides,
        hv.coverage AS coverage, fd.logFC AS logFC, fd.pValue AS pValue, fd.adjPValue AS adjPValue
-ORDER BY omicsLayer DESC, experimentId
-```
+ORDER BY omicsLayer DESC, experimentId;
 
-## Interaction partners of a gene
+// ## Interaction partners of a gene
 
-```cypher
 /*
  * @name           Interaction partners of a gene
  * @description    Lists the interaction partners of the protein a gene
@@ -455,12 +436,10 @@ WHERE i.score >= $minScore
 OPTIONAL MATCH (:Comparison {comparisonId: $comparisonId})-[fd:FOUND_DIFFERENTIAL]->(n)
 RETURN g.symbol AS gene, ng.symbol AS partner, n.uniprotId AS partnerProtein, i.score AS score,
        fd.logFC AS partnerProteinLogFC, fd.adjPValue AS partnerProteinAdjP
-ORDER BY score DESC, partner
-```
+ORDER BY score DESC, partner;
 
-## Changed proteins within two interaction hops
+// ## Changed proteins within two interaction hops
 
-```cypher
 /*
  * @name           Changed proteins within two interaction hops
  * @description    From the protein a gene encodes, walks the interaction
@@ -500,12 +479,10 @@ WITH g, n, fd, min(length(path)) AS hops
 MATCH (ng:Gene)-[:CODES]->(n)
 RETURN g.symbol AS gene, ng.symbol AS changedPartner, n.uniprotId AS partnerProtein, hops,
        fd.logFC AS proteinLogFC, fd.adjPValue AS proteinAdjP
-ORDER BY hops, abs(proteinLogFC) DESC, changedPartner
-```
+ORDER BY hops, abs(proteinLogFC) DESC, changedPartner;
 
-## Candidate genes sharing processes with disease genes
+// ## Candidate genes sharing processes with disease genes
 
-```cypher
 /*
  * @name           Candidate genes sharing processes with disease genes
  * @description    Finds genes not associated with a disease whose proteins
@@ -550,12 +527,10 @@ WHERE (f = cand OR (cand)-[:CODES]->(f)) AND fd.adjPValue <= $maxAdjP AND abs(fd
 WITH cand, sharedProcesses, knownGenes,
      collect(c.comparisonId + CASE WHEN f:Gene THEN ' transcript ' ELSE ' protein ' END + toString(fd.logFC)) AS changes
 RETURN cand.symbol AS candidate, size(sharedProcesses) AS sharedProcessCount, sharedProcesses, knownGenes, changes
-ORDER BY sharedProcessCount DESC, candidate
-```
+ORDER BY sharedProcessCount DESC, candidate;
 
-## Pathways with concordant changes
+// ## Pathways with concordant changes
 
-```cypher
 /*
  * @name           Pathways with concordant changes
  * @description    Counts, for each pathway, the participating proteins whose
@@ -599,14 +574,12 @@ WITH c, pw, genes, COUNT { (pw)<-[:PARTICIPATES_IN]-(:Protein) } AS members
 RETURN pw.name AS pathway, pw.pathwayId AS pathwayId, size(genes) AS hits, members,
        round(toFloat(size(genes)) / members, 3) AS hitFraction, genes,
        EXISTS { (c)-[:STUDIES_DISEASE]->(:Disease)-[:INVOLVES_PATHWAY]->(pw) } AS linkedToStudiedDisease
-ORDER BY hitFraction DESC, hits DESC, pathway
-```
+ORDER BY hitFraction DESC, hits DESC, pathway;
 
-## Node keys
+// ## Node keys
 
-Import creates these constraints from the `key: true` properties in `ONTOLOGY.json`. They are listed so the live database can be checked with `SHOW CONSTRAINTS`, not to be run: creating them again conflicts with the constraints Import made.
+// Import creates these constraints from the `key: true` properties in `ONTOLOGY.json`. They are listed so the live database can be checked with `SHOW CONSTRAINTS`, not to be run: creating them again conflicts with the constraints Import made.
 
-```cypher
 CREATE CONSTRAINT project_key IF NOT EXISTS FOR (n:Project) REQUIRE n.projectId IS NODE KEY;
 CREATE CONSTRAINT sample_key IF NOT EXISTS FOR (n:Sample) REQUIRE n.sampleId IS NODE KEY;
 CREATE CONSTRAINT tissue_key IF NOT EXISTS FOR (n:Tissue) REQUIRE n.uberonId IS NODE KEY;
@@ -618,4 +591,3 @@ CREATE CONSTRAINT protein_key IF NOT EXISTS FOR (n:Protein) REQUIRE n.uniprotId 
 CREATE CONSTRAINT disease_key IF NOT EXISTS FOR (n:Disease) REQUIRE n.mondoId IS NODE KEY;
 CREATE CONSTRAINT goterm_key IF NOT EXISTS FOR (n:GOTerm) REQUIRE n.goId IS NODE KEY;
 CREATE CONSTRAINT pathway_key IF NOT EXISTS FOR (n:Pathway) REQUIRE n.pathwayId IS NODE KEY;
-```
