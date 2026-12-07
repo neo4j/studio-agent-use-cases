@@ -3,7 +3,7 @@ name: loans-and-mortgages
 description: Analyse consumer lending — mortgages, home equity lines and loans, and personal loans — as a connected graph of applicants, applications, products, loans, lenders, servicers, loan officers, payments, properties and appraisals, built from the Loans (LOAN) domain of the EDM Council's Financial Industry Business Ontology (FIBO), the open-source, governed ontology of financial concepts used by institutions worldwide. Provides a reference ontology, bundled sample data, and Cypher for loan and borrower lookups, portfolio and application-pipeline views, delinquency by servicer, combined loan-to-value across stacked liens, rapid re-appraisal of collateral, connected-party exposure and default contagion through co-borrowers and guarantors, and early payment default by loan officer.
 metadata:
   neo4j-card-title: Loans and Mortgages
-  neo4j-card-category: Financial Services
+  neo4j-card-category: Retail Banking
   neo4j-card-description: Built on the EDM Council's FIBO Loans ontology, connect borrowers, loans, collateral and originators to see combined exposure, stacked liens and early-default patterns that loan-by-loan reporting misses.
 ---
 

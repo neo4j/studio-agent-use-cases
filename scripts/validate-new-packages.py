@@ -37,12 +37,14 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 ALLOWED_CATEGORIES = (
-    "Financial Services",
+    "Retail Banking",
+    "Investment Banking",
+    "Asset Management",
     "Insurance",
     "Healthcare & Life Sciences",
-    "Manufacturing",
+    "Manufacturing & Supply Chain",
     "Cybersecurity",
-    "Industry Agnostic",
+    "General",
 )
 
 ONTOLOGY_FILE = "ONTOLOGY.json"

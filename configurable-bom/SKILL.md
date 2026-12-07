@@ -3,7 +3,7 @@ name: configurable-bom
 description: Manufacturing product design and engineering. Models a configurable product as a superset of assemblies, fixed parts and explicit configuration decisions, then resolves a single buildable variant from it. Use for configure-to-order and engineer-to-order product structures, option and variant management, constraint-driven configuration with allow and deny lists, multi-factor scoring of the branches constraints leave open, cost and weight rollups over a resolved bill of materials, and detecting over-constrained specifications that cannot be built. Provides a reference ontology for products, assemblies, configuration groups and parts, sample data for a configurable product with nested options, and Cypher for exploring the structure, resolving variants, pruning by score, costing the result and reporting unsatisfiable requirements.
 metadata:
   neo4j-card-title: Configurable Bill of Materials
-  neo4j-card-category: Manufacturing
+  neo4j-card-category: Manufacturing & Supply Chain
   neo4j-card-description: Resolve a single buildable product variant from a configurable bill of materials by applying constraints, scoring the options that remain, and rolling up cost and weight.
 ---
 

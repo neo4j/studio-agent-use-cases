@@ -74,7 +74,7 @@ PY
 - `name` is kebab-case, 1–64 characters.
 - `description` is non-empty, specific, and at most 1024 characters; it should read as trigger text (industry, use cases, capabilities).
 - `metadata` values are all strings; `neo4j-card-title`, `neo4j-card-category`, and `neo4j-card-description` are non-empty.
-- **`neo4j-card-category` is one of the allowed values, matched exactly** — `Financial Services`, `Insurance`, `Healthcare & Life Sciences`, `Manufacturing`, `Cybersecurity`, `Industry Agnostic`, or the legacy `General`, `Real-time risk detection`, `Supply Chain`. This is a blocker: the destination validates the field against this closed set and drops the whole package when it fails, with no user-visible error. A descriptive-but-unlisted value is the trap — `Investment Banking` reads perfectly and is rejected. Prefer a non-legacy value for new packages.
+- **`neo4j-card-category` is one of the allowed values, matched exactly** — `Retail Banking`, `Investment Banking`, `Asset Management`, `Insurance`, `Healthcare & Life Sciences`, `Manufacturing & Supply Chain`, `Cybersecurity`, `General`. This is a blocker: the destination validates the field against this closed set and drops the whole package when it fails, with no user-visible error. A descriptive-but-unlisted value is the trap — `Financial Services` reads perfectly and is rejected.
 - **No `neo4j-icon-category` key is present.** The field was removed from every package and is referenced nowhere in the destination; emitting it reintroduces a key nothing consumes.
 - Invalid YAML or missing required metadata rejects the package.
 
