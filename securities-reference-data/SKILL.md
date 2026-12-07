@@ -3,7 +3,7 @@ name: securities-reference-data
 description: Connect securities, their issuers and issuer groups, market identifiers (ISIN, CUSIP, SEDOL, Valoren, Common Code, FIGI), exchange listings and tickers, depositary receipts, convertibles, offerings and underwriters, and the funds that hold them, as a graph built from the Securities (SEC) domain of the EDM Council's Financial Industry Business Ontology (FIBO). For security-master, reference-data, investment-compliance and risk teams. Provides a reference ontology, bundled sample data, and Cypher for identifier resolution, shared and inconsistent identifiers, point-in-time ticker lookup, stale listings of matured bonds, issuer-group capital structure, every route to an issuer's risk through receipts and exchangeables, fund look-through holdings and issuer-group exposure, look-through concentration breaches, and affiliated underwriting.
 metadata:
   neo4j-card-title: "Securities: Reference Data and Look-through Exposure"
-  neo4j-card-category: Financial Services
+  neo4j-card-category: Asset Management
   neo4j-card-description: Built on the EDM Council's FIBO Securities ontology, reconcile identifiers and listings, map every route to an issuer group, and see fund exposure and concentration through layers of funds, receipts and subsidiaries.
 ---
 

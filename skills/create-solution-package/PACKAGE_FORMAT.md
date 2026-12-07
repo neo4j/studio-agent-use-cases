@@ -45,18 +45,17 @@ The folder name and frontmatter `name` may match, but they do not have to. Both 
 `neo4j-card-category` is a closed set — the destination rejects anything outside it, and the package is dropped from the catalog. All allowed values are:
 
 ```text
-Financial Services
+Retail Banking
+Investment Banking
+Asset Management
 Insurance
 Healthcare & Life Sciences
-Manufacturing
+Manufacturing & Supply Chain
 Cybersecurity
-Industry Agnostic
-General                      # legacy
-Real-time risk detection     # legacy
-Supply Chain                 # legacy
+General
 ```
 
-Match the case and spelling exactly. The first six come from the [industry use-case taxonomy](https://neo4j.com/developer/industry-use-cases/) and are the ones to choose from; the three marked legacy are retained only for packages that predate the taxonomy and are flagged for removal in the destination's own source — do not pick one for a new package. A plausible-sounding value that is not on this list is the failure mode to watch for: "Investment Banking" is not a category, "Financial Services" is.
+Match the case and spelling exactly. A plausible-sounding value that is not on this list is the failure mode to watch for: "Financial Services" is not a category, "Retail Banking" is.
 
 There is no `neo4j-icon-category`. It was removed from every package and is referenced nowhere in the destination; the card icon is derived from `neo4j-card-category`. Do not emit it — an unknown metadata key is a validation failure.
 

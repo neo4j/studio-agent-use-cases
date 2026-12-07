@@ -3,7 +3,7 @@ name: retail-banking
 description: Detect retail banking fraud on one connected graph of money, identity and digital access — customers, accounts, payments, shared identifiers and identity documents, sessions, devices, IP addresses and countries — built on Neo4j's Transaction and Account Data Model with definitions drawn from the EDM Council's FIBO. Provides a reference ontology, bundled synthetic sample data, and Cypher for transaction rings (cycles, chronology and amount decay), synthetic identity clusters, device sharing, account takeover followed by a payment to a new beneficiary, money mule accounts by account age and dwell time, layered payments to high-risk jurisdictions, and rings whose members share a device or identifier, plus optional Graph Data Science clustering.
 metadata:
   neo4j-card-title: Retail Banking Fraud
-  neo4j-card-category: Financial Services
+  neo4j-card-category: Retail Banking
   neo4j-card-description: Follow money, people and devices together to expose transaction rings, money mules, account takeovers and synthetic identities.
 ---
 

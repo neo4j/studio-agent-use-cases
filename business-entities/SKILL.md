@@ -3,7 +3,7 @@ name: business-entities
 description: Analyse who owns and who controls companies — legal entities, the people and trusts behind them, their directors and officers, where they are incorporated and registered, and the parents they report — as a connected graph built from the Business Entities (BE) domain of the EDM Council's Financial Industry Business Ontology (FIBO), the open-source, governed ontology of financial concepts used by institutions worldwide. For KYC, AML, beneficial-ownership, sanctions and counterparty-risk teams. Provides a reference ontology, bundled sample data, and Cypher for entity lookups, ownership structures and corporate groups, ultimate beneficial owners through layered and multi-path chains, trust look-through, collective ownership by a household, control without ownership through boards and general partners, circular ownership, offshore layering, formation-agent addresses, reported versus ownership-derived parents, and the shortest connection between two companies.
 metadata:
   neo4j-card-title: "Business Entities: Ownership and Control"
-  neo4j-card-category: Financial Services
+  neo4j-card-category: Retail Banking
   neo4j-card-description: Built on the EDM Council's FIBO Business Entities ontology, trace ownership and control through layers of companies, trusts and boards to find the real owners, hidden links and circular structures a register of direct shareholders misses.
 ---
 

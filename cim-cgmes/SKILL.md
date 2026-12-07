@@ -3,7 +3,7 @@ name: cim-cgmes
 description: Model an electricity transmission grid as the IEC Common Information Model (CIM) describes it and CGMES (IEC 61970-600) exchanges it, in Neo4j, for transmission system operators, grid planners and power system engineers. Connects regions, substations, voltage levels, lines, conducting equipment (line segments, transformers, generators, loads, switches, compensators), terminals and buses in the bus-branch view a power flow works on, with the power flow solution on buses and terminals and operational limits on equipment. Provides a reference ontology, bundled sample data from a fictional transmission area with a solved AC power flow, and Cypher for grid inventory, substation single-line views, line topology, shortest electrical routes, single-circuit (N-1) exposure, line and transformer loading against PATL and TATL limits, bus voltage limits, generator dispatch against operating range, tap changer regulation, outages and abnormal switch states, de-energised buses and power-balance data-quality checks.
 metadata:
   neo4j-card-title: "Transmission Grid: IEC CIM and CGMES"
-  neo4j-card-category: Manufacturing
+  neo4j-card-category: Manufacturing & Supply Chain
   neo4j-card-description: Explore a transmission grid the way CGMES exchanges it, and check line loadings, voltages, outages and switching after a power flow.
 ---
 
