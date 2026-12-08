@@ -47,7 +47,7 @@ the reference ontology or start importing data.
 - Design choices that depart from the source pages: `Phase` is the clinical phase only, so a programme's outcome lives in `Drug.status` and each trial's in `ClinicalTrial.status` and `termination_reason`, never in a "Discontinued" phase. `TREATS` from a drug is derived from its trials. The publication layer the source pages describe (publications, authors, institutions, genes) is not part of this reference ontology.
 - Every node, relationship and property the queries use is loaded by Import; no query creates anything.
 - The full reference ontology, with its import mappings, is in
-  `ONTOLOGY.json`; runnable Cypher is in `QUERIES.md`.
+  `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model",
   "data model" or "ontology" — treat these as the same thing.
 - Treat its annotations as the authoritative meaning of each term —
@@ -69,7 +69,7 @@ the reference ontology or start importing data.
 | IP claim | `Patent` | An owner, a claimed target and indication, and a filing date |
 
 When the user's database differs from the reference ontology, map their
-labels onto these roles before rewriting anything from `QUERIES.md`. A role with no
+labels onto these roles before rewriting anything from `QUERIES.cypher`. A role with no
 counterpart in their data means the patterns resting on it have no
 analogue — say so plainly rather than forcing a fit.
 

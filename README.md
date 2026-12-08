@@ -10,7 +10,7 @@ This public repository hosts the versioned skill packages used by Neo4j Studio A
 ├── <skill-id>/
 │   ├── SKILL.md
 │   ├── ONTOLOGY.json
-│   ├── QUERIES.md
+│   ├── QUERIES.cypher
 │   ├── human_description.md
 │   ├── TESTS.md
 │   └── ...SETUP.md, supporting files and sample-data/
@@ -26,7 +26,7 @@ Every skill must have:
 - a parseable `ONTOLOGY.json` — the package's reference ontology in the ontology graph spec, declaring the pinned spec URI (`https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json`) as its `schema` and the directory name as its `id`; and
 - every sample CSV referenced by the reference ontology, with the columns it declares.
 
-The full package format — `QUERIES.md`, `TESTS.md`, `human_description.md`, `SETUP.md` and the validation suite — is defined by the create-solution-package skill in [`skills/create-solution-package/`](skills/create-solution-package/SKILL.md). Legacy `GRAPH_MODEL.json` packages are no longer accepted.
+The full package format — `QUERIES.cypher`, `TESTS.md`, `human_description.md`, `SETUP.md` and the validation suite — is defined by the create-solution-package skill in [`skills/create-solution-package/`](skills/create-solution-package/SKILL.md). Legacy `GRAPH_MODEL.json` packages are no longer accepted.
 
 ## Development
 
@@ -58,7 +58,7 @@ name: example-skill
 description: One-line description of what this skill helps with.
 metadata:
   neo4j-card-title: Example Skill
-  neo4j-card-category: Industry Agnostic
+  neo4j-card-category: General
   neo4j-card-description: Short card summary shown in Studio Agent.
 ---
 ```
@@ -68,7 +68,7 @@ metadata:
 | `name` | Skill id. Must match the skill directory name (kebab-case). |
 | `description` | Skill description used by the agent. |
 | `metadata.neo4j-card-title` | Display title on the use-case card. |
-| `metadata.neo4j-card-category` | Display category used to group related use cases. A closed set, matched exactly: `Financial Services`, `Insurance`, `Healthcare & Life Sciences`, `Manufacturing`, `Cybersecurity`, `Industry Agnostic`. An unlisted value is rejected and the package is dropped from the catalog. |
+| `metadata.neo4j-card-category` | Display category used to group related use cases. A closed set, matched exactly: `Retail Banking`, `Investment Banking`, `Asset Management`, `Insurance`, `Healthcare & Life Sciences`, `Manufacturing & Supply Chain`, `Cybersecurity`, `General`. An unlisted value is rejected and the package is dropped from the catalog. |
 | `metadata.neo4j-card-description` | Short summary shown on the use-case card. |
 
 ## Raw files
@@ -120,7 +120,7 @@ Do not commit directly to `staging` or `production`. Apply fixes to `main` and p
         "skill": [
           "sample-data/example.csv",
           "human_description.md",
-          "QUERIES.md",
+          "QUERIES.cypher",
           "TESTS.md"
         ]
       }

@@ -1,0 +1,23 @@
+mRID,name,nominalVoltage,v,angle,island,voltageLevelMRID
+e812fc4a-428a-5fd4-b08e-3cb090ba951e,KESTREL G1,21.0,21.52,0.33,Eastmark main island,070c874a-5217-5e64-bead-15cd92252761
+621ada12-50e3-5605-bd4a-eebb1a742215,KESTREL4,400.0,402.7,-2.07,Eastmark main island,4c02d362-327a-5571-aee1-e9f835db7d75
+3c9d21b5-5bfe-56af-9fd3-ada663847240,HARLOW4,400.0,400.3,-2.65,Eastmark main island,b795a92a-6ed0-59f3-9fe1-fe765ba489db
+45f3f262-a269-52a9-8cbe-46d1361e33cf,HARLOW2,220.0,224.3,-6.46,Eastmark main island,c01a6dd3-d7e8-50ff-964f-82b9aaca4837
+35ccbad2-fd1a-547a-b4b4-a6dc8e570002,TARN G1,13.8,14.08,-1.14,Eastmark main island,1c5e7aef-c51e-5041-8406-5a9cadd36aa5
+44549408-8cbc-514c-97b0-1b9318dab29b,TARN2,220.0,222.4,-5.98,Eastmark main island,54adbd9a-4b34-53d9-8e5e-bd956c6124bc
+debada57-af1a-5973-8851-251c860acf65,ASHCOMBE2,220.0,220.6,-8.65,Eastmark main island,b7fc4dd3-8afd-5c8e-a56a-efb72a009663
+18dfbddd-bc8c-5d1e-9925-fe58cee18bd8,GREYSTONE4,400.0,408.0,0.0,Eastmark main island,496b7b7d-abb5-5afd-ae57-5634970e944d
+494ee26d-4212-5f2a-8ce8-35653c9c3c9b,FENWICK4A,400.0,394.8,-3.28,Eastmark main island,2c243ee9-42b9-56a5-a774-504ba000a721
+51ec7900-f481-52b6-bef8-6600e8b6f675,FENWICK4B,400.0,391.0,-2.69,Eastmark main island,2c243ee9-42b9-56a5-a774-504ba000a721
+c98dcf6e-7748-5ffa-aa96-ca804caafe84,FENWICK2,220.0,227.3,-6.66,Eastmark main island,33464080-6aa0-572a-bbbf-8b99289dd3ac
+385eed5d-d75c-5727-ae29-4cc4a686f871,BRINDLE2,220.0,194.2,-18.93,Eastmark main island,efb4bc42-ae3c-5eca-863e-98ad81e11605
+518c522b-c427-5358-8dbf-751d0a87d32f,OAKHURST4,400.0,395.8,2.72,Eastmark main island,1a833286-a0ab-507d-8064-f8c125deb728
+15dc2628-0f1a-5c05-aba9-2200c3ba0011,OAKHURST2,220.0,212.9,-2.42,Eastmark main island,c907f1b1-3e0d-5d45-bc21-2a3a833ffa8e
+0a367920-6a1e-5c55-a41e-ec7957b582ac,OAKHURST2 L14 LINE END,220.0,,,,c907f1b1-3e0d-5d45-bc21-2a3a833ffa8e
+aabd3403-3bc3-5cd0-bf9a-9cac47315b70,MERROW U1,24.0,24.6,12.18,Eastmark main island,cdbf03fb-a333-5796-b7bf-fbd75672cb4b
+e2e0734b-6e3e-5c22-9de5-71dc7cc5ae10,MERROW U2,24.0,24.6,12.06,Eastmark main island,c9f3ce46-5f93-5c65-ad74-cdcdcdae5c33
+19d35510-802b-56dc-b423-e42d8a0c43d4,MERROW4,400.0,402.6,6.08,Eastmark main island,61c3e6f8-34fb-5c1b-a9fb-3582318e3de9
+bf4c474f-6be3-5fad-a8f2-0cafeb46c362,SALTMARSH WF,33.0,32.84,-2.1,Eastmark main island,64d9d8f5-aa1f-5626-9076-584f148e2c4c
+9f243b1c-4f7c-5827-b3e0-bd321fec4f1f,SALTMARSH2,220.0,208.4,-6.75,Eastmark main island,b2ffa3d1-52b8-599c-bcb4-18450d68e061
+665e5134-819b-5f4e-b8e3-a3183e27af03,CALDER2,220.0,201.4,-9.55,Eastmark main island,b157073d-e933-5708-abc7-2935f8ef1269
+1c67c33c-f395-574f-b42f-8595302d1564,WEXLEY2,220.0,,,,ec7252a6-b615-5273-ba74-afea2688dc75

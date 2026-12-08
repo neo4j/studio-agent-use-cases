@@ -1,25 +1,24 @@
-# Securities Reference Data — Queries
+// # Securities Reference Data — Queries
 
-Runnable Cypher for the reference ontology in `ONTOLOGY.json`, simplest first.
+// Runnable Cypher for the reference ontology in `ONTOLOGY.json`, simplest first.
 
-## Prerequisites
+// ## Prerequisites
 
-- Neo4j 5.23 or later (including Aura and 2025.x releases), Cypher 5. The queries use `COLLECT {}` subqueries and the `CALL (x) { … }` variable-scope clause. No APOC or GDS.
-- The reference ontology imported through the Import flow, either from the bundled sample CSVs or from the user's own data mapped onto it. No post-import setup is needed, and no query writes to the database.
-- Dates are `ZONED DATETIME` values at midnight UTC. Date parameters (`$asOf`) are ISO strings such as `'2026-10-30'`, converted with `datetime()` before comparison.
-- Weights (`HOLDS.weightPct`) are percentages of a fund's total net assets, 0–100. Look-through weight multiplies the weights along a chain of fund units.
+// - Neo4j 5.23 or later (including Aura and 2025.x releases), Cypher 5. The queries use `COLLECT {}` subqueries and the `CALL (x) { … }` variable-scope clause. No APOC or GDS.
+// - The reference ontology imported through the Import flow, either from the bundled sample CSVs or from the user's own data mapped onto it. No post-import setup is needed, and no query writes to the database.
+// - Dates are `ZONED DATETIME` values at midnight UTC. Date parameters (`$asOf`) are ISO strings such as `'2026-10-30'`, converted with `datetime()` before comparison.
+// - Weights (`HOLDS.weightPct`) are percentages of a fund's total net assets, 0–100. Look-through weight multiplies the weights along a chain of fund units.
 
-## Adapting these queries
+// ## Adapting these queries
 
-These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
+// These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
 
-1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
-2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit. Identifiers held as properties on the security (an `isin` column) rather than as `Identifier` nodes still support resolution, but not the shared-identifier check.
-3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
+// 1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
+// 2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit. Identifiers held as properties on the security (an `isin` column) rather than as `Identifier` nodes still support resolution, but not the shared-identifier check.
+// 3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
 
-## Resolve a security by identifier
+// ## Resolve a security by identifier
 
-```cypher
 /*
  * @name           Resolve a security by identifier
  * @description    Finds the security carrying a market identifier (ISIN,
@@ -58,12 +57,10 @@ RETURN s.securityId AS securityId, s.name AS security, s.securityType AS type, s
        COLLECT { MATCH (s)-[:IDENTIFIED_BY]->(o:Identifier) RETURN o.scheme + ' ' + o.value ORDER BY o.scheme, o.value } AS identifiers,
        COLLECT { MATCH (x:Exchange)<-[:LISTED_ON]-(l:Listing)-[:LISTS]->(s) WHERE l.delistingDate IS NULL
                  RETURN x.mic + ':' + coalesce(l.ticker, '') ORDER BY x.mic } AS activeListings
-ORDER BY securityId
-```
+ORDER BY securityId;
 
-## Ticker at a date
+// ## Ticker at a date
 
-```cypher
 /*
  * @name           Ticker at a date
  * @description    Resolves a ticker symbol on one exchange to the security
@@ -100,12 +97,10 @@ RETURN s.securityId AS securityId, s.name AS security, e.name AS issuer,
        date(l.listingDate) AS listed, date(l.delistingDate) AS delisted,
        COLLECT { MATCH (x)<-[:LISTED_ON]-(o:Listing {ticker: $ticker})-[:LISTS]->(os:Security) WHERE o <> l
                  RETURN os.name + ' (' + toString(date(o.listingDate)) + ' to ' +
-                        coalesce(toString(date(o.delistingDate)), 'present') + ')' ORDER BY o.listingDate } AS otherHolders
-```
+                        coalesce(toString(date(o.delistingDate)), 'present') + ')' ORDER BY o.listingDate } AS otherHolders;
 
-## Listings of a security
+// ## Listings of a security
 
-```cypher
 /*
  * @name           Listings of a security
  * @description    Every exchange listing of one security, past and present:
@@ -131,12 +126,10 @@ MATCH (s:Security {securityId: $securityId})<-[:LISTS]-(l:Listing)-[:LISTED_ON]-
 RETURN x.mic AS mic, x.name AS exchange, l.ticker AS ticker, l.isPrimary AS isPrimary,
        date(l.listingDate) AS listed, date(l.delistingDate) AS delisted,
        CASE WHEN l.delistingDate IS NULL THEN 'active' ELSE 'delisted' END AS status
-ORDER BY isPrimary DESC, listed
-```
+ORDER BY isPrimary DESC, listed;
 
-## Identifiers shared by several securities
+// ## Identifiers shared by several securities
 
-```cypher
 /*
  * @name           Identifiers shared by several securities
  * @description    Finds market identifiers attached to more than one
@@ -168,12 +161,10 @@ MATCH (s)-[:ISSUED_BY]->(e:LegalEntity)
 WITH i, s, e ORDER BY s.securityId
 RETURN i.scheme AS scheme, i.value AS value,
        collect(s.securityId + ' ' + s.name + ' (' + s.securityType + ', ' + e.name + ')') AS securities
-ORDER BY scheme, value
-```
+ORDER BY scheme, value;
 
-## ISIN inconsistent with national number
+// ## ISIN inconsistent with national number
 
-```cypher
 /*
  * @name           ISIN inconsistent with national number
  * @description    Checks each ISIN against the national number carried by
@@ -218,12 +209,10 @@ MATCH (s)-[:IDENTIFIED_BY]->(n:Identifier {scheme: nationalScheme})
 WHERE right('000000000' + n.value, 9) <> embedded
 RETURN s.securityId AS securityId, s.name AS security, isin.value AS isin, embedded AS nsinInIsin,
        n.scheme AS nationalScheme, n.value AS nationalNumber
-ORDER BY securityId, nationalNumber
-```
+ORDER BY securityId, nationalNumber;
 
-## Active listings of matured securities
+// ## Active listings of matured securities
 
-```cypher
 /*
  * @name           Active listings of matured securities
  * @description    Finds listings with no delisting date whose security
@@ -253,12 +242,10 @@ WHERE l.delistingDate IS NULL
   AND s.maturityDate <= datetime($asOf)
 RETURN s.securityId AS securityId, s.name AS security, date(s.maturityDate) AS matured,
        x.mic AS mic, l.listingId AS listingId
-ORDER BY matured, securityId
-```
+ORDER BY matured, securityId;
 
-## Issuer group capital structure
+// ## Issuer group capital structure
 
-```cypher
 /*
  * @name           Issuer group capital structure
  * @description    Climbs from any entity to its group's ultimate parent,
@@ -301,12 +288,10 @@ ORDER BY CASE s.seniority
            WHEN 'senior secured' THEN 1 WHEN 'senior unsecured' THEN 2
            WHEN 'subordinated' THEN 3 WHEN 'junior subordinated' THEN 4
            ELSE CASE s.securityType WHEN 'preferred share' THEN 5 ELSE 6 END
-         END, maturity, securityId
-```
+         END, maturity, securityId;
 
-## Routes to an issuer group
+// ## Routes to an issuer group
 
-```cypher
 /*
  * @name           Routes to an issuer group
  * @description    Every security that carries economic exposure to an issuer
@@ -354,12 +339,10 @@ CALL (gs, groupSecs) {
 MATCH (s)-[:ISSUED_BY]->(issuer:LegalEntity)
 RETURN top.name AS ultimateParent, route, s.securityId AS securityId, s.name AS security,
        s.securityType AS type, issuer.name AS issuer, via
-ORDER BY route, securityId
-```
+ORDER BY route, securityId;
 
-## Fund look-through holdings
+// ## Fund look-through holdings
 
-```cypher
 /*
  * @name           Fund look-through holdings
  * @description    Expands a fund's holdings through the units of every fund
@@ -402,12 +385,10 @@ RETURN s.securityId AS securityId, s.name AS security, s.securityType AS type, i
        round(sum(CASE WHEN hops = 1 THEN pct ELSE 0.0 END), 4) AS directPct,
        min((hops - 1) / 2) AS minFundLayers
 ORDER BY lookThroughPct DESC, securityId
-LIMIT $limit
-```
+LIMIT $limit;
 
-## Look-through exposure by issuer group
+// ## Look-through exposure by issuer group
 
-```cypher
 /*
  * @name           Look-through exposure by issuer group
  * @description    Aggregates a fund's look-through holdings by the ultimate
@@ -450,12 +431,10 @@ RETURN grp.entityId AS groupId, grp.name AS issuerGroup, grp.sector AS sector,
        round(sum(CASE WHEN hops = 1 THEN pct ELSE 0.0 END), 4) AS directPct,
        count(DISTINCT s) AS securities
 ORDER BY lookThroughPct DESC, groupId
-LIMIT $limit
-```
+LIMIT $limit;
 
-## Look-through concentration breaches
+// ## Look-through concentration breaches
 
-```cypher
 /*
  * @name           Look-through concentration breaches
  * @description    Screens every fund for issuer groups whose look-through
@@ -507,12 +486,10 @@ WHERE lookThrough > $limitPct
 RETURN f.fundId AS fundId, f.name AS fund, f.fundType AS fundType, grp.name AS issuerGroup,
        round(lookThrough, 4) AS lookThroughPct, round(direct, 4) AS directPct,
        round(largest, 4) AS largestSecurityPct, securities
-ORDER BY lookThroughPct DESC, fundId
-```
+ORDER BY lookThroughPct DESC, fundId;
 
-## Affiliated underwriting
+// ## Affiliated underwriting
 
-```cypher
 /*
  * @name           Affiliated underwriting
  * @description    Finds fund holdings of securities whose offering was
@@ -549,14 +526,12 @@ WHERE EXISTS { (uw)-[:DIRECTLY_CONSOLIDATED_BY*0..8]->(top) }
 RETURN f.name AS fund, m.name AS manager, top.name AS group, uw.name AS underwriter, u.role AS role,
        o.offeringId AS offeringId, date(o.closingDate) AS closed,
        s.securityId AS securityId, s.name AS security, h.weightPct AS weightPct
-ORDER BY fund, securityId, underwriter
-```
+ORDER BY fund, securityId, underwriter;
 
-## Node-key constraints
+// ## Node-key constraints
 
-Import creates these from the `key: true` properties in `ONTOLOGY.json`. They are listed here to check the live database with `SHOW CONSTRAINTS`, not to be created by hand.
+// Import creates these from the `key: true` properties in `ONTOLOGY.json`. They are listed here to check the live database with `SHOW CONSTRAINTS`, not to be created by hand.
 
-```cypher
 CREATE CONSTRAINT entityId_LegalEntity_key IF NOT EXISTS FOR (n:LegalEntity) REQUIRE (n.entityId) IS NODE KEY;
 CREATE CONSTRAINT securityId_Security_key IF NOT EXISTS FOR (n:Security) REQUIRE (n.securityId) IS NODE KEY;
 CREATE CONSTRAINT identifierId_Identifier_key IF NOT EXISTS FOR (n:Identifier) REQUIRE (n.identifierId) IS NODE KEY;
@@ -564,4 +539,3 @@ CREATE CONSTRAINT mic_Exchange_key IF NOT EXISTS FOR (n:Exchange) REQUIRE (n.mic
 CREATE CONSTRAINT listingId_Listing_key IF NOT EXISTS FOR (n:Listing) REQUIRE (n.listingId) IS NODE KEY;
 CREATE CONSTRAINT fundId_Fund_key IF NOT EXISTS FOR (n:Fund) REQUIRE (n.fundId) IS NODE KEY;
 CREATE CONSTRAINT offeringId_Offering_key IF NOT EXISTS FOR (n:Offering) REQUIRE (n.offeringId) IS NODE KEY;
-```

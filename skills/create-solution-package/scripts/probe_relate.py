@@ -10,7 +10,7 @@ Each case runs against a fresh temporary directory store and is recorded as
 A case marked `verify` states Neo4j's behaviour from its documentation or implementation rather than
 from a live run, and belongs on the Aura parity list.
 
-Besides the hand-written cases it (a) inventories the Cypher constructs every package's QUERIES.md and
+Besides the hand-written cases it (a) inventories the Cypher constructs every package's QUERIES.cypher and
 SETUP.md actually use and maps each to the cases covering it, flagging any construct no case covers,
 and (b) EXPLAINs every annotated statement in every package (the corpus). Writes probe.json and
 probe.md under --out (default output/relate-tests/probe-<timestamp>/). Standard library only."""
@@ -928,8 +928,8 @@ CONSTRUCTS = [  # (construct, regex over Cypher with comments and strings remove
 
 def package_statements():
     out = []
-    for qf in sorted(ROOT.glob("*/QUERIES.md")):
-        for fname in ("SETUP.md", "QUERIES.md"):
+    for qf in sorted(ROOT.glob("*/QUERIES.cypher")):
+        for fname in ("SETUP.md", "QUERIES.cypher"):
             for s in parse_statements(qf.parent / fname):
                 s["package"], s["file"] = qf.parent.name, fname
                 out.append(s)
@@ -1052,7 +1052,7 @@ def main():
     md = [f"# Relate capability probe", "", f"Version: `{json.dumps(version)}`  ", f"Run: {stamp}", ""]
     counts = collections.Counter(r["status"] for r in rows)
     md += ["| Status | Cases |", "| --- | --- |"] + [f"| {k} | {v} |" for k, v in sorted(counts.items())] + [""]
-    md += ["## Construct inventory (packages' QUERIES.md and SETUP.md)", "",
+    md += ["## Construct inventory (packages' QUERIES.cypher and SETUP.md)", "",
            "| Construct | Uses | Packages | Worst status | Cases |", "| --- | --- | --- | --- | --- |"]
     for r in inv_rows:
         if r["uses"] or r["cases"]:

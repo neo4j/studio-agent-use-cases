@@ -1,0 +1,74 @@
+mRID,name,quantity,value,kind,acceptableDuration,direction,equipmentMRID,terminalMRID
+74f13dcc-cc93-5d9d-b121-2f9a0d76ff79,PATL,current,2580.0,patl,,absoluteValue,db4ddf09-4094-5ec4-9eb8-f842538ea33c,19b7915c-2630-5c37-937f-55f9de254207
+d0a07ec4-92f9-539f-9b1d-8c4e3a52538a,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,db4ddf09-4094-5ec4-9eb8-f842538ea33c,19b7915c-2630-5c37-937f-55f9de254207
+d5814f65-92bf-5db6-8ae3-29e89125402a,PATL,current,2580.0,patl,,absoluteValue,db4ddf09-4094-5ec4-9eb8-f842538ea33c,f24e7889-a270-51be-9622-ebb6a4f45da3
+757553dd-c1a2-5c8c-b8df-a69de1707d5f,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,db4ddf09-4094-5ec4-9eb8-f842538ea33c,f24e7889-a270-51be-9622-ebb6a4f45da3
+82c73c39-4be4-54ec-ba57-1065f24cfc33,PATL,current,2580.0,patl,,absoluteValue,bd536a15-a043-5846-aa55-70352694bb45,d8f485a9-25e4-59a4-9e81-7c79dc05985c
+2c499a3e-9b09-5834-860c-ca36075e7719,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,bd536a15-a043-5846-aa55-70352694bb45,d8f485a9-25e4-59a4-9e81-7c79dc05985c
+95e6c5a9-a21f-55e1-a137-e443bc11cb8b,PATL,current,2580.0,patl,,absoluteValue,bd536a15-a043-5846-aa55-70352694bb45,5521c2a5-5a44-5f91-8420-f470c81d7bd8
+5480d275-f611-52ec-9257-35a812074b72,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,bd536a15-a043-5846-aa55-70352694bb45,5521c2a5-5a44-5f91-8420-f470c81d7bd8
+afe5246c-ce78-5774-a941-67b1ca719179,PATL,current,2580.0,patl,,absoluteValue,0eb8d7a4-3fa6-5df2-817f-06769092adc0,12a6fe85-8670-5723-a2ea-f85a48cd0956
+f1859a7d-e05f-5c7a-9f54-4d3bece464f0,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,0eb8d7a4-3fa6-5df2-817f-06769092adc0,12a6fe85-8670-5723-a2ea-f85a48cd0956
+962630e0-77e1-56aa-81d7-ff900a5ea2b2,PATL,current,2580.0,patl,,absoluteValue,0eb8d7a4-3fa6-5df2-817f-06769092adc0,ec3a501e-d8e1-5201-a3d5-bdb1fa3a600d
+b4417c61-565b-5132-a345-51b0dabf2104,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,0eb8d7a4-3fa6-5df2-817f-06769092adc0,ec3a501e-d8e1-5201-a3d5-bdb1fa3a600d
+6ebffde2-8837-5247-b7ae-8cc5fb7a0f44,PATL,current,2580.0,patl,,absoluteValue,517fda37-dde6-55fb-b0ea-af80e1230dc8,aa5a6d02-be9c-56e6-bc94-30a4565092bf
+e3c07b7c-0c0d-5587-b174-017d3bbed4ab,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,517fda37-dde6-55fb-b0ea-af80e1230dc8,aa5a6d02-be9c-56e6-bc94-30a4565092bf
+bcd6f73d-6ad9-5756-a7d2-dd37be7b38c7,PATL,current,2580.0,patl,,absoluteValue,517fda37-dde6-55fb-b0ea-af80e1230dc8,207e363f-161a-5779-9911-1d0e54b753ad
+3ad55fce-357e-595c-8a45-6c70423ca89c,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,517fda37-dde6-55fb-b0ea-af80e1230dc8,207e363f-161a-5779-9911-1d0e54b753ad
+631e784b-35f8-553d-9f02-4bf10a75eac1,PATL,current,2580.0,patl,,absoluteValue,ec3aa2dc-614c-5a7c-b15d-f78581fee7de,1f96369d-b438-53a0-b92d-d1f81fac5944
+3c284cac-9e77-561d-9953-9d10c2be9c8d,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,ec3aa2dc-614c-5a7c-b15d-f78581fee7de,1f96369d-b438-53a0-b92d-d1f81fac5944
+c6a8ed17-b78f-5fbb-b222-01230c61bc45,PATL,current,2580.0,patl,,absoluteValue,ec3aa2dc-614c-5a7c-b15d-f78581fee7de,db62c555-031e-518b-beeb-34b0c99995be
+8b611a16-dd04-51ef-9a85-9094f425f761,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,ec3aa2dc-614c-5a7c-b15d-f78581fee7de,db62c555-031e-518b-beeb-34b0c99995be
+48b1b211-d895-5e96-8976-6bef0754a517,PATL,current,2580.0,patl,,absoluteValue,2500c203-1dba-5f6d-95a6-366bf4f83bda,a2736449-d2f0-5c88-b80a-417806ad7689
+140f6b3e-c22c-5184-9d11-07a18360a1ad,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,2500c203-1dba-5f6d-95a6-366bf4f83bda,a2736449-d2f0-5c88-b80a-417806ad7689
+663f00fe-1ccd-5995-b3c4-176bd77e3604,PATL,current,2580.0,patl,,absoluteValue,2500c203-1dba-5f6d-95a6-366bf4f83bda,505dadbf-7cf6-5727-8550-77a26de1c806
+9eaa6e05-d709-534b-b3f5-1dceb56d0a69,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,2500c203-1dba-5f6d-95a6-366bf4f83bda,505dadbf-7cf6-5727-8550-77a26de1c806
+2484a602-c03d-5b0c-937f-bd50436a0380,PATL,current,2580.0,patl,,absoluteValue,7367448f-fe65-5ee4-a099-74f7ed33b62c,46169af0-ac94-587d-a5c6-f9a1fce63057
+b6d14c08-0345-51c4-b26e-07441cc22b22,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,7367448f-fe65-5ee4-a099-74f7ed33b62c,46169af0-ac94-587d-a5c6-f9a1fce63057
+228fd18b-485f-5789-81a3-00b3923f313c,PATL,current,2580.0,patl,,absoluteValue,7367448f-fe65-5ee4-a099-74f7ed33b62c,0270e650-b901-5898-8773-f732b5a6ef74
+30098a5c-3e5a-579f-b61d-b875cfc50df3,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,7367448f-fe65-5ee4-a099-74f7ed33b62c,0270e650-b901-5898-8773-f732b5a6ef74
+dfaf99b6-4392-5aeb-b139-3bec42859b34,PATL,current,2580.0,patl,,absoluteValue,521fc23c-7077-5b9e-9769-7ed710adebdf,efd86075-3533-5619-af97-8b749d27958d
+21a78b5d-28f4-5482-91d4-b769bd222f1d,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,521fc23c-7077-5b9e-9769-7ed710adebdf,efd86075-3533-5619-af97-8b749d27958d
+f81f45e3-2a6d-5bab-9cde-fb7adc88a247,PATL,current,2580.0,patl,,absoluteValue,521fc23c-7077-5b9e-9769-7ed710adebdf,e65ce41b-bcea-5405-8252-6ea963a028fc
+84696997-d201-50ce-84ac-1d389a635433,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,521fc23c-7077-5b9e-9769-7ed710adebdf,e65ce41b-bcea-5405-8252-6ea963a028fc
+9434ef63-9feb-5172-b9e4-2b4603119d3f,PATL,current,2580.0,patl,,absoluteValue,2dfb1ff9-db81-59ec-b3e3-31905903995c,291291a2-7436-54c0-8f64-80fd501f1cba
+503304f3-8818-5beb-a380-600c63dc1bb5,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,2dfb1ff9-db81-59ec-b3e3-31905903995c,291291a2-7436-54c0-8f64-80fd501f1cba
+fd2e6a06-8786-56ef-9717-b20f0f6e4d97,PATL,current,2580.0,patl,,absoluteValue,2dfb1ff9-db81-59ec-b3e3-31905903995c,fb317f92-cade-5b13-978a-9c325f0a2919
+a73637af-0f54-58d4-bbd5-30b667a50055,TATL 20 min,current,3100.0,tatl,1200.0,absoluteValue,2dfb1ff9-db81-59ec-b3e3-31905903995c,fb317f92-cade-5b13-978a-9c325f0a2919
+09116a88-33d4-5fc4-b057-013ae7a912f9,PATL,current,1800.0,patl,,absoluteValue,291de613-80f7-5861-bb33-c34800eeb702,cf0d273d-d984-54b4-b4ae-90eafbfd358e
+555047a0-8ef0-5256-9af6-d2ab08bbb470,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,291de613-80f7-5861-bb33-c34800eeb702,cf0d273d-d984-54b4-b4ae-90eafbfd358e
+2319ff40-0e9c-5088-b83e-3ea9af149226,PATL,current,1800.0,patl,,absoluteValue,291de613-80f7-5861-bb33-c34800eeb702,da76fccf-cb34-5de4-bf77-f622e4255c87
+74a61a33-624d-55b3-98b2-e35d99baee76,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,291de613-80f7-5861-bb33-c34800eeb702,da76fccf-cb34-5de4-bf77-f622e4255c87
+be5ddac8-e054-5616-b9d0-f948ecb6a546,PATL,current,1800.0,patl,,absoluteValue,1fa43bca-4af3-5b00-a631-868b89671007,e6525c95-e129-5b33-bab7-c415878db19c
+ba778815-15b2-5b63-89ac-301beb6323f9,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,1fa43bca-4af3-5b00-a631-868b89671007,e6525c95-e129-5b33-bab7-c415878db19c
+540f7d4c-9107-5cb1-bccd-2012e5339a54,PATL,current,1800.0,patl,,absoluteValue,1fa43bca-4af3-5b00-a631-868b89671007,b60f646c-4092-5663-82be-22405b9ec706
+20ba569a-06fc-5c93-882b-9311ec4c2e5f,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,1fa43bca-4af3-5b00-a631-868b89671007,b60f646c-4092-5663-82be-22405b9ec706
+3cb84e08-049f-52a0-993c-c3b896bc2aff,PATL,current,1480.0,patl,,absoluteValue,9b575395-cd43-582b-8ba6-5bb549711052,cab762a3-9214-5024-a849-ba6076645a7b
+40413f6a-4bec-57b5-87e3-21917d62d3c3,TATL 20 min,current,1760.0,tatl,1200.0,absoluteValue,9b575395-cd43-582b-8ba6-5bb549711052,cab762a3-9214-5024-a849-ba6076645a7b
+e5c014ea-d830-52e1-8ea7-aac22b3ca415,PATL,current,1480.0,patl,,absoluteValue,9b575395-cd43-582b-8ba6-5bb549711052,6e295806-288f-5ab0-bfb0-1737ca882896
+fa64c227-41d0-5ffb-9d79-bf9f38834bde,TATL 20 min,current,1760.0,tatl,1200.0,absoluteValue,9b575395-cd43-582b-8ba6-5bb549711052,6e295806-288f-5ab0-bfb0-1737ca882896
+03216141-8cd9-53c4-9220-136b1df7df59,PATL,current,1800.0,patl,,absoluteValue,bfdcdf54-2ed8-5c83-95eb-660d08bd83a8,1636e9a1-8b02-5ddd-9c16-8104e2e81984
+b9c42168-7f4e-5685-bdec-9e14fc4b8f68,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,bfdcdf54-2ed8-5c83-95eb-660d08bd83a8,1636e9a1-8b02-5ddd-9c16-8104e2e81984
+77295d85-5c6c-58f4-a169-272dfd01ab36,PATL,current,1800.0,patl,,absoluteValue,bfdcdf54-2ed8-5c83-95eb-660d08bd83a8,4f3c8c09-216b-503e-b4d2-8eda301be932
+25ca95d8-a22e-5e83-ad63-3b19e123e298,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,bfdcdf54-2ed8-5c83-95eb-660d08bd83a8,4f3c8c09-216b-503e-b4d2-8eda301be932
+16a0ad3c-a293-5136-924b-edfedee1f171,PATL,current,1800.0,patl,,absoluteValue,c6a77e7b-9c1f-5cbb-9a5e-d9ae1a542639,db6d5ca8-82de-574f-a33c-a88473f6fd6f
+2f6e041b-0229-515b-b884-ee31bedb37c8,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,c6a77e7b-9c1f-5cbb-9a5e-d9ae1a542639,db6d5ca8-82de-574f-a33c-a88473f6fd6f
+523a6a56-acad-5808-a509-b7dd58d8edc4,PATL,current,1800.0,patl,,absoluteValue,c6a77e7b-9c1f-5cbb-9a5e-d9ae1a542639,bd86f6d6-d5f8-5957-bc30-682dc1f9aac2
+d982623a-167c-5a84-bae1-e9219c27bd15,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,c6a77e7b-9c1f-5cbb-9a5e-d9ae1a542639,bd86f6d6-d5f8-5957-bc30-682dc1f9aac2
+ba84481f-0724-54d4-9786-c4ebd5b1f14a,PATL,current,1310.0,patl,,absoluteValue,cfacad99-bff2-5578-ba07-751b8e12fdfd,15b6923b-2b1b-5c6f-99ce-b312bdcf38bf
+95a5bfb1-08ca-53bb-ba89-0aa2fad9bcb3,TATL 20 min,current,1580.0,tatl,1200.0,absoluteValue,cfacad99-bff2-5578-ba07-751b8e12fdfd,15b6923b-2b1b-5c6f-99ce-b312bdcf38bf
+ef110ebc-8447-584c-bd01-406d4fb02c74,PATL,current,1310.0,patl,,absoluteValue,cfacad99-bff2-5578-ba07-751b8e12fdfd,c272412c-20ad-5de7-8695-39c42f49e48a
+2091d106-2abe-5c3a-9c6c-96197552bcba,TATL 20 min,current,1580.0,tatl,1200.0,absoluteValue,cfacad99-bff2-5578-ba07-751b8e12fdfd,c272412c-20ad-5de7-8695-39c42f49e48a
+8b40269d-6364-5ba0-b8dc-c8f0dbe71079,PATL,current,1800.0,patl,,absoluteValue,54e6e5e9-9a10-581e-b1fb-53bf6eff80e0,8b3d26b0-1fcb-5ced-adf6-d8e70a2147dd
+fa7aec7a-f208-53f8-87b6-b3d386554f71,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,54e6e5e9-9a10-581e-b1fb-53bf6eff80e0,8b3d26b0-1fcb-5ced-adf6-d8e70a2147dd
+f60cd08a-57e4-5c81-abcb-d513b10d7af0,PATL,current,1800.0,patl,,absoluteValue,54e6e5e9-9a10-581e-b1fb-53bf6eff80e0,1a2e210d-6be1-53a9-89cb-01fcf5a00189
+2d40d0aa-78c7-5882-b1eb-58b7ab6b4117,TATL 20 min,current,2160.0,tatl,1200.0,absoluteValue,54e6e5e9-9a10-581e-b1fb-53bf6eff80e0,1a2e210d-6be1-53a9-89cb-01fcf5a00189
+4eab0669-16d1-5edd-b954-6a835d2330ca,PATL,apparentPower,800.0,patl,,absoluteValue,87b28b23-e22b-572e-8670-7fc07854caea,933044f8-e203-5c2a-bd0a-a6856ca48c51
+a0568ac8-d31a-5e95-b274-cae92c6cc099,PATL,apparentPower,1000.0,patl,,absoluteValue,c597066e-be92-590e-a5a0-aa4399e13857,73bae245-eb98-51dd-aa70-de6c823fdf64
+f713d48d-550d-5e12-ae3d-f1b0cdbf56fd,PATL,apparentPower,360.0,patl,,absoluteValue,732b15b4-3bfe-5d0d-afa4-0028686dfab2,0267b480-70b7-581e-9c3c-39b6dff4bb6c
+702654ef-e3d2-56fa-8a5a-0f81732022dd,PATL,apparentPower,1000.0,patl,,absoluteValue,13c065df-1ff9-535c-9570-f6501e7868b0,061ebb45-2abe-580d-b857-99e98b94e88f
+8c382946-0c72-5bf3-9b65-03efb60d1f6b,PATL,apparentPower,1000.0,patl,,absoluteValue,247acc12-0bac-5075-9dc1-e3b0977d4d97,6b9581d5-2662-545f-b41d-215532b26b10
+78545c24-a7e2-57ca-9c65-bfa79b7f84d5,PATL,apparentPower,1300.0,patl,,absoluteValue,7f516ceb-4484-5e64-9886-fd899ece6e78,67d5c182-fe6b-5b07-8605-4b3770fd32df
+e089f1bb-0990-5600-afae-53a996f005c1,PATL,apparentPower,1500.0,patl,,absoluteValue,0ba4d40e-e0d3-5dae-8d0a-32f62b4cff29,7e5f96f4-a926-5065-95d5-6ec87351fe88
+2a5fa0d5-3bce-52fb-9766-995040823326,PATL,apparentPower,1500.0,patl,,absoluteValue,b1f025c3-cbe9-5dc3-b40e-db4d8c7ab4e5,6ea8a94d-f6e3-5670-8d50-b07e2bbcc3c2
+6217d186-a1b3-5743-8108-927807bd3fb2,PATL,apparentPower,480.0,patl,,absoluteValue,eab310c5-fe35-5ffa-bdab-e3178072c57d,ca687904-4ba4-5939-89d3-dd64d74dad94

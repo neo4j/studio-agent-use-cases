@@ -1,28 +1,27 @@
-# Retail Banking Fraud — Query Guidance
+// # Retail Banking Fraud — Query Guidance
 
-Cypher for the `retail-banking` use case. Every query references only labels, relationship types, and properties defined in the reference ontology (`ONTOLOGY.json`). No query writes to the database; the optional Graph Data Science section creates and drops an in-memory projection, and nothing else.
+// Cypher for the `retail-banking` use case. Every query references only labels, relationship types, and properties defined in the reference ontology (`ONTOLOGY.json`). No query writes to the database; the optional Graph Data Science section creates and drops an in-memory projection, and nothing else.
 
-## Prerequisites
+// ## Prerequisites
 
-- Neo4j 5.9+ and Cypher 5. The ring queries and **Payment to a high-risk jurisdiction** use quantified path patterns (`{3,6}`, `{2,5}`, `{0,3}`); the decay and high-risk queries use chained comparisons (`0.80 <= x <= 1.00`); several queries use `COUNT {}`, `COLLECT {}` and `EXISTS {}` subqueries.
-- **Directed ring with distinct accounts** and **Chronological and amount-decay ring** require APOC (`apoc.coll.toSet`) for their distinct-account filter, and say so in their headings. The queries under **Graph Data Science (optional)** require the GDS plugin. Every other query is plain Cypher.
-- The graph is loaded through the Import flow from `ONTOLOGY.json` — the bundled `sample-data/` CSVs, or the user's own banking data mapped onto the reference ontology.
-- The node keys in `ONTOLOGY.json` make `Customer.customerId`, `Account.accountNumber`, `Transaction.transactionId`, `Session.sessionId`, `Device.deviceId` and the other keys unique, so any anchored lookup is an index seek rather than a label scan.
-- The ring queries take no parameter: every account is tried as the starting point of a ring. The other queries take parameters; each `@params` entry gives a starting value and how to tune it.
-- Calendar dates (`dateOfBirth`, document dates) are ZONED DATETIME values at midnight UTC: compare them with `datetime(...)` and show them through `date()`.
-- The queries are listed in the order to run them. Start with the census; run the ring queries broad to strict, so each one shows which condition removes a candidate ring; then the identity, device, takeover, mule and high-risk payment patterns, simplest first; and the cross-layer ring last, since it joins the ring to the identity and device layers.
+// - Neo4j 5.9+ and Cypher 5. The ring queries and **Payment to a high-risk jurisdiction** use quantified path patterns (`{3,6}`, `{2,5}`, `{0,3}`); the decay and high-risk queries use chained comparisons (`0.80 <= x <= 1.00`); several queries use `COUNT {}`, `COLLECT {}` and `EXISTS {}` subqueries.
+// - **Directed ring with distinct accounts** and **Chronological and amount-decay ring** require APOC (`apoc.coll.toSet`) for their distinct-account filter, and say so in their headings. The queries under **Graph Data Science (optional)** require the GDS plugin. Every other query is plain Cypher.
+// - The graph is loaded through the Import flow from `ONTOLOGY.json` — the bundled `sample-data/` CSVs, or the user's own banking data mapped onto the reference ontology.
+// - The node keys in `ONTOLOGY.json` make `Customer.customerId`, `Account.accountNumber`, `Transaction.transactionId`, `Session.sessionId`, `Device.deviceId` and the other keys unique, so any anchored lookup is an index seek rather than a label scan.
+// - The ring queries take no parameter: every account is tried as the starting point of a ring. The other queries take parameters; each `@params` entry gives a starting value and how to tune it.
+// - Calendar dates (`dateOfBirth`, document dates) are ZONED DATETIME values at midnight UTC: compare them with `datetime(...)` and show them through `date()`.
+// - The queries are listed in the order to run them. Start with the census; run the ring queries broad to strict, so each one shows which condition removes a candidate ring; then the identity, device, takeover, mule and high-risk payment patterns, simplest first; and the cross-layer ring last, since it joins the ring to the identity and device layers.
 
-## Adapting these queries
+// ## Adapting these queries
 
-These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
+// These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
 
-1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
-2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit.
-3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
+// 1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
+// 2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit.
+// 3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
 
-## Graph census
+// ## Graph census
 
-```cypher
 /*
  * @name           Graph census
  * @description    Counts the nodes of every label in the reference ontology
@@ -55,11 +54,9 @@ RETURN COUNT { (:Customer) } AS customers,
        COUNT { (:Session) } AS sessions,
        COUNT { (:Device) } AS devices,
        COUNT { (:IP) } AS ips;
-```
 
-## Directed ring (basic)
+// ## Directed ring (basic)
 
-```cypher
 /*
  * @name           Directed ring (basic)
  * @description    First pass: proves directed rings exist at all. Follows
@@ -91,11 +88,9 @@ MATCH path =
   (()-[:PERFORMS]->()-[:BENEFITS_TO]->()){3,6}
   (start)
 RETURN path;
-```
 
-## Directed ring with distinct accounts (requires APOC)
+// ## Directed ring with distinct accounts (requires APOC)
 
-```cypher
 /*
  * @name           Directed ring with distinct accounts (requires APOC)
  * @description    The basic directed ring, keeping only rings whose paying
@@ -125,11 +120,9 @@ MATCH path =
   (start)
 WHERE size(apoc.coll.toSet(source)) = size(source)
 RETURN path;
-```
 
-## Chronological and amount-decay ring (requires APOC)
+// ## Chronological and amount-decay ring (requires APOC)
 
-```cypher
 /*
  * @name           Chronological and amount-decay ring (requires APOC)
  * @description    The strictest check: a ring of distinct accounts in which
@@ -176,11 +169,9 @@ MATCH path =
   (lastTx)-[:BENEFITS_TO]->(start)
 WHERE size(apoc.coll.toSet([start] + middleAccount)) = size([start] + middleAccount)
 RETURN path;
-```
 
-## Synthetic identity clusters
+// ## Synthetic identity clusters
 
-```cypher
 /*
  * @name           Synthetic identity clusters
  * @description    Pairs of customers who share at least a given number of
@@ -245,11 +236,9 @@ RETURN c1.customerId AS customer1,
        round(totalSent, 2) AS amountSent
 ORDER BY sharedTypeCount DESC, newestAccountOpened DESC, customer1, customer2
 LIMIT 50;
-```
 
-## Device sharing
+// ## Device sharing
 
-```cypher
 /*
  * @name           Device sharing
  * @description    Devices that sessions of several different customers ran
@@ -294,11 +283,9 @@ RETURN d.deviceId AS device,
        COLLECT { MATCH (c)-[h:HAS_ACCOUNT]->(a:Account) RETURN a.accountNumber + ' (' + h.role + ')' } AS accounts
 ORDER BY customersOnDevice DESC, device, customer
 LIMIT 100;
-```
 
-## Account takeover
+// ## Account takeover
 
-```cypher
 /*
  * @name           Account takeover
  * @description    A successful session from a device, or from an IP address
@@ -375,11 +362,9 @@ RETURN c.customerId AS customer,
        duration.inSeconds(s.createdAt, t.date).minutes AS minutesAfterLogin
 ORDER BY paidAt, customer
 LIMIT 50;
-```
 
-## Mule account
+// ## Mule account
 
-```cypher
 /*
  * @name           Mule account
  * @description    Internal accounts that, soon after opening, receive money
@@ -447,11 +432,9 @@ RETURN m.accountNumber AS account,
        quickOutflowCount
 ORDER BY passThrough DESC, senders DESC, account
 LIMIT 50;
-```
 
-## Payment to a high-risk jurisdiction
+// ## Payment to a high-risk jurisdiction
 
-```cypher
 /*
  * @name           Payment to a high-risk jurisdiction
  * @description    Payments in a review window to accounts hosted in a
@@ -529,11 +512,9 @@ RETURN hrj.code AS country,
        longest.path AS path
 ORDER BY intermediaries DESC, paidAt
 LIMIT 50;
-```
 
-## Cross-layer ring
+// ## Cross-layer ring
 
-```cypher
 /*
  * @name           Cross-layer ring
  * @description    Transaction rings of distinct accounts whose holders are
@@ -604,15 +585,13 @@ RETURN [a IN ring | a.accountNumber] AS ringAccounts,
        linkedPairs
 ORDER BY linkTypeCount DESC, size(linkedPairs) DESC, ringAccounts
 LIMIT 25;
-```
 
-## Graph Data Science (optional)
+// ## Graph Data Science (optional)
 
-The statements below require the Graph Data Science (GDS) plugin; check that `gds.version()` returns before offering them. They group the customers that **Synthetic identity clusters** pairs into connected clusters with Weakly Connected Components (WCC). Run them in order: project the identity links into an in-memory graph, stream the clusters, then drop the projection. The projection is built from a Cypher aggregation, so nothing is written to the database; it lives until it is dropped or the database restarts, and a second projection under the same name fails until the first is dropped.
+// The statements below require the Graph Data Science (GDS) plugin; check that `gds.version()` returns before offering them. They group the customers that **Synthetic identity clusters** pairs into connected clusters with Weakly Connected Components (WCC). Run them in order: project the identity links into an in-memory graph, stream the clusters, then drop the projection. The projection is built from a Cypher aggregation, so nothing is written to the database; it lives until it is dropped or the database restarts, and a second projection under the same name fails until the first is dropped.
 
-## Project identity links (requires GDS)
+// ## Project identity links (requires GDS)
 
-```cypher
 /*
  * @name           Project identity links (requires GDS)
  * @description    Projects an in-memory, undirected graph named
@@ -641,11 +620,9 @@ WITH c1, c2, count(DISTINCT head(labels(identifier))) AS sharedTypes
 WHERE sharedTypes >= $minSharedTypes
 WITH gds.graph.project('identity-links', c1, c2, {}, {undirectedRelationshipTypes: ['*']}) AS g
 RETURN g.graphName AS graph, g.nodeCount AS customers, g.relationshipCount AS links;
-```
 
-## Identity clusters with WCC (requires GDS)
+// ## Identity clusters with WCC (requires GDS)
 
-```cypher
 /*
  * @name           Identity clusters with WCC (requires GDS)
  * @description    Streams Weakly Connected Components over identity-links:
@@ -674,11 +651,9 @@ WHERE size(customers) >= $minClusterSize
 RETURN componentId, size(customers) AS clusterSize, customers
 ORDER BY clusterSize DESC, componentId
 LIMIT 50;
-```
 
-## Drop identity links projection (requires GDS)
+// ## Drop identity links projection (requires GDS)
 
-```cypher
 /*
  * @name           Drop identity links projection (requires GDS)
  * @description    Removes the identity-links projection from memory.
@@ -693,13 +668,11 @@ LIMIT 50;
 CALL gds.graph.drop('identity-links', false)
 YIELD graphName
 RETURN graphName;
-```
 
-## Node-key constraints
+// ## Node-key constraints
 
-Import creates these node-key constraints from the key definitions in `ONTOLOGY.json`. They are listed as a reference for checking the live database (`SHOW CONSTRAINTS`), not as statements to run: recreating them, or adding `UNIQUE` variants, conflicts with the existing `KEY` constraints.
+// Import creates these node-key constraints from the key definitions in `ONTOLOGY.json`. They are listed as a reference for checking the live database (`SHOW CONSTRAINTS`), not as statements to run: recreating them, or adding `UNIQUE` variants, conflicts with the existing `KEY` constraints.
 
-```cypher
 CREATE CONSTRAINT customerId_Customer_key IF NOT EXISTS
   FOR (c:Customer) REQUIRE c.customerId IS NODE KEY;
 CREATE CONSTRAINT accountNumber_Account_key IF NOT EXISTS
@@ -724,4 +697,3 @@ CREATE CONSTRAINT deviceId_Device_key IF NOT EXISTS
   FOR (d:Device) REQUIRE d.deviceId IS NODE KEY;
 CREATE CONSTRAINT ipAddress_IP_key IF NOT EXISTS
   FOR (i:IP) REQUIRE i.ipAddress IS NODE KEY;
-```

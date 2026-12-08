@@ -95,7 +95,7 @@ If the package has a SETUP.md, the script runs its statements in order, annotati
 
 ### 6. Queries
 
-The script parses QUERIES.md with `annotations.py`, which is the one parser for the `@` blocks; `check_annotations.py` parses no Markdown. It processes the queries in file order on the single store, because some later queries read what earlier ones write. For each query it does the following.
+The script parses QUERIES.cypher with `annotations.py`, which is the one parser for the `@` blocks; `check_annotations.py` parses no Markdown. It processes the queries in file order on the single store, because some later queries read what earlier ones write. For each query it does the following.
 
 1. **Classifies it.** A query is **SKIPPED** if:
    - its Cypher calls `apoc.*`, `gds.*` or `db.index.fulltext.*`;
@@ -211,7 +211,7 @@ If an export's columns do not match the query's, the file probably holds another
 
 ## In create mode
 
-Run test mode on the draft folder by path as soon as QUERIES.md and TESTS.md exist, and after every change to the data, the queries or TESTS.md. SKILL.md step 4 has the rules. In short:
+Run test mode on the draft folder by path as soon as QUERIES.cypher and TESTS.md exist, and after every change to the data, the queries or TESTS.md. SKILL.md step 4 has the rules. In short:
 
 - **FAIL, IMPORT-FAIL and BLOCKED are blockers.** Each sends the build back to fix the data or the queries.
 - **NEEDS-PARAMS** means TESTS.md's Parameters field needs a value.
