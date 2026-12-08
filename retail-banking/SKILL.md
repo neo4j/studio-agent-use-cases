@@ -3,7 +3,7 @@ name: retail-banking
 description: Detect retail banking fraud on one connected graph of money, identity and digital access — customers, accounts, payments, shared identifiers and identity documents, sessions, devices, IP addresses and countries — built on Neo4j's Transaction and Account Data Model with definitions drawn from the EDM Council's FIBO. Provides a reference ontology, bundled synthetic sample data, and Cypher for transaction rings (cycles, chronology and amount decay), synthetic identity clusters, device sharing, account takeover followed by a payment to a new beneficiary, money mule accounts by account age and dwell time, layered payments to high-risk jurisdictions, and rings whose members share a device or identifier, plus optional Graph Data Science clustering.
 metadata:
   neo4j-card-title: Retail Banking Fraud
-  neo4j-card-category: Financial Services
+  neo4j-card-category: Retail Banking
   neo4j-card-description: Follow money, people and devices together to expose transaction rings, money mules, account takeovers and synthetic identities.
 ---
 
@@ -67,7 +67,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
   - The high-risk payment query compares single payments with the final payment's amount and bounds the chain at three earlier payments; the source rule compares 30-day totals per account pair and is unbounded.
   - Device sharing reads device use from sessions, not from `USED_BY`.
 - Every node, relationship and property the queries use is loaded by Import; no query creates anything. The optional GDS statements build an in-memory projection, which is not written to the database.
-- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.md`.
+- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data model" or "ontology" — treat these as the same thing.
 - Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`, `pattern`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias often names the user's equivalent label), and never contradict them.
 
@@ -82,7 +82,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 | Digital access | `Session` → `Device`, `IP` | Timestamped login events per customer with the device and network used. Without them the device and takeover patterns have no analogue |
 | Jurisdiction | `Country` | Where an account is held and where an IP address geolocates, with the institution's own high-risk classification |
 
-When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.md`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit.
+When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.cypher`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit.
 
 ## Supporting files
 

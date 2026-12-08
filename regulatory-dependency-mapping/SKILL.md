@@ -3,7 +3,7 @@ name: regulatory-dependency-mapping
 description: Investment banking regulatory compliance and change management. Models a regulator's handbook as a graph — standards, the hierarchy of sections beneath them, and the cross-references sections make to one another — so that the dependencies between rules become queryable. Use for regulatory change impact assessment (which other text does this amendment reach), identifying which sections are most expensive to change, sweeping for sections whose text has recently taken effect, prioritising a change backlog by how heavily the changed text is cited, and finding where one sourcebook depends on another. Provides a reference ontology, import-ready synthetic sample data, and Cypher for hierarchy traversal, citation analysis, blast-radius impact assessment, and optional GDS PageRank and connected-component analytics over the citation graph.
 metadata:
   neo4j-card-title: Regulatory Dependency Mapping
-  neo4j-card-category: Financial Services
+  neo4j-card-category: Investment Banking
   neo4j-card-description: Trace a regulatory change through cross-referenced handbook sections to every other rule it reaches.
 ---
 
@@ -79,7 +79,7 @@ reference ontology or start importing data.
   identifiers in an in-memory projection and return them rather than writing
   them back.
 - The full reference ontology, with its import mappings, is in
-  `ONTOLOGY.json`; runnable Cypher is in `QUERIES.md`.
+  `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data
   model" or "ontology" — treat these as the same thing.
 - Treat its annotations as the authoritative meaning of each term —
@@ -105,7 +105,7 @@ type, or that stores citations without a direction, cannot support those
 patterns at all.
 
 When the user's database differs from the reference ontology, map their
-labels onto these roles before rewriting anything from `QUERIES.md`. A role
+labels onto these roles before rewriting anything from `QUERIES.cypher`. A role
 with no counterpart in their data means the patterns resting on it have no
 analogue — say so plainly rather than forcing a fit.
 
@@ -120,7 +120,7 @@ For runnable examples:
   confirm with the user before running anything that writes.
 - No post-import setup is required — do not improvise indexes or constraints
   after Import. The node-key constraints on `Standard.id` and `Section.id`
-  come from `ONTOLOGY.json`; `QUERIES.md` repeats them at the end purely so
+  come from `ONTOLOGY.json`; `QUERIES.cypher` repeats them at the end purely so
   the expected constraints can be confirmed with `SHOW CONSTRAINTS`.
 - Neo4j 5.x and Cypher 5; no APOC. The GDS queries additionally need the GDS
   plugin 2.x — see below.

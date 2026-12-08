@@ -46,7 +46,7 @@ def skill_md(
     name: str = SKILL_ID,
     description: str = "A test skill.",
     title: str = "Example Skill",
-    category: str = "Industry Agnostic",
+    category: str = "General",
     card_description: str = "Short summary.",
     body: str = "# Example Skill\n\nBody text.\n",
 ) -> str:
@@ -186,7 +186,7 @@ class TestParseFrontmatter(unittest.TestCase):
             "description: Detect foo: bar with https://example.com\n"
             "metadata:\n"
             "  neo4j-card-title: Example Skill\n"
-            "  neo4j-card-category: Industry Agnostic\n"
+            "  neo4j-card-category: General\n"
             "  neo4j-card-description: 'Short summary.'\n"
         )
         self.assertEqual(parsed["name"], "example-skill")
@@ -286,7 +286,7 @@ class TestValidateSkillMd(ValidatorTestCase):
         self.assertTrue(any("'metadata' mapping" in msg for msg in messages))
 
     def test_rejects_unknown_category(self) -> None:
-        messages = self.skill_md_issues(skill_md(category="General"))
+        messages = self.skill_md_issues(skill_md(category="Financial Services"))
         self.assertTrue(
             any("must be one of" in msg and "General" in msg for msg in messages)
         )

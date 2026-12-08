@@ -3,7 +3,7 @@ name: securities-reference-data
 description: Connect securities, their issuers and issuer groups, market identifiers (ISIN, CUSIP, SEDOL, Valoren, Common Code, FIGI), exchange listings and tickers, depositary receipts, convertibles, offerings and underwriters, and the funds that hold them, as a graph built from the Securities (SEC) domain of the EDM Council's Financial Industry Business Ontology (FIBO). For security-master, reference-data, investment-compliance and risk teams. Provides a reference ontology, bundled sample data, and Cypher for identifier resolution, shared and inconsistent identifiers, point-in-time ticker lookup, stale listings of matured bonds, issuer-group capital structure, every route to an issuer's risk through receipts and exchangeables, fund look-through holdings and issuer-group exposure, look-through concentration breaches, and affiliated underwriting.
 metadata:
   neo4j-card-title: "Securities: Reference Data and Look-through Exposure"
-  neo4j-card-category: Financial Services
+  neo4j-card-category: Asset Management
   neo4j-card-description: Built on the EDM Council's FIBO Securities ontology, reconcile identifiers and listings, map every route to an issuer group, and see fund exposure and concentration through layers of funds, receipts and subsidiaries.
 ---
 
@@ -48,7 +48,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 - Conventions: `weightPct` is percent of the fund's total net assets (0–100); `couponRate` is percent a year of face value; `faceAmountOutstanding`, `totalNetAssets` and `marketValue` are in whole currency units. Codes are ISO: 3166-1 alpha-2 countries, 4217 currencies, 10383 MICs, 10962 CFI codes, 17442 LEIs. Every date is a `ZONED DATETIME` at midnight UTC (Import does not accept `DATE` for local CSV files) — compare with `datetime(...)`, not `date(...)`, and wrap values in `date()` for display.
 - How it departs from FIBO: FIBO's security, fund, offering and form class hierarchies are coded properties using FIBO's labels; subordination is a `seniority` property rather than pairwise `isSubordinatedTo` links; issuer, underwriter, depositary and fund-manager roles are relationships to one `LegalEntity` label; fund holdings are one `HOLDS` relationship. Left out: derivatives, pools and asset-backed structures, payment and redemption schedules, call and put features, dividends, prices, and identifier registries.
 - Every node, relationship and property the queries use is loaded by Import; no query creates anything.
-- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.md`.
+- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data model" or "ontology" — treat these as the same thing.
 - Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`, `pattern`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias such as `Instrument`, `Trading venue` or `Portfolio` often names the user's equivalent), and never contradict them.
 
@@ -64,7 +64,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 | Holding portfolio | `Fund`, `HOLDS`, `UNIT_OF` | A portfolio node with weighted holdings, whose own units are instruments other portfolios can hold, so look-through can multiply along the chain |
 | Distribution event | `Offering`, `UNDERWRITTEN_BY` | A record linking a newly issued instrument to the parties that brought it to market |
 
-When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.md`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit.
+When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.cypher`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit.
 
 ## Supporting files
 

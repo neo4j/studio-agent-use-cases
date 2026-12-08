@@ -290,7 +290,7 @@ def main():
     _, o, maps, _ = gen.load(pkg)
     keys = {gen.label_of(o["nodes"][m["node"]]): list(m["key"]) for m in maps if m["type"] == "NODE"}
     canon = Canon(keys)
-    stmts = {s["heading"]: s for s in parse_statements(pkg / "QUERIES.md") if s["annotated"]}
+    stmts = {s["heading"]: s for s in parse_statements(pkg / "QUERIES.cypher") if s["annotated"]}
     if a.kit:
         return write_kit(out, res, stmts, aura)
     rows_out = []

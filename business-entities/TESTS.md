@@ -1,14 +1,14 @@
 # Business Entities: Ownership and Control — Tests
 
-Expected results of every query in `QUERIES.md` on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it.
+Expected results of every query in `QUERIES.cypher` on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it.
 
 ## How to run
 
 1. Use a disposable Neo4j 5.6+ database (Aura or local). No APOC or GDS is needed.
 2. Import the sample data through the Import flow from `ONTOLOGY.json`: all sixteen CSVs in `sample-data/`. Every node and relationship is mapped; nothing needs adding by hand.
 3. No `SETUP.md` statements exist; run the queries straight after the import.
-4. Run each query in `QUERIES.md` with the parameters below and compare against the section of the same name. Check the invariant first: it is the contract. The expected values are a convenience that holds for the CSVs as committed.
-5. `SHOW CONSTRAINTS` should list at least the five node keys at the end of `QUERIES.md`. The reference ontology also flags `OWNS.percentage`, `OWNS.interestType`, `DIRECTOR_OF.role` and `OFFICER_OF.title` as required; note whether Import creates existence constraints for them.
+4. Run each query in `QUERIES.cypher` with the parameters below and compare against the section of the same name. Check the invariant first: it is the contract. The expected values are a convenience that holds for the CSVs as committed.
+5. `SHOW CONSTRAINTS` should list at least the five node keys at the end of `QUERIES.cypher`. The reference ontology also flags `OWNS.percentage`, `OWNS.interestType`, `DIRECTOR_OF.role` and `OFFICER_OF.title` as required; note whether Import creates existence constraints for them.
 
 ## Sample-data profile
 

@@ -1,29 +1,28 @@
-# Business Entities: Ownership and Control — Query Guidance
+// # Business Entities: Ownership and Control — Query Guidance
 
-Cypher for the `business-entities` use case. Every query references only labels, relationship types, and properties defined in the reference ontology (`ONTOLOGY.json`). No query writes to the database.
+// Cypher for the `business-entities` use case. Every query references only labels, relationship types, and properties defined in the reference ontology (`ONTOLOGY.json`). No query writes to the database.
 
-## Prerequisites
+// ## Prerequisites
 
-- Neo4j 5.x and Cypher 5, at a release that supports `COUNT {}` and `COLLECT {}` subqueries (5.6 or later). No APOC or Graph Data Science required.
-- The graph is loaded through the Import flow from `ONTOLOGY.json` — the bundled `sample-data/` CSVs, or the user's own data mapped onto the reference ontology.
-- `OWNS.percentage` is a FLOAT in percent (0–100) of the owned entity's equity held directly. **Effective ownership** along a chain is the product of the percentages on it (60% of 70% of 80% is 33.6%), and a person's effective ownership of an entity is the sum over every distinct chain from them to it. The queries compute it with `reduce()` over the relationships of each path.
-- Variable-length `OWNS` paths are bounded (six hops for ownership, eight for corporate trees and connections) and filtered to paths that visit each node once, so circular ownership neither loops nor double counts.
-- **Control** in these queries means a chain of `OWNS` links each above `$controlPct` percent (50 by default — a majority stake), or a `general partner interest`, which controls a partnership whatever its percentage. Board seats (`DIRECTOR_OF`) and offices (`OFFICER_OF`) are control without ownership.
-- Dates are ZONED DATETIME at midnight UTC; only the calendar date carries meaning. Wrap a value in `date()` to display it, and compare against `datetime(...)`, never `date(...)`.
-- No `SETUP.md` statements are needed, and no query creates a label, relationship type, or property.
-- Queries run from single-entity lookups, through ownership and control analysis for one entity, to portfolio-wide pattern searches and the connection between two entities.
+// - Neo4j 5.x and Cypher 5, at a release that supports `COUNT {}` and `COLLECT {}` subqueries (5.6 or later). No APOC or Graph Data Science required.
+// - The graph is loaded through the Import flow from `ONTOLOGY.json` — the bundled `sample-data/` CSVs, or the user's own data mapped onto the reference ontology.
+// - `OWNS.percentage` is a FLOAT in percent (0–100) of the owned entity's equity held directly. **Effective ownership** along a chain is the product of the percentages on it (60% of 70% of 80% is 33.6%), and a person's effective ownership of an entity is the sum over every distinct chain from them to it. The queries compute it with `reduce()` over the relationships of each path.
+// - Variable-length `OWNS` paths are bounded (six hops for ownership, eight for corporate trees and connections) and filtered to paths that visit each node once, so circular ownership neither loops nor double counts.
+// - **Control** in these queries means a chain of `OWNS` links each above `$controlPct` percent (50 by default — a majority stake), or a `general partner interest`, which controls a partnership whatever its percentage. Board seats (`DIRECTOR_OF`) and offices (`OFFICER_OF`) are control without ownership.
+// - Dates are ZONED DATETIME at midnight UTC; only the calendar date carries meaning. Wrap a value in `date()` to display it, and compare against `datetime(...)`, never `date(...)`.
+// - No `SETUP.md` statements are needed, and no query creates a label, relationship type, or property.
+// - Queries run from single-entity lookups, through ownership and control analysis for one entity, to portfolio-wide pattern searches and the connection between two entities.
 
-## Adapting these queries
+// ## Adapting these queries
 
-These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
+// These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
 
-1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
-2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit.
-3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
+// 1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
+// 2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit.
+// 3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
 
-## Entity overview
+// ## Entity overview
 
-```cypher
 /*
  * @name           Entity overview
  * @description    Gathers what the reference ontology holds about one legal
@@ -65,12 +64,10 @@ RETURN e.entityId AS entityId, e.name AS name, e.legalForm AS legalForm, e.statu
        COLLECT { MATCH (p:Person)-[d:DIRECTOR_OF]->(e) RETURN p.name + ' (' + d.role + ')' } AS directors,
        COLLECT { MATCH (p:Person)-[o:OFFICER_OF]->(e) RETURN p.name + ' (' + o.title + ')' } AS officers,
        COUNT { (e)-[:OWNS]->(:LegalEntity) } AS directHoldings,
-       dp.name AS reportedDirectParent, up.name AS reportedUltimateParent
-```
+       dp.name AS reportedDirectParent, up.name AS reportedUltimateParent;
 
-## Ownership structure
+// ## Ownership structure
 
-```cypher
 /*
  * @name           Ownership structure
  * @description    Draws every ownership chain above one entity — people,
@@ -101,12 +98,10 @@ RETURN path
 UNION
 MATCH (:LegalEntity {entityId: $entityId})<-[:OWNS*1..6]-(t:Trust)
 MATCH path = (t)<-[:TRUSTOR_OF|TRUSTEE_OF|BENEFICIARY_OF]-()
-RETURN path
-```
+RETURN path;
 
-## Corporate group
+// ## Corporate group
 
-```cypher
 /*
  * @name           Corporate group
  * @description    Lists every entity a parent controls through a chain of
@@ -142,12 +137,10 @@ RETURN sub.entityId AS entityId, sub.name AS name, length(path) AS depth,
        round(reduce(x = 100.0, r IN relationships(path) | x * r.percentage / 100.0), 2) AS effectivePct,
        [n IN nodes(path)[1..-1] | n.name] AS via,
        j.jurisdictionId AS jurisdiction, j.isOffshoreCentre AS offshore
-ORDER BY depth, name
-```
+ORDER BY depth, name;
 
-## Ultimate beneficial owners
+// ## Ultimate beneficial owners
 
-```cypher
 /*
  * @name           Ultimate beneficial owners
  * @description    Finds the natural persons whose effective ownership of an
@@ -187,12 +180,10 @@ RETURN p.personId AS personId, p.name AS name, p.nationality AS nationality,
        p.isPoliticallyExposed AS politicallyExposed, round(effectivePct, 2) AS effectivePct,
        size(chains) AS chains,
        [c IN chains | [n IN nodes(c)[1..-1] | n.name]] AS via
-ORDER BY effectivePct DESC
-```
+ORDER BY effectivePct DESC;
 
-## Trust look-through
+// ## Trust look-through
 
-```cypher
 /*
  * @name           Trust look-through
  * @description    Finds every trust in the ownership chains above an entity,
@@ -233,12 +224,10 @@ RETURN t.trustId AS trustId, t.name AS name, t.trustType AS trustType, j.name AS
        COLLECT { MATCH (tc:LegalEntity)-[:TRUSTEE_OF]->(t)
                  MATCH (d:Person)-[:DIRECTOR_OF]->(tc)
                  RETURN d.name + ' (' + tc.name + ')' } AS corporateTrusteeDirectors
-ORDER BY effectivePct DESC
-```
+ORDER BY effectivePct DESC;
 
-## Collective ownership by household
+// ## Collective ownership by household
 
-```cypher
 /*
  * @name           Collective ownership by household
  * @description    Searches the whole portfolio for entities where people
@@ -277,12 +266,10 @@ WHERE people >= 2 AND combinedPct >= $minPct
 RETURN e.entityId AS entityId, e.name AS name,
        home.street + ', ' + home.city AS sharedAddress, members,
        round(combinedPct, 2) AS combinedPct
-ORDER BY combinedPct DESC
-```
+ORDER BY combinedPct DESC;
 
-## Control without ownership
+// ## Control without ownership
 
-```cypher
 /*
  * @name           Control without ownership
  * @description    Finds the people who control an entity through a board
@@ -340,12 +327,10 @@ WITH p, levelsAbove, controlRoutes, effectivePct
 WHERE effectivePct < $minPct
 RETURN p.personId AS personId, p.name AS name, controlRoutes, levelsAbove,
        round(effectivePct, 2) AS effectivePct
-ORDER BY levelsAbove DESC, name
-```
+ORDER BY levelsAbove DESC, name;
 
-## Circular ownership
+// ## Circular ownership
 
-```cypher
 /*
  * @name           Circular ownership
  * @description    Finds chains of corporate ownership that return to where
@@ -377,12 +362,10 @@ WHERE all(n IN nodes(path)[1..] WHERE single(m IN nodes(path)[1..] WHERE m = n))
 RETURN [n IN nodes(path)[..-1] | n.name] AS cycle, length(path) AS entities,
        [r IN relationships(path) | r.percentage] AS percentages,
        round(reduce(x = 100.0, r IN relationships(path) | x * r.percentage / 100.0), 2) AS selfOwnershipPct
-ORDER BY entities DESC
-```
+ORDER BY entities DESC;
 
-## Offshore layering
+// ## Offshore layering
 
-```cypher
 /*
  * @name           Offshore layering
  * @description    Searches the whole portfolio for ownership chains that
@@ -427,12 +410,10 @@ RETURN p.name AS person, p.isPoliticallyExposed AS politicallyExposed, e.name AS
        [i IN range(1, length(path) - 1) | nodes(path)[i].name + ' (' + layerJurisdictions[i - 1].jurisdictionId + ')'] AS chain,
        offshoreLayers,
        round(reduce(x = 100.0, r IN relationships(path) | x * r.percentage / 100.0), 2) AS effectivePct
-ORDER BY offshoreLayers DESC, effectivePct DESC
-```
+ORDER BY offshoreLayers DESC, effectivePct DESC;
 
-## Shared registered addresses
+// ## Shared registered addresses
 
-```cypher
 /*
  * @name           Shared registered addresses
  * @description    Finds registered addresses used by many legal entities
@@ -476,12 +457,10 @@ RETURN a.addressId AS addressId, a.street + ', ' + a.city + ', ' + a.countryCode
        COLLECT { UNWIND entities AS x MATCH (x)-[:INCORPORATED_IN]->(j:Jurisdiction)
                  RETURN DISTINCT j.jurisdictionId } AS jurisdictions,
        directors, busiestDirectors
-ORDER BY entities DESC
-```
+ORDER BY entities DESC;
 
-## Reported versus ownership-derived parent
+// ## Reported versus ownership-derived parent
 
-```cypher
 /*
  * @name           Reported versus ownership-derived parent
  * @description    Compares the ultimate parent each entity reports with the
@@ -527,12 +506,10 @@ RETURN e.entityId AS entityId, e.name AS name,
        CASE WHEN reported IS NULL THEN 'not reported'
             WHEN top IS NULL THEN 'no majority owner'
             ELSE 'differs' END AS issue
-ORDER BY issue, name
-```
+ORDER BY issue, name;
 
-## How two entities are connected
+// ## How two entities are connected
 
-```cypher
 /*
  * @name           How two entities are connected
  * @description    Finds the shortest connections between two legal entities
@@ -565,17 +542,14 @@ ORDER BY issue, name
 MATCH (a:LegalEntity {entityId: $fromEntityId}), (b:LegalEntity {entityId: $toEntityId})
 MATCH path = allShortestPaths((a)-[:OWNS|DIRECTOR_OF|OFFICER_OF|TRUSTOR_OF|TRUSTEE_OF|BENEFICIARY_OF|REGISTERED_AT|RESIDES_AT*..8]-(b))
 RETURN path, length(path) AS hops,
-       [n IN nodes(path) | coalesce(n.name, n.street + ', ' + n.city)] AS via
-```
+       [n IN nodes(path) | coalesce(n.name, n.street + ', ' + n.city)] AS via;
 
-## Node-key constraints
+// ## Node-key constraints
 
-Import creates these from the `key: true` properties in `ONTOLOGY.json`. They are listed here to check the live database (`SHOW CONSTRAINTS`), not to be run: recreating them conflicts with the constraints Import already made.
+// Import creates these from the `key: true` properties in `ONTOLOGY.json`. They are listed here to check the live database (`SHOW CONSTRAINTS`), not to be run: recreating them conflicts with the constraints Import already made.
 
-```cypher
 CREATE CONSTRAINT person_personId_key IF NOT EXISTS FOR (n:Person) REQUIRE n.personId IS NODE KEY;
 CREATE CONSTRAINT legal_entity_entityId_key IF NOT EXISTS FOR (n:LegalEntity) REQUIRE n.entityId IS NODE KEY;
 CREATE CONSTRAINT trust_trustId_key IF NOT EXISTS FOR (n:Trust) REQUIRE n.trustId IS NODE KEY;
 CREATE CONSTRAINT jurisdiction_jurisdictionId_key IF NOT EXISTS FOR (n:Jurisdiction) REQUIRE n.jurisdictionId IS NODE KEY;
 CREATE CONSTRAINT address_addressId_key IF NOT EXISTS FOR (n:Address) REQUIRE n.addressId IS NODE KEY;
-```

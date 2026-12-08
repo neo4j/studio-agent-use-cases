@@ -1,13 +1,13 @@
 # Retail Banking Fraud — Tests
 
-What each query in `QUERIES.md` should return on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it. Everything below was derived from the CSVs in `sample-data/` by simulating each query's matching rules over them, not from a database run.
+What each query in `QUERIES.cypher` should return on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it. Everything below was derived from the CSVs in `sample-data/` by simulating each query's matching rules over them, not from a database run.
 
 ## How to run
 
 1. Use a disposable Neo4j 5.9+ database. Install APOC for the two ring queries headed "(requires APOC)" and Graph Data Science for the three statements headed "(requires GDS)"; every other query is plain Cypher.
 2. Import the CSVs in `sample-data/` through the Import flow, using `ONTOLOGY.json` as the import definition. This also creates the node-key constraints.
 3. No `SETUP.md` statements are needed.
-4. Run the queries in `QUERIES.md` in file order, with the parameters given in each section below. Run the three GDS statements in order: project, cluster, drop. Compare each result with the Invariant first and the Expected values second.
+4. Run the queries in `QUERIES.cypher` in file order, with the parameters given in each section below. Run the three GDS statements in order: project, cluster, drop. Compare each result with the Invariant first and the Expected values second.
 
 ## Sample-data profile
 

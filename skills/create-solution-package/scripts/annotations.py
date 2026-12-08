@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Parse a package's QUERIES.md, SETUP.md and TESTS.md into the units test mode works on.
+"""Parse a package's QUERIES.cypher, SETUP.md and TESTS.md into the units test mode works on.
 
 check_annotations.py checks ONTOLOGY.json against the CSVs and parses no Markdown, so this is the one
 parser for the @-annotation blocks (PACKAGE_FORMAT.md, VALIDATION.md section 5). Used by run_queries.py
@@ -13,17 +13,36 @@ TAG = re.compile(r"^@(\w+)\s*(.*)$")
 PARAM_LINE = re.compile(r"^\$?([A-Za-z_]\w*)\s*(?:-|–|—|:)\s*(.*)$")
 
 
-def sections(text):
-    """Split Markdown into (heading, body, line) on level-2 headings; text before the first is ''."""
+def sections(text, marker="## "):
+    """Split text into (heading, body, line) on level-2 headings; text before the first is ''.
+    marker is "## " for Markdown and "// ## " for a .cypher file, whose headings are comments."""
     out, cur, body, start = [], "", [], 1
     for i, line in enumerate(text.splitlines(keepends=True), 1):
-        if line.startswith("## "):
+        if line.startswith(marker):
             out.append((cur, "".join(body), start))
-            cur, body, start = line[3:].strip(), [], i
+            cur, body, start = line[len(marker):].strip(), [], i
         else:
             body.append(line)
     out.append((cur, "".join(body), start))
     return out
+
+
+def cypher_blocks(body):
+    """Yield (block, line offset) for each run of Cypher in a .cypher section body. Prose is a // comment
+    starting in column 0; a comment inside a query is indented, so it stays with its query."""
+    run, first = [], None
+    for i, line in enumerate(body.splitlines(keepends=True)):
+        if line.startswith("//"):
+            if run and "".join(run).strip():
+                yield "".join(run), first
+            run, first = [], None
+        else:
+            if first is None and line.strip():
+                first = i
+            if first is not None:
+                run.append(line)
+    if run and "".join(run).strip():
+        yield "".join(run), first
 
 
 def split_comment(block):
@@ -99,18 +118,22 @@ def cypher_params(cypher):
 
 
 def parse_statements(path):
-    """Every ```cypher block in file order with its section heading. A block whose opening comment
-    carries @name is an annotated statement; other blocks (the node-key reference list) are kept with
-    annotated=False so callers can skip them."""
+    """Every Cypher block in file order with its section heading: each ```cypher block of a Markdown
+    file (SETUP.md), or each run of Cypher between comment lines of a .cypher file (QUERIES.cypher).
+    A block whose opening comment carries @name is an annotated statement; other blocks (the node-key
+    reference list) are kept with annotated=False so callers can skip them."""
     path = pathlib.Path(path)
     if not path.exists():
         return []
     text = path.read_text(encoding="utf-8")
+    is_cypher = path.suffix == ".cypher"
     out = []
-    for heading, body, start in sections(text):
-        for m in FENCE.finditer(body):
-            block = m.group(1)
-            line = start + body[:m.start()].count("\n") + 1
+    for heading, body, start in sections(text, "// ## " if is_cypher else "## "):
+        if is_cypher:
+            found = [(block, start + offset + 1) for block, offset in cypher_blocks(body)]
+        else:
+            found = [(m.group(1), start + body[:m.start()].count("\n") + 1) for m in FENCE.finditer(body)]
+        for block, line in found:
             comment, cypher = split_comment(block)
             tags, raw = parse_annotations(comment) if comment else ({}, {})
             out.append({
@@ -280,7 +303,7 @@ def sample_row_count(stmt):
 
 if __name__ == "__main__":
     pkg = pathlib.Path(sys.argv[1])
-    for name in ("SETUP.md", "QUERIES.md"):
+    for name in ("SETUP.md", "QUERIES.cypher"):
         for s in parse_statements(pkg / name):
             print(json.dumps({"file": name, "heading": s["heading"], "annotated": s["annotated"],
                               "params": s["params"], "declared": list(s["declared_params"]),

@@ -1,33 +1,32 @@
-# Life Sciences Competitive Intelligence — Queries
+// # Life Sciences Competitive Intelligence — Queries
 
-Runnable Cypher for the reference ontology in `ONTOLOGY.json`.
+// Runnable Cypher for the reference ontology in `ONTOLOGY.json`.
 
-## Prerequisites
+// ## Prerequisites
 
-- Neo4j 5.x and Cypher 5. The queries use `EXISTS { … }` subqueries and no other version-specific syntax.
-- No APOC and no Graph Data Science.
-- Every node, relationship and property the queries use is loaded by Import from the reference ontology. No query writes, and no post-import setup is required.
-- Dates (`ClinicalTrial.start_date`, `Patent.filing_date`) are ZONED DATETIME at midnight UTC; only the calendar date carries meaning. The queries wrap them in `date()` for display.
-- A drug's `status` describes the asset as a whole; a trial's `status` describes one study. A terminated trial does not by itself mean the drug was discontinued, and the queries keep the two apart.
+// - Neo4j 5.x and Cypher 5. The queries use `EXISTS { … }` subqueries and no other version-specific syntax.
+// - No APOC and no Graph Data Science.
+// - Every node, relationship and property the queries use is loaded by Import from the reference ontology. No query writes, and no post-import setup is required.
+// - Dates (`ClinicalTrial.start_date`, `Patent.filing_date`) are ZONED DATETIME at midnight UTC; only the calendar date carries meaning. The queries wrap them in `date()` for display.
+// - A drug's `status` describes the asset as a whole; a trial's `status` describes one study. A terminated trial does not by itself mean the drug was discontinued, and the queries keep the two apart.
 
-## Adapting these queries
+// ## Adapting these queries
 
-These queries assume the reference ontology in `ONTOLOGY.json`. When the
-user's database differs — their own ontology, a modified one, or a database
-that predates this package — the queries are patterns to rebuild, not
-Cypher to run.
+// These queries assume the reference ontology in `ONTOLOGY.json`. When the
+// user's database differs — their own ontology, a modified one, or a database
+// that predates this package — the queries are patterns to rebuild, not
+// Cypher to run.
 
-1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`)
-   rather than assuming the reference ontology applies.
-2. Map their labels onto the role map in `SKILL.md`. A role with no
-   counterpart means the pattern below it has no analogue — say so
-   rather than forcing a fit.
-3. Rewrite from the pattern, and update the annotation block to describe
-   what the rewritten query actually does.
+// 1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`)
+//    rather than assuming the reference ontology applies.
+// 2. Map their labels onto the role map in `SKILL.md`. A role with no
+//    counterpart means the pattern below it has no analogue — say so
+//    rather than forcing a fit.
+// 3. Rewrite from the pattern, and update the annotation block to describe
+//    what the rewritten query actually does.
 
-## Graph census — node counts by label
+// ## Graph census — node counts by label
 
-```cypher
 /*
  * @name           Graph census — node counts by label
  * @description    Counts the nodes under each label, to confirm an import
@@ -48,11 +47,9 @@ MATCH (n)
 WITH labels(n)[0] AS label, count(*) AS nodes
 RETURN label, nodes
 ORDER BY nodes DESC, label;
-```
 
-## Company therapeutic focus
+// ## Company therapeutic focus
 
-```cypher
 /*
  * @name           Company therapeutic focus
  * @description    Shows which diseases one company's pipeline addresses, with
@@ -80,11 +77,9 @@ RETURN c.name AS company, dis.name AS disease,
        count(DISTINCT CASE WHEN d.status = 'Active' THEN d END) AS active,
        count(DISTINCT CASE WHEN d.status = 'Discontinued' THEN d END) AS discontinued
 ORDER BY drugs DESC, disease;
-```
 
-## Competitive landscape for a target
+// ## Competitive landscape for a target
 
-```cypher
 /*
  * @name           Competitive landscape for a target
  * @description    Lists every company with a drug against one protein
@@ -120,11 +115,9 @@ RETURN c.name AS company, d.name AS drug, d.mechanism AS mechanism, d.status AS 
        highestPhase, latest.nct_id AS latestTrial, latest.status AS latestTrialStatus,
        date(latest.start_date) AS latestTrialStart
 ORDER BY highestPhase DESC, company, drug;
-```
 
-## Disease pipeline intensity
+// ## Disease pipeline intensity
 
-```cypher
 /*
  * @name           Disease pipeline intensity
  * @description    Measures how crowded one disease is: for every company with
@@ -158,11 +151,9 @@ WITH c,
      max(ph.number) AS highestPhaseReached
 RETURN c.name AS company, assets, liveAssets, highestLivePhase, highestPhaseReached
 ORDER BY coalesce(highestLivePhase, 0) DESC, liveAssets DESC, company;
-```
 
-## Target diversification within a disease
+// ## Target diversification within a disease
 
-```cypher
 /*
  * @name           Target diversification within a disease
  * @description    Shows which protein targets companies are pursuing for one
@@ -190,11 +181,9 @@ WITH p, count(DISTINCT c) AS companies, count(DISTINCT d) AS drugs,
      count(DISTINCT CASE WHEN d.status = 'Discontinued' THEN d END) AS discontinued
 RETURN p.name AS target, p.type AS targetClass, companies, drugs, discontinued
 ORDER BY companies DESC, drugs DESC, target;
-```
 
-## Failed programmes in a disease
+// ## Failed programmes in a disease
 
-```cypher
 /*
  * @name           Failed programmes in a disease
  * @description    Lists every discontinued drug developed for one disease,
@@ -231,11 +220,9 @@ RETURN c.name AS company, d.name AS drug, p.name AS target, d.mechanism AS mecha
        ph.name AS lastPhase, last.status AS lastTrialStatus, last.termination_reason AS reason,
        date(last.start_date) AS lastTrialStart
 ORDER BY lastTrialStart DESC, company, drug, target;
-```
 
-## Acquisition target screening
+// ## Acquisition target screening
 
-```cypher
 /*
  * @name           Acquisition target screening
  * @description    Finds companies below a market-capitalisation ceiling that
@@ -278,11 +265,9 @@ WITH c, count(DISTINCT d) AS earlyAssets, max(drugPhase) AS highestPhase, count(
 RETURN c.id AS companyId, c.name AS company, c.market_cap / 1000000 AS marketCapMillionsUsd,
        earlyAssets, highestPhase, targets
 ORDER BY highestPhase DESC, earlyAssets DESC, marketCapMillionsUsd, company;
-```
 
-## Patent overlap between companies
+// ## Patent overlap between companies
 
-```cypher
 /*
  * @name           Patent overlap between companies
  * @description    Finds pairs of companies that each hold patents claiming
@@ -321,11 +306,9 @@ WHERE patents1 >= $minPatentsEach AND patents2 >= $minPatentsEach
 RETURN c1.name AS company1, c2.name AS company2, prot.name AS target, dis.name AS disease,
        patents1, patents2, patents1 + patents2 AS overlap
 ORDER BY overlap DESC, company1, company2, target;
-```
 
-## Patents without a pipeline programme
+// ## Patents without a pipeline programme
 
-```cypher
 /*
  * @name           Patents without a pipeline programme
  * @description    Finds companies patenting a protein target that none of
@@ -356,11 +339,9 @@ WITH c, prot, count(DISTINCT pat) AS patents, max(pat.filing_date) AS latest
 WHERE patents >= $minPatents
 RETURN c.name AS company, prot.name AS target, patents, date(latest) AS latestFiling
 ORDER BY patents DESC, latestFiling DESC, company;
-```
 
-## Pipeline and patent convergence on a target
+// ## Pipeline and patent convergence on a target
 
-```cypher
 /*
  * @name           Pipeline and patent convergence on a target
  * @description    Finds companies whose live clinical programme and own
@@ -396,13 +377,11 @@ MATCH (c)<-[:HAS_OWNER]-(pat:Patent)-[:TARGETS]->(prot)
 WITH c, prot, count(DISTINCT d) AS drugs, max(drugPhase) AS highestPhase, count(DISTINCT pat) AS patents
 RETURN c.name AS company, prot.name AS target, drugs, highestPhase, patents
 ORDER BY highestPhase DESC, patents DESC, company, target;
-```
 
-## Node-key constraints
+// ## Node-key constraints
 
-Import creates these node-key constraints from the key definitions in `ONTOLOGY.json`. They are listed as a reference for checking the live database (`SHOW CONSTRAINTS`), not as statements to run: recreating them, or adding `UNIQUE` variants, conflicts with the existing `KEY` constraints.
+// Import creates these node-key constraints from the key definitions in `ONTOLOGY.json`. They are listed as a reference for checking the live database (`SHOW CONSTRAINTS`), not as statements to run: recreating them, or adding `UNIQUE` variants, conflicts with the existing `KEY` constraints.
 
-```cypher
 CREATE CONSTRAINT id_Company_key IF NOT EXISTS FOR (n:Company) REQUIRE (n.id) IS NODE KEY;
 CREATE CONSTRAINT id_Drug_key IF NOT EXISTS FOR (n:Drug) REQUIRE (n.id) IS NODE KEY;
 CREATE CONSTRAINT name_Protein_key IF NOT EXISTS FOR (n:Protein) REQUIRE (n.name) IS NODE KEY;
@@ -410,4 +389,3 @@ CREATE CONSTRAINT name_Disease_key IF NOT EXISTS FOR (n:Disease) REQUIRE (n.name
 CREATE CONSTRAINT nct_id_ClinicalTrial_key IF NOT EXISTS FOR (n:ClinicalTrial) REQUIRE (n.nct_id) IS NODE KEY;
 CREATE CONSTRAINT name_Phase_key IF NOT EXISTS FOR (n:Phase) REQUIRE (n.name) IS NODE KEY;
 CREATE CONSTRAINT id_Patent_key IF NOT EXISTS FOR (n:Patent) REQUIRE (n.id) IS NODE KEY;
-```
