@@ -1,6 +1,6 @@
 ---
 name: cim-cgmes
-description: Model an electricity transmission grid as the IEC Common Information Model (CIM) describes it and CGMES (IEC 61970-600) exchanges it, in Neo4j, for transmission system operators, grid planners and power system engineers. Connects regions, substations, voltage levels, lines, conducting equipment (line segments, transformers, generators, loads, switches, compensators), terminals and buses in the bus-branch view a power flow works on, with the power flow solution on buses and terminals and operational limits on equipment. Provides a reference ontology, bundled sample data from a fictional transmission area with a solved AC power flow, and Cypher for grid inventory, substation single-line views, line topology, shortest electrical routes, single-circuit (N-1) exposure, line and transformer loading against PATL and TATL limits, bus voltage limits, generator dispatch against operating range, tap changer regulation, outages and abnormal switch states, de-energised buses and power-balance data-quality checks.
+description: Model an electricity transmission grid as IEC CIM describes it and CGMES (IEC 61970-600) exchanges it, in Neo4j, for transmission system operators, grid planners and power system engineers. Connects regions, substations, voltage levels, lines, equipment (line segments, transformers, generators, loads, switches, compensators), terminals and buses in the bus-branch view a power flow works on, with the solution on buses and terminals and operational limits on equipment. Provides a reference ontology, sample data from a fictional grid with a solved AC power flow, and Cypher for grid inventory, substation views, shortest and alternative electrical routes, branches whose loss splits the network, what a trip cuts off, supply paths traced along the power flow, line and transformer loading against PATL and TATL limits, voltage limits, generator dispatch, tap changer regulation, outages and abnormal switch states, de-energised buses and power-balance checks.
 metadata:
   neo4j-card-title: "Transmission Grid: IEC CIM and CGMES"
   neo4j-card-category: Manufacturing & Supply Chain
@@ -66,7 +66,8 @@ When the user's database differs from the reference ontology, map their labels o
 - Walk the electrical network bus to bus through a terminal, the equipment and its other terminal; never through `IN_SUBSTATION` or `IN_VOLTAGE_LEVEL`, which revisit the same relationship when a path passes through a substation and silently drop routes. Bound every walk.
 - Read flows and voltages as one power flow study's results, not as measurements of the grid at a moment. Loading and voltage checks only mean something on a solved, energised bus; skip buses with no `v`.
 - Mind the sign conventions: terminal flows are into the equipment, equipment set points use the load convention, so generation is negative in both.
-- The single-circuit (N-1) query is a structural screen that counts circuits; it is not a contingency analysis and says nothing about whether the remaining circuits can carry the load.
+- The single-circuit, branches-whose-loss and trip queries are topological N-1 checks: they say what loses its connection, not whether the remaining network stays within its limits, which needs a contingency power flow. Supply paths follow the direction of the solved flow; never present them as how much of a generator's output reaches a load.
+- Several network queries return `p`, the path itself. Show it as a graph where the client can draw one, alongside the table of names.
 
 ## Response Shape
 

@@ -78,6 +78,14 @@ Equipment by kind: Breaker 68, BusbarSection 21, ACLineSegment 16, PowerTransfor
 | Stale flow | The Ashcombe-end terminal of Fenwick – Ashcombe 1 carries `p` 25.0 MW higher than solved, so ASHCOMBE2 does not balance | Bus power balance check |
 | Single-circuit substations | Brindle, Saltmarsh and Tarn Valley on one in-service circuit; Wexley on none | Substations held by a single circuit |
 
+### Network structure the path queries find
+
+These follow from the topology above rather than from a seed placed for one query.
+
+- **Branches whose loss splits the network (10):** the four single-line feeds — Fenwick – Brindle 1, Tarn Valley – Ashcombe 1, Saltmarsh – Calder 1, and Oakhurst – Calder 1 (Calder and Saltmarsh hang off it) — and six transformers: the five generator step-up transformers and Oakhurst SGT1, the only link between Oakhurst 400 kV and everything on the coast's 220 kV side.
+- **Meshing:** the 400 kV ring Harlow Cross – Fenwick – Oakhurst – Merrow Bay – Greystone – Harlow Cross, and the 220 kV loop through Ashcombe between Harlow Cross and Fenwick, give the other branches alternative routes.
+- **Direction of flow:** Brindle is supplied through Fenwick from the interconnector, Kestrel Moor and Merrow Bay; Tarn Valley's and Saltmarsh's power flows away from it.
+
 ### Deliberate near misses and background
 
 - **Loading:** Fenwick – Brindle 1's TATL sits at 78.2 / 77.7 %, and Oakhurst SGT1 (74.5 %), Merrow Bay GT1 (73.5 %), Tarn Valley GT1 (72.7 %), Saltmarsh GT1 (72.6 %) and Merrow Bay GT2 (72.2 %) sit just under 80 %; everything else is at 65 % or less. Default ratings are 2580 / 3100 A for 400 kV and 1800 / 2160 A for 220 kV.
@@ -113,12 +121,33 @@ Equipment by kind: Breaker 68, BusbarSection 21, ACLineSegment 16, PowerTransfor
 - **Expected:** branches 6, lineSegments 4, route ["Fenwick - Brindle 1", "Fenwick SGT2", "Fenwick - Oakhurst 1", "Oakhurst SGT1", "Oakhurst - Calder 1", "Saltmarsh - Calder 1"], buses ["FENWICK2", "FENWICK4B", "OAKHURST4", "OAKHURST2", "CALDER2", "SALTMARSH2"], lineKm 179.0.
 - **Sensitivity:** any route to or from Wexley returns no row: its only line is out of service (observed for Wexley to Calder). Fenwick to Merrow Bay has two equally short routes of 2 branches, via Greystone from FENWICK4A or via Oakhurst from FENWICK4B; which one `SHORTEST 1` returns is not fixed (Relate returned the Greystone route, 143.0 km).
 
+## Alternative routes between two substations
+
+- **Parameters:** `$fromSubstation = 'Harlow Cross'`, `$toSubstation = 'Oakhurst'`, `$maxRoutes = 3`.
+- **Invariant:** three rows, fewest hops first, each a different sequence of buses with no bus repeated and no intermediate bus in Harlow Cross or Oakhurst. Routes that differ only in which Merrow Bay – Oakhurst circuit they use are one row with 2 circuit variants. Every row carries a path `p`.
+- **Expected:** 2 branches, buses ["FENWICK4B", "OAKHURST4"], 1 variant; 3 branches, ["GREYSTONE4", "MERROW4", "OAKHURST4"], 2 variants; 4 branches, ["ASHCOMBE2", "FENWICK2", "FENWICK4B", "OAKHURST4"], 1 variant.
+- **Sensitivity:** `$fromSubstation = 'Brindle'`, `$toSubstation = 'Saltmarsh'` returns 3 routes of 6, 8 and 9 branches (observed), all through Fenwick – Brindle 1, Oakhurst SGT1, Oakhurst – Calder 1 and Saltmarsh – Calder 1, the branches whose loss splits the network. Kestrel Moor to Wexley returns no row (observed).
+
 ## Substations held by a single circuit
 
 - **Parameters:** `$maxCircuits = 1`.
 - **Invariant:** returns Wexley (0 in-service circuits, its line marked out of service) and the three radial substations Brindle, Saltmarsh and Tarn Valley (1 each), and no other. Kestrel Moor, with one neighbour over two circuits, is not returned.
 - **Expected:** 4 rows in order Wexley, Brindle, Saltmarsh, Tarn Valley. Generation at stake: Saltmarsh wind farm 400.0 MW, Tarn Valley G1 250.0 MW. Load at stake: Wexley 140.0 MW, Brindle 430.0 MW.
 - **Sensitivity:** `$maxCircuits = 2` adds Calder and Kestrel Moor (6 rows). `$maxCircuits = 0` returns Wexley alone.
+
+## Branches whose loss splits the network
+
+- **Parameters:** none.
+- **Invariant:** returns exactly the ten branches listed under "Network structure the path queries find" and no other: no 400 kV ring line, neither circuit of a double-circuit line, no Fenwick or Harlow Cross transformer, and not the out-of-service Oakhurst – Wexley 1. Line segments come first. Every row carries a path `p` of the branch with its two terminals and buses.
+- **Expected:** 10 rows: Fenwick - Brindle 1 (FENWICK2 → BRINDLE2), Oakhurst - Calder 1 (OAKHURST2 → CALDER2), Saltmarsh - Calder 1 (SALTMARSH2 → CALDER2), Tarn Valley - Ashcombe 1 (TARN2 → ASHCOMBE2); then Kestrel Moor GT1, Merrow Bay GT1, Merrow Bay GT2, Oakhurst SGT1 (OAKHURST4 → OAKHURST2), Saltmarsh GT1, Tarn Valley GT1.
+- **Sensitivity:** on Relate, writing the `NOT EXISTS` test in the `WHERE` of the first `MATCH` (without the `WITH`) returned no rows, although each branch's test gives the right value on its own; the `WITH` form returns the 10. Confirm on Aura that both forms agree.
+
+## What a branch trip cuts off
+
+- **Parameters:** `$branch = 'Oakhurst - Calder 1'`, `$referenceBus = 'GREYSTONE4'`.
+- **Invariant:** one row. The buses cut off are exactly CALDER2, SALTMARSH2 and SALTMARSH WF, in substations Calder and Saltmarsh; the load cut off is Calder's (the grid supply point and the steelworks) and the generation is the Saltmarsh wind farm's.
+- **Expected:** substationsCutOff Saltmarsh and Calder (order not fixed), busesCutOff those three buses, loadCutOffMW 780.0, generationCutOffMW 310.0.
+- **Sensitivity:** `$branch = 'Fenwick - Oakhurst 1'` cuts nothing off: empty lists, 0 and 0 (observed). `$branch = 'Oakhurst SGT1'` adds Oakhurst's OAKHURST2: 4 buses, 1230.0 MW of load, 310.0 MW of generation (observed). A branch name that does not exist returns no row. GREYSTONE4 is the power flow's reference bus (angle 0.0).
 
 ## Loading against operational limits
 
@@ -139,6 +168,13 @@ Equipment by kind: Breaker 68, BusbarSection 21, ACLineSegment 16, PowerTransfor
 - **Parameters:** none.
 - **Invariant:** one row per piece of equipment with a `generationType` (five). Tarn Valley G1 is "above maxP" and Kestrel Moor G1 "below minP"; the other three are "within range" and come after the flagged ones. Every generator resolves a step-up transformer and a grid bus at 220 or 400 kV. The interconnector has no `generationType` and is not returned.
 - **Expected:** 5 rows: Kestrel Moor G1 (thermal, 250.0 of 280.0–660.0, below minP, Kestrel Moor GT1, KESTREL4, 400.0); Tarn Valley G1 (hydro, 262.0 of 40.0–250.0, above maxP, Tarn Valley GT1, TARN2, 220.0); Merrow Bay U1 (nuclear, 1100.0, within range, Merrow Bay GT1, MERROW4); Merrow Bay U2 (nuclear, 1080.0, within range, Merrow Bay GT2, MERROW4); Saltmarsh wind farm (`PowerElectronicsConnection`, wind, 310.0 of 0.0–400.0, within range, Saltmarsh GT1, SALTMARSH2, 220.0).
+
+## Supply paths into a bus
+
+- **Parameters:** `$bus = 'BRINDLE2'`.
+- **Invariant:** every route ends FENWICK2 → BRINDLE2 through Fenwick - Brindle 1 and starts at a bus with an in-service generator or the interconnector; every branch on it carries active power towards Brindle. The sources are the Greystone interconnector, Kestrel Moor G1, Merrow Bay U1 and Merrow Bay U2; Tarn Valley G1 and the Saltmarsh wind farm, whose power flows elsewhere, never appear. Routes differing only by parallel circuit are one row.
+- **Expected:** 9 rows: Greystone interconnector, 3 hops via FENWICK4A (bottleneck 449.7 MW) and 4 hops via HARLOW4 and FENWICK4B (14.4); Kestrel Moor G1, 5 hops via KESTREL4, HARLOW4, FENWICK4B, 2 circuit variants (14.4); Merrow Bay U1 and U2 each: 5 hops via GREYSTONE4 and FENWICK4A (449.7), 5 hops via OAKHURST4 and FENWICK4B with 2 circuit variants (449.7), and 6 hops via GREYSTONE4, HARLOW4 and FENWICK4B (14.4).
+- **Sensitivity:** the 14.4 MW bottleneck is Harlow Cross - Fenwick 1, which carries little in this solution. Raising the eight-hop bound adds nothing here: the longest route is 6 hops.
 
 ## Transformers off their voltage target
 
