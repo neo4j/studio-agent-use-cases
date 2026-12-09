@@ -36,7 +36,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 - Units and signs: voltages in kV phase to phase, power in MW and Mvar, current in A, length in km, impedance in ohms, angles in degrees, durations in seconds. A terminal's `p` and `q` are the solved flow from the bus into the equipment (a generator's terminal is negative). An equipment's `p` and `q` are set points in the load sign convention (a generator's output is `-p`). Bus `v`, `angle` and `island` are empty on a de-energised bus.
 - How it relates to CGMES: each node stands for one or more CIM classes, named in its `aliases` (`TopologicalNode` for `Bus`, `OperationalLimit` for `Limit`, `ConductingEquipment` for `Equipment`), and relationship aliases name the CIM associations. A transformer's ends, tap changer and regulating control, a generator's generating unit, the state variables `SvVoltage` and `SvPowerFlow`, and a substation's location are folded into properties of the node they describe. Connectivity nodes (node-breaker detail), line charging, transformer impedances and tap ranges are not part of it.
 - Every node, relationship and property the queries use is loaded by Import; no query creates anything.
-- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.md`.
+- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data model" or "ontology" — treat these as the same thing. Engineers also say "grid model" or "network model" for the grid data itself.
 - Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`, `pattern`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias such as `TopologicalNode`, `Terminal.ConductingEquipment` or `SvPowerFlow.p` often names the user's equivalent), and never contradict them.
 
@@ -51,7 +51,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 | Rating | `Limit`, `LIMITS`, `MONITORED_AT` | A value and quantity per piece of equipment, tied to the end where it is checked, with permanent and temporary kinds |
 | Operating point | `Equipment` set points, `REGULATES_AT` | Generator and load set points with operating range, and each regulator's target and the point it regulates |
 
-When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.md`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit. A graph with no power flow solution supports the inventory, topology, route, N-1 and outage queries but not the loading, voltage, regulation or balance ones.
+When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.cypher`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit. A graph with no power flow solution supports the inventory, topology, route, N-1 and outage queries but not the loading, voltage, regulation or balance ones.
 
 ## Operational Constraints
 

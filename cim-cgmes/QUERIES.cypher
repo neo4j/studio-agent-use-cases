@@ -1,27 +1,26 @@
-# Transmission Grid: IEC CIM and CGMES — Queries
+// # Transmission Grid: IEC CIM and CGMES — Queries
 
-Runnable Cypher for the reference ontology in `ONTOLOGY.json`, simplest first.
+// Runnable Cypher for the reference ontology in `ONTOLOGY.json`, simplest first.
 
-## Prerequisites
+// ## Prerequisites
 
-- Neo4j 5.21 or later (including Aura and 2025.x releases), Cypher 5. The queries use `COUNT {}`, `COLLECT {}` and `EXISTS {}` subqueries, and the network queries use quantified path patterns, several with `SHORTEST`. No APOC or GDS.
-- The network queries walk the grid bus to bus: from a bus, through a terminal to a line segment or transformer, and through its other terminal to the next bus. Those that return `p` return the path itself, for display as a graph.
-- The reference ontology imported through the Import flow, either from the bundled sample CSVs or from the user's own grid model mapped onto it. No post-import setup is needed, and no query writes to the database.
-- Every query reads the bus-branch view: a terminal is `CONNECTED_TO` the bus it lands on after switching, and the power flow solution sits on buses (`v`, `angle`) and terminals (`p`, `q`). Queries that read the solution skip buses with no `v`, which are de-energised.
-- Sign conventions follow the reference ontology. A terminal's `p` and `q` are the power flowing from the bus into the equipment, so a generator's terminal is negative. An equipment's own `p` and `q` are set points in the load sign convention, so a generator's output is `-p`.
-- Several queries look a substation up by `name`. Names are not guaranteed unique; where the user's database repeats one, look up by `mRID` instead.
+// - Neo4j 5.21 or later (including Aura and 2025.x releases), Cypher 5. The queries use `COUNT {}`, `COLLECT {}` and `EXISTS {}` subqueries, and the network queries use quantified path patterns, several with `SHORTEST`. No APOC or GDS.
+// - The network queries walk the grid bus to bus: from a bus, through a terminal to a line segment or transformer, and through its other terminal to the next bus. Those that return `p` return the path itself, for display as a graph.
+// - The reference ontology imported through the Import flow, either from the bundled sample CSVs or from the user's own grid model mapped onto it. No post-import setup is needed, and no query writes to the database.
+// - Every query reads the bus-branch view: a terminal is `CONNECTED_TO` the bus it lands on after switching, and the power flow solution sits on buses (`v`, `angle`) and terminals (`p`, `q`). Queries that read the solution skip buses with no `v`, which are de-energised.
+// - Sign conventions follow the reference ontology. A terminal's `p` and `q` are the power flowing from the bus into the equipment, so a generator's terminal is negative. An equipment's own `p` and `q` are set points in the load sign convention, so a generator's output is `-p`.
+// - Several queries look a substation up by `name`. Names are not guaranteed unique; where the user's database repeats one, look up by `mRID` instead.
 
-## Adapting these queries
+// ## Adapting these queries
 
-These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
+// These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
 
-1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
-2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit. A graph loaded straight from CGMES files usually keeps one label per CIM class (`ACLineSegment`, `TopologicalNode`, `SvVoltage`) and CIM association names as relationship types; the aliases in `ONTOLOGY.json` name those counterparts. A node-breaker model with no topological nodes has no bus to read a voltage from until a topology processor has run.
-3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
+// 1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
+// 2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit. A graph loaded straight from CGMES files usually keeps one label per CIM class (`ACLineSegment`, `TopologicalNode`, `SvVoltage`) and CIM association names as relationship types; the aliases in `ONTOLOGY.json` name those counterparts. A node-breaker model with no topological nodes has no bus to read a voltage from until a topology processor has run.
+// 3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
 
-## Grid overview by region
+// ## Grid overview by region
 
-```cypher
 /*
  * @name           Grid overview by region
  * @description    Lists every region with the region it is part of, its
@@ -57,12 +56,10 @@ RETURN r.name AS region, r.kind AS kind, parent.name AS partOf,
                  WHERE g.generationType IS NOT NULL RETURN sum(g.maxP) AS mw }[0] AS generationCapacityMW,
        COLLECT { MATCH (r)<-[:IN_REGION]-(:Substation)<-[:IN_SUBSTATION]-(:VoltageLevel)<-[:LOCATED_IN]-(ld:Equipment)
                  WHERE ld.kind IN ['ConformLoad', 'NonConformLoad', 'EnergyConsumer'] RETURN sum(ld.p) AS mw }[0] AS loadMW
-ORDER BY kind, region
-```
+ORDER BY kind, region;
 
-## Voltage levels of a substation
+// ## Voltage levels of a substation
 
-```cypher
 /*
  * @name           Voltage levels of a substation
  * @description    For one substation, lists each voltage level with its
@@ -97,12 +94,10 @@ RETURN s.name AS substation, vl.name AS voltageLevel, vl.nominalVoltage AS nomin
                  RETURN DISTINCT seg.name AS x ORDER BY x } AS lineSegments,
        COLLECT { MATCH (vl)<-[:IN_VOLTAGE_LEVEL]-(:Bus)<-[:CONNECTED_TO]-(:Terminal)-[:OF_EQUIPMENT]->(tr:Equipment {kind: 'PowerTransformer'})
                  RETURN DISTINCT tr.name AS x ORDER BY x } AS transformers
-ORDER BY nominalKV DESC, voltageLevel
-```
+ORDER BY nominalKV DESC, voltageLevel;
 
-## Lines and the substations they connect
+// ## Lines and the substations they connect
 
-```cypher
 /*
  * @name           Lines and the substations they connect
  * @description    Lists every line segment with its line, the line's
@@ -133,12 +128,10 @@ WITH l, r, seg,
 RETURN l.name AS line, l.eic AS eic, r.name AS region, seg.name AS segment,
        seg.nominalVoltage AS nominalKV, seg.length AS km, seg.inService AS inService,
        ends[0] AS fromSubstation, ends[1] AS toSubstation
-ORDER BY nominalKV DESC, line, segment
-```
+ORDER BY nominalKV DESC, line, segment;
 
-## Electrical route between two substations
+// ## Electrical route between two substations
 
-```cypher
 /*
  * @name           Electrical route between two substations
  * @description    Finds the shortest route through the energised network
@@ -179,12 +172,10 @@ RETURN a.name AS fromSubstation, b.name AS toSubstation,
        size([z IN e WHERE z.kind = 'ACLineSegment']) AS lineSegments,
        [z IN e | z.name] AS route,
        [z IN y | z.name] AS buses,
-       round(reduce(km = 0.0, z IN e | km + coalesce(z.length, 0.0)), 1) AS lineKm, p
-```
+       round(reduce(km = 0.0, z IN e | km + coalesce(z.length, 0.0)), 1) AS lineKm, p;
 
-## Alternative routes between two substations
+// ## Alternative routes between two substations
 
-```cypher
 /*
  * @name           Alternative routes between two substations
  * @description    Finds the shortest few distinct routes through the
@@ -233,12 +224,10 @@ WITH p, [n IN y | n.name] AS buses, [r IN e | r.name] AS route
 WITH buses, collect(route) AS routes, collect(p) AS paths
 RETURN size(buses) AS branches, buses, routes[0] AS route, size(routes) AS circuitVariants, paths[0] AS p
 ORDER BY branches, buses
-LIMIT $maxRoutes
-```
+LIMIT $maxRoutes;
 
-## Substations held by a single circuit
+// ## Substations held by a single circuit
 
-```cypher
 /*
  * @name           Substations held by a single circuit
  * @description    Counts, for every substation, the in-service line
@@ -284,12 +273,10 @@ RETURN s.name AS substation, size(circuits) AS inServiceCircuits,
        COLLECT { MATCH (s)<-[:IN_SUBSTATION]-(:VoltageLevel)<-[:LOCATED_IN]-(ld:Equipment)
                  WHERE ld.kind IN ['ConformLoad', 'NonConformLoad', 'EnergyConsumer']
                  RETURN ld.name + ' ' + toString(ld.p) + ' MW' AS x ORDER BY x } AS load
-ORDER BY inServiceCircuits, substation
-```
+ORDER BY inServiceCircuits, substation;
 
-## Branches whose loss splits the network
+// ## Branches whose loss splits the network
 
-```cypher
 /*
  * @name           Branches whose loss splits the network
  * @description    For every in-service line segment and transformer,
@@ -333,12 +320,10 @@ MATCH (x)-[:IN_VOLTAGE_LEVEL]->(:VoltageLevel)-[:IN_SUBSTATION]->(sx:Substation)
       (y)-[:IN_VOLTAGE_LEVEL]->(:VoltageLevel)-[:IN_SUBSTATION]->(sy:Substation)
 RETURN e.name AS branch, e.kind AS kind, sx.name AS fromSubstation, x.name AS fromBus,
        sy.name AS toSubstation, y.name AS toBus, p
-ORDER BY kind, branch
-```
+ORDER BY kind, branch;
 
-## What a branch trip cuts off
+// ## What a branch trip cuts off
 
-```cypher
 /*
  * @name           What a branch trip cuts off
  * @description    Takes one line segment or transformer out, finds every
@@ -388,12 +373,10 @@ WITH trip, lost, s,
                WHERE g.generationType IS NOT NULL AND g.inService
                RETURN sum(-g.p) AS mw }[0] AS generationMW
 RETURN trip.name AS tripped, collect(DISTINCT s.name) AS substationsCutOff, collect(lost.name) AS busesCutOff,
-       sum(loadMW) AS loadCutOffMW, sum(generationMW) AS generationCutOffMW
-```
+       sum(loadMW) AS loadCutOffMW, sum(generationMW) AS generationCutOffMW;
 
-## Loading against operational limits
+// ## Loading against operational limits
 
-```cypher
 /*
  * @name           Loading against operational limits
  * @description    For every limit monitored at a terminal, computes the
@@ -438,12 +421,10 @@ WHERE loading >= $minLoadingPercent
 RETURN e.name AS equipment, e.kind AS kind, t.name AS terminal,
        lim.kind AS limitKind, lim.acceptableDuration AS durationS, lim.quantity AS quantity,
        round(flow, 1) AS flow, lim.value AS limitValue, round(loading, 1) AS loadingPercent
-ORDER BY loadingPercent DESC, equipment, terminal
-```
+ORDER BY loadingPercent DESC, equipment, terminal;
 
-## Bus voltages outside or near their limits
+// ## Bus voltages outside or near their limits
 
-```cypher
 /*
  * @name           Bus voltages outside or near their limits
  * @description    Compares every energised bus's solved voltage with its
@@ -482,12 +463,10 @@ WHERE status IS NOT NULL
 RETURN s.name AS substation, vl.name AS voltageLevel, b.name AS bus, b.v AS kV,
        vl.lowVoltageLimit AS lowLimit, vl.highVoltageLimit AS highLimit,
        round(100.0 * b.v / vl.nominalVoltage, 1) AS percentOfNominal, status
-ORDER BY status STARTS WITH 'near', substation, bus
-```
+ORDER BY status STARTS WITH 'near', substation, bus;
 
-## Generators, their dispatch and grid connection
+// ## Generators, their dispatch and grid connection
 
-```cypher
 /*
  * @name           Generators, their dispatch and grid connection
  * @description    Lists every generator with its primary energy source,
@@ -528,12 +507,10 @@ RETURN g.name AS generator, g.kind AS kind, g.generationType AS generationType, 
          ELSE 'within range'
        END AS dispatch,
        tr.name AS stepUpTransformer, hv.name AS gridBus, hv.nominalVoltage AS gridKV
-ORDER BY dispatch = 'within range', generator
-```
+ORDER BY dispatch = 'within range', generator;
 
-## Supply paths into a bus
+// ## Supply paths into a bus
 
-```cypher
 /*
  * @name           Supply paths into a bus
  * @description    Walks back from a bus against the solved active power
@@ -577,12 +554,10 @@ WITH g, p, e,
 WITH g, buses, collect(reverse([r IN e | r.name])) AS routes, collect(p) AS paths, max(bottleneck) AS bottleneck
 RETURN g.name AS source, g.kind AS sourceKind, size(buses) - 1 AS hops, buses,
        routes[0] AS branches, size(routes) AS circuitVariants, round(bottleneck, 1) AS bottleneckMW, paths[0] AS p
-ORDER BY source, hops, buses
-```
+ORDER BY source, hops, buses;
 
-## Transformers off their voltage target
+// ## Transformers off their voltage target
 
-```cypher
 /*
  * @name           Transformers off their voltage target
  * @description    For every transformer whose tap changer regulates a
@@ -616,12 +591,10 @@ OPTIONAL MATCH (tr)-[:LOCATED_IN]->(s:Substation)
 RETURN s.name AS substation, tr.name AS transformer, tr.tapStep AS tapStep, tr.targetVoltage AS targetKV,
        b.name AS regulatedBus, b.v AS actualKV, round(deviation, 1) AS deviationKV,
        round(deviationPercent, 2) AS deviationPercent
-ORDER BY deviationPercent DESC
-```
+ORDER BY deviationPercent DESC;
 
-## Out-of-service equipment and abnormal switch states
+// ## Out-of-service equipment and abnormal switch states
 
-```cypher
 /*
  * @name           Out-of-service equipment and abnormal switch states
  * @description    Lists every piece of equipment that is out of service,
@@ -660,12 +633,10 @@ RETURN e.name AS equipment, e.kind AS kind,
               CASE WHEN NOT e.open AND e.normalOpen THEN 'closed, normally open' END,
               CASE WHEN size(disconnected) > 0 THEN 'disconnected at a terminal' END]
         WHERE x IS NOT NULL] AS issues
-ORDER BY substation, equipment
-```
+ORDER BY substation, equipment;
 
-## De-energised buses
+// ## De-energised buses
 
-```cypher
 /*
  * @name           De-energised buses
  * @description    Lists every bus with no solved voltage, which the power
@@ -694,12 +665,10 @@ RETURN s.name AS substation, vl.name AS voltageLevel, b.name AS bus,
        COLLECT { MATCH (b)<-[:CONNECTED_TO]-(:Terminal)-[:OF_EQUIPMENT]->(ld:Equipment)
                  WHERE ld.kind IN ['ConformLoad', 'NonConformLoad', 'EnergyConsumer'] AND ld.inService
                  RETURN sum(ld.p) AS mw }[0] AS unsuppliedLoadMW
-ORDER BY substation, bus
-```
+ORDER BY substation, bus;
 
-## Bus power balance check
+// ## Bus power balance check
 
-```cypher
 /*
  * @name           Bus power balance check
  * @description    Sums the solved active and reactive power flowing into
@@ -733,14 +702,12 @@ RETURN s.name AS substation, b.name AS bus, terminals,
        COLLECT { MATCH (b)<-[:CONNECTED_TO]-(t2:Terminal)-[:OF_EQUIPMENT]->(e:Equipment)
                  WHERE t2.p IS NOT NULL
                  RETURN e.name + ' ' + toString(t2.p) AS x ORDER BY x } AS flows
-ORDER BY abs(pMismatch) DESC
-```
+ORDER BY abs(pMismatch) DESC;
 
-## Node-key constraints
+// ## Node-key constraints
 
-Import creates these from the `key: true` properties in `ONTOLOGY.json`. They are listed here to check against `SHOW CONSTRAINTS` on the live database, not to run.
+// Import creates these from the `key: true` properties in `ONTOLOGY.json`. They are listed here to check against `SHOW CONSTRAINTS` on the live database, not to run.
 
-```cypher
 CREATE CONSTRAINT region_mRID_key IF NOT EXISTS FOR (n:Region) REQUIRE n.mRID IS NODE KEY;
 CREATE CONSTRAINT substation_mRID_key IF NOT EXISTS FOR (n:Substation) REQUIRE n.mRID IS NODE KEY;
 CREATE CONSTRAINT voltagelevel_mRID_key IF NOT EXISTS FOR (n:VoltageLevel) REQUIRE n.mRID IS NODE KEY;
@@ -749,4 +716,3 @@ CREATE CONSTRAINT equipment_mRID_key IF NOT EXISTS FOR (n:Equipment) REQUIRE n.m
 CREATE CONSTRAINT terminal_mRID_key IF NOT EXISTS FOR (n:Terminal) REQUIRE n.mRID IS NODE KEY;
 CREATE CONSTRAINT bus_mRID_key IF NOT EXISTS FOR (n:Bus) REQUIRE n.mRID IS NODE KEY;
 CREATE CONSTRAINT limit_mRID_key IF NOT EXISTS FOR (n:Limit) REQUIRE n.mRID IS NODE KEY;
-```

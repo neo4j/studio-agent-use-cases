@@ -332,7 +332,7 @@
           "sample-data/terminals.csv",
           "sample-data/voltage_levels.csv",
           "human_description.md",
-          "QUERIES.md",
+          "QUERIES.cypher",
           "TESTS.md"
         ],
         "markdown": "SKILL.md"

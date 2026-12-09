@@ -1,14 +1,14 @@
 # Transmission Grid: IEC CIM and CGMES — Tests
 
-Expected results of every query in `QUERIES.md` on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it.
+Expected results of every query in `QUERIES.cypher` on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it.
 
 ## How to run
 
 1. Use a disposable Neo4j 5.21+ database (Aura or local). No APOC or GDS is needed. The route query needs 5.21 or later for `SHORTEST`.
 2. Import the sample data through the Import flow from `ONTOLOGY.json`: all eight CSVs in `sample-data/`. Every node and relationship is mapped; nothing needs adding by hand. Several relationship columns are deliberately empty on some rows (a line with no region, equipment located in a substation rather than a voltage level, a limit with no regulated terminal); an empty endpoint creates no relationship.
 3. No `SETUP.md` statements exist; run the queries straight after the import.
-4. Run each query in `QUERIES.md` with the parameters below and compare against the section of the same name. Check the invariant first: it is the contract. The expected values are a convenience that holds for the CSVs as committed.
-5. `SHOW CONSTRAINTS` should list the eight node keys at the end of `QUERIES.md`. The reference ontology also flags as required `Region.name`, `Region.kind`, `Substation.name`, `VoltageLevel.name`, `VoltageLevel.nominalVoltage`, `Line.name`, `Equipment.name`, `Equipment.kind`, `Terminal.sequenceNumber`, `Bus.name`, `Limit.quantity` and `Limit.value`; note whether Import creates existence constraints for them.
+4. Run each query in `QUERIES.cypher` with the parameters below and compare against the section of the same name. Check the invariant first: it is the contract. The expected values are a convenience that holds for the CSVs as committed.
+5. `SHOW CONSTRAINTS` should list the eight node keys at the end of `QUERIES.cypher`. The reference ontology also flags as required `Region.name`, `Region.kind`, `Substation.name`, `VoltageLevel.name`, `VoltageLevel.nominalVoltage`, `Line.name`, `Equipment.name`, `Equipment.kind`, `Terminal.sequenceNumber`, `Bus.name`, `Limit.quantity` and `Limit.value`; note whether Import creates existence constraints for them.
 
 ## Sample-data profile
 
