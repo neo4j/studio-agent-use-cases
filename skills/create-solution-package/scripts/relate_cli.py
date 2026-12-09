@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import dataclasses, json, os, shutil, subprocess, sys, time
 
-PINNED_VERSION = "1.0.1"   # RELATE.md, "Pinned version"; change both together
+PINNED_VERSION = "1.6.0"   # RELATE.md, "Pinned version"; change both together
 MIN_PYTHON = (3, 9)
 DEFAULT_PATH = os.path.expanduser("~/.local/bin/relate")   # where Relate's install.sh puts it
 
