@@ -1,0 +1,16 @@
+licenseId,name,copyleft
+MIT,MIT licence,none
+ISC,ISC licence,none
+Apache-2.0,Apache licence 2.0,none
+BSD-2-Clause,BSD 2-clause licence,none
+BSD-3-Clause,BSD 3-clause licence,none
+0BSD,Zero-clause BSD licence,none
+Unlicense,The Unlicense (public-domain dedication),none
+MPL-2.0,Mozilla Public Licence 2.0,weak
+EPL-2.0,Eclipse Public Licence 2.0,weak
+LGPL-2.1-only,GNU Lesser GPL 2.1 only,weak
+LGPL-3.0-only,GNU Lesser GPL 3.0 only,weak
+GPL-2.0-only,GNU GPL 2.0 only,strong
+GPL-2.0-or-later,GNU GPL 2.0 or later,strong
+GPL-3.0-only,GNU GPL 3.0 only,strong
+AGPL-3.0-only,GNU Affero GPL 3.0 only,network

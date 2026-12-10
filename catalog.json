@@ -443,6 +443,31 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "software-supply-chain-security",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/affected_versions.csv",
+          "sample-data/application_dependencies.csv",
+          "sample-data/applications.csv",
+          "sample-data/builds.csv",
+          "sample-data/licenses.csv",
+          "sample-data/maintainers.csv",
+          "sample-data/package_maintainers.csv",
+          "sample-data/package_versions.csv",
+          "sample-data/packages.csv",
+          "sample-data/version_dependencies.csv",
+          "sample-data/version_licenses.csv",
+          "sample-data/vulnerabilities.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

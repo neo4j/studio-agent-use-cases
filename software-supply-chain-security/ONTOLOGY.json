@@ -1,0 +1,955 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "software-supply-chain-security",
+  "version": "1",
+  "name": "Software Supply Chain: Dependencies, Vulnerabilities and Provenance",
+  "description": "Relates applications to the package versions they depend on, directly and transitively, and each version to its package, the advisories that affect it, its declared and concluded licences, the maintainers who can publish it and the builds that produced it. It answers how a vulnerable or compromised package reaches an application and through what, which applications a package or a maintainer account puts at risk, where copyleft licences enter a dependency tree, and which versions in use lack signed build provenance.",
+  "nodes": {
+    "Application": {
+      "label": "Application",
+      "description": "A deployed business application, owned by a business unit and ranked by criticality, whose software bill of materials (SBOM) names the package versions it depends on directly. It is where every dependency walk starts: a vulnerable, compromised or copyleft package matters because of which applications reach it, and how critical they are.",
+      "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_component",
+      "properties": {
+        "applicationId": {
+          "type": "STRING",
+          "description": "Unique identifier for the application in the application portfolio or CMDB. e.g. `APP-125`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Business name of the application, for recognition in results. e.g. `Ledger Reconciliation`.",
+          "must_exist": true
+        },
+        "tier": {
+          "type": "STRING",
+          "description": "Business criticality tier. Expected to be one of `P0`, `P1`, `P2`, `P3`, where the number ascends as criticality descends: `P0` is the most critical — the crown jewels whose compromise is materially damaging — and `P3` the least. Assigned by the business, not derived from the graph. e.g. `P3`.",
+          "must_exist": true
+        },
+        "businessUnit": {
+          "type": "STRING",
+          "description": "Business unit accountable for the application, used to route a finding to an owner. A free-form label rather than a closed set. e.g. `Claims`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    },
+    "Package": {
+      "label": "Package",
+      "description": "A named software package in one package ecosystem, independent of any release: the unit a registry hosts and a maintainer publishes new versions of. Identified by its package URL without a version.",
+      "aliases": [
+        "Library"
+      ],
+      "reference": "https://ossf.github.io/osv-schema/#affectedpackage-field",
+      "properties": {
+        "packageId": {
+          "type": "STRING",
+          "description": "Package URL (purl) of the package with no version, qualifiers or subpath: `pkg:`, the ecosystem's purl type, an optional namespace and the name. Stable across releases. e.g. `pkg:maven/org.example.loquel/genyth-core`.",
+          "key": true,
+          "pattern": "^pkg:[a-z][a-z0-9.+-]*/[^@]+$",
+          "aliases": [
+            "Package URL"
+          ],
+          "reference": "https://ossf.github.io/osv-schema/#affectedpackage-field"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the package as its registry shows it; for Maven, the group and artifact joined by a colon. e.g. `org.example.loquel:genyth-core`.",
+          "must_exist": true,
+          "reference": "https://ossf.github.io/osv-schema/#affectedpackage-field"
+        },
+        "ecosystem": {
+          "type": "STRING",
+          "description": "Ecosystem the package is published in, written as an OSV ecosystem name (case-sensitive, such as `npm`, `PyPI` or `Maven`). It decides which registry hosts the package and how its versions are ordered. e.g. `Maven`.",
+          "must_exist": true,
+          "reference": "https://ossf.github.io/osv-schema/#defined-ecosystems"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": -130
+        }
+      }
+    },
+    "PackageVersion": {
+      "label": "PackageVersion",
+      "description": "One released version of a package: the concrete artefact an application or another version resolves to and installs. Dependencies, vulnerabilities, licences and builds attach at this level, because each can change from one release to the next.",
+      "aliases": [
+        "Component",
+        "Release"
+      ],
+      "reference": "https://cyclonedx.org/docs/1.7/json/#components",
+      "properties": {
+        "purl": {
+          "type": "STRING",
+          "description": "Package URL (purl) of this version: the package's purl followed by `@` and the version. e.g. `pkg:npm/drougynd-kit@2.0.0`.",
+          "key": true,
+          "pattern": "^pkg:[a-z][a-z0-9.+-]*/.+@.+$",
+          "aliases": [
+            "Package URL"
+          ],
+          "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_purl"
+        },
+        "version": {
+          "type": "STRING",
+          "description": "Version string as the ecosystem publishes it. Compare versions by the ecosystem's own ordering rules, not as text. e.g. `2.0.0`.",
+          "must_exist": true,
+          "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_version"
+        },
+        "releasedAt": {
+          "type": "ZONED DATETIME",
+          "description": "Moment the version was published to its registry, ISO 8601 in UTC. e.g. `2023-04-16T12:20:42Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Vulnerability": {
+      "label": "Vulnerability",
+      "description": "A published security advisory: one weakness, how severe it is, and the package versions it affects. Shaped after an OSV record, with severity and score taken from a CycloneDX vulnerability rating.",
+      "aliases": [
+        "Advisory",
+        "Security advisory"
+      ],
+      "reference": "https://ossf.github.io/osv-schema/",
+      "properties": {
+        "vulnerabilityId": {
+          "type": "STRING",
+          "description": "Advisory identifier: the publishing database's prefix, a hyphen and that database's own id, as in a CVE, GHSA or OSV id. Advisories from a local or private database carry the `x_` prefix. e.g. `x_SYN-2023-0093`.",
+          "key": true,
+          "reference": "https://ossf.github.io/osv-schema/#id-modified-fields"
+        },
+        "summary": {
+          "type": "STRING",
+          "description": "One-line, human-readable statement of the weakness. e.g. `Integer overflow in the image resizer`.",
+          "reference": "https://ossf.github.io/osv-schema/#summary-details-fields"
+        },
+        "severity": {
+          "type": "STRING",
+          "description": "Qualitative severity from the advisory's rating, in lower case: `critical`, `high`, `medium`, `low`, `info`, `none` or `unknown`. e.g. `high`.",
+          "one_of": [
+            "critical",
+            "high",
+            "medium",
+            "low",
+            "info",
+            "none",
+            "unknown"
+          ],
+          "reference": "https://cyclonedx.org/docs/1.7/json/#vulnerabilities_items_ratings_items_severity"
+        },
+        "cvssScore": {
+          "type": "FLOAT",
+          "description": "Numeric base score from the advisory's rating, 0.0 to 10.0 on the CVSS scale; higher is more severe. The CVSS version the score was computed under is not recorded. e.g. `8.2`.",
+          "reference": "https://cyclonedx.org/docs/1.7/json/#vulnerabilities_items_ratings_items_score"
+        },
+        "publishedAt": {
+          "type": "ZONED DATETIME",
+          "description": "Moment the advisory was first published, ISO 8601 in UTC. e.g. `2023-12-04T05:44:06Z`.",
+          "reference": "https://ossf.github.io/osv-schema/#published-field"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "License": {
+      "label": "License",
+      "description": "A software licence, identified by its SPDX licence identifier and classified by how far its share-alike obligation reaches. What an open-source programme office checks a dependency tree against before software is distributed.",
+      "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_licenses",
+      "properties": {
+        "licenseId": {
+          "type": "STRING",
+          "description": "SPDX licence identifier, short form and case-sensitive. e.g. `MPL-2.0`.",
+          "key": true,
+          "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_licenses_items_oneOf_i0_license_id"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Full name of the licence, for display. e.g. `Mozilla Public Licence 2.0`.",
+          "must_exist": true,
+          "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_licenses_items_oneOf_i0_license_name"
+        },
+        "copyleft": {
+          "type": "STRING",
+          "description": "How far the licence's share-alike obligation reaches when the licensed code is distributed as part of a larger work: `none` (permissive, no obligation to release source), `weak` (changes to the licensed files or library must be shared, the rest of the work need not be), `strong` (the whole combined work, when distributed, must be offered under the same licence) or `network` (as strong, and also triggered by letting users interact with the software over a network). A reading of the licence terms, not legal advice. e.g. `weak`.",
+          "must_exist": true,
+          "one_of": [
+            "none",
+            "weak",
+            "strong",
+            "network"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 130
+        }
+      }
+    },
+    "Maintainer": {
+      "label": "Maintainer",
+      "description": "A person's account with the right to publish new versions of a package to its registry. Whoever controls the account controls what every dependant installs next, so a package with a single maintainer, or an account without multi-factor authentication, is a supply-chain risk.",
+      "aliases": [
+        "Publisher"
+      ],
+      "properties": {
+        "maintainerId": {
+          "type": "STRING",
+          "description": "Account name of the maintainer on the package registry, unique in the graph. e.g. `croplen50`.",
+          "key": true
+        },
+        "mfaEnabled": {
+          "type": "BOOLEAN",
+          "description": "Whether the registry account has multi-factor authentication turned on: true or false. Empty when not known. e.g. `false`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": -130
+        }
+      }
+    },
+    "Build": {
+      "label": "Build",
+      "description": "A recorded build run that produced a package version's published artefact, with where it ran and whether its output was signed: the provenance that shows a release was built from its source by a known process. A simplified record in the spirit of SLSA build provenance.",
+      "aliases": [
+        "Build provenance"
+      ],
+      "properties": {
+        "buildId": {
+          "type": "STRING",
+          "description": "Unique identifier for the build record. e.g. `BLD-001201`.",
+          "key": true
+        },
+        "platform": {
+          "type": "STRING",
+          "description": "Kind of environment that ran the build, as a short label: `hosted-ci` (a CI service run by a third party), `self-hosted-ci` (CI runners the maintainers operate) or `workstation` (a maintainer's own machine). An open set: other labels may appear. e.g. `self-hosted-ci`."
+        },
+        "signed": {
+          "type": "BOOLEAN",
+          "description": "Whether the build's output carries a verifiable signature or signed provenance attestation: true or false. e.g. `false`.",
+          "must_exist": true
+        },
+        "finishedAt": {
+          "type": "ZONED DATETIME",
+          "description": "Moment the build finished, ISO 8601 in UTC. e.g. `2023-05-26T11:23:45Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 130
+        }
+      }
+    }
+  },
+  "relationships": {
+    "appDependsOn": {
+      "type": "DEPENDS_ON",
+      "description": "A package version the application declares directly, in its manifest or software bill of materials. An application may depend directly on many versions; a version may be a direct dependency of many applications, or of none. Read `scope` before walking on: an `excluded` dependency is declared but not installed.",
+      "reference": "https://cyclonedx.org/docs/1.7/json/#dependencies",
+      "from": {
+        "node": "Application"
+      },
+      "to": {
+        "node": "PackageVersion"
+      },
+      "properties": {
+        "scope": {
+          "type": "STRING",
+          "description": "How the declared dependency is resolved: `required` (installed and present at run time), `optional` (installed only when a feature or platform calls for it) or `excluded` (declared but removed by a resolution override, so not installed). A missing value is read as `required`. Dependency walks follow `required` and `optional` edges and skip `excluded` ones. e.g. `required`.",
+          "one_of": [
+            "required",
+            "optional",
+            "excluded"
+          ],
+          "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_scope"
+        }
+      }
+    },
+    "versionDependsOn": {
+      "type": "DEPENDS_ON",
+      "description": "A package version that this version depends on, as resolved for the applications in the graph: the edge every transitive walk follows. A version may depend on many others and be depended on by many, or by none. Following these edges from an application's direct dependencies gives its whole dependency tree.",
+      "reference": "https://cyclonedx.org/docs/1.7/json/#dependencies_items_dependsOn",
+      "from": {
+        "node": "PackageVersion"
+      },
+      "to": {
+        "node": "PackageVersion"
+      },
+      "properties": {
+        "scope": {
+          "type": "STRING",
+          "description": "How the declared dependency is resolved: `required` (installed and present at run time), `optional` (installed only when a feature or platform calls for it) or `excluded` (declared but removed by a resolution override, so not installed). A missing value is read as `required`. Dependency walks follow `required` and `optional` edges and skip `excluded` ones. Same meaning as on an application's direct dependency. e.g. `required`.",
+          "one_of": [
+            "required",
+            "optional",
+            "excluded"
+          ],
+          "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_scope"
+        }
+      }
+    },
+    "versionOf": {
+      "type": "VERSION_OF",
+      "description": "Links a release to the package it is a version of. Every version belongs to exactly one package; every package has at least one version.",
+      "from": {
+        "node": "PackageVersion",
+        "count": 1
+      },
+      "to": {
+        "node": "Package",
+        "min_count": 1
+      }
+    },
+    "affectedBy": {
+      "type": "AFFECTED_BY",
+      "description": "Records that a package version is affected by an advisory. A version may be affected by many advisories, or none; an advisory may affect many versions, of one package or several.",
+      "aliases": [
+        "hasAssociatedVulnerability"
+      ],
+      "reference": "https://cyclonedx.org/docs/1.7/json/#vulnerabilities_items_affects",
+      "from": {
+        "node": "PackageVersion"
+      },
+      "to": {
+        "node": "Vulnerability"
+      },
+      "properties": {
+        "fixedVersion": {
+          "type": "STRING",
+          "description": "Earliest version of the same package that no longer has the weakness, written as the ecosystem writes versions. Empty when no fixed version is published. e.g. `0.7.4`.",
+          "reference": "https://ossf.github.io/osv-schema/#affectedrangesevents-fields"
+        }
+      }
+    },
+    "licensedUnder": {
+      "type": "LICENSED_UNDER",
+      "description": "A licence that applies to a package version, and on whose word. Every version is expected to carry its declared licence; a concluded licence from a reviewer's or a scanner's analysis may sit beside it, and the two can differ. A licence may apply to many versions.",
+      "aliases": [
+        "hasDeclaredLicense",
+        "hasConcludedLicense"
+      ],
+      "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_licenses",
+      "from": {
+        "node": "PackageVersion"
+      },
+      "to": {
+        "node": "License"
+      },
+      "properties": {
+        "acknowledgement": {
+          "type": "STRING",
+          "description": "Whose word the licence rests on: `declared` (stated by the package's authors in its metadata) or `concluded` (found by analysing the code, the reviewer's view of what actually applies). A version may carry one of each for the same licence. e.g. `declared`.",
+          "must_exist": true,
+          "one_of": [
+            "declared",
+            "concluded"
+          ],
+          "reference": "https://cyclonedx.org/docs/1.7/json/#metadata_tools_oneOf_i0_components_items_licenses_items_oneOf_i0_license_acknowledgement"
+        }
+      }
+    },
+    "maintains": {
+      "type": "MAINTAINS",
+      "description": "Records that a maintainer can publish versions of a package. A maintainer maintains at least one package; every package has at least one maintainer, and a package with exactly one depends on that single account.",
+      "from": {
+        "node": "Maintainer",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Package",
+        "min_count": 1
+      }
+    },
+    "produced": {
+      "type": "PRODUCED",
+      "description": "Records the package version a build produced. Every build produces exactly one version; a version may have several builds or none, and one with no build, or none signed, has no verifiable provenance.",
+      "aliases": [
+        "hasOutput"
+      ],
+      "from": {
+        "node": "Build",
+        "count": 1
+      },
+      "to": {
+        "node": "PackageVersion"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "applications.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "applicationId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "type": "string"
+          },
+          {
+            "name": "businessUnit",
+            "type": "string"
+          }
+        ]
+      },
+      "packages.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "packageId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "ecosystem",
+            "type": "string"
+          }
+        ]
+      },
+      "package_versions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "purl",
+            "type": "string"
+          },
+          {
+            "name": "packageId",
+            "type": "string"
+          },
+          {
+            "name": "version",
+            "type": "string"
+          },
+          {
+            "name": "releasedAt",
+            "type": "string"
+          }
+        ]
+      },
+      "application_dependencies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "applicationId",
+            "type": "string"
+          },
+          {
+            "name": "purl",
+            "type": "string"
+          },
+          {
+            "name": "scope",
+            "type": "string"
+          }
+        ]
+      },
+      "version_dependencies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "fromPurl",
+            "type": "string"
+          },
+          {
+            "name": "toPurl",
+            "type": "string"
+          },
+          {
+            "name": "scope",
+            "type": "string"
+          }
+        ]
+      },
+      "vulnerabilities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "vulnerabilityId",
+            "type": "string"
+          },
+          {
+            "name": "summary",
+            "type": "string"
+          },
+          {
+            "name": "severity",
+            "type": "string"
+          },
+          {
+            "name": "cvssScore",
+            "type": "string"
+          },
+          {
+            "name": "publishedAt",
+            "type": "string"
+          }
+        ]
+      },
+      "affected_versions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "purl",
+            "type": "string"
+          },
+          {
+            "name": "vulnerabilityId",
+            "type": "string"
+          },
+          {
+            "name": "fixedVersion",
+            "type": "string"
+          }
+        ]
+      },
+      "licenses.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "licenseId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "copyleft",
+            "type": "string"
+          }
+        ]
+      },
+      "version_licenses.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "purl",
+            "type": "string"
+          },
+          {
+            "name": "licenseId",
+            "type": "string"
+          },
+          {
+            "name": "acknowledgement",
+            "type": "string"
+          }
+        ]
+      },
+      "maintainers.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "maintainerId",
+            "type": "string"
+          },
+          {
+            "name": "mfaEnabled",
+            "type": "string"
+          }
+        ]
+      },
+      "package_maintainers.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "maintainerId",
+            "type": "string"
+          },
+          {
+            "name": "packageId",
+            "type": "string"
+          }
+        ]
+      },
+      "builds.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "buildId",
+            "type": "string"
+          },
+          {
+            "name": "purl",
+            "type": "string"
+          },
+          {
+            "name": "platform",
+            "type": "string"
+          },
+          {
+            "name": "signed",
+            "type": "string"
+          },
+          {
+            "name": "finishedAt",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Application",
+          "table": "applications.csv",
+          "mode": "MERGE",
+          "key": [
+            "applicationId"
+          ],
+          "properties": {
+            "applicationId": {
+              "column": "applicationId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "tier": {
+              "column": "tier"
+            },
+            "businessUnit": {
+              "column": "businessUnit"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Package",
+          "table": "packages.csv",
+          "mode": "MERGE",
+          "key": [
+            "packageId"
+          ],
+          "properties": {
+            "packageId": {
+              "column": "packageId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "ecosystem": {
+              "column": "ecosystem"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "PackageVersion",
+          "table": "package_versions.csv",
+          "mode": "MERGE",
+          "key": [
+            "purl"
+          ],
+          "properties": {
+            "purl": {
+              "column": "purl"
+            },
+            "version": {
+              "column": "version"
+            },
+            "releasedAt": {
+              "column": "releasedAt"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Vulnerability",
+          "table": "vulnerabilities.csv",
+          "mode": "MERGE",
+          "key": [
+            "vulnerabilityId"
+          ],
+          "properties": {
+            "vulnerabilityId": {
+              "column": "vulnerabilityId"
+            },
+            "summary": {
+              "column": "summary"
+            },
+            "severity": {
+              "column": "severity"
+            },
+            "cvssScore": {
+              "column": "cvssScore"
+            },
+            "publishedAt": {
+              "column": "publishedAt"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "License",
+          "table": "licenses.csv",
+          "mode": "MERGE",
+          "key": [
+            "licenseId"
+          ],
+          "properties": {
+            "licenseId": {
+              "column": "licenseId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "copyleft": {
+              "column": "copyleft"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Maintainer",
+          "table": "maintainers.csv",
+          "mode": "MERGE",
+          "key": [
+            "maintainerId"
+          ],
+          "properties": {
+            "maintainerId": {
+              "column": "maintainerId"
+            },
+            "mfaEnabled": {
+              "column": "mfaEnabled"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Build",
+          "table": "builds.csv",
+          "mode": "MERGE",
+          "key": [
+            "buildId"
+          ],
+          "properties": {
+            "buildId": {
+              "column": "buildId"
+            },
+            "platform": {
+              "column": "platform"
+            },
+            "signed": {
+              "column": "signed"
+            },
+            "finishedAt": {
+              "column": "finishedAt"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "versionOf",
+          "table": "package_versions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "PackageVersion",
+            "properties": {
+              "purl": {
+                "column": "purl"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Package",
+            "properties": {
+              "packageId": {
+                "column": "packageId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "appDependsOn",
+          "table": "application_dependencies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Application",
+            "properties": {
+              "applicationId": {
+                "column": "applicationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "PackageVersion",
+            "properties": {
+              "purl": {
+                "column": "purl"
+              }
+            }
+          },
+          "properties": {
+            "scope": {
+              "column": "scope"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "versionDependsOn",
+          "table": "version_dependencies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "PackageVersion",
+            "properties": {
+              "purl": {
+                "column": "fromPurl"
+              }
+            }
+          },
+          "to_node": {
+            "label": "PackageVersion",
+            "properties": {
+              "purl": {
+                "column": "toPurl"
+              }
+            }
+          },
+          "properties": {
+            "scope": {
+              "column": "scope"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "affectedBy",
+          "table": "affected_versions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "PackageVersion",
+            "properties": {
+              "purl": {
+                "column": "purl"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Vulnerability",
+            "properties": {
+              "vulnerabilityId": {
+                "column": "vulnerabilityId"
+              }
+            }
+          },
+          "properties": {
+            "fixedVersion": {
+              "column": "fixedVersion"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "licensedUnder",
+          "table": "version_licenses.csv",
+          "mode": "MERGE",
+          "key": [
+            "acknowledgement"
+          ],
+          "from_node": {
+            "label": "PackageVersion",
+            "properties": {
+              "purl": {
+                "column": "purl"
+              }
+            }
+          },
+          "to_node": {
+            "label": "License",
+            "properties": {
+              "licenseId": {
+                "column": "licenseId"
+              }
+            }
+          },
+          "properties": {
+            "acknowledgement": {
+              "column": "acknowledgement"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "maintains",
+          "table": "package_maintainers.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Maintainer",
+            "properties": {
+              "maintainerId": {
+                "column": "maintainerId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Package",
+            "properties": {
+              "packageId": {
+                "column": "packageId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "produced",
+          "table": "builds.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Build",
+            "properties": {
+              "buildId": {
+                "column": "buildId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "PackageVersion",
+            "properties": {
+              "purl": {
+                "column": "purl"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
