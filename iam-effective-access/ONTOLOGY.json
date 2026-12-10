@@ -1,0 +1,1035 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "iam-effective-access",
+  "version": "1",
+  "name": "Identity and Access: Effective Access and Separation of Duties",
+  "description": "Identity governance: users, nested groups, roles and permissions across identity providers and applications, resolved to the access each user effectively holds on each resource, the routes that grant it, and the separation-of-duties rules that pairs of permissions break. Users, groups, roles and permissions follow the SCIM 2.0 core schema (RFC 7643); resources, applications, sensitivity, user lifecycle status and separation-of-duties rules are added for governance.",
+  "nodes": {
+    "User": {
+      "label": "User",
+      "description": "An account through which a person signs in, as an identity provider or directory records it, and the subject whose effective access is analysed. Access reaches a user in two ways: roles assigned to the user directly, and roles assigned to any group the user belongs to, directly or through nested groups. Expected to be one node per person once accounts from several directories have been correlated; where they have not, each account is a user of its own and access is analysed per account. Corresponds to the SCIM User resource.",
+      "aliases": [
+        "Identity",
+        "Account",
+        "UserAccount",
+        "OktaUser",
+        "EntraUser",
+        "KeycloakUser",
+        "AWSUser"
+      ],
+      "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1",
+      "properties": {
+        "userId": {
+          "type": "STRING",
+          "description": "Stable identifier of the user, as assigned by the identity provider (the SCIM id): opaque, unique across users, and never reused or changed when the person is renamed. e.g. `75b7d7ff-1691-48c6-a0b0-94a84303d0ee`.",
+          "key": true,
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-3.1"
+        },
+        "userName": {
+          "type": "STRING",
+          "description": "Sign-in name the user authenticates with, unique within its identity provider; often an email-style address. e.g. `aisha.amato@example.com`.",
+          "must_exist": true,
+          "aliases": [
+            "Login",
+            "Sign-in name"
+          ],
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.1"
+        },
+        "displayName": {
+          "type": "STRING",
+          "description": "Name to show for the user in results and reviews. e.g. `Aisha Amato`.",
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.1"
+        },
+        "userType": {
+          "type": "STRING",
+          "description": "How the person relates to the organisation, in the organisation's own terms, such as employee or contractor; an open set, not a fixed list. e.g. `Employee`.",
+          "aliases": [
+            "Worker type",
+            "Employment type"
+          ],
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.1"
+        },
+        "department": {
+          "type": "STRING",
+          "description": "Name of the organisational department the person works in, as the HR or directory record states it. Descriptive only: access does not follow from it, only from group membership and role assignment. e.g. `Customer Success`.",
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.3"
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Lifecycle state of the account: `active` (in use), `disabled` (sign-in blocked, for example on leave or suspended, but the person is still with the organisation) or `departed` (the person has left). A user who is disabled or departed should hold no effective access; any that remains is orphaned access. An identity provider's active flag maps to `active` when true and to `disabled` or `departed`, by HR status, when false. e.g. `active`.",
+          "one_of": [
+            "active",
+            "disabled",
+            "departed"
+          ],
+          "aliases": [
+            "Account status",
+            "Lifecycle state"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 65
+        }
+      }
+    },
+    "Group": {
+      "label": "Group",
+      "description": "A named set of members — users, other groups, or both — kept in an identity provider, a directory or an application, used to grant access to everyone in it at once. Groups nest: a group that is a member of another group passes on everything the outer group receives, so a user inherits through every group above their own, however many levels up. Corresponds to the SCIM Group resource.",
+      "aliases": [
+        "Security group",
+        "Access group",
+        "UserGroup",
+        "OktaGroup",
+        "EntraGroup",
+        "KeycloakGroup",
+        "AWSGroup"
+      ],
+      "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.2",
+      "properties": {
+        "groupId": {
+          "type": "STRING",
+          "description": "Stable identifier of the group, as assigned by the system that keeps it (the SCIM id): opaque, unique across groups and unchanged by renaming. e.g. `e8182df9-bc3a-4848-ac1a-8345ccbffc9e`.",
+          "key": true,
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-3.1"
+        },
+        "displayName": {
+          "type": "STRING",
+          "description": "Human-readable name of the group. Names are not guaranteed unique across systems; use groupId to identify a group. e.g. `Logistics UK`.",
+          "must_exist": true,
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.2"
+        },
+        "source": {
+          "type": "STRING",
+          "description": "The system in which the group is defined and its membership managed: the corporate directory, a cloud identity provider, or a single application's own user store, written as a short lower-case name. An open set: organisations name their own sources. e.g. `corporate-directory`.",
+          "aliases": [
+            "System of origin"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": -65
+        }
+      }
+    },
+    "Role": {
+      "label": "Role",
+      "description": "A named bundle of permissions that is assigned as a unit, to a user directly or to a group, so that its holders receive every permission it grants. Covers application roles and the business roles an identity governance tool defines; one role may grant permissions on resources of several applications. Corresponds to the roles a SCIM User carries.",
+      "aliases": [
+        "Access profile",
+        "Business role",
+        "PermissionRole",
+        "KeycloakRole",
+        "EntraRoleDefinition",
+        "AWSRole"
+      ],
+      "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.2",
+      "properties": {
+        "roleId": {
+          "type": "STRING",
+          "description": "Stable identifier of the role in the system that defines it. e.g. `ROLE-1030`.",
+          "key": true,
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.2"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Human-readable name of the role. e.g. `Intranet reader`.",
+          "must_exist": true,
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.2"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Permission": {
+      "label": "Permission",
+      "description": "The right to perform one action on one resource, such as approving vendor payments for one legal entity — the unit in which access is reviewed and in which separation-of-duties conflicts are stated. Held by a user only through a role that grants it. Corresponds to a SCIM entitlement.",
+      "aliases": [
+        "Entitlement",
+        "Privilege",
+        "Access right"
+      ],
+      "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.2",
+      "properties": {
+        "permissionId": {
+          "type": "STRING",
+          "description": "Stable identifier of the permission in the system that defines it. e.g. `PERM-1300`.",
+          "key": true,
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.2"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Human-readable name of the permission, conventionally the resource name and the action. e.g. `E-commerce Back Office data export: read`.",
+          "must_exist": true,
+          "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.2"
+        },
+        "action": {
+          "type": "STRING",
+          "description": "The operation the permission allows on its resource, as a lower-case verb in the application's own vocabulary, such as read, update, create, approve, post, admin, merge or deploy. An open set: applications define their own actions. e.g. `read`.",
+          "reference": "https://neo4j.com/developer/industry-use-cases/agnostic/iam/access-and-authorization/effective-access-analysis/#_4_1_1_required_fields"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "Resource": {
+      "label": "Resource",
+      "description": "Anything access is granted to inside an application: a dataset, a transaction type, a database, a code repository, an environment, a folder or a configuration. Carries the sensitivity that decides whether holding access to it matters for a review, and, for financial records, the legal entity they belong to.",
+      "aliases": [
+        "Protected resource"
+      ],
+      "reference": "https://neo4j.com/developer/industry-use-cases/agnostic/iam/access-and-authorization/effective-access-analysis/#_4_1_data_model",
+      "properties": {
+        "resourceId": {
+          "type": "STRING",
+          "description": "Stable identifier of the resource. e.g. `RES-1202`.",
+          "key": true,
+          "reference": "https://neo4j.com/developer/industry-use-cases/agnostic/iam/access-and-authorization/effective-access-analysis/#_4_1_1_required_fields"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Human-readable name of the resource. e.g. `Inventory Management audit log`.",
+          "must_exist": true
+        },
+        "resourceType": {
+          "type": "STRING",
+          "description": "Kind of resource, as a lower-case noun such as dataset, transaction, database, repository, environment, folder, report, configuration, console or mailbox. An open set. e.g. `dataset`.",
+          "reference": "https://neo4j.com/developer/industry-use-cases/agnostic/iam/access-and-authorization/effective-access-analysis/#_4_1_1_required_fields"
+        },
+        "sensitivity": {
+          "type": "STRING",
+          "description": "Information classification of the resource, from least to most sensitive: `public`, `internal`, `confidential`, `restricted`. Access to `confidential` and `restricted` resources is what reviews of orphaned and excessive access concentrate on. e.g. `confidential`.",
+          "one_of": [
+            "public",
+            "internal",
+            "confidential",
+            "restricted"
+          ],
+          "aliases": [
+            "Data classification",
+            "Classification"
+          ]
+        },
+        "legalEntity": {
+          "type": "STRING",
+          "description": "Code of the legal entity (company) whose records the resource holds, in the organisation's own company-code scheme; empty for a resource not scoped to one legal entity. Separation-of-duties rules for finance usually apply within one legal entity. e.g. `FR01`.",
+          "aliases": [
+            "Company code"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 260,
+          "y": 0
+        }
+      }
+    },
+    "Application": {
+      "label": "Application",
+      "description": "A business application or platform whose resources access is granted to, and whose roles and groups the identity governance process manages: an ERP, a payroll system, a code host, a cloud console.",
+      "aliases": [
+        "Target application",
+        "Managed application",
+        "ThirdPartyApp",
+        "OktaApplication",
+        "EntraApplication"
+      ],
+      "properties": {
+        "applicationId": {
+          "type": "STRING",
+          "description": "Unique identifier for the application in the application portfolio or identity governance catalogue. e.g. `APP-119`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Business name of the application. e.g. `Inventory Management`.",
+          "must_exist": true
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 260,
+          "y": 130
+        }
+      }
+    },
+    "SoDRule": {
+      "label": "SoDRule",
+      "description": "A separation-of-duties rule: a named policy that no one person may hold certain permissions together, because together they let one person both start and complete a sensitive transaction, such as creating and approving the same payment. The rule names the permissions it covers; the conflicting pairs it forbids are the CONFLICTS_WITH links between those permissions.",
+      "aliases": [
+        "Segregation of duties rule",
+        "Separation of duties rule",
+        "SoD policy",
+        "Toxic combination rule"
+      ],
+      "properties": {
+        "ruleId": {
+          "type": "STRING",
+          "description": "Stable identifier of the rule in the organisation's rule set. e.g. `SOD-004`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Human-readable statement of the conflict the rule forbids. e.g. `Merge code and deploy to production`.",
+          "must_exist": true
+        },
+        "severity": {
+          "type": "STRING",
+          "description": "How serious a breach of the rule is, from `low` to `critical`, used to rank conflicts for remediation. e.g. `medium`.",
+          "one_of": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "aliases": [
+            "Risk level"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": -130
+        }
+      }
+    }
+  },
+  "relationships": {
+    "userMemberOf": {
+      "type": "MEMBER_OF",
+      "description": "Records that a user is a direct member of a group. Only direct membership is stored; membership the user gains because their group is nested inside another group is derived by following MEMBER_OF further, from group to group. A user may belong to any number of groups, or none; a group may have any number of user members, or none.",
+      "aliases": [
+        "Group membership",
+        "MEMBER_OF_OKTA_GROUP",
+        "MEMBER_AWS_GROUP"
+      ],
+      "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.2",
+      "from": {
+        "node": "User"
+      },
+      "to": {
+        "node": "Group"
+      }
+    },
+    "groupMemberOf": {
+      "type": "MEMBER_OF",
+      "description": "Records that one group is nested as a member of another, so that every member of the inner group is also a member of the outer one and receives what it is assigned. Read from the inner group to the outer group. Nesting should form no loop; a chain that leads back to its starting group is a configuration fault. A group may be nested in any number of groups, and contain any number of groups, or none.",
+      "aliases": [
+        "Nested group membership",
+        "SUBGROUP_OF"
+      ],
+      "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.2",
+      "from": {
+        "node": "Group"
+      },
+      "to": {
+        "node": "Group"
+      }
+    },
+    "userAssigned": {
+      "type": "ASSIGNED",
+      "description": "Assigns a role to a user directly, outside any group: typically an exception, a temporary grant or an emergency access. The user holds every permission the role grants. A user may hold any number of direct assignments, or none; a role may be assigned directly to any number of users, or none.",
+      "aliases": [
+        "Direct role assignment",
+        "ASSIGNED_ROLE",
+        "HAS_ROLE"
+      ],
+      "reference": "https://www.rfc-editor.org/rfc/rfc7643.html#section-4.1.2",
+      "from": {
+        "node": "User"
+      },
+      "to": {
+        "node": "Role"
+      }
+    },
+    "groupAssigned": {
+      "type": "ASSIGNED",
+      "description": "Assigns a role to a group, so that every member of the group, direct or through nesting, holds every permission the role grants. A group may hold any number of roles, or none; a role may be assigned to any number of groups, or none.",
+      "aliases": [
+        "Group role assignment",
+        "GRANTS_ROLE",
+        "HAS_ROLE"
+      ],
+      "reference": "https://neo4j.com/developer/industry-use-cases/agnostic/iam/access-and-authorization/effective-access-analysis/#_4_1_data_model",
+      "from": {
+        "node": "Group"
+      },
+      "to": {
+        "node": "Role"
+      }
+    },
+    "grants": {
+      "type": "GRANTS",
+      "description": "Records that a role includes a permission, so whoever holds the role holds the permission. A role may grant any number of permissions; a permission may be granted by any number of roles, or by none, in which case no one holds it.",
+      "aliases": [
+        "Role entitlement"
+      ],
+      "reference": "https://neo4j.com/developer/industry-use-cases/agnostic/iam/access-and-authorization/effective-access-analysis/#_4_1_data_model",
+      "from": {
+        "node": "Role"
+      },
+      "to": {
+        "node": "Permission"
+      }
+    },
+    "on": {
+      "type": "ON",
+      "description": "Names the resource a permission acts on. Every permission is on exactly one resource; a resource may have any number of permissions, one per action.",
+      "aliases": [
+        "APPLIES_TO"
+      ],
+      "reference": "https://neo4j.com/developer/industry-use-cases/agnostic/iam/access-and-authorization/effective-access-analysis/#_4_1_data_model",
+      "from": {
+        "node": "Permission",
+        "count": 1
+      },
+      "to": {
+        "node": "Resource"
+      }
+    },
+    "belongsTo": {
+      "type": "BELONGS_TO",
+      "description": "Places a resource in the application that holds it. Every resource belongs to exactly one application; an application may hold any number of resources.",
+      "from": {
+        "node": "Resource",
+        "count": 1
+      },
+      "to": {
+        "node": "Application"
+      }
+    },
+    "covers": {
+      "type": "COVERS",
+      "description": "Names a permission that a separation-of-duties rule constrains, on either side of the conflict. Every rule covers at least two permissions; a permission may be covered by any number of rules, or none.",
+      "from": {
+        "node": "SoDRule",
+        "min_count": 2
+      },
+      "to": {
+        "node": "Permission"
+      }
+    },
+    "conflictsWith": {
+      "type": "CONFLICTS_WITH",
+      "description": "Links two permissions that one person must not hold together under a separation-of-duties rule covering both. The conflict is symmetric: it is stored once per pair, conventionally from the permission that starts a transaction to the one that completes or approves it, and is read in either direction. Where a rule applies only within one legal entity, only permissions on resources of the same legal entity are linked, so holding both actions in two different entities is not a conflict. A permission may conflict with any number of others, or none.",
+      "aliases": [
+        "SoD conflict",
+        "Toxic combination"
+      ],
+      "from": {
+        "node": "Permission"
+      },
+      "to": {
+        "node": "Permission"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "users.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "userId",
+            "type": "string"
+          },
+          {
+            "name": "userName",
+            "type": "string"
+          },
+          {
+            "name": "displayName",
+            "type": "string"
+          },
+          {
+            "name": "userType",
+            "type": "string"
+          },
+          {
+            "name": "department",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          }
+        ]
+      },
+      "groups.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "groupId",
+            "type": "string"
+          },
+          {
+            "name": "displayName",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          }
+        ]
+      },
+      "roles.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "roleId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "permissions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "permissionId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "action",
+            "type": "string"
+          },
+          {
+            "name": "resourceId",
+            "type": "string"
+          }
+        ]
+      },
+      "resources.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "resourceId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "resourceType",
+            "type": "string"
+          },
+          {
+            "name": "sensitivity",
+            "type": "string"
+          },
+          {
+            "name": "legalEntity",
+            "type": "string"
+          },
+          {
+            "name": "applicationId",
+            "type": "string"
+          }
+        ]
+      },
+      "applications.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "applicationId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "sod_rules.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "severity",
+            "type": "string"
+          }
+        ]
+      },
+      "user_memberships.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "userId",
+            "type": "string"
+          },
+          {
+            "name": "groupId",
+            "type": "string"
+          }
+        ]
+      },
+      "group_memberships.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "groupId",
+            "type": "string"
+          },
+          {
+            "name": "parentGroupId",
+            "type": "string"
+          }
+        ]
+      },
+      "user_role_assignments.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "userId",
+            "type": "string"
+          },
+          {
+            "name": "roleId",
+            "type": "string"
+          }
+        ]
+      },
+      "group_role_assignments.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "groupId",
+            "type": "string"
+          },
+          {
+            "name": "roleId",
+            "type": "string"
+          }
+        ]
+      },
+      "role_permissions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "roleId",
+            "type": "string"
+          },
+          {
+            "name": "permissionId",
+            "type": "string"
+          }
+        ]
+      },
+      "sod_rule_permissions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "permissionId",
+            "type": "string"
+          }
+        ]
+      },
+      "permission_conflicts.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "permissionId",
+            "type": "string"
+          },
+          {
+            "name": "conflictingPermissionId",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "User",
+          "table": "users.csv",
+          "mode": "MERGE",
+          "key": [
+            "userId"
+          ],
+          "properties": {
+            "userId": {
+              "column": "userId"
+            },
+            "userName": {
+              "column": "userName"
+            },
+            "displayName": {
+              "column": "displayName"
+            },
+            "userType": {
+              "column": "userType"
+            },
+            "department": {
+              "column": "department"
+            },
+            "status": {
+              "column": "status"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Group",
+          "table": "groups.csv",
+          "mode": "MERGE",
+          "key": [
+            "groupId"
+          ],
+          "properties": {
+            "groupId": {
+              "column": "groupId"
+            },
+            "displayName": {
+              "column": "displayName"
+            },
+            "source": {
+              "column": "source"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Role",
+          "table": "roles.csv",
+          "mode": "MERGE",
+          "key": [
+            "roleId"
+          ],
+          "properties": {
+            "roleId": {
+              "column": "roleId"
+            },
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Permission",
+          "table": "permissions.csv",
+          "mode": "MERGE",
+          "key": [
+            "permissionId"
+          ],
+          "properties": {
+            "permissionId": {
+              "column": "permissionId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "action": {
+              "column": "action"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Resource",
+          "table": "resources.csv",
+          "mode": "MERGE",
+          "key": [
+            "resourceId"
+          ],
+          "properties": {
+            "resourceId": {
+              "column": "resourceId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "resourceType": {
+              "column": "resourceType"
+            },
+            "sensitivity": {
+              "column": "sensitivity"
+            },
+            "legalEntity": {
+              "column": "legalEntity"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Application",
+          "table": "applications.csv",
+          "mode": "MERGE",
+          "key": [
+            "applicationId"
+          ],
+          "properties": {
+            "applicationId": {
+              "column": "applicationId"
+            },
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "SoDRule",
+          "table": "sod_rules.csv",
+          "mode": "MERGE",
+          "key": [
+            "ruleId"
+          ],
+          "properties": {
+            "ruleId": {
+              "column": "ruleId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "severity": {
+              "column": "severity"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "userMemberOf",
+          "table": "user_memberships.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "User",
+            "properties": {
+              "userId": {
+                "column": "userId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Group",
+            "properties": {
+              "groupId": {
+                "column": "groupId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "groupMemberOf",
+          "table": "group_memberships.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Group",
+            "properties": {
+              "groupId": {
+                "column": "groupId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Group",
+            "properties": {
+              "groupId": {
+                "column": "parentGroupId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "userAssigned",
+          "table": "user_role_assignments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "User",
+            "properties": {
+              "userId": {
+                "column": "userId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Role",
+            "properties": {
+              "roleId": {
+                "column": "roleId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "groupAssigned",
+          "table": "group_role_assignments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Group",
+            "properties": {
+              "groupId": {
+                "column": "groupId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Role",
+            "properties": {
+              "roleId": {
+                "column": "roleId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "grants",
+          "table": "role_permissions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Role",
+            "properties": {
+              "roleId": {
+                "column": "roleId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Permission",
+            "properties": {
+              "permissionId": {
+                "column": "permissionId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "on",
+          "table": "permissions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Permission",
+            "properties": {
+              "permissionId": {
+                "column": "permissionId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Resource",
+            "properties": {
+              "resourceId": {
+                "column": "resourceId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "belongsTo",
+          "table": "resources.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Resource",
+            "properties": {
+              "resourceId": {
+                "column": "resourceId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Application",
+            "properties": {
+              "applicationId": {
+                "column": "applicationId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "covers",
+          "table": "sod_rule_permissions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "SoDRule",
+            "properties": {
+              "ruleId": {
+                "column": "ruleId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Permission",
+            "properties": {
+              "permissionId": {
+                "column": "permissionId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "conflictsWith",
+          "table": "permission_conflicts.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Permission",
+            "properties": {
+              "permissionId": {
+                "column": "permissionId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Permission",
+            "properties": {
+              "permissionId": {
+                "column": "conflictingPermissionId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

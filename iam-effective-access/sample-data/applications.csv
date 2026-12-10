@@ -1,0 +1,41 @@
+applicationId,name
+APP-101,Finance ERP
+APP-102,Payroll
+APP-103,Treasury Workstation
+APP-104,HR Core
+APP-105,Procurement Portal
+APP-106,Expense Management
+APP-107,Customer CRM
+APP-108,Marketing Automation
+APP-109,Data Warehouse
+APP-110,Document Management
+APP-111,Code Repository
+APP-112,Build and Release Pipeline
+APP-113,Cloud Console
+APP-114,Service Desk
+APP-115,Intranet
+APP-116,Email and Calendar
+APP-117,Contract Management
+APP-118,Billing
+APP-119,Inventory Management
+APP-120,Warehouse Management
+APP-121,Transport Management
+APP-122,Learning Management
+APP-123,Recruitment
+APP-124,Performance Reviews
+APP-125,Customer Support Portal
+APP-126,Product Catalogue
+APP-127,E-commerce Back Office
+APP-128,Business Intelligence
+APP-129,Risk Register
+APP-130,Audit Management
+APP-131,Legal Case Management
+APP-132,Facilities Booking
+APP-133,Travel Booking
+APP-134,Asset Register
+APP-135,Identity Governance
+APP-136,Privileged Access Vault
+APP-137,Endpoint Management
+APP-138,Log Analytics
+APP-139,Network Management
+APP-140,Banking Portal
