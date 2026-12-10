@@ -1,0 +1,341 @@
+uri,name
+http://d3fend.mitre.org/ontologies/d3fend.owl#AccessControlConfiguration,Access Control Configuration
+http://d3fend.mitre.org/ontologies/d3fend.owl#AccessControlGroup,Access Control Group
+http://d3fend.mitre.org/ontologies/d3fend.owl#AccessToken,Access Token
+http://d3fend.mitre.org/ontologies/d3fend.owl#AdministrativeNetworkTraffic,Administrative Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#Application,Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationConfiguration,Application Configuration
+http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationConfigurationDatabase,Application Configuration Database
+http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationConfigurationFile,Application Configuration File
+http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationFailureCountVariable,Application Failure Count Variable
+http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationProcess,Application Process
+http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationRule,Application Rule
+http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationRuntimeVariable,Application Runtime Variable
+http://d3fend.mitre.org/ontologies/d3fend.owl#ApplicationScanTime,Application Scan Time
+http://d3fend.mitre.org/ontologies/d3fend.owl#ArchiveFile,Archive File
+http://d3fend.mitre.org/ontologies/d3fend.owl#AsymmetricKey,Asymmetric Key
+http://d3fend.mitre.org/ontologies/d3fend.owl#AudioInputDevice,Audio Input Device
+http://d3fend.mitre.org/ontologies/d3fend.owl#AuthenticationLog,Authentication Log
+http://d3fend.mitre.org/ontologies/d3fend.owl#AuthenticationService,Authentication Service
+http://d3fend.mitre.org/ontologies/d3fend.owl#BinaryLargeObject,Binary Large Object
+http://d3fend.mitre.org/ontologies/d3fend.owl#BinarySegment,Binary Segment
+http://d3fend.mitre.org/ontologies/d3fend.owl#BlockDevice,Block Device
+http://d3fend.mitre.org/ontologies/d3fend.owl#BootLoader,Boot Loader
+http://d3fend.mitre.org/ontologies/d3fend.owl#BootRecord,Boot Record
+http://d3fend.mitre.org/ontologies/d3fend.owl#BootSector,Boot Sector
+http://d3fend.mitre.org/ontologies/d3fend.owl#BrowserExtension,Browser Extension
+http://d3fend.mitre.org/ontologies/d3fend.owl#BuildTool,Build Tool
+http://d3fend.mitre.org/ontologies/d3fend.owl#BusMessage,Bus Message
+http://d3fend.mitre.org/ontologies/d3fend.owl#CallStack,Call Stack
+http://d3fend.mitre.org/ontologies/d3fend.owl#Certificate,Certificate
+http://d3fend.mitre.org/ontologies/d3fend.owl#CertificateFile,Certificate File
+http://d3fend.mitre.org/ontologies/d3fend.owl#CertificateTrustStore,Certificate Trust Store
+http://d3fend.mitre.org/ontologies/d3fend.owl#ClientApplication,Client Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#ClientComputer,Client Computer
+http://d3fend.mitre.org/ontologies/d3fend.owl#Clipboard,Clipboard
+http://d3fend.mitre.org/ontologies/d3fend.owl#CloudConfiguration,Cloud Configuration
+http://d3fend.mitre.org/ontologies/d3fend.owl#CloudInstanceMetadata,Cloud Instance Metadata
+http://d3fend.mitre.org/ontologies/d3fend.owl#CloudStorage,Cloud Storage
+http://d3fend.mitre.org/ontologies/d3fend.owl#CloudUserAccount,Cloud User Account
+http://d3fend.mitre.org/ontologies/d3fend.owl#CodeRepository,Code Repository
+http://d3fend.mitre.org/ontologies/d3fend.owl#CombinationLock,Combination Lock
+http://d3fend.mitre.org/ontologies/d3fend.owl#Command,Command
+http://d3fend.mitre.org/ontologies/d3fend.owl#CommandHistoryLog,Command History Log
+http://d3fend.mitre.org/ontologies/d3fend.owl#CommandHistoryLogFile,Command History Log File
+http://d3fend.mitre.org/ontologies/d3fend.owl#Compiler,Compiler
+http://d3fend.mitre.org/ontologies/d3fend.owl#CompilerConfigurationFile,Compiler Configuration File
+http://d3fend.mitre.org/ontologies/d3fend.owl#ComputerEnclosure,Computer Enclosure
+http://d3fend.mitre.org/ontologies/d3fend.owl#ComputerNetworkNode,Computer Network Node
+http://d3fend.mitre.org/ontologies/d3fend.owl#ComputerPlatform,Computer Platform
+http://d3fend.mitre.org/ontologies/d3fend.owl#ComputingImage,Computing Image
+http://d3fend.mitre.org/ontologies/d3fend.owl#ComputingSnapshot,Computing Snapshot
+http://d3fend.mitre.org/ontologies/d3fend.owl#ConfigurationDatabase,Configuration Database
+http://d3fend.mitre.org/ontologies/d3fend.owl#ConfigurationDatabaseRecord,Configuration Database Record
+http://d3fend.mitre.org/ontologies/d3fend.owl#ConfigurationFile,Configuration File
+http://d3fend.mitre.org/ontologies/d3fend.owl#ConfigurationResource,Configuration Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#ContainerImage,Container Image
+http://d3fend.mitre.org/ontologies/d3fend.owl#ContentPolicy,Content Policy
+http://d3fend.mitre.org/ontologies/d3fend.owl#ControlFlowGraph,Control Flow Graph
+http://d3fend.mitre.org/ontologies/d3fend.owl#ControlFlowPolicy,Control Flow Policy
+http://d3fend.mitre.org/ontologies/d3fend.owl#CopyToken,Copy Token
+http://d3fend.mitre.org/ontologies/d3fend.owl#CreateFile,Create File
+http://d3fend.mitre.org/ontologies/d3fend.owl#CreateProcess,Create Process
+http://d3fend.mitre.org/ontologies/d3fend.owl#CreateSocket,Create Socket
+http://d3fend.mitre.org/ontologies/d3fend.owl#CreateThread,Create Thread
+http://d3fend.mitre.org/ontologies/d3fend.owl#Credential,Credential
+http://d3fend.mitre.org/ontologies/d3fend.owl#CredentialManagementSystem,Credential Management System
+http://d3fend.mitre.org/ontologies/d3fend.owl#CryptographicKey,Cryptographic Key
+http://d3fend.mitre.org/ontologies/d3fend.owl#CustomArchiveFile,Custom Archive File
+http://d3fend.mitre.org/ontologies/d3fend.owl#DHCPNetworkTraffic,DHCP Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#DNSLookup,DNS Lookup
+http://d3fend.mitre.org/ontologies/d3fend.owl#DNSNetworkTraffic,DNS Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#DNSRecord,DNS Record
+http://d3fend.mitre.org/ontologies/d3fend.owl#DataDependency,Data Dependency
+http://d3fend.mitre.org/ontologies/d3fend.owl#Database,Database
+http://d3fend.mitre.org/ontologies/d3fend.owl#DatabaseFile,Database File
+http://d3fend.mitre.org/ontologies/d3fend.owl#DatabaseQuery,Database Query
+http://d3fend.mitre.org/ontologies/d3fend.owl#DatabaseRecord,Database Record
+http://d3fend.mitre.org/ontologies/d3fend.owl#DecoyArtifact,Decoy Artifact
+http://d3fend.mitre.org/ontologies/d3fend.owl#DefaultUserAccount,Default User Account
+http://d3fend.mitre.org/ontologies/d3fend.owl#Dependency,Dependency
+http://d3fend.mitre.org/ontologies/d3fend.owl#DeveloperApplication,Developer Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalArtifact,Digital Artifact
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalCamera,Digital Camera
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalFingerprint,Digital Fingerprint
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalIdentity,Digital Identity
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalInformation,Digital Information
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalInformationBearer,Digital Information Bearer
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalMedia,Digital Media
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalMessage,Digital Message
+http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalSystem,Digital System
+http://d3fend.mitre.org/ontologies/d3fend.owl#Directory,Directory
+http://d3fend.mitre.org/ontologies/d3fend.owl#DirectoryService,Directory Service
+http://d3fend.mitre.org/ontologies/d3fend.owl#DisplayServer,Display Server
+http://d3fend.mitre.org/ontologies/d3fend.owl#DocumentFile,Document File
+http://d3fend.mitre.org/ontologies/d3fend.owl#DomainName,Domain Name
+http://d3fend.mitre.org/ontologies/d3fend.owl#DomainRegistration,Domain Registration
+http://d3fend.mitre.org/ontologies/d3fend.owl#DomainUserAccount,Domain User Account
+http://d3fend.mitre.org/ontologies/d3fend.owl#ElectronicCombinationLock,Electronic Combination Lock
+http://d3fend.mitre.org/ontologies/d3fend.owl#Email,Email
+http://d3fend.mitre.org/ontologies/d3fend.owl#EmailRule,Email Rule
+http://d3fend.mitre.org/ontologies/d3fend.owl#EmbeddedComputer,Embedded Computer
+http://d3fend.mitre.org/ontologies/d3fend.owl#EncryptedCredential,Encrypted Credential
+http://d3fend.mitre.org/ontologies/d3fend.owl#EventLog,Event Log
+http://d3fend.mitre.org/ontologies/d3fend.owl#ExecutableBinary,Executable Binary
+http://d3fend.mitre.org/ontologies/d3fend.owl#ExecutableFile,Executable File
+http://d3fend.mitre.org/ontologies/d3fend.owl#ExecutableScript,Executable Script
+http://d3fend.mitre.org/ontologies/d3fend.owl#File,File
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileContentBlock,File Content Block
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileContentBlockData,File Content Block Data
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileFooterBlock,File Footer Block
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileHash,File Hash
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileHeaderBlock,File Header Block
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileHeaderBlockSignature,File Header Block Signature
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileMagicBytes,File Magic Bytes
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileMetadata,File Metadata
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileSection,File Section
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileSystemLink,File System Link
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileSystemMetadata,File System Metadata
+http://d3fend.mitre.org/ontologies/d3fend.owl#FileTransferNetworkTraffic,File Transfer Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#Firmware,Firmware
+http://d3fend.mitre.org/ontologies/d3fend.owl#GetOpenSockets,Get Open Sockets
+http://d3fend.mitre.org/ontologies/d3fend.owl#GetOpenWindows,Get Open Windows
+http://d3fend.mitre.org/ontologies/d3fend.owl#GetRunningProcesses,Get Running Processes
+http://d3fend.mitre.org/ontologies/d3fend.owl#GetScreenCapture,Get Screen Capture
+http://d3fend.mitre.org/ontologies/d3fend.owl#GetSystemConfigValue,Get System Config Value
+http://d3fend.mitre.org/ontologies/d3fend.owl#GetSystemNetworkConfigValue,Get System Network Config Value
+http://d3fend.mitre.org/ontologies/d3fend.owl#GetSystemTime,Get System Time
+http://d3fend.mitre.org/ontologies/d3fend.owl#GlobalUserAccount,Global User Account
+http://d3fend.mitre.org/ontologies/d3fend.owl#GraphicalUserInterface,Graphical User Interface
+http://d3fend.mitre.org/ontologies/d3fend.owl#GroupPolicy,Group Policy
+http://d3fend.mitre.org/ontologies/d3fend.owl#HTMLFile,HTML File
+http://d3fend.mitre.org/ontologies/d3fend.owl#HardwareDevice,Hardware Device
+http://d3fend.mitre.org/ontologies/d3fend.owl#HardwareDriver,Hardware Driver
+http://d3fend.mitre.org/ontologies/d3fend.owl#Host,Host
+http://d3fend.mitre.org/ontologies/d3fend.owl#IOModule,I/O Module
+http://d3fend.mitre.org/ontologies/d3fend.owl#IPAddress,IP Address
+http://d3fend.mitre.org/ontologies/d3fend.owl#IPCNetworkTraffic,IPC Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#Identifier,Identifier
+http://d3fend.mitre.org/ontologies/d3fend.owl#In-memoryPasswordStore,In-memory Password Store
+http://d3fend.mitre.org/ontologies/d3fend.owl#InboundInternetDNSResponseTraffic,Inbound Internet DNS Response Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#InboundInternetMailTraffic,Inbound Internet Mail Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#InboundInternetNetworkTraffic,Inbound Internet Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#InboundNetworkTraffic,Inbound Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#InitScript,Init Script
+http://d3fend.mitre.org/ontologies/d3fend.owl#InputDevice,Input Device
+http://d3fend.mitre.org/ontologies/d3fend.owl#InternetNetworkTraffic,Internet Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#InterprocessCommunication,Interprocess Communication
+http://d3fend.mitre.org/ontologies/d3fend.owl#IntranetAdministrativeNetworkTraffic,Intranet Administrative Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#IntranetFileTransferTraffic,Intranet File Transfer Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#IntranetIPCNetworkTraffic,Intranet IPC Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#IntranetMulticastNetworkTraffic,Intranet Multicast Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#IntranetNetwork,Intranet Network
+http://d3fend.mitre.org/ontologies/d3fend.owl#IntranetNetworkTraffic,Intranet Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#IntranetWebNetworkTraffic,Intranet Web Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#JavaScriptBlob,JavaScript Blob
+http://d3fend.mitre.org/ontologies/d3fend.owl#JobSchedule,Job Schedule
+http://d3fend.mitre.org/ontologies/d3fend.owl#KerberosTicket,Kerberos Ticket
+http://d3fend.mitre.org/ontologies/d3fend.owl#KerberosTicketGrantingTicket,Kerberos Ticket Granting Ticket
+http://d3fend.mitre.org/ontologies/d3fend.owl#Kernel,Kernel
+http://d3fend.mitre.org/ontologies/d3fend.owl#KernelModule,Kernel Module
+http://d3fend.mitre.org/ontologies/d3fend.owl#KernelProcessTable,Kernel Process Table
+http://d3fend.mitre.org/ontologies/d3fend.owl#KeyboardInputDevice,Keyboard Input Device
+http://d3fend.mitre.org/ontologies/d3fend.owl#Link,Link
+http://d3fend.mitre.org/ontologies/d3fend.owl#LocalAreaNetwork,Local Area Network
+http://d3fend.mitre.org/ontologies/d3fend.owl#LocalAreaNetworkTraffic,Local Area Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#LocalResource,Local Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#LocalResourceAccess,Local Resource Access
+http://d3fend.mitre.org/ontologies/d3fend.owl#LocalUserAccount,Local User Account
+http://d3fend.mitre.org/ontologies/d3fend.owl#Log,Log
+http://d3fend.mitre.org/ontologies/d3fend.owl#LogFile,Log File
+http://d3fend.mitre.org/ontologies/d3fend.owl#LogicalLink,Logical Link
+http://d3fend.mitre.org/ontologies/d3fend.owl#LoginSession,Login Session
+http://d3fend.mitre.org/ontologies/d3fend.owl#MacOSKeychain,MacOS Keychain
+http://d3fend.mitre.org/ontologies/d3fend.owl#MailNetworkTraffic,Mail Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#MailServer,Mail Server
+http://d3fend.mitre.org/ontologies/d3fend.owl#MailService,Mail Service
+http://d3fend.mitre.org/ontologies/d3fend.owl#MathematicalFunction,Mathematical Function
+http://d3fend.mitre.org/ontologies/d3fend.owl#MemoryAddress,Memory Address
+http://d3fend.mitre.org/ontologies/d3fend.owl#MemoryFreeFunction,Memory Free Function
+http://d3fend.mitre.org/ontologies/d3fend.owl#MessageTransferAgent,Message Transfer Agent
+http://d3fend.mitre.org/ontologies/d3fend.owl#Metadata,Metadata
+http://d3fend.mitre.org/ontologies/d3fend.owl#MicrosoftHTMLApplication,Microsoft HTML Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#MotionDetector,Motion Detector
+http://d3fend.mitre.org/ontologies/d3fend.owl#MoveFile,Move File
+http://d3fend.mitre.org/ontologies/d3fend.owl#Network,Network
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkAgent,Network Agent
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkFileResource,Network File Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkFileShareResource,Network File Share Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkInitScriptFileResource,Network Init Script File Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkNode,Network Node
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkResource,Network Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkResourceAccess,Network Resource Access
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkServiceApplicationProcess,Network Service Application Process
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkSession,Network Session
+http://d3fend.mitre.org/ontologies/d3fend.owl#NetworkTraffic,Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTControlFunction,OT Control Function
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTController,OT Controller
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTControllerOperatingMode,OT Controller Operating Mode
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTDeviceFirmwareCommand,OT Device Firmware Command
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTDeviceManagementMessage,OT Device Management Message
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTEmbeddedComputer,OT Embedded Computer
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTLogicVariable,OT Logic Variable
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTNetworkTraffic,OT Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTProcessDataCommand,OT Process Data Command
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTProcessDataHistorian,OT Process Data Historian
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTProtocolMessage,OT Protocol Message
+http://d3fend.mitre.org/ontologies/d3fend.owl#OTWriteCommand,OT Write Command
+http://d3fend.mitre.org/ontologies/d3fend.owl#ObjectFile,Object File
+http://d3fend.mitre.org/ontologies/d3fend.owl#OfficeApplication,Office Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#OfficeApplicationFile,Office Application File
+http://d3fend.mitre.org/ontologies/d3fend.owl#OpenFile,Open File
+http://d3fend.mitre.org/ontologies/d3fend.owl#OperatingMode,Operating Mode
+http://d3fend.mitre.org/ontologies/d3fend.owl#OperatingSystemConfiguration,Operating System Configuration
+http://d3fend.mitre.org/ontologies/d3fend.owl#OperatingSystemConfigurationComponent,Operating System Configuration Component
+http://d3fend.mitre.org/ontologies/d3fend.owl#OperatingSystemConfigurationFile,Operating System Configuration File
+http://d3fend.mitre.org/ontologies/d3fend.owl#OperatingSystemExecutableFile,Operating System Executable File
+http://d3fend.mitre.org/ontologies/d3fend.owl#OperatingSystemFile,Operating System File
+http://d3fend.mitre.org/ontologies/d3fend.owl#OperatingSystemProcess,Operating System Process
+http://d3fend.mitre.org/ontologies/d3fend.owl#OperatingSystemSharedLibraryFile,Operating System Shared Library File
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundInternetDNSLookupTraffic,Outbound Internet DNS Lookup Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundInternetEncryptedRemoteTerminalTraffic,Outbound Internet Encrypted Remote Terminal Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundInternetEncryptedTraffic,Outbound Internet Encrypted Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundInternetEncryptedWebTraffic,Outbound Internet Encrypted Web Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundInternetFileTransferTraffic,Outbound Internet File Transfer Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundInternetMailTraffic,Outbound Internet Mail Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundInternetNetworkTraffic,Outbound Internet Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundInternetWebTraffic,Outbound Internet Web Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#OutboundNetworkTraffic,Outbound Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#Partition,Partition
+http://d3fend.mitre.org/ontologies/d3fend.owl#PartitionTable,Partition Table
+http://d3fend.mitre.org/ontologies/d3fend.owl#Password,Password
+http://d3fend.mitre.org/ontologies/d3fend.owl#PasswordDatabase,Password Database
+http://d3fend.mitre.org/ontologies/d3fend.owl#PasswordFile,Password File
+http://d3fend.mitre.org/ontologies/d3fend.owl#PasswordStore,Password Store
+http://d3fend.mitre.org/ontologies/d3fend.owl#PeripheralFirmware,Peripheral Firmware
+http://d3fend.mitre.org/ontologies/d3fend.owl#PhysicalArtifact,Physical Artifact
+http://d3fend.mitre.org/ontologies/d3fend.owl#PhysicalDataDiode,Physical Data Diode
+http://d3fend.mitre.org/ontologies/d3fend.owl#PhysicalLink,Physical Link
+http://d3fend.mitre.org/ontologies/d3fend.owl#PhysicalLock,Physical Lock
+http://d3fend.mitre.org/ontologies/d3fend.owl#PlatformUptime,Platform Uptime
+http://d3fend.mitre.org/ontologies/d3fend.owl#Pointer,Pointer
+http://d3fend.mitre.org/ontologies/d3fend.owl#PointerDereferencingFunction,Pointer Dereferencing Function
+http://d3fend.mitre.org/ontologies/d3fend.owl#PowerShellProfileScript,PowerShell Profile Script
+http://d3fend.mitre.org/ontologies/d3fend.owl#PrivateKey,Private Key
+http://d3fend.mitre.org/ontologies/d3fend.owl#Process,Process
+http://d3fend.mitre.org/ontologies/d3fend.owl#ProcessCodeSegment,Process Code Segment
+http://d3fend.mitre.org/ontologies/d3fend.owl#ProcessImage,Process Image
+http://d3fend.mitre.org/ontologies/d3fend.owl#ProcessSegment,Process Segment
+http://d3fend.mitre.org/ontologies/d3fend.owl#ProcessTree,Process Tree
+http://d3fend.mitre.org/ontologies/d3fend.owl#PropertyListFile,Property List File
+http://d3fend.mitre.org/ontologies/d3fend.owl#ProximitySensor,Proximity Sensor
+http://d3fend.mitre.org/ontologies/d3fend.owl#PublicKey,Public Key
+http://d3fend.mitre.org/ontologies/d3fend.owl#RDPSession,RDP Session
+http://d3fend.mitre.org/ontologies/d3fend.owl#RPCNetworkTraffic,RPC Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#ReadFile,Read File
+http://d3fend.mitre.org/ontologies/d3fend.owl#Record,Record
+http://d3fend.mitre.org/ontologies/d3fend.owl#RemoteAuthenticationService,Remote Authentication Service
+http://d3fend.mitre.org/ontologies/d3fend.owl#RemoteCommand,Remote Command
+http://d3fend.mitre.org/ontologies/d3fend.owl#RemoteResource,Remote Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#RemoteSession,Remote Session
+http://d3fend.mitre.org/ontologies/d3fend.owl#RemovableMediaDevice,Removable Media Device
+http://d3fend.mitre.org/ontologies/d3fend.owl#Resource,Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#ResourceAccess,Resource Access
+http://d3fend.mitre.org/ontologies/d3fend.owl#ResourceFork,Resource Fork
+http://d3fend.mitre.org/ontologies/d3fend.owl#RuntimeVariable,Runtime Variable
+http://d3fend.mitre.org/ontologies/d3fend.owl#SSHSession,SSH Session
+http://d3fend.mitre.org/ontologies/d3fend.owl#ScheduledJob,Scheduled Job
+http://d3fend.mitre.org/ontologies/d3fend.owl#ScriptApplicationProcess,Script Application Process
+http://d3fend.mitre.org/ontologies/d3fend.owl#SecondaryStorage,Secondary Storage
+http://d3fend.mitre.org/ontologies/d3fend.owl#SecurityToken,Security Token
+http://d3fend.mitre.org/ontologies/d3fend.owl#Sensor,Sensor
+http://d3fend.mitre.org/ontologies/d3fend.owl#Server,Server
+http://d3fend.mitre.org/ontologies/d3fend.owl#ServiceApplication,Service Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#ServiceApplicationProcess,Service Application Process
+http://d3fend.mitre.org/ontologies/d3fend.owl#ServiceDependency,Service Dependency
+http://d3fend.mitre.org/ontologies/d3fend.owl#Session,Session
+http://d3fend.mitre.org/ontologies/d3fend.owl#SessionCookie,Session Cookie
+http://d3fend.mitre.org/ontologies/d3fend.owl#SessionToken,Session Token
+http://d3fend.mitre.org/ontologies/d3fend.owl#ShadowStack,Shadow Stack
+http://d3fend.mitre.org/ontologies/d3fend.owl#SharedLibraryFile,Shared Library File
+http://d3fend.mitre.org/ontologies/d3fend.owl#ShellCommand,Shell Command
+http://d3fend.mitre.org/ontologies/d3fend.owl#Shim,Shim
+http://d3fend.mitre.org/ontologies/d3fend.owl#ShimDatabase,Shim Database
+http://d3fend.mitre.org/ontologies/d3fend.owl#ShortcutFile,Shortcut File
+http://d3fend.mitre.org/ontologies/d3fend.owl#Software,Software
+http://d3fend.mitre.org/ontologies/d3fend.owl#SoftwareDeploymentTool,Software Deployment Tool
+http://d3fend.mitre.org/ontologies/d3fend.owl#SoftwarePackage,Software Package
+http://d3fend.mitre.org/ontologies/d3fend.owl#StackComponent,Stack Component
+http://d3fend.mitre.org/ontologies/d3fend.owl#StackFrame,Stack Frame
+http://d3fend.mitre.org/ontologies/d3fend.owl#Storage,Storage
+http://d3fend.mitre.org/ontologies/d3fend.owl#StoredProcedure,Stored Procedure
+http://d3fend.mitre.org/ontologies/d3fend.owl#Subroutine,Subroutine
+http://d3fend.mitre.org/ontologies/d3fend.owl#SymbolicLink,Symbolic Link
+http://d3fend.mitre.org/ontologies/d3fend.owl#System,System
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemApplicationCycleCount,System Application Cycle Count
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemCall,System Call
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemConfigSystemCall,System Config System Call
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemConfigurationDatabase,System Configuration Database
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemConfigurationDatabaseRecord,System Configuration Database Record
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemConfigurationInitDatabaseRecord,System Configuration Init Database Record
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemConfigurationInitResource,System Configuration Init Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemDependency,System Dependency
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemFirewallConfiguration,System Firewall Configuration
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemFirmware,System Firmware
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemInitConfiguration,System Init Configuration
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemInitScript,System Init Script
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemPasswordDatabase,System Password Database
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemPlatformVariable,System Platform Variable
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemServiceSoftware,System Service Software
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemSoftware,System Software
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemStartupDirectory,System Startup Directory
+http://d3fend.mitre.org/ontologies/d3fend.owl#SystemTimeApplication,System Time Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#TFTPNetworkTraffic,TFTP Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#TicketGrantingTicket,Ticket Granting Ticket
+http://d3fend.mitre.org/ontologies/d3fend.owl#TrustStore,Trust Store
+http://d3fend.mitre.org/ontologies/d3fend.owl#URL,URL
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserAccount,User Account
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserAction,User Action
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserApplication,User Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserGroup,User Group
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserInitConfigurationFile,User Init Configuration File
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserInitScript,User Init Script
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserInterface,User Interface
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserLogonInitResource,User Logon Init Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserProcess,User Process
+http://d3fend.mitre.org/ontologies/d3fend.owl#UserStartupScriptFile,User Startup Script File
+http://d3fend.mitre.org/ontologies/d3fend.owl#UtilitySoftware,Utility Software
+http://d3fend.mitre.org/ontologies/d3fend.owl#VideoInputDevice,Video Input Device
+http://d3fend.mitre.org/ontologies/d3fend.owl#VirtualizationSoftware,Virtualization Software
+http://d3fend.mitre.org/ontologies/d3fend.owl#Volume,Volume
+http://d3fend.mitre.org/ontologies/d3fend.owl#VolumeBootRecord,Volume Boot Record
+http://d3fend.mitre.org/ontologies/d3fend.owl#WebApplication,Web Application
+http://d3fend.mitre.org/ontologies/d3fend.owl#WebFileResource,Web File Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#WebNetworkTraffic,Web Network Traffic
+http://d3fend.mitre.org/ontologies/d3fend.owl#WebResource,Web Resource
+http://d3fend.mitre.org/ontologies/d3fend.owl#WebResourceAccess,Web Resource Access
+http://d3fend.mitre.org/ontologies/d3fend.owl#WebScriptFile,Web Script File
+http://d3fend.mitre.org/ontologies/d3fend.owl#WebServer,Web Server
+http://d3fend.mitre.org/ontologies/d3fend.owl#WindowsRegistry,Windows Registry
+http://d3fend.mitre.org/ontologies/d3fend.owl#WindowsRegistryKey,Windows Registry Key
+http://d3fend.mitre.org/ontologies/d3fend.owl#WindowsShortcutFile,Windows Shortcut File
