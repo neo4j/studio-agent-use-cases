@@ -1,0 +1,1297 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "multi-tier-supplier-risk",
+  "version": "1",
+  "name": "Multi-tier Supplier Risk",
+  "description": "Manufacturers' finished products, the multi-level structure of items they are built from, the organisations and facilities that supply each item at every tier, where those facilities are, the shipments that move material between them, and the specifications and certificates suppliers are held to. It answers which products a supplier or site outage cuts off, which deep-tier suppliers a product depends on without an alternative, how a component reaches a plant, where a product's supply is concentrated geographically, and where certification lapses along the chain. Adapted from the Industrial Ontology Foundry (IOF) Core, Supply Chain and Certification ontologies, release 202603.",
+  "nodes": {
+    "Organization": {
+      "label": "Organization",
+      "description": "A business organisation in the supply network: a manufacturer of finished products, a supplier of items at any tier, or a party that serves the network, such as a carrier or a certifying body. One node per organisation, whatever roles it plays; the roles show in its relationships.",
+      "aliases": [
+        "Business organization",
+        "Trading partner",
+        "Vendor"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/Organization",
+      "properties": {
+        "organizationId": {
+          "type": "STRING",
+          "key": true,
+          "reference": "https://spec.industrialontologies.org/ontology/construct/OrganizationIdentifier",
+          "description": "Identifier of the organisation, stable across source systems; in the user's data often a supplier or vendor number, a DUNS number or an LEI. e.g. `ORG-0063`."
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Trading name of the organisation. Not guaranteed unique; match on organizationId. e.g. `Galarix Modules`."
+        },
+        "kind": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "manufacturer",
+            "supplier",
+            "service provider",
+            "carrier",
+            "freight forwarder",
+            "distributor",
+            "wholesaler",
+            "retailer",
+            "certifying body"
+          ],
+          "description": "The organisation's principal role in the network, named after IOF's agent classes: manufacturer (makes and sells finished products), supplier (sells items to others in the network), service provider, carrier (transports shipments), freight forwarder, distributor, wholesaler, retailer, or certifying body (grants certificates). An organisation with several roles carries the one the network relies on most. e.g. `supplier`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Facility": {
+      "label": "Facility",
+      "description": "A fixed industrial site operated by one organisation: a factory where items are made, or a warehouse or distribution center where material is stored and consolidated. Facilities are where disruptions strike and where shipments start and end.",
+      "aliases": [
+        "Site",
+        "Plant",
+        "Manufacturing plant"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/Facility",
+      "properties": {
+        "facilityId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the facility, stable across source systems. e.g. `FAC-0040`."
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the facility as the operating organisation uses it. e.g. `Fenulor Beraetra Plant`."
+        },
+        "kind": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "factory",
+            "storage facility",
+            "distribution center"
+          ],
+          "description": "Kind of facility, from IOF's facility classes: factory (designed for manufacturing, also called a plant), storage facility (designed to store materials or goods), or distribution center (a storage facility holding manufactured goods for onward distribution). e.g. `factory`."
+        },
+        "gln": {
+          "type": "STRING",
+          "pattern": "^[0-9]{13}$",
+          "reference": "https://spec.industrialontologies.org/ontology/construct/GlobalLocationNumber",
+          "description": "GS1 Global Location Number that identifies the facility to trading partners: 13 digits made of a GS1 company prefix, a location reference and a mod-10 check digit. Optional. e.g. `0200001002809`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": -130
+        }
+      }
+    },
+    "Location": {
+      "label": "Location",
+      "description": "A named geographic area at any level — a city, a province or state, a country, a trade region — arranged in a containment hierarchy by PART_OF. Facilities sit at the most specific level known, and analysis rolls up to whichever level matters.",
+      "aliases": [
+        "Geography",
+        "Region",
+        "Geospatial site"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/GeospatialSite",
+      "properties": {
+        "locationId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the location, stable across source systems. e.g. `LOC-0072`."
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the area. Not unique across levels or countries; match on locationId. e.g. `Draarath`."
+        },
+        "kind": {
+          "type": "STRING",
+          "must_exist": true,
+          "description": "Level of the area in the containment hierarchy, as a lower-case term. The reference ontology expects `city`, `province`, `country` and `trade region`, from most to least specific; a user's geography may add others, such as a district or an economic zone. e.g. `city`."
+        },
+        "isSanctioned": {
+          "type": "BOOLEAN",
+          "description": "Whether trade restrictions tracked by the user's compliance screening apply to this area. The flag covers everything the area contains: a facility is in a sanctioned area when any location on its PART_OF chain carries true. e.g. `false`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": -130
+        }
+      }
+    },
+    "Item": {
+      "label": "Item",
+      "description": "A part number in the product structure: a finished product a manufacturer sells, an assembly, a component or a raw material. One node per item type, not per physical unit; COMPONENT_OF links build the multi-level bill of materials beneath each product.",
+      "aliases": [
+        "Part",
+        "Material",
+        "SKU",
+        "Trade item"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/MaterialTradeItem",
+      "properties": {
+        "itemId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the item, such as a part or material number, stable across source systems. e.g. `ITM-00342`."
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Descriptive name of the item. e.g. `Gasket G-2818`."
+        },
+        "kind": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "raw material",
+            "material component",
+            "assembly",
+            "material product"
+          ],
+          "description": "Role of the item in the product structure, from IOF Core's material classes: material product (a finished good offered for sale), assembly (two or more components physically joined), material component (a part built into something else), or raw material (bought in to be transformed into components or products). e.g. `material component`."
+        },
+        "unitOfMeasure": {
+          "type": "STRING",
+          "description": "Unit in which quantities of the item are counted, consumed and shipped, as a lower-case unit name: `each` for discrete parts, `kg` for bulk materials, `m` for wire and cable. e.g. `each`."
+        },
+        "productFamily": {
+          "type": "STRING",
+          "description": "Product family a finished product belongs to, used to group models built on a shared platform; empty on every item that is not a material product. e.g. `Electric bicycle`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "Shipment": {
+      "label": "Shipment",
+      "description": "A consignment dispatched from one facility and delivered to another under one dispatch: the event record showing that a supply flow is active along a particular lane. A shipment may carry several items.",
+      "aliases": [
+        "Consignment",
+        "Delivery"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/Shipment",
+      "properties": {
+        "shipmentId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the shipment, such as a dispatch advice or bill of lading number. e.g. `SHP-000052`."
+        },
+        "shippedDate": {
+          "type": "ZONED DATETIME",
+          "must_exist": true,
+          "description": "Date the shipment left the ship-from facility, held at midnight UTC; only the calendar date carries meaning. e.g. `2026-03-27T00:00:00Z`."
+        },
+        "deliveredDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the shipment was received at the ship-to facility, held at midnight UTC; absent while it is still in transit. e.g. `2026-04-26T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": -130
+        }
+      }
+    },
+    "Specification": {
+      "label": "Specification",
+      "description": "A specification document. A design specification prescribes one item: its drawing, materials, tolerances and performance. A requirement specification is a standard or customer requirement that organisations are certified against, such as a quality management system standard. Design specifications point at the requirement specifications their suppliers must meet.",
+      "aliases": [
+        "Standard",
+        "Drawing",
+        "Technical specification"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/RequirementSpecification",
+      "properties": {
+        "specificationId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the specification, such as a document number. e.g. `SPEC-00038`."
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Title of the specification, with its revision where it has one. e.g. `Design specification FA-1394 rev D`."
+        },
+        "kind": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "design specification",
+            "requirement specification"
+          ],
+          "description": "Kind of specification, from IOF Core: design specification (prescribes what one man-made item must be) or requirement specification (a set of requirements an organisation or its processes must meet, against which certificates are granted). e.g. `design specification`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 130
+        }
+      }
+    },
+    "Certificate": {
+      "label": "Certificate",
+      "description": "A certificate granted to an organisation by a certifying body, as proof that an audit found the organisation meets a requirement specification. It counts as current only on dates inside its validity period; an organisation renews by being granted a new certificate, and the expired one stays on record.",
+      "aliases": [
+        "Certification",
+        "Compliance certificate"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/Certificate",
+      "properties": {
+        "certificateId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the certificate, as issued or as recorded. e.g. `CERT-00038`."
+        },
+        "validFrom": {
+          "type": "ZONED DATETIME",
+          "description": "First date on which the certificate is valid, held at midnight UTC; only the calendar date carries meaning. e.g. `2024-08-23T00:00:00Z`."
+        },
+        "validUntil": {
+          "type": "ZONED DATETIME",
+          "must_exist": true,
+          "description": "Last date on which the certificate is valid, held at midnight UTC. After it the holder is uncertified against the requirement specification unless a later certificate covers the date. e.g. `2027-08-22T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 130
+        }
+      }
+    }
+  },
+  "relationships": {
+    "operates": {
+      "type": "OPERATES",
+      "description": "The organisation operates the facility: it runs the site, and what the site makes is the organisation's to supply. Every facility is operated by exactly one organisation; an organisation may operate many facilities, or none, as a carrier or certifying body often does.",
+      "aliases": [
+        "Runs"
+      ],
+      "from": {
+        "node": "Organization"
+      },
+      "to": {
+        "node": "Facility",
+        "count": 1
+      }
+    },
+    "locatedAt": {
+      "type": "LOCATED_AT",
+      "description": "The facility stands in the location, normally the most specific level known, such as a city. Every facility is located at exactly one location; a location may hold many facilities, or none.",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/GeospatialLocation",
+      "from": {
+        "node": "Facility",
+        "count": 1
+      },
+      "to": {
+        "node": "Location"
+      }
+    },
+    "partOf": {
+      "type": "PART_OF",
+      "description": "The location lies within a larger one: a city within a province, a province within a country, a country within a trade region. Each location has at most one parent and may contain many. The hierarchy is acyclic by construction.",
+      "aliases": [
+        "Within",
+        "Contained in"
+      ],
+      "from": {
+        "node": "Location",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Location"
+      }
+    },
+    "supplies": {
+      "type": "SUPPLIES",
+      "description": "The organisation is an approved source of the item for the network's manufacturers: the standing supply relationship, as opposed to any one delivery. An item may have several suppliers (multi-sourced), one (single-sourced) or none recorded; an organisation may supply many items. Expected to be backed by a facility of the organisation that PRODUCES the item.",
+      "aliases": [
+        "Sources",
+        "Approved source of",
+        "Supply relationship"
+      ],
+      "from": {
+        "node": "Organization"
+      },
+      "to": {
+        "node": "Item"
+      },
+      "properties": {
+        "tier": {
+          "type": "INTEGER",
+          "must_exist": true,
+          "description": "Supply tier at which the organisation supplies this item, counted from the manufacturer of the finished products: 1 for items delivered straight to the manufacturer, 2 for items delivered to a tier-1 supplier, and so on down the chain. An item is expected to sit at one tier in every product that uses it. e.g. `2`."
+        },
+        "share": {
+          "type": "FLOAT",
+          "description": "Fraction of the item's supply volume allocated to this organisation, from 0 to 1; the shares of all of an item's suppliers sum to 1. e.g. `0.52`."
+        }
+      }
+    },
+    "produces": {
+      "type": "PRODUCES",
+      "description": "The facility makes the item: it is a production site, and so a physical source, for that item. An item may be produced at several facilities, of one organisation or several; a facility may produce many items. A finished product is produced at its manufacturer's plant.",
+      "aliases": [
+        "Makes",
+        "Manufactures",
+        "Production site of"
+      ],
+      "from": {
+        "node": "Facility"
+      },
+      "to": {
+        "node": "Item"
+      }
+    },
+    "componentOf": {
+      "type": "COMPONENT_OF",
+      "description": "The item is built into the parent item: one link of the multi-level bill of materials, read from the component up to the assembly or product that consumes it. A component may go into many parents and a parent has many components. Acyclic: no item is, directly or through others, a component of itself.",
+      "aliases": [
+        "Part of",
+        "Used in",
+        "Bill of materials line"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/componentPartOfAtSomeTime",
+      "from": {
+        "node": "Item"
+      },
+      "to": {
+        "node": "Item"
+      },
+      "properties": {
+        "quantity": {
+          "type": "FLOAT",
+          "description": "Quantity of the component consumed per one unit of the parent, in the component's unitOfMeasure. e.g. `6`."
+        }
+      }
+    },
+    "specifiedBy": {
+      "type": "SPECIFIED_BY",
+      "description": "The item is prescribed by this design specification. Each item has at most one current design specification; a design specification normally prescribes one item.",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/prescribedBy",
+      "from": {
+        "node": "Item",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Specification"
+      }
+    },
+    "requires": {
+      "type": "REQUIRES",
+      "description": "The design specification requires every supplier of its item to hold a current certificate against this requirement specification. A design specification may require several requirement specifications, or none; a requirement specification is required by many design specifications.",
+      "aliases": [
+        "Calls for",
+        "Mandates certification to"
+      ],
+      "from": {
+        "node": "Specification"
+      },
+      "to": {
+        "node": "Specification"
+      }
+    },
+    "hasCertificate": {
+      "type": "HAS_CERTIFICATE",
+      "description": "The organisation holds the certificate. Every certificate is held by exactly one organisation; an organisation may hold many, including the expired predecessors of its current ones.",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/hasCertificate",
+      "from": {
+        "node": "Organization"
+      },
+      "to": {
+        "node": "Certificate",
+        "count": 1
+      }
+    },
+    "certifiesAgainst": {
+      "type": "CERTIFIES_AGAINST",
+      "description": "The certificate attests that its holder meets this requirement specification. Every certificate is granted against exactly one requirement specification; a requirement specification has many certificates.",
+      "aliases": [
+        "Certified to"
+      ],
+      "from": {
+        "node": "Certificate",
+        "count": 1
+      },
+      "to": {
+        "node": "Specification"
+      }
+    },
+    "issuedBy": {
+      "type": "ISSUED_BY",
+      "description": "The certifying body that granted the certificate. Every certificate has exactly one issuer; a certifying body issues many.",
+      "aliases": [
+        "Granted by"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/certificateGrantedBy",
+      "from": {
+        "node": "Certificate",
+        "count": 1
+      },
+      "to": {
+        "node": "Organization"
+      }
+    },
+    "shippedFrom": {
+      "type": "SHIPPED_FROM",
+      "description": "The facility the shipment was dispatched from, its ship-from location. Every shipment has exactly one ship-from facility; a facility dispatches many shipments.",
+      "aliases": [
+        "Ship from",
+        "Dispatched from"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/ShipFromLocation",
+      "from": {
+        "node": "Shipment",
+        "count": 1
+      },
+      "to": {
+        "node": "Facility"
+      }
+    },
+    "shippedTo": {
+      "type": "SHIPPED_TO",
+      "description": "The facility the shipment is delivered to, its ship-to location. Every shipment has exactly one ship-to facility; a facility receives many shipments.",
+      "aliases": [
+        "Ship to",
+        "Delivered to"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/ShipToLocation",
+      "from": {
+        "node": "Shipment",
+        "count": 1
+      },
+      "to": {
+        "node": "Facility"
+      }
+    },
+    "carries": {
+      "type": "CARRIES",
+      "description": "The shipment contains this item. Every shipment carries at least one item; an item travels in many shipments.",
+      "aliases": [
+        "Contains",
+        "Shipment line"
+      ],
+      "from": {
+        "node": "Shipment",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Item"
+      },
+      "properties": {
+        "quantity": {
+          "type": "FLOAT",
+          "description": "Quantity of the item in the shipment, in the item's unitOfMeasure. e.g. `365`."
+        }
+      }
+    },
+    "carriedBy": {
+      "type": "CARRIED_BY",
+      "description": "The carrier that transported the shipment, holding custody of it in transit. A shipment has at most one carrier recorded; a carrier moves many shipments.",
+      "aliases": [
+        "Transported by"
+      ],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/holds",
+      "from": {
+        "node": "Shipment",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Organization"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "locations.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "locationId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "isSanctioned",
+            "type": "string"
+          },
+          {
+            "name": "parentLocationId",
+            "type": "string"
+          }
+        ]
+      },
+      "organizations.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "organizationId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          }
+        ]
+      },
+      "facilities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "facilityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "gln",
+            "type": "string"
+          },
+          {
+            "name": "organizationId",
+            "type": "string"
+          },
+          {
+            "name": "locationId",
+            "type": "string"
+          }
+        ]
+      },
+      "items.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "itemId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "unitOfMeasure",
+            "type": "string"
+          },
+          {
+            "name": "productFamily",
+            "type": "string"
+          },
+          {
+            "name": "specificationId",
+            "type": "string"
+          }
+        ]
+      },
+      "components.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "componentItemId",
+            "type": "string"
+          },
+          {
+            "name": "parentItemId",
+            "type": "string"
+          },
+          {
+            "name": "quantity",
+            "type": "string"
+          }
+        ]
+      },
+      "supplies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "organizationId",
+            "type": "string"
+          },
+          {
+            "name": "itemId",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "type": "string"
+          },
+          {
+            "name": "share",
+            "type": "string"
+          }
+        ]
+      },
+      "produces.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "facilityId",
+            "type": "string"
+          },
+          {
+            "name": "itemId",
+            "type": "string"
+          }
+        ]
+      },
+      "specifications.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "specificationId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          }
+        ]
+      },
+      "specification_requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "specificationId",
+            "type": "string"
+          },
+          {
+            "name": "requiredSpecificationId",
+            "type": "string"
+          }
+        ]
+      },
+      "certificates.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "certificateId",
+            "type": "string"
+          },
+          {
+            "name": "validFrom",
+            "type": "string"
+          },
+          {
+            "name": "validUntil",
+            "type": "string"
+          },
+          {
+            "name": "holderOrganizationId",
+            "type": "string"
+          },
+          {
+            "name": "issuerOrganizationId",
+            "type": "string"
+          },
+          {
+            "name": "specificationId",
+            "type": "string"
+          }
+        ]
+      },
+      "shipments.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "shipmentId",
+            "type": "string"
+          },
+          {
+            "name": "shippedDate",
+            "type": "string"
+          },
+          {
+            "name": "deliveredDate",
+            "type": "string"
+          },
+          {
+            "name": "fromFacilityId",
+            "type": "string"
+          },
+          {
+            "name": "toFacilityId",
+            "type": "string"
+          },
+          {
+            "name": "carrierOrganizationId",
+            "type": "string"
+          }
+        ]
+      },
+      "shipment_items.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "shipmentId",
+            "type": "string"
+          },
+          {
+            "name": "itemId",
+            "type": "string"
+          },
+          {
+            "name": "quantity",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Organization",
+          "table": "organizations.csv",
+          "mode": "MERGE",
+          "key": [
+            "organizationId"
+          ],
+          "properties": {
+            "organizationId": {
+              "column": "organizationId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Facility",
+          "table": "facilities.csv",
+          "mode": "MERGE",
+          "key": [
+            "facilityId"
+          ],
+          "properties": {
+            "facilityId": {
+              "column": "facilityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "gln": {
+              "column": "gln"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Location",
+          "table": "locations.csv",
+          "mode": "MERGE",
+          "key": [
+            "locationId"
+          ],
+          "properties": {
+            "locationId": {
+              "column": "locationId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "isSanctioned": {
+              "column": "isSanctioned"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Item",
+          "table": "items.csv",
+          "mode": "MERGE",
+          "key": [
+            "itemId"
+          ],
+          "properties": {
+            "itemId": {
+              "column": "itemId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "unitOfMeasure": {
+              "column": "unitOfMeasure"
+            },
+            "productFamily": {
+              "column": "productFamily"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Shipment",
+          "table": "shipments.csv",
+          "mode": "MERGE",
+          "key": [
+            "shipmentId"
+          ],
+          "properties": {
+            "shipmentId": {
+              "column": "shipmentId"
+            },
+            "shippedDate": {
+              "column": "shippedDate"
+            },
+            "deliveredDate": {
+              "column": "deliveredDate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Specification",
+          "table": "specifications.csv",
+          "mode": "MERGE",
+          "key": [
+            "specificationId"
+          ],
+          "properties": {
+            "specificationId": {
+              "column": "specificationId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Certificate",
+          "table": "certificates.csv",
+          "mode": "MERGE",
+          "key": [
+            "certificateId"
+          ],
+          "properties": {
+            "certificateId": {
+              "column": "certificateId"
+            },
+            "validFrom": {
+              "column": "validFrom"
+            },
+            "validUntil": {
+              "column": "validUntil"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "operates",
+          "table": "facilities.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Organization",
+            "properties": {
+              "organizationId": {
+                "column": "organizationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Facility",
+            "properties": {
+              "facilityId": {
+                "column": "facilityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "locatedAt",
+          "table": "facilities.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Facility",
+            "properties": {
+              "facilityId": {
+                "column": "facilityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Location",
+            "properties": {
+              "locationId": {
+                "column": "locationId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "partOf",
+          "table": "locations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Location",
+            "properties": {
+              "locationId": {
+                "column": "locationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Location",
+            "properties": {
+              "locationId": {
+                "column": "parentLocationId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "supplies",
+          "table": "supplies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Organization",
+            "properties": {
+              "organizationId": {
+                "column": "organizationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Item",
+            "properties": {
+              "itemId": {
+                "column": "itemId"
+              }
+            }
+          },
+          "properties": {
+            "tier": {
+              "column": "tier"
+            },
+            "share": {
+              "column": "share"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "produces",
+          "table": "produces.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Facility",
+            "properties": {
+              "facilityId": {
+                "column": "facilityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Item",
+            "properties": {
+              "itemId": {
+                "column": "itemId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentOf",
+          "table": "components.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Item",
+            "properties": {
+              "itemId": {
+                "column": "componentItemId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Item",
+            "properties": {
+              "itemId": {
+                "column": "parentItemId"
+              }
+            }
+          },
+          "properties": {
+            "quantity": {
+              "column": "quantity"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "specifiedBy",
+          "table": "items.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Item",
+            "properties": {
+              "itemId": {
+                "column": "itemId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Specification",
+            "properties": {
+              "specificationId": {
+                "column": "specificationId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "requires",
+          "table": "specification_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Specification",
+            "properties": {
+              "specificationId": {
+                "column": "specificationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Specification",
+            "properties": {
+              "specificationId": {
+                "column": "requiredSpecificationId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasCertificate",
+          "table": "certificates.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Organization",
+            "properties": {
+              "organizationId": {
+                "column": "holderOrganizationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Certificate",
+            "properties": {
+              "certificateId": {
+                "column": "certificateId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "certifiesAgainst",
+          "table": "certificates.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Certificate",
+            "properties": {
+              "certificateId": {
+                "column": "certificateId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Specification",
+            "properties": {
+              "specificationId": {
+                "column": "specificationId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "issuedBy",
+          "table": "certificates.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Certificate",
+            "properties": {
+              "certificateId": {
+                "column": "certificateId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Organization",
+            "properties": {
+              "organizationId": {
+                "column": "issuerOrganizationId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "shippedFrom",
+          "table": "shipments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Shipment",
+            "properties": {
+              "shipmentId": {
+                "column": "shipmentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Facility",
+            "properties": {
+              "facilityId": {
+                "column": "fromFacilityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "shippedTo",
+          "table": "shipments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Shipment",
+            "properties": {
+              "shipmentId": {
+                "column": "shipmentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Facility",
+            "properties": {
+              "facilityId": {
+                "column": "toFacilityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "carries",
+          "table": "shipment_items.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Shipment",
+            "properties": {
+              "shipmentId": {
+                "column": "shipmentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Item",
+            "properties": {
+              "itemId": {
+                "column": "itemId"
+              }
+            }
+          },
+          "properties": {
+            "quantity": {
+              "column": "quantity"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "carriedBy",
+          "table": "shipments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Shipment",
+            "properties": {
+              "shipmentId": {
+                "column": "shipmentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Organization",
+            "properties": {
+              "organizationId": {
+                "column": "carrierOrganizationId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

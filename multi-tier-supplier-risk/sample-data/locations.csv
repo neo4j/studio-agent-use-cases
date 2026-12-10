@@ -1,0 +1,134 @@
+locationId,name,kind,isSanctioned,parentLocationId
+LOC-0001,Northern Trade Area,trade region,false,
+LOC-0002,Aldoria,country,false,LOC-0001
+LOC-0003,Belvane,country,false,LOC-0001
+LOC-0004,Corvania,country,false,LOC-0001
+LOC-0005,Western Trade Area,trade region,false,
+LOC-0006,Durmont,country,false,LOC-0005
+LOC-0007,Estrelia,country,false,LOC-0005
+LOC-0008,Galvenor,country,false,LOC-0005
+LOC-0009,Southern Trade Area,trade region,false,
+LOC-0010,Hesperin,country,false,LOC-0009
+LOC-0011,Jorvale,country,false,LOC-0009
+LOC-0012,Kalmara,country,false,LOC-0009
+LOC-0013,Eastern Trade Area,trade region,false,
+LOC-0014,Istrova,country,false,LOC-0013
+LOC-0015,Lunetta,country,false,LOC-0013
+LOC-0016,Morvessa,country,false,LOC-0013
+LOC-0017,Aldoria Plains,province,false,LOC-0002
+LOC-0018,Aldoria Valley,province,false,LOC-0002
+LOC-0019,Aldoria Coast,province,false,LOC-0002
+LOC-0020,Pelevale,city,false,LOC-0017
+LOC-0021,Noriric,city,false,LOC-0017
+LOC-0022,Lunuvale,city,false,LOC-0018
+LOC-0023,Ulaetek,city,false,LOC-0018
+LOC-0024,Rosiowick,city,false,LOC-0019
+LOC-0025,Berurath,city,false,LOC-0019
+LOC-0026,Belvane Plains,province,false,LOC-0003
+LOC-0027,Belvane Lakes,province,false,LOC-0003
+LOC-0028,Belvane North,province,false,LOC-0003
+LOC-0029,Oramar,city,false,LOC-0026
+LOC-0030,Marodan,city,false,LOC-0026
+LOC-0031,Saromar,city,false,LOC-0027
+LOC-0032,Norivin,city,false,LOC-0027
+LOC-0033,Saroven,city,false,LOC-0028
+LOC-0034,Luniotra,city,false,LOC-0028
+LOC-0035,Corvania Valley,province,false,LOC-0004
+LOC-0036,Corvania South,province,false,LOC-0004
+LOC-0037,Corvania Lakes,province,false,LOC-0004
+LOC-0038,Pelisen,city,false,LOC-0035
+LOC-0039,Draivale,city,false,LOC-0035
+LOC-0040,Aloton,city,false,LOC-0036
+LOC-0041,Norogard,city,false,LOC-0036
+LOC-0042,Fenavale,city,false,LOC-0037
+LOC-0043,Yareton,city,false,LOC-0037
+LOC-0044,Durmont Coast,province,false,LOC-0006
+LOC-0045,Durmont North,province,false,LOC-0006
+LOC-0046,Durmont Highlands,province,false,LOC-0006
+LOC-0047,Kelaton,city,false,LOC-0044
+LOC-0048,Berurix,city,false,LOC-0044
+LOC-0049,Ulemar,city,false,LOC-0045
+LOC-0050,Rosegard,city,false,LOC-0045
+LOC-0051,Alionis,city,false,LOC-0045
+LOC-0052,Haraevale,city,false,LOC-0046
+LOC-0053,Pelavale,city,false,LOC-0046
+LOC-0054,Estrelia Valley,province,false,LOC-0007
+LOC-0055,Estrelia Plains,province,false,LOC-0007
+LOC-0056,Estrelia Highlands,province,false,LOC-0007
+LOC-0057,Wenedan,city,false,LOC-0054
+LOC-0058,Haraeric,city,false,LOC-0054
+LOC-0059,Pelesen,city,false,LOC-0054
+LOC-0060,Maritra,city,false,LOC-0055
+LOC-0061,Rosiric,city,false,LOC-0055
+LOC-0062,Lunaerath,city,false,LOC-0056
+LOC-0063,Joremont,city,false,LOC-0056
+LOC-0064,Galvenor South,province,false,LOC-0008
+LOC-0065,Galvenor Highlands,province,false,LOC-0008
+LOC-0066,Galvenor North,province,false,LOC-0008
+LOC-0067,Beraetra,city,false,LOC-0064
+LOC-0068,Marasen,city,false,LOC-0064
+LOC-0069,Toruric,city,false,LOC-0065
+LOC-0070,Marimar,city,false,LOC-0065
+LOC-0071,Coriolor,city,false,LOC-0066
+LOC-0072,Draarath,city,false,LOC-0066
+LOC-0073,Hesperin Coast,province,false,LOC-0010
+LOC-0074,Hesperin Lakes,province,false,LOC-0010
+LOC-0075,Hesperin Highlands,province,false,LOC-0010
+LOC-0076,Isodan,city,false,LOC-0073
+LOC-0077,Wenowick,city,false,LOC-0073
+LOC-0078,Sariorath,city,false,LOC-0074
+LOC-0079,Noraerix,city,false,LOC-0074
+LOC-0080,Elulis,city,false,LOC-0075
+LOC-0081,Joraemont,city,false,LOC-0075
+LOC-0082,Jorvale North,province,false,LOC-0011
+LOC-0083,Jorvale Valley,province,false,LOC-0011
+LOC-0084,Jorvale South,province,false,LOC-0011
+LOC-0085,Isaegard,city,false,LOC-0082
+LOC-0086,Sarorix,city,false,LOC-0082
+LOC-0087,Alioric,city,false,LOC-0083
+LOC-0088,Wenuton,city,false,LOC-0083
+LOC-0089,Draarix,city,false,LOC-0084
+LOC-0090,Sariovale,city,false,LOC-0084
+LOC-0091,Kalmara North,province,false,LOC-0012
+LOC-0092,Kalmara Valley,province,false,LOC-0012
+LOC-0093,Kalmara Plains,province,false,LOC-0012
+LOC-0094,Veruvale,city,false,LOC-0091
+LOC-0095,Isamar,city,false,LOC-0091
+LOC-0096,Quiniric,city,false,LOC-0092
+LOC-0097,Peliodor,city,false,LOC-0092
+LOC-0098,Isigard,city,false,LOC-0092
+LOC-0099,Verutek,city,false,LOC-0093
+LOC-0100,Isoven,city,false,LOC-0093
+LOC-0101,Istrova Coast,province,false,LOC-0014
+LOC-0102,Istrova North,province,false,LOC-0014
+LOC-0103,Istrova South,province,false,LOC-0014
+LOC-0104,Varkesh Territory,province,true,LOC-0014
+LOC-0105,Drainis,city,false,LOC-0101
+LOC-0106,Toriogard,city,false,LOC-0101
+LOC-0107,Fenaegard,city,false,LOC-0102
+LOC-0108,Aliosen,city,false,LOC-0102
+LOC-0109,Elidan,city,false,LOC-0103
+LOC-0110,Yaramont,city,false,LOC-0103
+LOC-0111,Ulidor,city,false,LOC-0104
+LOC-0112,Toraton,city,false,LOC-0104
+LOC-0113,Lunetta Valley,province,false,LOC-0015
+LOC-0114,Lunetta Coast,province,false,LOC-0015
+LOC-0115,Lunetta Plains,province,false,LOC-0015
+LOC-0116,Marorix,city,false,LOC-0113
+LOC-0117,Uluvin,city,false,LOC-0113
+LOC-0118,Coromont,city,false,LOC-0113
+LOC-0119,Torurix,city,false,LOC-0114
+LOC-0120,Weneven,city,false,LOC-0114
+LOC-0121,Jorevale,city,false,LOC-0114
+LOC-0122,Orodan,city,false,LOC-0115
+LOC-0123,Coredan,city,false,LOC-0115
+LOC-0124,Ulotek,city,false,LOC-0115
+LOC-0125,Morvessa Valley,province,false,LOC-0016
+LOC-0126,Morvessa Coast,province,false,LOC-0016
+LOC-0127,Morvessa Lakes,province,false,LOC-0016
+LOC-0128,Quiniowick,city,false,LOC-0125
+LOC-0129,Toraelor,city,false,LOC-0125
+LOC-0130,Rosiolor,city,false,LOC-0126
+LOC-0131,Oriven,city,false,LOC-0126
+LOC-0132,Weneric,city,false,LOC-0127
+LOC-0133,Joramont,city,false,LOC-0127
