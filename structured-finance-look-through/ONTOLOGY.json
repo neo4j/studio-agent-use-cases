@@ -1,0 +1,1215 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "structured-finance-look-through",
+  "version": "1",
+  "name": "Structured Finance: Pool and Tranche Look-through",
+  "description": "A pragmatic reading of the pool-backed securities part of the FIBO Securities (SEC) domain for securitisation look-through: deals (RMBS, ABS, CLO, CDO and CDO squared), the tranches each deal issues with their payment priority and attachment and detachment points, the pools backing each deal, the loans and other deals' tranches each pool holds over time, the residential properties securing mortgage loans, the organisations that originate, service, manage and act as trustee, and the funds that hold tranches. Answers which collateral ultimately backs a tranche through CDO layers, which loans are pledged to more than one live pool, which funds are exposed to delinquent loans in a region, and which servicers dominate the loans beneath a fund's holdings.",
+  "nodes": {
+    "Deal": {
+      "label": "Deal",
+      "description": "A securitisation transaction: an issuing vehicle sells a set of tranches to investors on a closing date, and the cash flows and losses of one or more collateral pools pass to those tranches in order of seniority. Residential mortgage-backed (RMBS), asset-backed (ABS), collateralised loan obligation (CLO) and collateralised debt obligation (CDO) deals all take this shape; a CDO squared is a deal whose pool holds other CDOs' tranches. Every route from a tranche to its collateral passes through its deal.",
+      "aliases": [
+        "Securitisation",
+        "Securitization",
+        "Transaction"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/DebtOffering",
+      "properties": {
+        "dealId": {
+          "type": "STRING",
+          "description": "Identifier of the deal, unique within the dataset and stable across loads. e.g. `DL-03`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the deal as marketed: the issuing trust's or vehicle's shelf name, then the year and series. e.g. `Penwarden Home Loan Trust 2022-1`.",
+          "must_exist": true
+        },
+        "dealType": {
+          "type": "STRING",
+          "description": "Kind of securitisation, named by what its pools hold, following FIBO's pool-backed security classes: RMBS (residential mortgage loans), CMBS (commercial mortgage loans), auto ABS (motor-vehicle loans and leases), credit card ABS (credit card receivables), student loan ABS, home equity ABS (home equity loans and lines), other ABS (any other receivables), CLO (corporate loans), CBO (bonds), ABS CDO (tranches of ABS and MBS deals) or CDO squared (tranches of other CDOs). TODO(review): inferred description. e.g. `RMBS`.",
+          "must_exist": true,
+          "one_of": [
+            "RMBS",
+            "CMBS",
+            "auto ABS",
+            "credit card ABS",
+            "student loan ABS",
+            "home equity ABS",
+            "other ABS",
+            "CLO",
+            "CBO",
+            "ABS CDO",
+            "CDO squared"
+          ]
+        },
+        "closingDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the deal closed and its tranches were issued to investors. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2022-03-17T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Pool": {
+      "label": "Pool",
+      "description": "A pool of debt instruments held as collateral for one deal's tranches: mortgage loans, auto loans, corporate loans, or, for a CDO, tranches of other deals. Constituents join on an inclusion date and may leave on a removal date, so the pool's live collateral is the constituents with no removal date. A deal with several loan groups has one pool per group.",
+      "aliases": [
+        "Collateral pool",
+        "Asset pool",
+        "Loan group"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/DebtPool",
+      "properties": {
+        "poolId": {
+          "type": "STRING",
+          "description": "Identifier of the pool, unique within the dataset and stable across loads. e.g. `POOL-02`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the pool: the deal's name and the loan group or collateral account it describes. e.g. `Quillfield Residential Mortgage Trust 2021-1 Group 2`."
+        },
+        "poolType": {
+          "type": "STRING",
+          "description": "Kind of pool by what it holds, using FIBO's debt pool labels: mortgage pool (loans secured by real estate), home equity line of credit pool, auto debt pool (motor-vehicle loans and leases), credit card account pool (credit card receivables), student loan pool, loan pool (other loans, such as a CLO's corporate loans), bond pool, MBS pool (mortgage-backed securities only), cash ABS pool (asset-backed securities, which may include mortgage-backed ones) or CDO pool (tranches of other CDOs, backing a CDO squared). TODO(review): inferred description. e.g. `mortgage pool`.",
+          "must_exist": true,
+          "one_of": [
+            "mortgage pool",
+            "home equity line of credit pool",
+            "auto debt pool",
+            "credit card account pool",
+            "student loan pool",
+            "loan pool",
+            "bond pool",
+            "MBS pool",
+            "cash ABS pool",
+            "CDO pool"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -65,
+          "y": 115
+        }
+      }
+    },
+    "Security": {
+      "label": "Security",
+      "description": "A tradable financial instrument; in this reference ontology, a tranche: one class of notes or certificates a deal issues, with its own seniority, coupon and share of the losses. A tranche's attachment and detachment points mark the slice of collateral losses it absorbs. A tranche can itself be collateral in a CDO's pool, which is how CDO layers form. FIBO's security class hierarchy is carried as the securityType property.",
+      "aliases": [
+        "Tranche",
+        "Note class",
+        "Financial instrument",
+        "Instrument"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Security",
+      "properties": {
+        "securityId": {
+          "type": "STRING",
+          "description": "Internal identifier of the security, unique within the dataset and stable across loads. Market identifiers (ISIN, CUSIP, SEDOL, FIGI) are separate Identifier nodes, because they can be missing, change or collide. e.g. `SEC-0002`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Descriptive name of the security: issuer short name plus instrument description, in the spirit of an ISO 18774 financial instrument short name. e.g. `Quillfield Residential Mortgage Trust 2021-1 Class M-1`.",
+          "must_exist": true
+        },
+        "securityType": {
+          "type": "STRING",
+          "description": "Kind of security, using FIBO class labels: common share, preferred share, depositary receipt (evidence of deposited shares of another issuer), corporate, government or municipal bond, convertible bond (also exchangeable bonds that convert into another issuer's shares), asset-backed or mortgage-backed security, money market instrument (traded short-term debt), or fund unit (a share of a pooled fund). e.g. `mortgage-backed security`.",
+          "must_exist": true,
+          "one_of": [
+            "common share",
+            "preferred share",
+            "depositary receipt",
+            "corporate bond",
+            "government bond",
+            "municipal bond",
+            "convertible bond",
+            "asset-backed security",
+            "mortgage-backed security",
+            "money market instrument",
+            "fund unit"
+          ]
+        },
+        "currency": {
+          "type": "STRING",
+          "description": "Currency of denomination: the currency of the face amount and coupon for debt, of the nominal value for shares. ISO 4217 alphabetic code. e.g. `USD`.",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "couponRate": {
+          "type": "FLOAT",
+          "description": "Interest rate the issuer promises to pay, as an annual percentage of the face value (5.25 means 5.25% a year). Debt only; empty for shares and fund units. e.g. `5.100`.",
+          "aliases": [
+            "Coupon"
+          ],
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/Bonds/BondCoupon"
+        },
+        "faceAmountOutstanding": {
+          "type": "FLOAT",
+          "description": "Principal amount of the issue outstanding, in units of the security's currency (not thousands or millions). Debt only; empty for shares and fund units. e.g. `9375000`."
+        },
+        "attachmentPoint": {
+          "type": "FLOAT",
+          "description": "Lower boundary of the tranche: the percentage of the deal's total collateral balance at closing that losses must exceed before this tranche bears any, so 10 means the tranches below it absorb the first 10% of losses. 0 for the most junior tranche. TODO(review): inferred description. e.g. `10.00`.",
+          "aliases": [
+            "Credit enhancement",
+            "Subordination"
+          ],
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/hasAttachmentPoint"
+        },
+        "detachmentPoint": {
+          "type": "FLOAT",
+          "description": "Upper boundary of the tranche: the percentage of the deal's total collateral balance at closing at which losses wipe the tranche out; 100 for the most senior tranche. Detachment minus attachment is the tranche's thickness, and a tranche's detachment point is expected to equal the attachment point of the tranche ranked immediately above it. TODO(review): inferred description. e.g. `15.00`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/hasDetachmentPoint"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    },
+    "Loan": {
+      "label": "Loan",
+      "description": "A loan held as collateral in a securitisation pool: a residential mortgage, an auto loan, or a corporate loan in a CLO. It carries its original principal and a servicer snapshot of balance and status as of one date. A mortgage loan is secured by a property; other loans have none. A loan is expected to be live in at most one pool at a time.",
+      "aliases": [
+        "Credit agreement",
+        "Loan account",
+        "Receivable"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+      "properties": {
+        "loanId": {
+          "type": "STRING",
+          "description": "Unique identifier for the loan. e.g. `LN-00002`.",
+          "key": true
+        },
+        "principalAmount": {
+          "type": "FLOAT",
+          "description": "Original principal advanced at origination, in US dollars. For an open-end line, the amount drawn at origination. e.g. `757200.00`.",
+          "must_exist": true
+        },
+        "currentBalance": {
+          "type": "FLOAT",
+          "description": "Outstanding principal in US dollars as of balanceAsOfDate; zero once paid in full. Unpaid interest and fees are not included. e.g. `649925.14`.",
+          "must_exist": true
+        },
+        "balanceAsOfDate": {
+          "type": "ZONED DATETIME",
+          "description": "Calendar date the servicer snapshot (currentBalance and status) was taken, as an ISO 8601 zoned datetime at midnight UTC; only the calendar date carries meaning. e.g. `2026-09-30T00:00:00Z`."
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Servicer-reported status as of balanceAsOfDate, from the oldest unpaid scheduled payment: `current` (none, or under 30 days past due), `delinquent` (30-89 days past due), `in default` (90 days or more), or `paid in full`. e.g. `current`.",
+          "one_of": [
+            "current",
+            "delinquent",
+            "in default",
+            "paid in full"
+          ],
+          "must_exist": true
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -65,
+          "y": 245
+        }
+      }
+    },
+    "Property": {
+      "label": "Property",
+      "description": "A parcel of residential real property pledged as collateral for a mortgage loan in a pool. Its location is what regional exposure is measured by. Several loans can be secured on the same property.",
+      "aliases": [
+        "Real property",
+        "Collateral",
+        "Subject property"
+      ],
+      "properties": {
+        "propertyId": {
+          "type": "STRING",
+          "description": "Unique identifier for the property. e.g. `PR-00002`.",
+          "key": true
+        },
+        "city": {
+          "type": "STRING",
+          "description": "City in which the property lies. e.g. `Raleigh`."
+        },
+        "state": {
+          "type": "STRING",
+          "description": "US state, as its two-letter USPS code. e.g. `NC`.",
+          "pattern": "^[A-Z]{2}$"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -195,
+          "y": 245
+        }
+      }
+    },
+    "LegalEntity": {
+      "label": "LegalEntity",
+      "description": "An organisation that plays a part in a securitisation: it originates the loans that go into a pool, services them, manages a CLO's or CDO's collateral, or acts as a deal's trustee. Roles are relationships, not labels, so one entity can originate and service loans at once.",
+      "aliases": [
+        "Company",
+        "Business entity",
+        "Legal person",
+        "Organisation"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/BusinessEntity",
+      "properties": {
+        "entityId": {
+          "type": "STRING",
+          "description": "Identifier of the legal entity, unique within the dataset and stable across loads. Distinct from the LEI, which not every entity has. e.g. `LE-012`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Registered legal name of the entity, including its legal-form suffix (Ltd, plc, GmbH, LLC, LP). e.g. `Larchgrove Mortgage Services LLC`."
+        },
+        "lei": {
+          "type": "STRING",
+          "description": "ISO 17442 Legal Entity Identifier: 18 alphanumeric characters and two check digits. Empty when the entity has no LEI; only LEI-registered entities report direct and ultimate parents. e.g. `Z9984IYOV4RGN81RVT82`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifier",
+          "pattern": "^[A-Z0-9]{18}[0-9]{2}$"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 115
+        }
+      }
+    },
+    "Fund": {
+      "label": "Fund",
+      "description": "A pooled investment vehicle with a portfolio of holdings: a mutual fund, exchange-traded fund, closed-end fund, hedge fund, fund of funds or pension fund. Here its holdings are tranches, and look-through follows them down to the pools and loans beneath.",
+      "aliases": [
+        "Collective investment vehicle",
+        "Investment fund",
+        "Portfolio"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/CollectiveInvestmentVehicle",
+      "properties": {
+        "fundId": {
+          "type": "STRING",
+          "description": "Identifier of the fund, unique within the dataset and stable across loads. e.g. `FND-06`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the fund. e.g. `Farrowdale Income Builder Fund`.",
+          "must_exist": true
+        },
+        "fundType": {
+          "type": "STRING",
+          "description": "Kind of fund, using FIBO fund class labels: mutual fund (open-end, units issued and redeemed on demand), exchange-traded fund (units traded on an exchange), closed-end investment (fixed number of units after its initial offering), hedge fund (total-return fund, usually for qualified investors), fund of funds (invests mainly in other funds' units) or pension fund. e.g. `mutual fund`.",
+          "one_of": [
+            "mutual fund",
+            "exchange-traded fund",
+            "closed-end investment",
+            "hedge fund",
+            "fund of funds",
+            "pension fund"
+          ]
+        },
+        "baseCurrency": {
+          "type": "STRING",
+          "description": "Currency the fund reports its net assets and holding values in, as an ISO 4217 code. e.g. `USD`.",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "reportingDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date of the holdings snapshot that the fund's HOLDS relationships describe. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2026-09-30T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -260,
+          "y": 0
+        }
+      }
+    }
+  },
+  "relationships": {
+    "trancheOf": {
+      "type": "TRANCHE_OF",
+      "description": "The security is a tranche issued by the deal: one class of the deal's notes or certificates. A tranche belongs to exactly one deal, and a security that is not a tranche has none; a deal issues at least one tranche, usually several ranked by seniority.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/PoolBackedSecurities/Tranche",
+      "from": {
+        "node": "Security",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Deal",
+        "min_count": 1
+      },
+      "properties": {
+        "priority": {
+          "type": "INTEGER",
+          "description": "Rank of the tranche in the deal's order of payment, 1 for the most senior: a higher number is paid later and absorbs losses sooner. Tranches that rank equally (pari passu) share a number. TODO(review): inferred description. e.g. `2`.",
+          "must_exist": true,
+          "aliases": [
+            "Seniority",
+            "Payment priority"
+          ]
+        }
+      }
+    },
+    "backedBy": {
+      "type": "BACKED_BY",
+      "description": "The deal's tranches are backed by the pool: its collections pay the tranches and its losses fall on them, most junior first. A deal is backed by at least one pool, one per loan group; each pool backs exactly one deal.",
+      "aliases": [
+        "Collateralised by"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/isBasedOn",
+      "from": {
+        "node": "Deal",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Pool",
+        "count": 1
+      }
+    },
+    "containsLoan": {
+      "type": "CONTAINS",
+      "description": "The loan is a constituent of the pool from its inclusion date until its removal date. A pool contains many loans. A loan is expected to be live (no removal date) in at most one pool at a time; a loan live in pools of two different deals is double pledged. A loan that leaves a pool keeps the relationship, with its removal date, so the history stays visible.",
+      "aliases": [
+        "Pool constituent"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/PoolConstituent",
+      "from": {
+        "node": "Pool"
+      },
+      "to": {
+        "node": "Loan"
+      },
+      "properties": {
+        "inclusionDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the constituent joined the pool: the cut-off or closing date for original collateral, or the date of a later purchase or substitution. Only the calendar date carries meaning; the time is always midnight UTC. TODO(review): inferred description. e.g. `2021-03-18T00:00:00Z`.",
+          "must_exist": true
+        },
+        "removalDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the constituent left the pool: repaid in full, repurchased by its originator, substituted, or, for a tranche in a CDO's pool, sold by the manager. Empty while it is still in the pool; only constituents with no removal date are live collateral. Only the calendar date carries meaning; the time is always midnight UTC. TODO(review): inferred description. e.g. `2023-08-18T00:00:00Z`."
+        }
+      }
+    },
+    "containsSecurity": {
+      "type": "CONTAINS",
+      "description": "Another deal's tranche is a constituent of the pool backing a CDO: an ABS CDO's pool holds tranches of MBS and ABS deals, and a CDO squared's pool holds tranches of other CDOs. Following these links down is look-through to the collateral beneath; chains are expected to be a few layers deep and never to loop. A tranche may sit in several CDO pools, or none. Expected on every CONTAINS relationship: inclusionDate.",
+      "aliases": [
+        "Pool constituent"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/PoolConstituent",
+      "from": {
+        "node": "Pool"
+      },
+      "to": {
+        "node": "Security"
+      },
+      "properties": {
+        "inclusionDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the constituent joined the pool: the cut-off or closing date for original collateral, or the date of a later purchase or substitution. Only the calendar date carries meaning; the time is always midnight UTC. TODO(review): inferred description. e.g. `2022-06-29T00:00:00Z`."
+        },
+        "removalDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the constituent left the pool: repaid in full, repurchased by its originator, substituted, or, for a tranche in a CDO's pool, sold by the manager. Empty while it is still in the pool; only constituents with no removal date are live collateral. Only the calendar date carries meaning; the time is always midnight UTC. TODO(review): inferred description. e.g. `2024-02-22T00:00:00Z`."
+        }
+      }
+    },
+    "securedBy": {
+      "type": "SECURED_BY",
+      "description": "Records that the loan is secured by a lien on the property. At most one property per loan, and none for a loan not secured on real estate, such as an auto loan or a corporate loan; a property may secure several loans at once.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/LOAN/RealEstateLoans/Mortgages/LoanSecuredByRealEstate",
+      "from": {
+        "node": "Loan",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Property"
+      }
+    },
+    "servicedBy": {
+      "type": "SERVICED_BY",
+      "description": "Records the organisation that services the loan, collecting payments and managing delinquency on behalf of the loan's owner (in a securitisation, the trust). Exactly one servicer per loan, which may be its originator; for a syndicated corporate loan in a CLO, the administrative agent. An organisation may service many loans, or none. TODO(review): inferred description.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/isServicedBy",
+      "from": {
+        "node": "Loan",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "originatedBy": {
+      "type": "ORIGINATED_BY",
+      "description": "Records the organisation that originated the loan (made it, or for a corporate loan arranged it) before it was sold into a securitisation. Exactly one originator per loan; an organisation may originate many loans, or none. TODO(review): inferred description.",
+      "from": {
+        "node": "Loan",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "holds": {
+      "type": "HOLDS",
+      "description": "The fund holds a position in this security at its reporting date. Where the security is another fund's unit, the holding is a look-through link: the fund is exposed to that fund's holdings in proportion to its weight. A fund holds many securities; a security may be held by many funds, or none.",
+      "aliases": [
+        "Position",
+        "Portfolio holding"
+      ],
+      "from": {
+        "node": "Fund"
+      },
+      "to": {
+        "node": "Security"
+      },
+      "properties": {
+        "weightPct": {
+          "type": "FLOAT",
+          "description": "Market value of the position as a percentage of the fund's total net assets (0-100), at the fund's reporting date. Weights of one fund sum to at most 100; the rest is cash and other assets. Look-through weight is the product of weights along a chain of fund units. e.g. `4.52`.",
+          "must_exist": true,
+          "aliases": [
+            "Portfolio weight"
+          ]
+        },
+        "marketValue": {
+          "type": "FLOAT",
+          "description": "Market value of the position at the fund's reporting date, in units of the fund's base currency. e.g. `35721000.00`."
+        }
+      }
+    },
+    "managedBy": {
+      "type": "MANAGED_BY",
+      "description": "The deal's collateral is managed by this organisation, its collateral manager (FIBO's CDO portfolio manager), which buys and sells pool constituents within the deal's rules. A managed CLO or CDO has exactly one; a static deal, such as most RMBS and ABS, has none. A manager may manage many deals.",
+      "aliases": [
+        "Collateral manager",
+        "CDO portfolio manager"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/CollateralizedDebtObligations/CDOPortfolioManager",
+      "from": {
+        "node": "Deal",
+        "max_count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "trusteeOf": {
+      "type": "TRUSTEE_OF",
+      "description": "The organisation acts as the deal's trustee, holding the collateral for the tranche holders and enforcing the deal's terms. Every deal has exactly one trustee here; a trustee may serve many deals. TODO(review): inferred description.",
+      "from": {
+        "node": "LegalEntity"
+      },
+      "to": {
+        "node": "Deal",
+        "count": 1
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "deals.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "dealId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "dealType",
+            "type": "string"
+          },
+          {
+            "name": "closingDate",
+            "type": "string"
+          },
+          {
+            "name": "trusteeId",
+            "type": "string"
+          },
+          {
+            "name": "managerId",
+            "type": "string"
+          }
+        ]
+      },
+      "pools.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "poolId",
+            "type": "string"
+          },
+          {
+            "name": "dealId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "poolType",
+            "type": "string"
+          }
+        ]
+      },
+      "securities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "dealId",
+            "type": "string"
+          },
+          {
+            "name": "priority",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "securityType",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "couponRate",
+            "type": "string"
+          },
+          {
+            "name": "faceAmountOutstanding",
+            "type": "string"
+          },
+          {
+            "name": "attachmentPoint",
+            "type": "string"
+          },
+          {
+            "name": "detachmentPoint",
+            "type": "string"
+          }
+        ]
+      },
+      "loans.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "loanId",
+            "type": "string"
+          },
+          {
+            "name": "originatorId",
+            "type": "string"
+          },
+          {
+            "name": "servicerId",
+            "type": "string"
+          },
+          {
+            "name": "propertyId",
+            "type": "string"
+          },
+          {
+            "name": "principalAmount",
+            "type": "string"
+          },
+          {
+            "name": "currentBalance",
+            "type": "string"
+          },
+          {
+            "name": "balanceAsOfDate",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          }
+        ]
+      },
+      "properties.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "propertyId",
+            "type": "string"
+          },
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "type": "string"
+          }
+        ]
+      },
+      "pool_loans.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "poolId",
+            "type": "string"
+          },
+          {
+            "name": "loanId",
+            "type": "string"
+          },
+          {
+            "name": "inclusionDate",
+            "type": "string"
+          },
+          {
+            "name": "removalDate",
+            "type": "string"
+          }
+        ]
+      },
+      "pool_securities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "poolId",
+            "type": "string"
+          },
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "inclusionDate",
+            "type": "string"
+          },
+          {
+            "name": "removalDate",
+            "type": "string"
+          }
+        ]
+      },
+      "legal_entities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "lei",
+            "type": "string"
+          }
+        ]
+      },
+      "funds.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "fundId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "fundType",
+            "type": "string"
+          },
+          {
+            "name": "baseCurrency",
+            "type": "string"
+          },
+          {
+            "name": "reportingDate",
+            "type": "string"
+          }
+        ]
+      },
+      "holdings.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "fundId",
+            "type": "string"
+          },
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "weightPct",
+            "type": "string"
+          },
+          {
+            "name": "marketValue",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Deal",
+          "table": "deals.csv",
+          "mode": "MERGE",
+          "key": [
+            "dealId"
+          ],
+          "properties": {
+            "dealId": {
+              "column": "dealId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "dealType": {
+              "column": "dealType"
+            },
+            "closingDate": {
+              "column": "closingDate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Pool",
+          "table": "pools.csv",
+          "mode": "MERGE",
+          "key": [
+            "poolId"
+          ],
+          "properties": {
+            "poolId": {
+              "column": "poolId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "poolType": {
+              "column": "poolType"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Security",
+          "table": "securities.csv",
+          "mode": "MERGE",
+          "key": [
+            "securityId"
+          ],
+          "properties": {
+            "securityId": {
+              "column": "securityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "securityType": {
+              "column": "securityType"
+            },
+            "currency": {
+              "column": "currency"
+            },
+            "couponRate": {
+              "column": "couponRate"
+            },
+            "faceAmountOutstanding": {
+              "column": "faceAmountOutstanding"
+            },
+            "attachmentPoint": {
+              "column": "attachmentPoint"
+            },
+            "detachmentPoint": {
+              "column": "detachmentPoint"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Loan",
+          "table": "loans.csv",
+          "mode": "MERGE",
+          "key": [
+            "loanId"
+          ],
+          "properties": {
+            "loanId": {
+              "column": "loanId"
+            },
+            "principalAmount": {
+              "column": "principalAmount"
+            },
+            "currentBalance": {
+              "column": "currentBalance"
+            },
+            "balanceAsOfDate": {
+              "column": "balanceAsOfDate"
+            },
+            "status": {
+              "column": "status"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Property",
+          "table": "properties.csv",
+          "mode": "MERGE",
+          "key": [
+            "propertyId"
+          ],
+          "properties": {
+            "propertyId": {
+              "column": "propertyId"
+            },
+            "city": {
+              "column": "city"
+            },
+            "state": {
+              "column": "state"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "LegalEntity",
+          "table": "legal_entities.csv",
+          "mode": "MERGE",
+          "key": [
+            "entityId"
+          ],
+          "properties": {
+            "entityId": {
+              "column": "entityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "lei": {
+              "column": "lei"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Fund",
+          "table": "funds.csv",
+          "mode": "MERGE",
+          "key": [
+            "fundId"
+          ],
+          "properties": {
+            "fundId": {
+              "column": "fundId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "fundType": {
+              "column": "fundType"
+            },
+            "baseCurrency": {
+              "column": "baseCurrency"
+            },
+            "reportingDate": {
+              "column": "reportingDate"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "trancheOf",
+          "table": "securities.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Deal",
+            "properties": {
+              "dealId": {
+                "column": "dealId"
+              }
+            }
+          },
+          "properties": {
+            "priority": {
+              "column": "priority"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "backedBy",
+          "table": "pools.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Deal",
+            "properties": {
+              "dealId": {
+                "column": "dealId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Pool",
+            "properties": {
+              "poolId": {
+                "column": "poolId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "containsLoan",
+          "table": "pool_loans.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Pool",
+            "properties": {
+              "poolId": {
+                "column": "poolId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Loan",
+            "properties": {
+              "loanId": {
+                "column": "loanId"
+              }
+            }
+          },
+          "properties": {
+            "inclusionDate": {
+              "column": "inclusionDate"
+            },
+            "removalDate": {
+              "column": "removalDate"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "containsSecurity",
+          "table": "pool_securities.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Pool",
+            "properties": {
+              "poolId": {
+                "column": "poolId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "properties": {
+            "inclusionDate": {
+              "column": "inclusionDate"
+            },
+            "removalDate": {
+              "column": "removalDate"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "securedBy",
+          "table": "loans.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Loan",
+            "properties": {
+              "loanId": {
+                "column": "loanId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Property",
+            "properties": {
+              "propertyId": {
+                "column": "propertyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "servicedBy",
+          "table": "loans.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Loan",
+            "properties": {
+              "loanId": {
+                "column": "loanId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "servicerId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "originatedBy",
+          "table": "loans.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Loan",
+            "properties": {
+              "loanId": {
+                "column": "loanId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "originatorId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "holds",
+          "table": "holdings.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Fund",
+            "properties": {
+              "fundId": {
+                "column": "fundId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "properties": {
+            "weightPct": {
+              "column": "weightPct"
+            },
+            "marketValue": {
+              "column": "marketValue"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "managedBy",
+          "table": "deals.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Deal",
+            "properties": {
+              "dealId": {
+                "column": "dealId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "managerId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "trusteeOf",
+          "table": "deals.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "trusteeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Deal",
+            "properties": {
+              "dealId": {
+                "column": "dealId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

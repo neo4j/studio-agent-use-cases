@@ -1,26 +1,26 @@
-# Transmission Grid: IEC CIM and CGMES — Queries
+// # Transmission Grid: IEC CIM and CGMES — Queries
 
-Runnable Cypher for the reference ontology in `ONTOLOGY.json`, simplest first.
+// Runnable Cypher for the reference ontology in `ONTOLOGY.json`, simplest first.
 
-## Prerequisites
+// ## Prerequisites
 
-- Neo4j 5.21 or later (including Aura and 2025.x releases), Cypher 5. The queries use `COUNT {}` and `COLLECT {}` subqueries, and the route query uses a quantified path pattern with `SHORTEST`. No APOC or GDS.
-- The reference ontology imported through the Import flow, either from the bundled sample CSVs or from the user's own grid model mapped onto it. No post-import setup is needed, and no query writes to the database.
-- Every query reads the bus-branch view: a terminal is `CONNECTED_TO` the bus it lands on after switching, and the power flow solution sits on buses (`v`, `angle`) and terminals (`p`, `q`). Queries that read the solution skip buses with no `v`, which are de-energised.
-- Sign conventions follow the reference ontology. A terminal's `p` and `q` are the power flowing from the bus into the equipment, so a generator's terminal is negative. An equipment's own `p` and `q` are set points in the load sign convention, so a generator's output is `-p`.
-- Several queries look a substation up by `name`. Names are not guaranteed unique; where the user's database repeats one, look up by `mRID` instead.
+// - Neo4j 5.21 or later (including Aura and 2025.x releases), Cypher 5. The queries use `COUNT {}`, `COLLECT {}` and `EXISTS {}` subqueries, and the network queries use quantified path patterns, several with `SHORTEST`. No APOC or GDS.
+// - The network queries walk the grid bus to bus: from a bus, through a terminal to a line segment or transformer, and through its other terminal to the next bus. Those that return `p` return the path itself, for display as a graph.
+// - The reference ontology imported through the Import flow, either from the bundled sample CSVs or from the user's own grid model mapped onto it. No post-import setup is needed, and no query writes to the database.
+// - Every query reads the bus-branch view: a terminal is `CONNECTED_TO` the bus it lands on after switching, and the power flow solution sits on buses (`v`, `angle`) and terminals (`p`, `q`). Queries that read the solution skip buses with no `v`, which are de-energised.
+// - Sign conventions follow the reference ontology. A terminal's `p` and `q` are the power flowing from the bus into the equipment, so a generator's terminal is negative. An equipment's own `p` and `q` are set points in the load sign convention, so a generator's output is `-p`.
+// - Several queries look a substation up by `name`. Names are not guaranteed unique; where the user's database repeats one, look up by `mRID` instead.
 
-## Adapting these queries
+// ## Adapting these queries
 
-These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
+// These queries assume the reference ontology in `ONTOLOGY.json`. When the user's database differs — their own ontology, a modified one, or a database that predates this package — the queries are patterns to rebuild, not Cypher to run.
 
-1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
-2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit. A graph loaded straight from CGMES files usually keeps one label per CIM class (`ACLineSegment`, `TopologicalNode`, `SvVoltage`) and CIM association names as relationship types; the aliases in `ONTOLOGY.json` name those counterparts. A node-breaker model with no topological nodes has no bus to read a voltage from until a topology processor has run.
-3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
+// 1. Read the live schema (`CALL db.schema.visualization()`, `SHOW CONSTRAINTS`) rather than assuming the reference ontology applies.
+// 2. Map their labels onto the role map in `SKILL.md`. A role with no counterpart means the pattern below it has no analogue — say so rather than forcing a fit. A graph loaded straight from CGMES files usually keeps one label per CIM class (`ACLineSegment`, `TopologicalNode`, `SvVoltage`) and CIM association names as relationship types; the aliases in `ONTOLOGY.json` name those counterparts. A node-breaker model with no topological nodes has no bus to read a voltage from until a topology processor has run.
+// 3. Rewrite from the pattern, and update the annotation block to describe what the rewritten query actually does.
 
-## Grid overview by region
+// ## Grid overview by region
 
-```cypher
 /*
  * @name           Grid overview by region
  * @description    Lists every region with the region it is part of, its
@@ -34,13 +34,9 @@ These queries assume the reference ontology in `ONTOLOGY.json`. When the user's 
  *                 transformers, generationCapacityMW (sum of maxP of the
  *                 generators in its substations) and loadMW (sum of the
  *                 load set points p in its substations).
- * @usage          The entry point: run it first to see how the grid is
- *                 organised and where generation and demand sit. A
- *                 top-level region counts only what is placed in it
- *                 directly; its parts carry their own counts. A line that
- *                 crosses a regional boundary may belong to no region.
- *                 loadMW is the sum of set points, whether or not the load
- *                 is currently supplied.
+ * @usage          The entry point. A top-level region counts only what is
+ *                 placed in it directly. loadMW sums set points, supplied
+ *                 or not.
  * @tags           overview, region, substation, capacity, demand
  * @sample         Bundled sample data only: returns 4 rows; Eastmark has
  *                 three parts and nothing placed in it directly, and
@@ -60,12 +56,10 @@ RETURN r.name AS region, r.kind AS kind, parent.name AS partOf,
                  WHERE g.generationType IS NOT NULL RETURN sum(g.maxP) AS mw }[0] AS generationCapacityMW,
        COLLECT { MATCH (r)<-[:IN_REGION]-(:Substation)<-[:IN_SUBSTATION]-(:VoltageLevel)<-[:LOCATED_IN]-(ld:Equipment)
                  WHERE ld.kind IN ['ConformLoad', 'NonConformLoad', 'EnergyConsumer'] RETURN sum(ld.p) AS mw }[0] AS loadMW
-ORDER BY kind, region
-```
+ORDER BY kind, region;
 
-## Voltage levels of a substation
+// ## Voltage levels of a substation
 
-```cypher
 /*
  * @name           Voltage levels of a substation
  * @description    For one substation, lists each voltage level with its
@@ -80,12 +74,9 @@ ORDER BY kind, region
  *                 substation, voltageLevel, nominalKV, buses ("name: v kV"
  *                 or "name: de-energised"), equipmentByKind ("kind xN"),
  *                 lineSegments and transformers.
- * @usage          Use to show what a substation holds before drilling into
- *                 loadings or outages. More than one bus in a voltage level
- *                 means an open switch has split it; the buses' voltages
- *                 then differ. Transformers sit in the substation, not in a
- *                 level, so they are found through the buses their
- *                 terminals land on.
+ * @usage          More than one bus in a level means an open switch has
+ *                 split it. Transformers sit in the substation, so they
+ *                 are found through the buses their terminals land on.
  * @tags           substation, voltage level, bus, single-line, inventory
  * @sample         Bundled sample data only: $substation = 'Fenwick' returns
  *                 2 rows; Fenwick 400 kV has two buses, FENWICK4A and
@@ -103,12 +94,10 @@ RETURN s.name AS substation, vl.name AS voltageLevel, vl.nominalVoltage AS nomin
                  RETURN DISTINCT seg.name AS x ORDER BY x } AS lineSegments,
        COLLECT { MATCH (vl)<-[:IN_VOLTAGE_LEVEL]-(:Bus)<-[:CONNECTED_TO]-(:Terminal)-[:OF_EQUIPMENT]->(tr:Equipment {kind: 'PowerTransformer'})
                  RETURN DISTINCT tr.name AS x ORDER BY x } AS transformers
-ORDER BY nominalKV DESC, voltageLevel
-```
+ORDER BY nominalKV DESC, voltageLevel;
 
-## Lines and the substations they connect
+// ## Lines and the substations they connect
 
-```cypher
 /*
  * @name           Lines and the substations they connect
  * @description    Lists every line segment with its line, the line's
@@ -121,11 +110,9 @@ ORDER BY nominalKV DESC, voltageLevel
  *                 nominalKV, km, inService, fromSubstation (terminal 1's
  *                 end) and toSubstation (terminal 2's end). Highest voltage
  *                 first.
- * @usage          Use to read the grid's topology between substations. A
- *                 line with two segments is a double-circuit line: losing
- *                 one circuit leaves the other. A segment with an empty end
- *                 has a terminal that lands on no bus, which is worth
- *                 checking in the source model.
+ * @usage          A line with two segments is a double-circuit line. An
+ *                 empty end means a terminal lands on no bus; check the
+ *                 source model.
  * @tags           line, topology, circuit, substation, EIC
  * @sample         Bundled sample data only: returns 16 rows; Kestrel Moor -
  *                 Harlow Cross and Merrow Bay - Oakhurst have two circuits
@@ -141,12 +128,10 @@ WITH l, r, seg,
 RETURN l.name AS line, l.eic AS eic, r.name AS region, seg.name AS segment,
        seg.nominalVoltage AS nominalKV, seg.length AS km, seg.inService AS inService,
        ends[0] AS fromSubstation, ends[1] AS toSubstation
-ORDER BY nominalKV DESC, line, segment
-```
+ORDER BY nominalKV DESC, line, segment;
 
-## Electrical route between two substations
+// ## Electrical route between two substations
 
-```cypher
 /*
  * @name           Electrical route between two substations
  * @description    Finds the shortest route through the energised network
@@ -163,16 +148,13 @@ ORDER BY nominalKV DESC, line, segment
  * @returns        At most one row: fromSubstation, toSubstation, branches
  *                 (hops), lineSegments (hops that are line segments),
  *                 route (branch names in order), buses (bus names reached,
- *                 in order) and lineKm (summed segment length). No row
- *                 means no energised route exists.
- * @usage          Use to see how two places are electrically connected
- *                 after switching and outages, and to explain why a
- *                 substation is isolated. Shortest means fewest hops, with
- *                 a transformer counting as one, not shortest distance or
- *                 lowest impedance. The walk is bounded at ten hops, a
- *                 starting bound with no strong prior: enough to cross a
- *                 regional grid; raise it for distant substations in a
- *                 large model, at the cost of a wider search.
+ *                 in order), lineKm (summed segment length) and p, the
+ *                 path itself, for display. No row means no energised
+ *                 route exists.
+ * @usage          Shortest means fewest hops (a transformer is one), not
+ *                 distance or impedance. The ten-hop bound has no strong
+ *                 prior; raise it for distant substations in a large
+ *                 model.
  * @tags           route, path, connectivity, topology, SHORTEST
  * @sample         Bundled sample data only: $fromSubstation = 'Brindle',
  *                 $toSubstation = 'Saltmarsh' returns 1 row of 6 branches,
@@ -190,12 +172,62 @@ RETURN a.name AS fromSubstation, b.name AS toSubstation,
        size([z IN e WHERE z.kind = 'ACLineSegment']) AS lineSegments,
        [z IN e | z.name] AS route,
        [z IN y | z.name] AS buses,
-       round(reduce(km = 0.0, z IN e | km + coalesce(z.length, 0.0)), 1) AS lineKm
-```
+       round(reduce(km = 0.0, z IN e | km + coalesce(z.length, 0.0)), 1) AS lineKm, p;
 
-## Substations held by a single circuit
+// ## Alternative routes between two substations
 
-```cypher
+/*
+ * @name           Alternative routes between two substations
+ * @description    Finds the shortest few distinct routes through the
+ *                 energised network between two substations, each a
+ *                 sequence of buses joined by in-service line segments and
+ *                 transformers, with no bus visited twice. Routes that
+ *                 differ only in which parallel circuit they use are
+ *                 counted as one.
+ * @params         fromSubstation - Name of the substation to start from,
+ *                     exactly as stored.
+ *                 toSubstation - Name of the substation to reach, exactly
+ *                     as stored.
+ *                 maxRoutes - How many routes to return. Start at 3: the
+ *                     main route and the next two backups.
+ * @prerequisites  Neo4j 5.21 or later for SHORTEST.
+ * @returns        Up to maxRoutes rows, shortest first: branches (hops),
+ *                 buses (bus names reached, in order), route (branch names
+ *                 of one variant), circuitVariants (how many combinations
+ *                 of parallel circuits give the same buses) and p, one
+ *                 variant's path, for display.
+ * @usage          Use to see how much redundancy lies between two places:
+ *                 a branch that appears in every route is a single point
+ *                 of failure between them, which the branches-whose-loss
+ *                 query confirms. It searches the 16 shortest paths, then
+ *                 drops those that pass back through either end substation
+ *                 or revisit a bus; raise 16 if fewer routes come back
+ *                 than asked for.
+ * @tags           route, path, redundancy, alternative, SHORTEST
+ * @sample         Bundled sample data only: $fromSubstation = 'Harlow
+ *                 Cross', $toSubstation = 'Oakhurst', $maxRoutes = 3
+ *                 returns 3 rows: 2 branches via FENWICK4B; 3 via
+ *                 GREYSTONE4 and MERROW4 (2 circuit variants); 4 via
+ *                 ASHCOMBE2 and FENWICK2.
+ */
+MATCH p = SHORTEST 16
+      (a:Substation {name: $fromSubstation})<-[:IN_SUBSTATION]-(:VoltageLevel)<-[:IN_VOLTAGE_LEVEL]-(:Bus)
+      ((x:Bus)<-[:CONNECTED_TO]-(t1:Terminal)-[:OF_EQUIPMENT]->(e:Equipment)<-[:OF_EQUIPMENT]-(t2:Terminal)-[:CONNECTED_TO]->(y:Bus)
+         WHERE e.kind IN ['ACLineSegment', 'PowerTransformer'] AND e.inService
+               AND t1.connected AND t2.connected AND x <> y){1,10}
+      (:Bus)-[:IN_VOLTAGE_LEVEL]->(:VoltageLevel)-[:IN_SUBSTATION]->(b:Substation {name: $toSubstation})
+WITH a, b, p, x, y, e
+WHERE none(n IN x[1..] WHERE EXISTS { (n)-[:IN_VOLTAGE_LEVEL]->(:VoltageLevel)-[:IN_SUBSTATION]->(a) })
+  AND none(n IN y[..-1] WHERE EXISTS { (n)-[:IN_VOLTAGE_LEVEL]->(:VoltageLevel)-[:IN_SUBSTATION]->(b) })
+  AND size(y) + 1 = size(reduce(seen = [x[0]], n IN y | CASE WHEN n IN seen THEN seen ELSE seen + n END))
+WITH p, [n IN y | n.name] AS buses, [r IN e | r.name] AS route
+WITH buses, collect(route) AS routes, collect(p) AS paths
+RETURN size(buses) AS branches, buses, routes[0] AS route, size(routes) AS circuitVariants, paths[0] AS p
+ORDER BY branches, buses
+LIMIT $maxRoutes;
+
+// ## Substations held by a single circuit
+
 /*
  * @name           Substations held by a single circuit
  * @description    Counts, for every substation, the in-service line
@@ -211,12 +243,10 @@ RETURN a.name AS fromSubstation, b.name AS toSubstation,
  *                 inServiceCircuits, lines ("far substation (segment)",
  *                 marked when out of service), generation ("name maxP MW")
  *                 and load ("name p MW"). Fewest circuits first.
- * @usage          A structural N-1 screen: it counts circuits, not
- *                 capacity, and does not run a contingency power flow. A
- *                 double-circuit line counts as two, because each circuit
- *                 can carry the substation alone if rated to. A
- *                 substation with zero in-service circuits is already
- *                 isolated. Raise maxCircuits to 2 to see N-2 exposure.
+ * @usage          Counts line circuits, not capacity; a double-circuit
+ *                 line counts as two. Zero means already isolated. The
+ *                 branches-whose-loss query also catches single
+ *                 transformers.
  * @tags           N-1, contingency, radial, security, connectivity
  * @sample         Bundled sample data only: $maxCircuits = 1 returns 4
  *                 rows: Wexley with 0 circuits, then Brindle, Saltmarsh and
@@ -243,12 +273,110 @@ RETURN s.name AS substation, size(circuits) AS inServiceCircuits,
        COLLECT { MATCH (s)<-[:IN_SUBSTATION]-(:VoltageLevel)<-[:LOCATED_IN]-(ld:Equipment)
                  WHERE ld.kind IN ['ConformLoad', 'NonConformLoad', 'EnergyConsumer']
                  RETURN ld.name + ' ' + toString(ld.p) + ' MW' AS x ORDER BY x } AS load
-ORDER BY inServiceCircuits, substation
-```
+ORDER BY inServiceCircuits, substation;
 
-## Loading against operational limits
+// ## Branches whose loss splits the network
 
-```cypher
+/*
+ * @name           Branches whose loss splits the network
+ * @description    For every in-service line segment and transformer,
+ *                 checks whether its two buses stay connected through the
+ *                 rest of the energised network without it, and returns
+ *                 those that do not: branches whose loss alone separates
+ *                 part of the grid.
+ * @params         None
+ * @prerequisites  Neo4j 5.21 or later for SHORTEST.
+ * @returns        One row per such branch: branch, kind, fromSubstation,
+ *                 fromBus, toSubstation, toBus, and p, the branch with its
+ *                 two terminals and buses, for display. Line segments
+ *                 first.
+ * @usage          The topological N-1 check: it counts transformers as
+ *                 well as lines, so it also finds a substation fed through
+ *                 a single transformer, which the circuit count misses. A
+ *                 generator's step-up transformer always appears, because
+ *                 losing it disconnects only the generator; read those as
+ *                 expected. Follow up with the trip query to see what a
+ *                 branch cuts off. It runs one shortest-path search per
+ *                 branch, bounded at 30 hops; on a large model, run it on
+ *                 one region at a time.
+ * @tags           N-1, bridge, contingency, single point of failure, topology
+ * @sample         Bundled sample data only: returns 10 rows: line segments
+ *                 Fenwick - Brindle 1, Oakhurst - Calder 1, Saltmarsh -
+ *                 Calder 1 and Tarn Valley - Ashcombe 1, then six
+ *                 transformers, among them Oakhurst SGT1.
+ */
+MATCH p = (x:Bus)<-[:CONNECTED_TO]-(t1:Terminal {sequenceNumber: 1})-[:OF_EQUIPMENT]->(e:Equipment)
+          <-[:OF_EQUIPMENT]-(t2:Terminal {sequenceNumber: 2})-[:CONNECTED_TO]->(y:Bus)
+WHERE e.kind IN ['ACLineSegment', 'PowerTransformer'] AND e.inService
+  AND t1.connected AND t2.connected AND x <> y
+WITH p, e, x, y
+WHERE NOT EXISTS {
+  MATCH SHORTEST 1 (x)
+        ((a:Bus)<-[:CONNECTED_TO]-(u1:Terminal)-[:OF_EQUIPMENT]->(f:Equipment)<-[:OF_EQUIPMENT]-(u2:Terminal)-[:CONNECTED_TO]->(c:Bus)
+           WHERE f.kind IN ['ACLineSegment', 'PowerTransformer'] AND f.inService
+                 AND u1.connected AND u2.connected AND a <> c AND f <> e){1,30}
+        (y) }
+MATCH (x)-[:IN_VOLTAGE_LEVEL]->(:VoltageLevel)-[:IN_SUBSTATION]->(sx:Substation),
+      (y)-[:IN_VOLTAGE_LEVEL]->(:VoltageLevel)-[:IN_SUBSTATION]->(sy:Substation)
+RETURN e.name AS branch, e.kind AS kind, sx.name AS fromSubstation, x.name AS fromBus,
+       sy.name AS toSubstation, y.name AS toBus, p
+ORDER BY kind, branch;
+
+// ## What a branch trip cuts off
+
+/*
+ * @name           What a branch trip cuts off
+ * @description    Takes one line segment or transformer out, finds every
+ *                 bus still reachable from a reference bus through the
+ *                 rest of the energised network, and returns the energised
+ *                 buses that are not, with the load and generation on
+ *                 them.
+ * @params         branch - Name of the line segment or transformer to
+ *                     trip, exactly as stored.
+ *                 referenceBus - Name of a bus that stays energised: start
+ *                     with the power flow's reference bus, the one whose
+ *                     angle is 0, or a bus at the largest power station.
+ * @prerequisites  Neo4j 5.21 or later for SHORTEST.
+ * @returns        One row: tripped, substationsCutOff, busesCutOff,
+ *                 loadCutOffMW (in-service load set points on them) and
+ *                 generationCutOffMW (in-service generator output on them).
+ *                 Empty lists and zeros mean the trip cuts nothing off; no
+ *                 row means the branch or reference bus name did not match.
+ * @usage          A topological contingency check, not a contingency power
+ *                 flow: it says what loses its connection, not whether the
+ *                 rest stays within limits. A cut-off part with generation
+ *                 is an island; compare its load and generation to judge
+ *                 whether it could stand alone. The search is bounded at
+ *                 30 hops; a bus further than that from the reference is
+ *                 reported as cut off, so raise the bound on a large model.
+ * @tags           contingency, trip, island, N-1, supply loss
+ * @sample         Bundled sample data only: $branch = 'Oakhurst - Calder 1',
+ *                 $referenceBus = 'GREYSTONE4' returns 1 row: Saltmarsh
+ *                 and Calder cut off, 780.0 MW of load and 310.0 MW of
+ *                 generation.
+ */
+MATCH (trip:Equipment {name: $branch}), (ref:Bus {name: $referenceBus})
+OPTIONAL MATCH SHORTEST 1 (ref)
+      ((x:Bus)<-[:CONNECTED_TO]-(t1:Terminal)-[:OF_EQUIPMENT]->(e:Equipment)<-[:OF_EQUIPMENT]-(t2:Terminal)-[:CONNECTED_TO]->(y:Bus)
+         WHERE e.kind IN ['ACLineSegment', 'PowerTransformer'] AND e.inService
+               AND t1.connected AND t2.connected AND x <> y AND e <> trip){1,30}
+      (b:Bus)
+WITH trip, ref, collect(DISTINCT b) AS reached
+WITH trip, [ref] + reached AS stillConnected
+OPTIONAL MATCH (lost:Bus)-[:IN_VOLTAGE_LEVEL]->(:VoltageLevel)-[:IN_SUBSTATION]->(s:Substation)
+WHERE lost.v IS NOT NULL AND NOT lost IN stillConnected
+WITH trip, lost, s,
+     COLLECT { MATCH (lost)<-[:CONNECTED_TO]-(:Terminal)-[:OF_EQUIPMENT]->(ld:Equipment)
+               WHERE ld.kind IN ['ConformLoad', 'NonConformLoad', 'EnergyConsumer'] AND ld.inService
+               RETURN sum(ld.p) AS mw }[0] AS loadMW,
+     COLLECT { MATCH (lost)<-[:CONNECTED_TO]-(:Terminal)-[:OF_EQUIPMENT]->(g:Equipment)
+               WHERE g.generationType IS NOT NULL AND g.inService
+               RETURN sum(-g.p) AS mw }[0] AS generationMW
+RETURN trip.name AS tripped, collect(DISTINCT s.name) AS substationsCutOff, collect(lost.name) AS busesCutOff,
+       sum(loadMW) AS loadCutOffMW, sum(generationMW) AS generationCutOffMW;
+
+// ## Loading against operational limits
+
 /*
  * @name           Loading against operational limits
  * @description    For every limit monitored at a terminal, computes the
@@ -266,14 +394,10 @@ ORDER BY inServiceCircuits, substation
  *                 durationS (acceptableDuration, empty for permanent),
  *                 quantity, flow (in the limit's unit), limitValue and
  *                 loadingPercent. Most loaded first.
- * @usage          The core post-power-flow check. Current is
- *                 sqrt(p^2 + q^2) / (sqrt(3) * v) * 1000, with p in MW, q in
- *                 Mvar and v in kV phase to phase. A patl row above 100 is
- *                 an overload; if the same terminal's tatl is still below
- *                 100, the overload is tolerable for acceptableDuration
- *                 seconds. Voltage limits, and terminals with no solved
- *                 flow or on a de-energised bus, are skipped. The flows
- *                 are one study's results, not measurements.
+ * @usage          Current is sqrt(p^2 + q^2) / (sqrt(3) * v) * 1000 (MW,
+ *                 Mvar, kV). A patl row above 100 is an overload, tolerable
+ *                 for acceptableDuration seconds if the tatl is still below
+ *                 100. Voltage limits and unsolved terminals are skipped.
  * @tags           loading, overload, limit, PATL, TATL, power flow
  * @sample         Bundled sample data only: $minLoadingPercent = 80
  *                 returns 6 rows, led by Oakhurst - Calder 1's PATL at both
@@ -297,12 +421,10 @@ WHERE loading >= $minLoadingPercent
 RETURN e.name AS equipment, e.kind AS kind, t.name AS terminal,
        lim.kind AS limitKind, lim.acceptableDuration AS durationS, lim.quantity AS quantity,
        round(flow, 1) AS flow, lim.value AS limitValue, round(loading, 1) AS loadingPercent
-ORDER BY loadingPercent DESC, equipment, terminal
-```
+ORDER BY loadingPercent DESC, equipment, terminal;
 
-## Bus voltages outside or near their limits
+// ## Bus voltages outside or near their limits
 
-```cypher
 /*
  * @name           Bus voltages outside or near their limits
  * @description    Compares every energised bus's solved voltage with its
@@ -318,13 +440,10 @@ ORDER BY loadingPercent DESC, equipment, terminal
  *                 kV (solved v), lowLimit, highLimit, percentOfNominal and
  *                 status (below low limit, above high limit, near low
  *                 limit, near high limit). Violations first.
- * @usage          Use after a power flow to find voltage problems. A low
- *                 voltage usually points to heavy reactive demand, a weak
- *                 or long feed, missing reactive support or a transformer
- *                 tap that cannot reach its target; follow up with the
- *                 out-of-service and voltage-target queries. Levels with no
- *                 voltage limits are skipped, and so are de-energised
- *                 buses.
+ * @usage          A low voltage usually means heavy reactive demand, a
+ *                 weak feed, missing reactive support or a tap that cannot
+ *                 reach its target; follow up with the outage and
+ *                 voltage-target queries. De-energised buses are skipped.
  * @tags           voltage, limit, power flow, reactive power
  * @sample         Bundled sample data only: $marginPercent = 2 returns 2
  *                 rows: BRINDLE2 at 194.2 kV, below its 198.0 kV limit, and
@@ -344,12 +463,10 @@ WHERE status IS NOT NULL
 RETURN s.name AS substation, vl.name AS voltageLevel, b.name AS bus, b.v AS kV,
        vl.lowVoltageLimit AS lowLimit, vl.highVoltageLimit AS highLimit,
        round(100.0 * b.v / vl.nominalVoltage, 1) AS percentOfNominal, status
-ORDER BY status STARTS WITH 'near', substation, bus
-```
+ORDER BY status STARTS WITH 'near', substation, bus;
 
-## Generators, their dispatch and grid connection
+// ## Generators, their dispatch and grid connection
 
-```cypher
 /*
  * @name           Generators, their dispatch and grid connection
  * @description    Lists every generator with its primary energy source,
@@ -365,12 +482,9 @@ ORDER BY status STARTS WITH 'near', substation, bus
  *                 dispatch (out of service, above maxP, below minP, within
  *                 range), stepUpTransformer, gridBus and gridKV. Flagged
  *                 dispatch first.
- * @usage          Use to see where generation feeds the grid and to catch
- *                 set points a unit cannot hold. Output is -p because
- *                 equipment set points use the load sign convention. A unit
- *                 at zero output is treated as off, not below minP. A
- *                 generator connected straight to a grid bus has no
- *                 step-up transformer and returns nulls there.
+ * @usage          Output is -p (load sign convention). A unit at zero
+ *                 output counts as off, not below minP. A generator with no
+ *                 step-up transformer returns nulls there.
  * @tags           generation, dispatch, generator, step-up transformer, capacity
  * @sample         Bundled sample data only: returns 5 rows; Tarn Valley G1
  *                 is above maxP (262.0 of 250.0 MW) and Kestrel Moor G1 is
@@ -393,12 +507,57 @@ RETURN g.name AS generator, g.kind AS kind, g.generationType AS generationType, 
          ELSE 'within range'
        END AS dispatch,
        tr.name AS stepUpTransformer, hv.name AS gridBus, hv.nominalVoltage AS gridKV
-ORDER BY dispatch = 'within range', generator
-```
+ORDER BY dispatch = 'within range', generator;
 
-## Transformers off their voltage target
+// ## Supply paths into a bus
 
-```cypher
+/*
+ * @name           Supply paths into a bus
+ * @description    Walks back from a bus against the solved active power
+ *                 flow, only through in-service line segments and
+ *                 transformers carrying power towards it, until it reaches
+ *                 a bus with a generator or an external injection. Returns
+ *                 each distinct supply path, with its smallest flow.
+ * @params         bus - Name of the bus to trace, exactly as stored; a
+ *                     load's bus is the usual choice.
+ * @prerequisites  None beyond the imported reference ontology.
+ * @returns        One row per source and route: source, sourceKind, hops,
+ *                 buses (source to the traced bus, in order), branches,
+ *                 circuitVariants (parallel-circuit combinations with the
+ *                 same buses), bottleneckMW (the smallest active power
+ *                 entering any branch on the route) and p, one variant's
+ *                 path, for display.
+ * @usage          Shows where a bus's power arrives from in this
+ *                 solution and along which routes. It follows the
+ *                 direction of flow, which a power flow fixes; it does not
+ *                 say how much of any one generator's output reaches the
+ *                 bus, which physics leaves undefined. A small
+ *                 bottleneckMW marks a route that carries little. Walks
+ *                 are bounded at eight hops; raise it if a known source is
+ *                 missing.
+ * @tags           power flow, supply, upstream, path, tracing
+ * @sample         Bundled sample data only: $bus = 'BRINDLE2' returns 9
+ *                 rows: 2 routes from the Greystone interconnector, 1 from
+ *                 Kestrel Moor G1 and 3 each from Merrow Bay U1 and U2.
+ */
+MATCH p = (target:Bus {name: $bus})
+      ((y:Bus)<-[:CONNECTED_TO]-(tIn:Terminal)-[:OF_EQUIPMENT]->(e:Equipment)<-[:OF_EQUIPMENT]-(tOut:Terminal)-[:CONNECTED_TO]->(x:Bus)
+         WHERE e.kind IN ['ACLineSegment', 'PowerTransformer'] AND e.inService
+               AND tIn.p < 0 AND tOut.p > 0){1,8}
+      (src:Bus)
+MATCH (src)<-[:CONNECTED_TO]-(:Terminal)-[:OF_EQUIPMENT]->(g:Equipment)
+WHERE g.inService AND g.p < 0
+  AND (g.generationType IS NOT NULL OR g.kind IN ['ExternalNetworkInjection', 'EquivalentInjection'])
+WITH g, p, e,
+     reverse([n IN x | n.name]) + target.name AS buses,
+     reduce(m = tOut[0].p, t IN tOut | CASE WHEN t.p < m THEN t.p ELSE m END) AS bottleneck
+WITH g, buses, collect(reverse([r IN e | r.name])) AS routes, collect(p) AS paths, max(bottleneck) AS bottleneck
+RETURN g.name AS source, g.kind AS sourceKind, size(buses) - 1 AS hops, buses,
+       routes[0] AS branches, size(routes) AS circuitVariants, round(bottleneck, 1) AS bottleneckMW, paths[0] AS p
+ORDER BY source, hops, buses;
+
+// ## Transformers off their voltage target
+
 /*
  * @name           Transformers off their voltage target
  * @description    For every transformer whose tap changer regulates a
@@ -415,12 +574,9 @@ ORDER BY dispatch = 'within range', generator
  *                 transformer, tapStep, targetKV, regulatedBus, actualKV,
  *                 deviationKV (actual minus target) and deviationPercent.
  *                 Largest deviation first.
- * @usage          A transformer far off target usually has its tap
- *                 changer at the end of its range, blocked or in manual
- *                 control; the reference ontology does not carry the tap
- *                 range, so check tapStep against the source model. A low
- *                 regulated voltage also lowers the buses fed from it, so
- *                 read this with the bus voltage query.
+ * @usage          Far off target usually means a tap changer at the end of
+ *                 its range, blocked or in manual; the tap range is not in
+ *                 the reference ontology, so check tapStep at source.
  * @tags           transformer, tap changer, voltage regulation, target
  * @sample         Bundled sample data only: $maxDeviationPercent = 1
  *                 returns 1 row: Oakhurst SGT1, at tap step 0.0, holding
@@ -435,12 +591,10 @@ OPTIONAL MATCH (tr)-[:LOCATED_IN]->(s:Substation)
 RETURN s.name AS substation, tr.name AS transformer, tr.tapStep AS tapStep, tr.targetVoltage AS targetKV,
        b.name AS regulatedBus, b.v AS actualKV, round(deviation, 1) AS deviationKV,
        round(deviationPercent, 2) AS deviationPercent
-ORDER BY deviationPercent DESC
-```
+ORDER BY deviationPercent DESC;
 
-## Out-of-service equipment and abnormal switch states
+// ## Out-of-service equipment and abnormal switch states
 
-```cypher
 /*
  * @name           Out-of-service equipment and abnormal switch states
  * @description    Lists every piece of equipment that is out of service,
@@ -454,11 +608,9 @@ ORDER BY deviationPercent DESC
  *                 inService, open, normalOpen, disconnectedTerminals and
  *                 issues (out of service; open, normally closed; closed,
  *                 normally open; disconnected at a terminal).
- * @usage          Use to explain a study's topology: what has been taken
- *                 out and what has been switched away from normal. A
- *                 normally open switch that is open is normal and not
- *                 returned. An outage usually shows as an out-of-service
- *                 item together with the open switches that isolate it.
+ * @usage          An outage usually shows as an out-of-service item with
+ *                 the open switches that isolate it. An open, normally open
+ *                 switch is normal and not returned.
  * @tags           outage, switching, in service, abnormal state, topology
  * @sample         Bundled sample data only: returns 4 rows: Oakhurst -
  *                 Wexley 1 (out of service and disconnected at terminal
@@ -481,12 +633,10 @@ RETURN e.name AS equipment, e.kind AS kind,
               CASE WHEN NOT e.open AND e.normalOpen THEN 'closed, normally open' END,
               CASE WHEN size(disconnected) > 0 THEN 'disconnected at a terminal' END]
         WHERE x IS NOT NULL] AS issues
-ORDER BY substation, equipment
-```
+ORDER BY substation, equipment;
 
-## De-energised buses
+// ## De-energised buses
 
-```cypher
 /*
  * @name           De-energised buses
  * @description    Lists every bus with no solved voltage, which the power
@@ -498,11 +648,9 @@ ORDER BY substation, equipment
  * @returns        One row per de-energised bus: substation, voltageLevel,
  *                 bus, equipment ("name (kind)") and unsuppliedLoadMW
  *                 (sum of the in-service load set points p on it).
- * @usage          Use with the outage query to see the consequence of an
- *                 outage: which buses lost supply and how much demand sits
- *                 on them. A bus with no voltage can also mean the power
- *                 flow did not cover it; check the bus has no island before
- *                 treating it as an outage.
+ * @usage          Pairs with the outage query. A bus with no voltage can
+ *                 also mean the power flow did not cover it; check it has
+ *                 no island before calling it an outage.
  * @tags           de-energised, island, supply, outage, power flow
  * @sample         Bundled sample data only: returns 2 rows: OAKHURST2 L14
  *                 LINE END at Oakhurst, and WEXLEY2 at Wexley with
@@ -517,12 +665,10 @@ RETURN s.name AS substation, vl.name AS voltageLevel, b.name AS bus,
        COLLECT { MATCH (b)<-[:CONNECTED_TO]-(:Terminal)-[:OF_EQUIPMENT]->(ld:Equipment)
                  WHERE ld.kind IN ['ConformLoad', 'NonConformLoad', 'EnergyConsumer'] AND ld.inService
                  RETURN sum(ld.p) AS mw }[0] AS unsuppliedLoadMW
-ORDER BY substation, bus
-```
+ORDER BY substation, bus;
 
-## Bus power balance check
+// ## Bus power balance check
 
-```cypher
 /*
  * @name           Bus power balance check
  * @description    Sums the solved active and reactive power flowing into
@@ -539,12 +685,9 @@ ORDER BY substation, bus
  *                 (count of terminals with a flow), pMismatchMW,
  *                 qMismatchMvar and flows ("equipment p" per terminal).
  *                 Largest mismatch first.
- * @usage          A quality check on an imported solution: a mismatch
- *                 means a flow is missing, stale or attached to the wrong
- *                 bus. Read the flows list to find the odd one out, then
- *                 compare it with the far end of the same branch. Terminals
- *                 with no p, such as switches and busbar sections, add
- *                 nothing.
+ * @usage          A mismatch means a flow is missing, stale or on the
+ *                 wrong bus; find the odd one out in flows and compare it
+ *                 with the far end of the same branch.
  * @tags           data quality, power flow, Kirchhoff, balance, validation
  * @sample         Bundled sample data only: $maxMismatchMW = 1 returns 1
  *                 row: ASHCOMBE2, with 4 terminals and a 25.0 MW mismatch.
@@ -559,14 +702,12 @@ RETURN s.name AS substation, b.name AS bus, terminals,
        COLLECT { MATCH (b)<-[:CONNECTED_TO]-(t2:Terminal)-[:OF_EQUIPMENT]->(e:Equipment)
                  WHERE t2.p IS NOT NULL
                  RETURN e.name + ' ' + toString(t2.p) AS x ORDER BY x } AS flows
-ORDER BY abs(pMismatch) DESC
-```
+ORDER BY abs(pMismatch) DESC;
 
-## Node-key constraints
+// ## Node-key constraints
 
-Import creates these from the `key: true` properties in `ONTOLOGY.json`. They are listed here to check against `SHOW CONSTRAINTS` on the live database, not to run.
+// Import creates these from the `key: true` properties in `ONTOLOGY.json`. They are listed here to check against `SHOW CONSTRAINTS` on the live database, not to run.
 
-```cypher
 CREATE CONSTRAINT region_mRID_key IF NOT EXISTS FOR (n:Region) REQUIRE n.mRID IS NODE KEY;
 CREATE CONSTRAINT substation_mRID_key IF NOT EXISTS FOR (n:Substation) REQUIRE n.mRID IS NODE KEY;
 CREATE CONSTRAINT voltagelevel_mRID_key IF NOT EXISTS FOR (n:VoltageLevel) REQUIRE n.mRID IS NODE KEY;
@@ -575,4 +716,3 @@ CREATE CONSTRAINT equipment_mRID_key IF NOT EXISTS FOR (n:Equipment) REQUIRE n.m
 CREATE CONSTRAINT terminal_mRID_key IF NOT EXISTS FOR (n:Terminal) REQUIRE n.mRID IS NODE KEY;
 CREATE CONSTRAINT bus_mRID_key IF NOT EXISTS FOR (n:Bus) REQUIRE n.mRID IS NODE KEY;
 CREATE CONSTRAINT limit_mRID_key IF NOT EXISTS FOR (n:Limit) REQUIRE n.mRID IS NODE KEY;
-```
