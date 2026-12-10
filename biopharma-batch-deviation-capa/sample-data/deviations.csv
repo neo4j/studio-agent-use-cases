@@ -1,0 +1,41 @@
+deviationId,title,type,severity,occurredAt
+DEV-25-0001,Equipment alarm interrupted the step,equipment alarm,minor,2025-02-17T08:00:00Z
+DEV-25-0002,Harvest centrifuge stopped on bowl vibration alarm,equipment malfunction,major,2025-04-08T09:00:00Z
+DEV-25-0003,Viable particle count above action limit in biosafety cabinet,environmental monitoring excursion,minor,2025-04-09T10:00:00Z
+DEV-25-0004,Polysorbate 80 lot failed identity retest,material out of specification,major,2025-05-28T02:00:00Z
+DEV-25-0005,Medium filter failed post-use integrity test,filter integrity failure,major,2025-06-09T10:00:00Z
+DEV-25-0006,Equipment alarm interrupted the step,equipment alarm,minor,2025-06-12T02:00:00Z
+DEV-25-0007,Operator did not follow the batch record instruction,procedure not followed,minor,2025-06-17T15:00:00Z
+DEV-25-0008,Production culture pH below lower limit,process parameter excursion,major,2025-06-28T03:00:00Z
+DEV-25-0009,Protein A step yield below lower limit,low step yield,minor,2025-07-12T03:00:00Z
+DEV-25-0010,Viable particle count above action limit in biosafety cabinet,environmental monitoring excursion,minor,2025-08-03T10:00:00Z
+DEV-25-0011,Operator did not follow the batch record instruction,procedure not followed,minor,2025-08-29T15:00:00Z
+DEV-25-0012,Harvest centrifuge stopped on bowl vibration alarm,equipment malfunction,major,2025-09-01T23:00:00Z
+DEV-25-0013,Operator did not follow the batch record instruction,procedure not followed,minor,2025-09-04T09:00:00Z
+DEV-25-0014,Equipment alarm interrupted the step,equipment alarm,minor,2025-10-06T08:00:00Z
+DEV-25-0015,Operator did not follow the batch record instruction,procedure not followed,minor,2025-10-23T09:00:00Z
+DEV-25-0016,Galactosylated glycoforms below specification at release,glycosylation out of specification,major,2025-10-30T23:00:00Z
+DEV-25-0017,Galactosylated glycoforms below specification at release,glycosylation out of specification,major,2025-11-07T19:00:00Z
+DEV-26-0001,Viral filtration pressure above maximum,process parameter excursion,major,2026-01-02T20:00:00Z
+DEV-26-0002,Operator did not follow the batch record instruction,procedure not followed,minor,2026-01-09T03:00:00Z
+DEV-26-0003,Operator did not follow the batch record instruction,procedure not followed,minor,2026-01-28T03:00:00Z
+DEV-26-0004,Diafiltration interrupted by feed pump failure,equipment malfunction,minor,2026-01-29T03:00:00Z
+DEV-26-0005,Diafiltration interrupted by feed pump failure,equipment malfunction,minor,2026-02-08T18:00:00Z
+DEV-26-0006,Equipment alarm interrupted the step,equipment alarm,minor,2026-02-09T02:00:00Z
+DEV-26-0007,Media preparation vessel failed cleaning verification swab,cleaning verification failure,minor,2026-02-21T16:00:00Z
+DEV-26-0008,Bulk container label missing the expiry date,labelling error,minor,2026-03-04T07:00:00Z
+DEV-26-0009,Viable particle count above action limit in biosafety cabinet,environmental monitoring excursion,minor,2026-03-19T04:00:00Z
+DEV-26-0010,Protein A step yield below lower limit,low step yield,minor,2026-03-19T15:00:00Z
+DEV-26-0011,Formulation vessel failed cleaning verification swab,cleaning verification failure,major,2026-04-03T19:00:00Z
+DEV-26-0012,Protein A column loaded above maximum load density,process parameter excursion,minor,2026-04-21T00:00:00Z
+DEV-26-0013,High molecular weight species above specification at release,high aggregate level,major,2026-04-24T22:00:00Z
+DEV-26-0014,Protein A column loaded above maximum load density,process parameter excursion,minor,2026-04-28T12:00:00Z
+DEV-26-0015,High molecular weight species above specification at release,high aggregate level,major,2026-04-28T23:00:00Z
+DEV-26-0016,High molecular weight species above specification at release,high aggregate level,major,2026-05-02T18:00:00Z
+DEV-26-0017,Protein A column loaded above maximum load density,process parameter excursion,minor,2026-05-06T06:00:00Z
+DEV-26-0018,High molecular weight species above specification at release,high aggregate level,major,2026-05-06T13:00:00Z
+DEV-26-0019,High molecular weight species above specification at release,high aggregate level,major,2026-05-10T08:00:00Z
+DEV-26-0020,Operator did not follow the batch record instruction,procedure not followed,minor,2026-06-06T09:00:00Z
+DEV-26-0021,Protein A step yield below lower limit,low step yield,minor,2026-07-05T03:00:00Z
+DEV-26-0022,Secondary depth filter lot shed particles,material out of specification,minor,2026-07-17T08:00:00Z
+DEV-26-0023,Harvest titre below expected range,low titre,minor,2026-07-18T02:00:00Z

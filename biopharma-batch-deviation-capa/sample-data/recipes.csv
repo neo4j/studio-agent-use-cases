@@ -1,0 +1,6 @@
+recipeId,name,product,version,kind
+RCP-217-03,XB-217 drug substance master recipe,XB-217,3,master recipe
+RCP-217-04,XB-217 drug substance master recipe,XB-217,4,master recipe
+RCP-305-01,XB-305 drug substance master recipe,XB-305,1,master recipe
+RCP-MED-02,Production medium preparation master recipe,Production medium,2,master recipe
+RCP-BUF-01,Protein A elution buffer preparation master recipe,Protein A elution buffer,1,master recipe
