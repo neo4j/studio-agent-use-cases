@@ -10,7 +10,7 @@ The reference ontology in this package is built on the **software catalogue enti
 
 The result is a simplification for demonstration, not Backstage itself, and it is not endorsed by the Backstage project or its authors. The sample data is synthetic and contains nothing from Backstage.
 
-Some aliases use IT service-management vocabulary, including names of record classes in ServiceNow's Common Service Data Model (business service, application service, technical service). They are used as names only; no content of that model is reproduced, and the package is not affiliated with or endorsed by ServiceNow. The Neo4j IT service graph use-case page (<https://neo4j.com/developer/industry-use-cases/agnostic/it-service-graph/it-service-graph/>) is listed as background reading; nothing was copied from it.
+The Neo4j IT service graph use-case page (<https://neo4j.com/developer/industry-use-cases/agnostic/it-service-graph/it-service-graph/>) is listed as background reading; nothing was copied from it.
 
 ## Copyright notices
 

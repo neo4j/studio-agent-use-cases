@@ -9,8 +9,7 @@
       "label": "BusinessService",
       "description": "A service the organisation delivers to its customers or its own staff, named in business terms, whose availability depends on the software behind it. Not a Backstage catalogue kind: added from IT service-management practice so that a technical failure can be stated as the business services it affects. Every business service is reached through one or more entry-point components.",
       "aliases": [
-        "Customer-facing service",
-        "Business service offering"
+        "Customer-facing service"
       ],
       "properties": {
         "businessServiceId": {
@@ -137,7 +136,6 @@
       "description": "Infrastructure a component needs at runtime: a database, cache, message broker, storage bucket, search index, content delivery network, or the compute cluster other resources run on. A Backstage Resource entity, labelled InfrastructureResource here because it is operational infrastructure, not something access is granted to.",
       "aliases": [
         "Resource",
-        "Technical service",
         "Infrastructure component"
       ],
       "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#kind-resource",
@@ -172,7 +170,6 @@
       "label": "System",
       "description": "A set of components, APIs and infrastructure resources that work together to perform one function and are changed together by one owning team, exposing public APIs to the rest of the estate while keeping its internals private. A Backstage System entity.",
       "aliases": [
-        "Application service",
         "Application"
       ],
       "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#kind-system",

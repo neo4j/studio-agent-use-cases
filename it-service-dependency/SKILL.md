@@ -24,7 +24,7 @@ Disclaimer: this is an illustrative reference ontology with synthetic data, for 
 
 The reference ontology is built on the entity model of the **Backstage** software catalogue, the open-source developer portal project, published under the Apache License 2.0. Its kinds — Component, API, Resource, System, Domain and Group — and its relations — part of, owned by, provides API, consumes API and depends on — come from Backstage, and `reference` fields in `ONTOLOGY.json` link to the Backstage documentation pages they draw on. Identifiers follow Backstage's entity-reference form (`kind:namespace/name`), so a catalogue exported from Backstage maps onto it directly.
 
-Three things are added that Backstage does not define: the `BusinessService` label with its `tier` and its `SUPPORTED_BY` link to entry components, a `criticality` rating on components, and a `mode` on dependencies that marks a failover. Some aliases use the vocabulary of IT service management (business service, application service, technical service), including ServiceNow's Common Service Data Model; those names are used as aliases only, and nothing from that model is reproduced. This is a simplification for a demo, not Backstage itself, and it is not endorsed by the Backstage project. The attribution, the Backstage NOTICE text, the licence, and exactly what was taken and changed are in `NOTICE.md`.
+Three things are added that Backstage does not define: the `BusinessService` label with its `tier` and its `SUPPORTED_BY` link to entry components, a `criticality` rating on components, and a `mode` on dependencies that marks a failover. A few aliases are everyday IT operations terms rather than Backstage's own names. This is a simplification for a demo, not Backstage itself, and it is not endorsed by the Backstage project. The attribution, the Backstage NOTICE text, the licence, and exactly what was taken and changed are in `NOTICE.md`.
 
 ## Introducing this package
 
@@ -49,7 +49,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 - Every node, relationship and property the queries use is loaded by Import; no query creates anything.
 - The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data model" or "ontology" — treat these as the same thing.
-- Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias such as `Application service`, `Technical service` or `Owning team` often names the user's equivalent), and never contradict them.
+- Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias such as `Application`, `Infrastructure component` or `Owning team` often names the user's equivalent), and never contradict them.
 
 ### Roles
 
