@@ -1,0 +1,631 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "threat-informed-defence",
+  "version": "1",
+  "name": "Threat-Informed Defence",
+  "description": "Adversary behaviour from MITRE ATT&CK Enterprise (tactics, techniques, groups, campaigns, software, mitigations and detection strategies), joined to the organisation's own security controls, the ATT&CK mitigations they implement and the detection strategies it runs. It answers which techniques a threat group can use that nothing deployed detects or mitigates, which planned control would close the most of those gaps, and how a campaign connects to a group the organisation tracks.",
+  "nodes": {
+    "Tactic": {
+      "label": "Tactic",
+      "description": "An ATT&CK tactic: the objective an adversary is pursuing when it performs a technique, the why behind the action, such as getting in, staying in, moving between systems or taking data out.",
+      "aliases": ["Kill chain phase"],
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/tactic.schema",
+      "properties": {
+        "attackId": {
+          "type": "STRING",
+          "description": "ATT&CK identifier of the tactic: TA followed by four digits. e.g. `TA0007`.",
+          "key": true,
+          "pattern": "^TA\\d{4}$",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/tactic.schema"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Tactic name as ATT&CK publishes it. e.g. `Discovery`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/tactic.schema"
+        },
+        "shortname": {
+          "type": "STRING",
+          "description": "Lower-case, hyphenated form of the tactic name; ATT&CK uses it as the phase name when it places a technique under the tactic. e.g. `discovery`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/tactic.schema"
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": 130}}
+    },
+    "Technique": {
+      "label": "Technique",
+      "description": "An ATT&CK technique or sub-technique: the how, one way an adversary acts to reach a tactic's objective. A sub-technique is one specific way of carrying out its parent technique. A technique counts as covered when a deployed detection strategy detects it, or a deployed control implements a mitigation that mitigates it; a parent technique's coverage does not extend to its sub-techniques.",
+      "aliases": ["Attack pattern"],
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/technique.schema",
+      "properties": {
+        "attackId": {
+          "type": "STRING",
+          "description": "ATT&CK identifier: T and four digits for a technique, followed by a dot and three digits for a sub-technique. e.g. `T1001.001`.",
+          "key": true,
+          "pattern": "^T\\d{4}(\\.\\d{3})?$",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/technique.schema"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Technique name. A sub-technique's name does not repeat its parent's. e.g. `Junk Data`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/technique.schema"
+        },
+        "isSubtechnique": {
+          "type": "BOOLEAN",
+          "description": "True for a sub-technique, which has exactly one SUBTECHNIQUE_OF relationship to its parent; false for a technique. e.g. `true`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/technique.schema"
+        },
+        "platforms": {
+          "type": "STRING",
+          "description": "ATT&CK platform names the technique applies to, separated by a vertical bar (|). e.g. `ESXi|Linux|macOS|Windows`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/technique.schema"
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": 0}}
+    },
+    "Group": {
+      "label": "Group",
+      "description": "An ATT&CK group: related intrusion activity that security researchers follow under one name, whether or not anyone has tied it to a known actor. ATT&CK stores groups as STIX intrusion sets.",
+      "aliases": ["Intrusion set", "Threat actor", "Threat group"],
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/group.schema",
+      "properties": {
+        "attackId": {
+          "type": "STRING",
+          "description": "ATT&CK identifier of the group: G followed by four digits. e.g. `G0001`.",
+          "key": true,
+          "pattern": "^G\\d{4}$",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/group.schema"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name ATT&CK tracks the group under. e.g. `Axiom`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/group.schema"
+        },
+        "aliases": {
+          "type": "STRING",
+          "description": "Other names vendors and researchers use for the group, separated by a vertical bar (|), without the group's own name; empty when there are none. e.g. `Group 72`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/group.schema"
+        },
+        "priority": {
+          "type": "BOOLEAN",
+          "description": "True when the organisation treats the group as a priority threat, one its threat model and coverage reporting focus on. Set by the organisation, not by ATT&CK. e.g. `false`."
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": -130}}
+    },
+    "Campaign": {
+      "label": "Campaign",
+      "description": "An ATT&CK campaign: intrusion activity carried out over a particular period against common targets for common ends. ATT&CK attributes some campaigns to one or more groups and leaves others unattributed.",
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/campaign.schema",
+      "properties": {
+        "attackId": {
+          "type": "STRING",
+          "description": "ATT&CK identifier of the campaign: C followed by four digits. e.g. `C0002`.",
+          "key": true,
+          "pattern": "^C\\d{4}$",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/campaign.schema"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Campaign name. e.g. `Night Dragon`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/campaign.schema"
+        },
+        "firstSeen": {
+          "type": "ZONED DATETIME",
+          "description": "When activity in the campaign was first seen, in UTC. ATT&CK states it to the month, so only year and month carry meaning. e.g. `2009-11-01T04:00:00Z`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/campaign.schema"
+        },
+        "lastSeen": {
+          "type": "ZONED DATETIME",
+          "description": "When activity in the campaign was last seen, in UTC, to the month like firstSeen. e.g. `2011-02-01T05:00:00Z`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/campaign.schema"
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": -130}}
+    },
+    "Software": {
+      "label": "Software",
+      "description": "An ATT&CK software entry: a program an adversary runs during an intrusion. Malware is written for malicious use; a tool is commercial, open-source, built-in or otherwise available software that adversaries also put to use.",
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/software.schema",
+      "properties": {
+        "attackId": {
+          "type": "STRING",
+          "description": "ATT&CK identifier of the software: S followed by four digits. e.g. `S0012`.",
+          "key": true,
+          "pattern": "^S\\d{4}$",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/software.schema"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Software name. e.g. `PoisonIvy`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/software.schema"
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "Whether ATT&CK classes the software as malware or as a tool. e.g. `malware`.",
+          "one_of": ["malware", "tool"],
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/software.schema"
+        },
+        "aliases": {
+          "type": "STRING",
+          "description": "Other names for the software, separated by a vertical bar (|), without its own name; empty when there are none. e.g. `Breut|Poison Ivy|Darkmoon`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/software.schema"
+        },
+        "platforms": {
+          "type": "STRING",
+          "description": "ATT&CK platform names the software runs on, separated by a vertical bar (|); empty when ATT&CK lists none. e.g. `Windows`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/software.schema"
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": 0}}
+    },
+    "Mitigation": {
+      "label": "Mitigation",
+      "description": "An ATT&CK mitigation: a kind of security measure or technology, such as multi-factor authentication or network segmentation, that can stop a technique from working or blunt its effect. ATT&CK stores mitigations as STIX courses of action. A few are categories rather than measures, for techniques that happen outside the organisation's systems.",
+      "aliases": ["Course of action"],
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/mitigation.schema",
+      "properties": {
+        "attackId": {
+          "type": "STRING",
+          "description": "ATT&CK identifier of the mitigation: M followed by four digits. e.g. `M1015`.",
+          "key": true,
+          "pattern": "^M\\d{4}$",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/mitigation.schema"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Mitigation name. e.g. `Active Directory Configuration`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/mitigation.schema"
+        }
+      },
+      "extensions": {"display": {"x": 130, "y": 0}}
+    },
+    "Detection": {
+      "label": "Detection",
+      "description": "An ATT&CK detection strategy: an approach to spotting one technique, built from analytics that each read named data components (kinds of telemetry) on given platforms. The deployed flag records whether the organisation runs it.",
+      "aliases": ["Detection strategy"],
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/detection-strategy.schema",
+      "properties": {
+        "attackId": {
+          "type": "STRING",
+          "description": "ATT&CK identifier of the detection strategy: DET followed by four digits. e.g. `DET0002`.",
+          "key": true,
+          "pattern": "^DET\\d{4}$",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/detection-strategy.schema"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Detection strategy name. e.g. `Behavioral Detection of Publish/Subscribe Protocol Misuse for C2`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/detection-strategy.schema"
+        },
+        "platforms": {
+          "type": "STRING",
+          "description": "ATT&CK platform names covered by the strategy's analytics, separated by a vertical bar (|). e.g. `Linux|Network Devices|Windows|macOS`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/analytic.schema"
+        },
+        "dataComponents": {
+          "type": "STRING",
+          "description": "Names of the ATT&CK data components the strategy's analytics read, separated by a vertical bar (|); empty when ATT&CK names none. e.g. `Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation`.",
+          "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/data-component.schema"
+        },
+        "deployed": {
+          "type": "BOOLEAN",
+          "description": "True when the organisation runs the detection strategy in production, so the technique it detects counts as covered. Set by the organisation, not by ATT&CK. e.g. `false`."
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": 130}}
+    },
+    "Control": {
+      "label": "Control",
+      "description": "One of the organisation's own security controls: a product, service, configuration or process, in production or planned, that puts one or more ATT&CK mitigations into practice. Not part of ATT&CK.",
+      "aliases": ["Security control"],
+      "properties": {
+        "controlId": {
+          "type": "STRING",
+          "description": "The organisation's identifier for the control. e.g. `CTL-002`.",
+          "key": true
+        },
+        "name": {"type": "STRING", "description": "Name of the control. e.g. `Endpoint anti-malware file scanning`."},
+        "category": {
+          "type": "STRING",
+          "description": "The organisation's grouping of the control by security domain, such as endpoint, network, identity or email; an open list. e.g. `Endpoint`."
+        },
+        "deployed": {
+          "type": "BOOLEAN",
+          "description": "True when the control is in production; false when it is planned or proposed. Only a deployed control makes the mitigations it implements count towards coverage. e.g. `true`."
+        }
+      },
+      "extensions": {"display": {"x": 260, "y": 0}}
+    }
+  },
+  "relationships": {
+    "achieves": {
+      "type": "ACHIEVES",
+      "description": "The technique serves the tactic's objective; ATT&CK records this as the phase the technique sits under. Every technique serves at least one tactic and may serve several; a tactic is served by many techniques.",
+      "from": {"node": "Technique", "min_count": 1},
+      "to": {"node": "Tactic"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/technique.schema"
+    },
+    "subtechniqueOf": {
+      "type": "SUBTECHNIQUE_OF",
+      "description": "The from technique is a sub-technique of the to technique. A sub-technique has exactly one parent and a technique that is not a sub-technique has none; a parent may have many sub-techniques, or none.",
+      "from": {"node": "Technique", "max_count": 1},
+      "to": {"node": "Technique"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "groupUsesTechnique": {
+      "type": "USES",
+      "description": "The group has been reported using the technique itself, not only through its software. A group uses many techniques; a technique is used by many groups, or none.",
+      "from": {"node": "Group"},
+      "to": {"node": "Technique"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "groupUsesSoftware": {
+      "type": "USES",
+      "description": "The group has been reported using the software. A group uses any number of software entries; a software entry is used by any number of groups.",
+      "from": {"node": "Group"},
+      "to": {"node": "Software"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "campaignUsesTechnique": {
+      "type": "USES",
+      "description": "The technique was used in the campaign. A campaign uses many techniques; a technique appears in any number of campaigns.",
+      "from": {"node": "Campaign"},
+      "to": {"node": "Technique"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "campaignUsesSoftware": {
+      "type": "USES",
+      "description": "The software was used in the campaign. A campaign uses any number of software entries; a software entry appears in any number of campaigns.",
+      "from": {"node": "Campaign"},
+      "to": {"node": "Software"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "softwareUsesTechnique": {
+      "type": "USES",
+      "description": "The software has been reported carrying out the technique, so a group or campaign using the software can reach the technique through it. A software entry uses many techniques; a technique is used by any number of software entries.",
+      "from": {"node": "Software"},
+      "to": {"node": "Technique"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "attributedTo": {
+      "type": "ATTRIBUTED_TO",
+      "description": "The campaign's activity is attributed to the group. A campaign is attributed to no group, one, or occasionally more; a group may have any number of campaigns.",
+      "from": {"node": "Campaign"},
+      "to": {"node": "Group"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "mitigates": {
+      "type": "MITIGATES",
+      "description": "The mitigation can stop the technique from working or limit its effect. A mitigation applies to one or more techniques; a technique has any number of mitigations, or none.",
+      "from": {"node": "Mitigation"},
+      "to": {"node": "Technique"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "detects": {
+      "type": "DETECTS",
+      "description": "The detection strategy detects the technique. Every detection strategy detects at least one technique (ATT&CK publishes one per technique); a technique may have any number, or none. A strategy detecting a parent technique does not detect its sub-techniques.",
+      "from": {"node": "Detection", "min_count": 1},
+      "to": {"node": "Technique"},
+      "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
+    },
+    "implements": {
+      "type": "IMPLEMENTS",
+      "description": "The organisation's control puts the ATT&CK mitigation into practice. A control implements one or more mitigations; a mitigation is implemented by any number of controls, or none. While at least one deployed control implements a mitigation, every technique the mitigation mitigates counts as covered.",
+      "from": {"node": "Control"},
+      "to": {"node": "Mitigation"}
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "tactics.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "attackId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "shortname", "type": "string"}
+        ]
+      },
+      "techniques.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "attackId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "isSubtechnique", "type": "string"},
+          {"name": "platforms", "type": "string"},
+          {"name": "parentId", "type": "string"}
+        ]
+      },
+      "technique_tactics.csv": {
+        "source": "local",
+        "columns": [{"name": "techniqueId", "type": "string"}, {"name": "tacticId", "type": "string"}]
+      },
+      "groups.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "attackId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "aliases", "type": "string"},
+          {"name": "priority", "type": "string"}
+        ]
+      },
+      "campaigns.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "attackId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "firstSeen", "type": "string"},
+          {"name": "lastSeen", "type": "string"}
+        ]
+      },
+      "campaign_attributions.csv": {
+        "source": "local",
+        "columns": [{"name": "campaignId", "type": "string"}, {"name": "groupId", "type": "string"}]
+      },
+      "software.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "attackId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "aliases", "type": "string"},
+          {"name": "platforms", "type": "string"}
+        ]
+      },
+      "group_techniques.csv": {
+        "source": "local",
+        "columns": [{"name": "groupId", "type": "string"}, {"name": "techniqueId", "type": "string"}]
+      },
+      "group_software.csv": {
+        "source": "local",
+        "columns": [{"name": "groupId", "type": "string"}, {"name": "softwareId", "type": "string"}]
+      },
+      "campaign_techniques.csv": {
+        "source": "local",
+        "columns": [{"name": "campaignId", "type": "string"}, {"name": "techniqueId", "type": "string"}]
+      },
+      "campaign_software.csv": {
+        "source": "local",
+        "columns": [{"name": "campaignId", "type": "string"}, {"name": "softwareId", "type": "string"}]
+      },
+      "software_techniques.csv": {
+        "source": "local",
+        "columns": [{"name": "softwareId", "type": "string"}, {"name": "techniqueId", "type": "string"}]
+      },
+      "mitigations.csv": {
+        "source": "local",
+        "columns": [{"name": "attackId", "type": "string"}, {"name": "name", "type": "string"}]
+      },
+      "mitigates.csv": {
+        "source": "local",
+        "columns": [{"name": "mitigationId", "type": "string"}, {"name": "techniqueId", "type": "string"}]
+      },
+      "detections.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "attackId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "techniqueId", "type": "string"},
+          {"name": "platforms", "type": "string"},
+          {"name": "dataComponents", "type": "string"},
+          {"name": "deployed", "type": "string"}
+        ]
+      },
+      "controls.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "controlId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "deployed", "type": "string"}
+        ]
+      },
+      "control_mitigations.csv": {
+        "source": "local",
+        "columns": [{"name": "controlId", "type": "string"}, {"name": "mitigationId", "type": "string"}]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Tactic",
+          "table": "tactics.csv",
+          "mode": "MERGE",
+          "key": ["attackId"],
+          "properties": {
+            "attackId": {"column": "attackId"},
+            "name": {"column": "name"},
+            "shortname": {"column": "shortname"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Technique",
+          "table": "techniques.csv",
+          "mode": "MERGE",
+          "key": ["attackId"],
+          "properties": {
+            "attackId": {"column": "attackId"},
+            "name": {"column": "name"},
+            "isSubtechnique": {"column": "isSubtechnique"},
+            "platforms": {"column": "platforms"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Group",
+          "table": "groups.csv",
+          "mode": "MERGE",
+          "key": ["attackId"],
+          "properties": {
+            "attackId": {"column": "attackId"},
+            "name": {"column": "name"},
+            "aliases": {"column": "aliases"},
+            "priority": {"column": "priority"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Campaign",
+          "table": "campaigns.csv",
+          "mode": "MERGE",
+          "key": ["attackId"],
+          "properties": {
+            "attackId": {"column": "attackId"},
+            "name": {"column": "name"},
+            "firstSeen": {"column": "firstSeen"},
+            "lastSeen": {"column": "lastSeen"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Software",
+          "table": "software.csv",
+          "mode": "MERGE",
+          "key": ["attackId"],
+          "properties": {
+            "attackId": {"column": "attackId"},
+            "name": {"column": "name"},
+            "kind": {"column": "kind"},
+            "aliases": {"column": "aliases"},
+            "platforms": {"column": "platforms"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Mitigation",
+          "table": "mitigations.csv",
+          "mode": "MERGE",
+          "key": ["attackId"],
+          "properties": {"attackId": {"column": "attackId"}, "name": {"column": "name"}}
+        },
+        {
+          "type": "NODE",
+          "node": "Detection",
+          "table": "detections.csv",
+          "mode": "MERGE",
+          "key": ["attackId"],
+          "properties": {
+            "attackId": {"column": "attackId"},
+            "name": {"column": "name"},
+            "platforms": {"column": "platforms"},
+            "dataComponents": {"column": "dataComponents"},
+            "deployed": {"column": "deployed"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Control",
+          "table": "controls.csv",
+          "mode": "MERGE",
+          "key": ["controlId"],
+          "properties": {
+            "controlId": {"column": "controlId"},
+            "name": {"column": "name"},
+            "category": {"column": "category"},
+            "deployed": {"column": "deployed"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "achieves",
+          "table": "technique_tactics.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Technique", "properties": {"attackId": {"column": "techniqueId"}}},
+          "to_node": {"label": "Tactic", "properties": {"attackId": {"column": "tacticId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "subtechniqueOf",
+          "table": "techniques.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Technique", "properties": {"attackId": {"column": "attackId"}}},
+          "to_node": {"label": "Technique", "properties": {"attackId": {"column": "parentId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "groupUsesTechnique",
+          "table": "group_techniques.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Group", "properties": {"attackId": {"column": "groupId"}}},
+          "to_node": {"label": "Technique", "properties": {"attackId": {"column": "techniqueId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "groupUsesSoftware",
+          "table": "group_software.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Group", "properties": {"attackId": {"column": "groupId"}}},
+          "to_node": {"label": "Software", "properties": {"attackId": {"column": "softwareId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "campaignUsesTechnique",
+          "table": "campaign_techniques.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Campaign", "properties": {"attackId": {"column": "campaignId"}}},
+          "to_node": {"label": "Technique", "properties": {"attackId": {"column": "techniqueId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "campaignUsesSoftware",
+          "table": "campaign_software.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Campaign", "properties": {"attackId": {"column": "campaignId"}}},
+          "to_node": {"label": "Software", "properties": {"attackId": {"column": "softwareId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "softwareUsesTechnique",
+          "table": "software_techniques.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Software", "properties": {"attackId": {"column": "softwareId"}}},
+          "to_node": {"label": "Technique", "properties": {"attackId": {"column": "techniqueId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "attributedTo",
+          "table": "campaign_attributions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Campaign", "properties": {"attackId": {"column": "campaignId"}}},
+          "to_node": {"label": "Group", "properties": {"attackId": {"column": "groupId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "mitigates",
+          "table": "mitigates.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Mitigation", "properties": {"attackId": {"column": "mitigationId"}}},
+          "to_node": {"label": "Technique", "properties": {"attackId": {"column": "techniqueId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "detects",
+          "table": "detections.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Detection", "properties": {"attackId": {"column": "attackId"}}},
+          "to_node": {"label": "Technique", "properties": {"attackId": {"column": "techniqueId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "implements",
+          "table": "control_mitigations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Control", "properties": {"controlId": {"column": "controlId"}}},
+          "to_node": {"label": "Mitigation", "properties": {"attackId": {"column": "mitigationId"}}}
+        }
+      ]
+    }
+  }
+}
