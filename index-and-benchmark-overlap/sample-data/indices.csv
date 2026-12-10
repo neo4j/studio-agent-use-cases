@@ -1,0 +1,6 @@
+indexId,name,indexType,currency,weightingMethod,weightingDate,publisherEntityId
+IDX-001,Vantrell Global Equity Index,equity index,USD,free-float market capitalization,2026-10-30T00:00:00Z,LE-0001
+IDX-002,Vantrell Europe Equity Index,equity index,EUR,free-float market capitalization,2026-10-30T00:00:00Z,LE-0001
+IDX-003,Quillmere Global Corporate Bond Index,credit index,USD,market value,2026-10-30T00:00:00Z,LE-0002
+IDX-004,Vantrell Global Balanced 60/40 Index,blended index,USD,fixed,2026-10-30T00:00:00Z,LE-0001
+IDX-005,Vantrell Cautious Balanced 50/50 Index,blended index,EUR,fixed,2026-10-30T00:00:00Z,LE-0001

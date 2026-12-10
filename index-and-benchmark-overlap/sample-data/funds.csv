@@ -1,0 +1,31 @@
+fundId,name,fundType,reportingDate,managerEntityId,trackedIndexId,benchmarkIndexId
+FND-001,Delvane Global Equity Index ETF,exchange-traded fund,2026-10-30T00:00:00Z,LE-0003,IDX-001,
+FND-002,Selvique World Equity Tracker ETF,exchange-traded fund,2026-10-30T00:00:00Z,LE-0004,IDX-001,
+FND-003,Holventh Global Equity Index Fund,mutual fund,2026-10-30T00:00:00Z,LE-0005,IDX-001,
+FND-004,Delvane Europe Equity Index ETF,exchange-traded fund,2026-10-30T00:00:00Z,LE-0003,IDX-002,
+FND-005,Selvique Global Corporate Bond ETF,exchange-traded fund,2026-10-30T00:00:00Z,LE-0004,IDX-003,
+FND-006,Quorvundra Balanced 60/40 Index Fund,mutual fund,2026-10-30T00:00:00Z,LE-0006,IDX-004,
+FND-007,Weskando Global Core Equity Fund,mutual fund,2026-10-30T00:00:00Z,LE-0007,,IDX-001
+FND-008,Vornayne Global Quality Equity Fund,mutual fund,2026-10-30T00:00:00Z,LE-0008,,IDX-001
+FND-009,Delveda Global Leaders Equity Fund,mutual fund,2026-10-30T00:00:00Z,LE-0009,,IDX-001
+FND-010,Holventh Global Opportunities Fund,mutual fund,2026-10-30T00:00:00Z,LE-0005,,IDX-001
+FND-011,Fyrnane Global Growth Fund,mutual fund,2026-10-30T00:00:00Z,LE-0011,,IDX-001
+FND-012,Zorvora Global Value Equity Fund,mutual fund,2026-10-30T00:00:00Z,LE-0012,,IDX-001
+FND-013,Falqique World Dividend Fund,mutual fund,2026-10-30T00:00:00Z,LE-0013,,IDX-001
+FND-014,Ruskora Global Equity Fund,mutual fund,2026-10-30T00:00:00Z,LE-0014,,IDX-001
+FND-015,Delvith European Opportunities Fund,mutual fund,2026-10-30T00:00:00Z,LE-0010,,IDX-002
+FND-016,Weskando Europe Equity Fund,mutual fund,2026-10-30T00:00:00Z,LE-0007,,IDX-002
+FND-017,Zorvora European Income Fund,mutual fund,2026-10-30T00:00:00Z,LE-0012,,IDX-002
+FND-018,Quorvundra Europe Select Equity Fund,mutual fund,2026-10-30T00:00:00Z,LE-0006,,IDX-002
+FND-019,Vornayne Global Credit Fund,mutual fund,2026-10-30T00:00:00Z,LE-0008,,IDX-003
+FND-020,Fyrnane Corporate Bond Fund,mutual fund,2026-10-30T00:00:00Z,LE-0011,,IDX-003
+FND-021,Falqique Investment Grade Credit Fund,mutual fund,2026-10-30T00:00:00Z,LE-0013,,IDX-003
+FND-022,Delveda Balanced Fund,mutual fund,2026-10-30T00:00:00Z,LE-0009,,IDX-004
+FND-023,Ruskora Multi-Asset Growth Fund,mutual fund,2026-10-30T00:00:00Z,LE-0014,,IDX-004
+FND-024,Zorvora Staff Pension Fund,pension fund,2026-10-30T00:00:00Z,LE-0012,,IDX-004
+FND-025,Weskando Cautious Managed Fund,mutual fund,2026-10-30T00:00:00Z,LE-0007,,IDX-005
+FND-026,Delvith Defensive Allocation Fund,mutual fund,2026-10-30T00:00:00Z,LE-0010,,IDX-005
+FND-027,Holventh Long/Short Equity Fund,hedge fund,2026-10-30T00:00:00Z,LE-0005,,
+FND-028,Fyrnane Event Driven Fund,hedge fund,2026-10-30T00:00:00Z,LE-0011,,
+FND-029,Ruskora Global Macro Fund,hedge fund,2026-10-30T00:00:00Z,LE-0014,,
+FND-030,Falqique Global Investment Trust,closed-end investment,2026-10-30T00:00:00Z,LE-0013,,
