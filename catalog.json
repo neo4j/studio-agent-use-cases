@@ -360,6 +360,32 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "it-service-dependency",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/api_consumers.csv",
+          "sample-data/api_providers.csv",
+          "sample-data/apis.csv",
+          "sample-data/business_service_support.csv",
+          "sample-data/business_services.csv",
+          "sample-data/component_dependencies.csv",
+          "sample-data/component_resource_dependencies.csv",
+          "sample-data/components.csv",
+          "sample-data/domains.csv",
+          "sample-data/infrastructure_resources.csv",
+          "sample-data/resource_dependencies.csv",
+          "sample-data/systems.csv",
+          "sample-data/teams.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

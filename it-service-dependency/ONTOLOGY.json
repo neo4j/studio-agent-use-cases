@@ -1,0 +1,1139 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "it-service-dependency",
+  "version": "1",
+  "name": "IT Service Dependencies",
+  "description": "Business services, the components, APIs and infrastructure resources behind them, the systems and domains they are grouped into and the teams that own them, built on the Backstage software catalogue's entity model. Answers what a failure takes down, which single dependencies a business service relies on, where dependencies loop, how two systems are connected, and which components on critical services have no owner.",
+  "nodes": {
+    "BusinessService": {
+      "label": "BusinessService",
+      "description": "A service the organisation delivers to its customers or its own staff, named in business terms, whose availability depends on the software behind it. Not a Backstage catalogue kind: added from IT service-management practice so that a technical failure can be stated as the business services it affects. Every business service is reached through one or more entry-point components.",
+      "aliases": [
+        "Customer-facing service"
+      ],
+      "properties": {
+        "businessServiceId": {
+          "type": "STRING",
+          "description": "Unique identifier for the business service, as assigned in the organisation's service catalogue. e.g. `BS-023`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Business name of the service, as its customers or users know it. e.g. `Delivery slot booking`.",
+          "must_exist": true
+        },
+        "tier": {
+          "type": "INTEGER",
+          "description": "Service tier set by the business: how critical the service is, as a whole number where 1 is the most critical and larger numbers are less critical. Organisations commonly use three or four tiers; compare tiers within one organisation only. e.g. `3`.",
+          "must_exist": true,
+          "aliases": [
+            "Service tier",
+            "Business criticality"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    },
+    "Component": {
+      "label": "Component",
+      "description": "A piece of software that is built and run as a unit: a web site, a back-end service, a library or a data pipeline. It may provide APIs, consume other components' APIs, and depend directly on other components and on infrastructure resources. A Backstage Component entity, and the unit outages, single points of failure and ownership gaps are reported against.",
+      "aliases": [
+        "Software component",
+        "Application component"
+      ],
+      "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#kind-component",
+      "properties": {
+        "componentId": {
+          "type": "STRING",
+          "description": "Backstage entity reference of the component, in the lower-case kind:namespace/name form, unique across the catalogue and stable while the entity exists. e.g. `component:default/delivery-slots-engine`.",
+          "key": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/references#string-references"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the component as recorded in the catalogue (Backstage metadata.name): lower-case words joined by hyphens, unique among components in its namespace. e.g. `delivery-slots-engine`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#name-required"
+        },
+        "type": {
+          "type": "STRING",
+          "description": "Kind of software, as a lower-case Backstage component type. Backstage's well-known values are service, website and library; organisations add their own, such as data-pipeline, so the set is open. e.g. `service`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#spectype-required"
+        },
+        "lifecycle": {
+          "type": "STRING",
+          "description": "Lifecycle stage of the component, as a lower-case Backstage lifecycle value: experimental (early, not yet relied on), production (established and supported) or deprecated (being retired). Backstage accepts other values an organisation defines, so the set is open. e.g. `production`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#speclifecycle-required"
+        },
+        "criticality": {
+          "type": "STRING",
+          "description": "How much harm the component's failure would do, as rated by its owning team: critical, high, medium or low. Rated on the component itself, independently of the tiers of the business services it supports. Not a Backstage field; added for this reference ontology. e.g. `medium`.",
+          "one_of": [
+            "critical",
+            "high",
+            "medium",
+            "low"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "API": {
+      "label": "API",
+      "description": "An interface a component exposes for other components to call or subscribe to, such as a REST, gRPC or GraphQL interface or an event stream, forming the boundary between the component that provides it and those that consume it. A Backstage API entity.",
+      "aliases": [
+        "Interface",
+        "Service interface"
+      ],
+      "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#kind-api",
+      "properties": {
+        "apiId": {
+          "type": "STRING",
+          "description": "Backstage entity reference of the API, in the lower-case kind:namespace/name form, unique across the catalogue and stable while the entity exists. e.g. `api:default/shipping-adapter-api`.",
+          "key": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/references#string-references"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the API as recorded in the catalogue (Backstage metadata.name): lower-case words joined by hyphens, unique among APIs in its namespace. e.g. `shipping-adapter-api`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#name-required"
+        },
+        "type": {
+          "type": "STRING",
+          "description": "Format of the API's definition, as a lower-case Backstage API type: openapi (REST over HTTP), asyncapi (events and messaging), graphql or grpc. Organisations may add others, so the set is open. e.g. `grpc`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#spectype-required-2"
+        },
+        "lifecycle": {
+          "type": "STRING",
+          "description": "Lifecycle stage of the API, as a lower-case Backstage lifecycle value: experimental (early, not yet relied on), production (established and supported) or deprecated (being retired). Backstage accepts other values an organisation defines, so the set is open. e.g. `production`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#speclifecycle-required-1"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 65,
+          "y": -115
+        }
+      }
+    },
+    "InfrastructureResource": {
+      "label": "InfrastructureResource",
+      "description": "Infrastructure a component needs at runtime: a database, cache, message broker, storage bucket, search index, content delivery network, or the compute cluster other resources run on. A Backstage Resource entity, labelled InfrastructureResource here because it is operational infrastructure, not something access is granted to.",
+      "aliases": [
+        "Resource",
+        "Infrastructure component"
+      ],
+      "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#kind-resource",
+      "properties": {
+        "resourceId": {
+          "type": "STRING",
+          "description": "Backstage entity reference of the infrastructure resource, in the lower-case kind:namespace/name form, unique across the catalogue and stable while the entity exists. e.g. `resource:default/delivery-slots-cache`.",
+          "key": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/references#string-references"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the infrastructure resource as recorded in the catalogue (Backstage metadata.name): lower-case words joined by hyphens, unique among resources in its namespace. e.g. `delivery-slots-cache`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#name-required"
+        },
+        "type": {
+          "type": "STRING",
+          "description": "Kind of infrastructure, as a lower-case type name such as database, cache, message-broker, s3-bucket, search-index, cdn or kubernetes-cluster. Backstage fixes no list, so the set is open; resources of the same type are interchangeable for failover. e.g. `cache`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#spectype-required-4"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 65,
+          "y": 115
+        }
+      }
+    },
+    "System": {
+      "label": "System",
+      "description": "A set of components, APIs and infrastructure resources that work together to perform one function and are changed together by one owning team, exposing public APIs to the rest of the estate while keeping its internals private. A Backstage System entity.",
+      "aliases": [
+        "Application"
+      ],
+      "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#kind-system",
+      "properties": {
+        "systemId": {
+          "type": "STRING",
+          "description": "Backstage entity reference of the system, in the lower-case kind:namespace/name form, unique across the catalogue and stable while the entity exists. e.g. `system:default/delivery-slots`.",
+          "key": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/references#string-references"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the system as recorded in the catalogue (Backstage metadata.name): lower-case words joined by hyphens, unique among systems in its namespace. e.g. `delivery-slots`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#name-required"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "Team": {
+      "label": "Team",
+      "description": "A team that owns systems, components and infrastructure resources: the point of contact when they fail and the group with authority to change them. A Backstage Group entity of type team. Ownership here is accountability for running the software, not an access-control grant.",
+      "aliases": [
+        "Group",
+        "Owning team",
+        "Support group"
+      ],
+      "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#kind-group",
+      "properties": {
+        "teamId": {
+          "type": "STRING",
+          "description": "Backstage entity reference of the team, in the lower-case kind:namespace/name form, unique across the catalogue and stable while the entity exists. e.g. `group:default/shipping-team`.",
+          "key": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/references#string-references"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the team as recorded in the catalogue (Backstage metadata.name): lower-case words joined by hyphens, unique among groups in its namespace. e.g. `shipping-team`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#name-required"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 195,
+          "y": 115
+        }
+      }
+    },
+    "Domain": {
+      "label": "Domain",
+      "description": "An area of the business whose systems share vocabulary, data concepts and purpose, such as payments or fulfilment: a bounded context grouping related systems. A Backstage Domain entity.",
+      "aliases": [
+        "Business domain",
+        "Bounded context"
+      ],
+      "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#kind-domain",
+      "properties": {
+        "domainId": {
+          "type": "STRING",
+          "description": "Backstage entity reference of the domain, in the lower-case kind:namespace/name form, unique across the catalogue and stable while the entity exists. e.g. `domain:default/fulfilment`.",
+          "key": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/references#string-references"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the domain as recorded in the catalogue (Backstage metadata.name): lower-case words joined by hyphens, unique among domains in its namespace. e.g. `fulfilment`.",
+          "must_exist": true,
+          "reference": "https://backstage.io/docs/features/software-catalog/descriptor-format#name-required"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 260,
+          "y": 0
+        }
+      }
+    }
+  },
+  "relationships": {
+    "supportedBy": {
+      "type": "SUPPORTED_BY",
+      "description": "Links a business service to a component through which the service reaches its users directly, such as a web front end or a mobile back end; the rest of the service's dependency tree is reached from these entry components through DEPENDS_ON, CONSUMES_API and PROVIDES_API. Every business service is supported by at least one component; a component may support several business services, or none. Not a Backstage relation: added with BusinessService.",
+      "from": {
+        "node": "BusinessService",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Component"
+      }
+    },
+    "componentDependsOnComponent": {
+      "type": "DEPENDS_ON",
+      "description": "States that the from-component needs the to-component to function, at runtime or, for a library, at build time. A component may depend on many components and be depended on by many. Each relationship carries a mode, expected on every DEPENDS_ON relationship: a failure of the target can stop the dependant unless the dependency is a failover or is covered by one.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#dependson-and-dependencyof",
+      "from": {
+        "node": "Component"
+      },
+      "to": {
+        "node": "Component"
+      },
+      "properties": {
+        "mode": {
+          "type": "STRING",
+          "description": "Whether the dependant relies on the target in normal operation (primary) or only as a standby it switches to when its primary target of the same label and type is unavailable (failover). A primary dependency is covered when the same dependant also holds a failover dependency on another node of that label and type. Not a Backstage field; added for this reference ontology. Expected on every DEPENDS_ON relationship. e.g. `primary`.",
+          "one_of": [
+            "primary",
+            "failover"
+          ]
+        }
+      }
+    },
+    "componentDependsOnResource": {
+      "type": "DEPENDS_ON",
+      "description": "States that the component needs the infrastructure resource to run, such as the database it stores data in or the broker it publishes to. A component may depend on many resources; a resource may serve many components. Each relationship carries a mode: a failure of the resource can stop the component unless the dependency is a failover or is covered by one.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#dependson-and-dependencyof",
+      "from": {
+        "node": "Component"
+      },
+      "to": {
+        "node": "InfrastructureResource"
+      },
+      "properties": {
+        "mode": {
+          "type": "STRING",
+          "description": "Whether the dependant relies on the target in normal operation (primary) or only as a standby it switches to when its primary target of the same label and type is unavailable (failover). A primary dependency is covered when the same dependant also holds a failover dependency on another node of that label and type. Not a Backstage field; added for this reference ontology. Expected on every DEPENDS_ON relationship. e.g. `primary`.",
+          "one_of": [
+            "primary",
+            "failover"
+          ],
+          "must_exist": true
+        }
+      }
+    },
+    "resourceDependsOnResource": {
+      "type": "DEPENDS_ON",
+      "description": "States that the from-resource needs the to-resource to operate, such as a cache running on a compute cluster. A resource may depend on several resources and support many. Each relationship carries a mode, expected on every DEPENDS_ON relationship, with the same meaning as on component dependencies.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#dependson-and-dependencyof",
+      "from": {
+        "node": "InfrastructureResource"
+      },
+      "to": {
+        "node": "InfrastructureResource"
+      },
+      "properties": {
+        "mode": {
+          "type": "STRING",
+          "description": "Whether the dependant relies on the target in normal operation (primary) or only as a standby it switches to when its primary target of the same label and type is unavailable (failover). A primary dependency is covered when the same dependant also holds a failover dependency on another node of that label and type. Not a Backstage field; added for this reference ontology. Expected on every DEPENDS_ON relationship. e.g. `primary`.",
+          "one_of": [
+            "primary",
+            "failover"
+          ]
+        }
+      }
+    },
+    "providesApi": {
+      "type": "PROVIDES_API",
+      "description": "States that the component implements the API and hosts its endpoints, so every consumer of the API depends on the component. An API is normally provided by one component, though Backstage allows several; a component may provide any number of APIs, or none.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#providesapi-and-apiprovidedby",
+      "from": {
+        "node": "Component"
+      },
+      "to": {
+        "node": "API"
+      }
+    },
+    "consumesApi": {
+      "type": "CONSUMES_API",
+      "description": "States that the component calls or subscribes to the API and needs it to function. A component may consume many APIs; an API may have many consumers, or none.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#consumesapi-and-apiconsumedby",
+      "from": {
+        "node": "Component"
+      },
+      "to": {
+        "node": "API"
+      }
+    },
+    "componentPartOf": {
+      "type": "PART_OF",
+      "description": "Places the component in the system it belongs to. A component belongs to at most one system (Backstage makes the system optional); a system holds any number of components.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#partof-and-haspart",
+      "from": {
+        "node": "Component",
+        "max_count": 1
+      },
+      "to": {
+        "node": "System"
+      }
+    },
+    "apiPartOf": {
+      "type": "PART_OF",
+      "description": "Places the API in the system that exposes it. An API belongs to at most one system (Backstage makes the system optional); a system exposes any number of APIs.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#partof-and-haspart",
+      "from": {
+        "node": "API",
+        "max_count": 1
+      },
+      "to": {
+        "node": "System"
+      }
+    },
+    "resourcePartOf": {
+      "type": "PART_OF",
+      "description": "Places the infrastructure resource in the system it serves. A resource belongs to at most one system (Backstage makes the system optional; shared platform resources often sit in a platform system); a system holds any number of resources.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#partof-and-haspart",
+      "from": {
+        "node": "InfrastructureResource",
+        "max_count": 1
+      },
+      "to": {
+        "node": "System"
+      }
+    },
+    "systemPartOf": {
+      "type": "PART_OF",
+      "description": "Groups the system under the business domain it belongs to. A system belongs to at most one domain (Backstage makes the domain optional); a domain groups any number of systems.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#partof-and-haspart",
+      "from": {
+        "node": "System",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Domain"
+      }
+    },
+    "componentOwnedBy": {
+      "type": "OWNED_BY",
+      "description": "Names the team accountable for the component. Backstage expects exactly one owner per component, so a component has at most one; one with none has no accountable team, which is the ownership gap the reference ontology is used to find. A team may own many components.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#ownedby-and-ownerof",
+      "from": {
+        "node": "Component",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Team"
+      }
+    },
+    "resourceOwnedBy": {
+      "type": "OWNED_BY",
+      "description": "Names the team accountable for the infrastructure resource. A resource has at most one owning team, and should have one; a team may own many resources.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#ownedby-and-ownerof",
+      "from": {
+        "node": "InfrastructureResource",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Team"
+      }
+    },
+    "systemOwnedBy": {
+      "type": "OWNED_BY",
+      "description": "Names the team accountable for the system as a whole. A system has at most one owning team, and should have one; a team may own many systems. A system's owner need not own every component in it.",
+      "reference": "https://backstage.io/docs/features/software-catalog/well-known-relations#ownedby-and-ownerof",
+      "from": {
+        "node": "System",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Team"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "business_services.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "businessServiceId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "tier",
+            "type": "string"
+          }
+        ]
+      },
+      "business_service_support.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "businessServiceId",
+            "type": "string"
+          },
+          {
+            "name": "componentId",
+            "type": "string"
+          }
+        ]
+      },
+      "components.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "componentId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "lifecycle",
+            "type": "string"
+          },
+          {
+            "name": "criticality",
+            "type": "string"
+          },
+          {
+            "name": "systemId",
+            "type": "string"
+          },
+          {
+            "name": "ownerTeamId",
+            "type": "string"
+          }
+        ]
+      },
+      "apis.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "apiId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "lifecycle",
+            "type": "string"
+          },
+          {
+            "name": "systemId",
+            "type": "string"
+          }
+        ]
+      },
+      "infrastructure_resources.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "resourceId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "systemId",
+            "type": "string"
+          },
+          {
+            "name": "ownerTeamId",
+            "type": "string"
+          }
+        ]
+      },
+      "systems.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "systemId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "domainId",
+            "type": "string"
+          },
+          {
+            "name": "ownerTeamId",
+            "type": "string"
+          }
+        ]
+      },
+      "teams.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "teamId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "domains.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "domainId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "component_dependencies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "componentId",
+            "type": "string"
+          },
+          {
+            "name": "dependsOnComponentId",
+            "type": "string"
+          },
+          {
+            "name": "mode",
+            "type": "string"
+          }
+        ]
+      },
+      "component_resource_dependencies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "componentId",
+            "type": "string"
+          },
+          {
+            "name": "resourceId",
+            "type": "string"
+          },
+          {
+            "name": "mode",
+            "type": "string"
+          }
+        ]
+      },
+      "resource_dependencies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "resourceId",
+            "type": "string"
+          },
+          {
+            "name": "dependsOnResourceId",
+            "type": "string"
+          },
+          {
+            "name": "mode",
+            "type": "string"
+          }
+        ]
+      },
+      "api_providers.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "componentId",
+            "type": "string"
+          },
+          {
+            "name": "apiId",
+            "type": "string"
+          }
+        ]
+      },
+      "api_consumers.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "componentId",
+            "type": "string"
+          },
+          {
+            "name": "apiId",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "BusinessService",
+          "table": "business_services.csv",
+          "mode": "MERGE",
+          "key": [
+            "businessServiceId"
+          ],
+          "properties": {
+            "businessServiceId": {
+              "column": "businessServiceId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "tier": {
+              "column": "tier"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Component",
+          "table": "components.csv",
+          "mode": "MERGE",
+          "key": [
+            "componentId"
+          ],
+          "properties": {
+            "componentId": {
+              "column": "componentId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "type": {
+              "column": "type"
+            },
+            "lifecycle": {
+              "column": "lifecycle"
+            },
+            "criticality": {
+              "column": "criticality"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "API",
+          "table": "apis.csv",
+          "mode": "MERGE",
+          "key": [
+            "apiId"
+          ],
+          "properties": {
+            "apiId": {
+              "column": "apiId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "type": {
+              "column": "type"
+            },
+            "lifecycle": {
+              "column": "lifecycle"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "InfrastructureResource",
+          "table": "infrastructure_resources.csv",
+          "mode": "MERGE",
+          "key": [
+            "resourceId"
+          ],
+          "properties": {
+            "resourceId": {
+              "column": "resourceId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "type": {
+              "column": "type"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "System",
+          "table": "systems.csv",
+          "mode": "MERGE",
+          "key": [
+            "systemId"
+          ],
+          "properties": {
+            "systemId": {
+              "column": "systemId"
+            },
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Team",
+          "table": "teams.csv",
+          "mode": "MERGE",
+          "key": [
+            "teamId"
+          ],
+          "properties": {
+            "teamId": {
+              "column": "teamId"
+            },
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Domain",
+          "table": "domains.csv",
+          "mode": "MERGE",
+          "key": [
+            "domainId"
+          ],
+          "properties": {
+            "domainId": {
+              "column": "domainId"
+            },
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "supportedBy",
+          "table": "business_service_support.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "BusinessService",
+            "properties": {
+              "businessServiceId": {
+                "column": "businessServiceId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Component",
+            "properties": {
+              "componentId": {
+                "column": "componentId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentDependsOnComponent",
+          "table": "component_dependencies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {
+              "componentId": {
+                "column": "componentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Component",
+            "properties": {
+              "componentId": {
+                "column": "dependsOnComponentId"
+              }
+            }
+          },
+          "properties": {
+            "mode": {
+              "column": "mode"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentDependsOnResource",
+          "table": "component_resource_dependencies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {
+              "componentId": {
+                "column": "componentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "InfrastructureResource",
+            "properties": {
+              "resourceId": {
+                "column": "resourceId"
+              }
+            }
+          },
+          "properties": {
+            "mode": {
+              "column": "mode"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "resourceDependsOnResource",
+          "table": "resource_dependencies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InfrastructureResource",
+            "properties": {
+              "resourceId": {
+                "column": "resourceId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "InfrastructureResource",
+            "properties": {
+              "resourceId": {
+                "column": "dependsOnResourceId"
+              }
+            }
+          },
+          "properties": {
+            "mode": {
+              "column": "mode"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "providesApi",
+          "table": "api_providers.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {
+              "componentId": {
+                "column": "componentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "API",
+            "properties": {
+              "apiId": {
+                "column": "apiId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "consumesApi",
+          "table": "api_consumers.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {
+              "componentId": {
+                "column": "componentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "API",
+            "properties": {
+              "apiId": {
+                "column": "apiId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentPartOf",
+          "table": "components.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {
+              "componentId": {
+                "column": "componentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "System",
+            "properties": {
+              "systemId": {
+                "column": "systemId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "apiPartOf",
+          "table": "apis.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "API",
+            "properties": {
+              "apiId": {
+                "column": "apiId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "System",
+            "properties": {
+              "systemId": {
+                "column": "systemId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "resourcePartOf",
+          "table": "infrastructure_resources.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InfrastructureResource",
+            "properties": {
+              "resourceId": {
+                "column": "resourceId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "System",
+            "properties": {
+              "systemId": {
+                "column": "systemId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "systemPartOf",
+          "table": "systems.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "System",
+            "properties": {
+              "systemId": {
+                "column": "systemId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Domain",
+            "properties": {
+              "domainId": {
+                "column": "domainId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentOwnedBy",
+          "table": "components.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {
+              "componentId": {
+                "column": "componentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Team",
+            "properties": {
+              "teamId": {
+                "column": "ownerTeamId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "resourceOwnedBy",
+          "table": "infrastructure_resources.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InfrastructureResource",
+            "properties": {
+              "resourceId": {
+                "column": "resourceId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Team",
+            "properties": {
+              "teamId": {
+                "column": "ownerTeamId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "systemOwnedBy",
+          "table": "systems.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "System",
+            "properties": {
+              "systemId": {
+                "column": "systemId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Team",
+            "properties": {
+              "teamId": {
+                "column": "ownerTeamId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
