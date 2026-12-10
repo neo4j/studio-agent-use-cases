@@ -22,7 +22,10 @@ The questions a grid engineer brings to a grid model, and what the reference ont
 | Which parts of the grid are running at low or high voltage | Every bus carries its solved voltage and sits in a voltage level that carries the allowed range |
 | What a substation contains, at which voltages | Substations hold voltage levels; equipment and buses sit in the levels, transformers in the substation |
 | How two places are electrically connected, and what an outage cuts off | Terminals tie equipment to buses, so the grid can be walked bus to bus through lines and transformers that are in service |
-| Which substations hang on a single circuit | Counting the in-service line segments at each substation's buses shows where one fault would isolate it |
+| Which single line or transformer would split the grid if it failed | Each branch's two buses can be checked for another route through the rest of the network; where there is none, one fault separates part of the grid |
+| What one fault would cut off, and how much load and generation with it | Taking a branch out and walking from a bus that stays energised shows which buses can no longer be reached |
+| How much redundancy lies between two places | The shortest few distinct routes between two substations show the backups, and any branch every route shares |
+| Where a substation's power is coming from | Walking back against the solved power flow, branch by branch, leads to the generators and interconnections feeding it |
 | Where generation connects, and whether it is dispatched within its range | A generator carries its operating range and set point, and its terminal leads through its step-up transformer to the grid |
 | Whether a transformer is holding its voltage target | A regulating transformer points at the terminal it regulates, whose bus voltage is compared with the target |
 | What is out of service, switched away from normal, or not supplied | Equipment carries its service state, switches their actual and normal positions, terminals whether they are connected, and de-energised buses have no solved voltage |
