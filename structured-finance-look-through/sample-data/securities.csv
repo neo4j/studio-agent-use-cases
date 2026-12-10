@@ -1,0 +1,61 @@
+securityId,dealId,priority,name,securityType,currency,couponRate,faceAmountOutstanding,attachmentPoint,detachmentPoint
+SEC-0001,DL-01,1,Quillfield Residential Mortgage Trust 2021-1 Class A,mortgage-backed security,USD,4.250,159379000,15.00,100.00
+SEC-0002,DL-01,2,Quillfield Residential Mortgage Trust 2021-1 Class M-1,mortgage-backed security,USD,5.100,9375000,10.00,15.00
+SEC-0003,DL-01,3,Quillfield Residential Mortgage Trust 2021-1 Class M-2,mortgage-backed security,USD,5.850,7500000,6.00,10.00
+SEC-0004,DL-01,4,Quillfield Residential Mortgage Trust 2021-1 Class M-3,mortgage-backed security,USD,6.600,4688000,3.50,6.00
+SEC-0005,DL-01,5,Quillfield Residential Mortgage Trust 2021-1 Class B,mortgage-backed security,USD,7.750,3750000,1.50,3.50
+SEC-0006,DL-01,6,Quillfield Residential Mortgage Trust 2021-1 Class CE,mortgage-backed security,USD,,2813000,0.00,1.50
+SEC-0007,DL-02,1,Harrowmere Mortgage Trust 2021-2 Class A,mortgage-backed security,USD,4.250,164404000,15.00,100.00
+SEC-0008,DL-02,2,Harrowmere Mortgage Trust 2021-2 Class M-1,mortgage-backed security,USD,5.100,9671000,10.00,15.00
+SEC-0009,DL-02,3,Harrowmere Mortgage Trust 2021-2 Class M-2,mortgage-backed security,USD,5.850,7737000,6.00,10.00
+SEC-0010,DL-02,4,Harrowmere Mortgage Trust 2021-2 Class M-3,mortgage-backed security,USD,6.600,4835000,3.50,6.00
+SEC-0011,DL-02,5,Harrowmere Mortgage Trust 2021-2 Class B,mortgage-backed security,USD,7.750,3868000,1.50,3.50
+SEC-0012,DL-02,6,Harrowmere Mortgage Trust 2021-2 Class CE,mortgage-backed security,USD,,2901000,0.00,1.50
+SEC-0013,DL-03,1,Penwarden Home Loan Trust 2022-1 Class A,mortgage-backed security,USD,4.600,166810000,10.00,100.00
+SEC-0014,DL-03,2,Penwarden Home Loan Trust 2022-1 Class M-1,mortgage-backed security,USD,5.700,9267000,5.00,10.00
+SEC-0015,DL-03,3,Penwarden Home Loan Trust 2022-1 Class M-2,mortgage-backed security,USD,6.850,5560000,2.00,5.00
+SEC-0016,DL-03,4,Penwarden Home Loan Trust 2022-1 Class CE,mortgage-backed security,USD,,3707000,0.00,2.00
+SEC-0017,DL-04,1,Bexmoor Residential Trust 2022-1 Class A,mortgage-backed security,USD,4.400,171767000,12.00,100.00
+SEC-0018,DL-04,2,Bexmoor Residential Trust 2022-1 Class M-1,mortgage-backed security,USD,5.350,9760000,7.00,12.00
+SEC-0019,DL-04,3,Bexmoor Residential Trust 2022-1 Class M-2,mortgage-backed security,USD,6.200,6832000,3.50,7.00
+SEC-0020,DL-04,4,Bexmoor Residential Trust 2022-1 Class B,mortgage-backed security,USD,7.900,4880000,1.00,3.50
+SEC-0021,DL-04,5,Bexmoor Residential Trust 2022-1 Class CE,mortgage-backed security,USD,,1952000,0.00,1.00
+SEC-0022,DL-05,1,Quillfield Residential Mortgage Trust 2023-1 Class A,mortgage-backed security,USD,4.250,167780000,15.00,100.00
+SEC-0023,DL-05,2,Quillfield Residential Mortgage Trust 2023-1 Class M-1,mortgage-backed security,USD,5.100,9869000,10.00,15.00
+SEC-0024,DL-05,3,Quillfield Residential Mortgage Trust 2023-1 Class M-2,mortgage-backed security,USD,5.850,7896000,6.00,10.00
+SEC-0025,DL-05,4,Quillfield Residential Mortgage Trust 2023-1 Class M-3,mortgage-backed security,USD,6.600,4935000,3.50,6.00
+SEC-0026,DL-05,5,Quillfield Residential Mortgage Trust 2023-1 Class B,mortgage-backed security,USD,7.750,3948000,1.50,3.50
+SEC-0027,DL-05,6,Quillfield Residential Mortgage Trust 2023-1 Class CE,mortgage-backed security,USD,,2961000,0.00,1.50
+SEC-0028,DL-06,1,Bexmoor Residential Trust 2023-2 Class A,mortgage-backed security,USD,4.600,117074000,10.00,100.00
+SEC-0029,DL-06,2,Bexmoor Residential Trust 2023-2 Class M-1,mortgage-backed security,USD,5.700,6504000,5.00,10.00
+SEC-0030,DL-06,3,Bexmoor Residential Trust 2023-2 Class M-2,mortgage-backed security,USD,6.850,3902000,2.00,5.00
+SEC-0031,DL-06,4,Bexmoor Residential Trust 2023-2 Class CE,mortgage-backed security,USD,,2602000,0.00,2.00
+SEC-0032,DL-07,1,Silverpine Mortgage Trust 2020-1 Class A,mortgage-backed security,USD,4.400,68276000,12.00,100.00
+SEC-0033,DL-07,2,Silverpine Mortgage Trust 2020-1 Class M-1,mortgage-backed security,USD,5.350,3879000,7.00,12.00
+SEC-0034,DL-07,3,Silverpine Mortgage Trust 2020-1 Class M-2,mortgage-backed security,USD,6.200,2716000,3.50,7.00
+SEC-0035,DL-07,4,Silverpine Mortgage Trust 2020-1 Class B,mortgage-backed security,USD,7.900,1940000,1.00,3.50
+SEC-0036,DL-07,5,Silverpine Mortgage Trust 2020-1 Class CE,mortgage-backed security,USD,,776000,0.00,1.00
+SEC-0037,DL-08,1,Cardewell Auto Receivables Trust 2023-A Class A,asset-backed security,USD,5.050,11442000,24.00,100.00
+SEC-0038,DL-08,2,Cardewell Auto Receivables Trust 2023-A Class B,asset-backed security,USD,5.600,1204000,16.00,24.00
+SEC-0039,DL-08,3,Cardewell Auto Receivables Trust 2023-A Class C,asset-backed security,USD,6.150,1054000,9.00,16.00
+SEC-0040,DL-08,4,Cardewell Auto Receivables Trust 2023-A Class D,asset-backed security,USD,7.200,753000,4.00,9.00
+SEC-0041,DL-08,5,Cardewell Auto Receivables Trust 2023-A Class E,asset-backed security,USD,,602000,0.00,4.00
+SEC-0042,DL-09,1,Veldmoor CLO 2022-1 Class A,asset-backed security,USD,5.950,1232538000,37.00,100.00
+SEC-0043,DL-09,2,Veldmoor CLO 2022-1 Class B,asset-backed security,USD,6.550,215205000,26.00,37.00
+SEC-0044,DL-09,3,Veldmoor CLO 2022-1 Class C,asset-backed security,USD,7.300,136949000,19.00,26.00
+SEC-0045,DL-09,4,Veldmoor CLO 2022-1 Class D,asset-backed security,USD,8.450,117385000,13.00,19.00
+SEC-0046,DL-09,5,Veldmoor CLO 2022-1 Class E,asset-backed security,USD,11.200,97820000,8.00,13.00
+SEC-0047,DL-09,6,Veldmoor CLO 2022-1 Class F,asset-backed security,USD,13.400,39128000,6.00,8.00
+SEC-0048,DL-09,7,Veldmoor CLO 2022-1 Class Subordinated Notes,asset-backed security,USD,,117385000,0.00,6.00
+SEC-0049,DL-10,1,Tamsworth ABS CDO 2022-1 Class A,asset-backed security,USD,5.800,294000000,30.00,100.00
+SEC-0050,DL-10,2,Tamsworth ABS CDO 2022-1 Class B,asset-backed security,USD,7.100,50400000,18.00,30.00
+SEC-0051,DL-10,3,Tamsworth ABS CDO 2022-1 Class C,asset-backed security,USD,9.250,42000000,8.00,18.00
+SEC-0052,DL-10,4,Tamsworth ABS CDO 2022-1 Class Income Notes,asset-backed security,USD,,33600000,0.00,8.00
+SEC-0053,DL-11,1,Tamsworth Mezzanine CDO 2021-2 Class A,asset-backed security,USD,5.800,182000000,30.00,100.00
+SEC-0054,DL-11,2,Tamsworth Mezzanine CDO 2021-2 Class B,asset-backed security,USD,7.100,31200000,18.00,30.00
+SEC-0055,DL-11,3,Tamsworth Mezzanine CDO 2021-2 Class C,asset-backed security,USD,9.250,26000000,8.00,18.00
+SEC-0056,DL-11,4,Tamsworth Mezzanine CDO 2021-2 Class Income Notes,asset-backed security,USD,,20800000,0.00,8.00
+SEC-0057,DL-12,1,Corvane CDO Squared 2022-1 Class A,asset-backed security,USD,5.800,126000000,30.00,100.00
+SEC-0058,DL-12,2,Corvane CDO Squared 2022-1 Class B,asset-backed security,USD,7.100,21600000,18.00,30.00
+SEC-0059,DL-12,3,Corvane CDO Squared 2022-1 Class C,asset-backed security,USD,9.250,18000000,8.00,18.00
+SEC-0060,DL-12,4,Corvane CDO Squared 2022-1 Class Income Notes,asset-backed security,USD,,14400000,0.00,8.00

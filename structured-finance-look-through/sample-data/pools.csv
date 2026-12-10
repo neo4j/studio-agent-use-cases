@@ -1,0 +1,26 @@
+poolId,dealId,name,poolType
+POOL-01,DL-01,Quillfield Residential Mortgage Trust 2021-1 Group 1,mortgage pool
+POOL-02,DL-01,Quillfield Residential Mortgage Trust 2021-1 Group 2,mortgage pool
+POOL-03,DL-01,Quillfield Residential Mortgage Trust 2021-1 Group 3,mortgage pool
+POOL-04,DL-02,Harrowmere Mortgage Trust 2021-2 Group 1,mortgage pool
+POOL-05,DL-02,Harrowmere Mortgage Trust 2021-2 Group 2,mortgage pool
+POOL-06,DL-02,Harrowmere Mortgage Trust 2021-2 Group 3,mortgage pool
+POOL-07,DL-03,Penwarden Home Loan Trust 2022-1 Group 1,mortgage pool
+POOL-08,DL-03,Penwarden Home Loan Trust 2022-1 Group 2,mortgage pool
+POOL-09,DL-03,Penwarden Home Loan Trust 2022-1 Group 3,mortgage pool
+POOL-10,DL-04,Bexmoor Residential Trust 2022-1 Group 1,mortgage pool
+POOL-11,DL-04,Bexmoor Residential Trust 2022-1 Group 2,mortgage pool
+POOL-12,DL-04,Bexmoor Residential Trust 2022-1 Group 3,mortgage pool
+POOL-13,DL-05,Quillfield Residential Mortgage Trust 2023-1 Group 1,mortgage pool
+POOL-14,DL-05,Quillfield Residential Mortgage Trust 2023-1 Group 2,mortgage pool
+POOL-15,DL-05,Quillfield Residential Mortgage Trust 2023-1 Group 3,mortgage pool
+POOL-16,DL-06,Bexmoor Residential Trust 2023-2 Group 1,mortgage pool
+POOL-17,DL-06,Bexmoor Residential Trust 2023-2 Group 2,mortgage pool
+POOL-18,DL-07,Silverpine Mortgage Trust 2020-1 Group 1,mortgage pool
+POOL-19,DL-08,Cardewell Auto Receivables Trust 2023-A Group 1,auto debt pool
+POOL-20,DL-08,Cardewell Auto Receivables Trust 2023-A Group 2,auto debt pool
+POOL-21,DL-09,Veldmoor CLO 2022-1 Group 1,loan pool
+POOL-22,DL-09,Veldmoor CLO 2022-1 Group 2,loan pool
+POOL-23,DL-10,Tamsworth ABS CDO 2022-1 Collateral,cash ABS pool
+POOL-24,DL-11,Tamsworth Mezzanine CDO 2021-2 Collateral,MBS pool
+POOL-25,DL-12,Corvane CDO Squared 2022-1 Collateral,CDO pool
