@@ -1,0 +1,122 @@
+equipmentId,tagName,kind,description,breakdownId,drawingNumber
+EQ-0001,TK-1101,Tank,Feed storage tank,PB-10,PID-U100-001
+EQ-0002,TK-1102,Tank,Feed storage tank,PB-10,PID-U100-001
+EQ-0003,P-1101A,CentrifugalPump,Feed transfer pump,PB-10,PID-U100-001
+EQ-0004,P-1101B,CentrifugalPump,Feed transfer pump,PB-10,PID-U100-001
+EQ-0005,F-1101,LiquidFilter,Feed filter,PB-10,PID-U100-001
+EQ-0006,V-1101,PressureVessel,Slop drum,PB-10,PID-U100-001
+EQ-0007,P-1102A,CentrifugalPump,Slop pump,PB-10,PID-U100-001
+EQ-0008,P-1102B,CentrifugalPump,Slop pump,PB-10,PID-U100-001
+EQ-0009,V-1201,PressureVessel,Feed surge drum,PB-10,PID-U100-002
+EQ-0010,P-1201A,CentrifugalPump,Charge pump,PB-10,PID-U100-002
+EQ-0011,P-1201B,CentrifugalPump,Charge pump,PB-10,PID-U100-002
+EQ-0012,V-1202,PressureVessel,Water draw-off drum,PB-10,PID-U100-002
+EQ-0013,P-1202A,CentrifugalPump,Water draw-off pump,PB-10,PID-U100-002
+EQ-0014,P-1202B,CentrifugalPump,Water draw-off pump,PB-10,PID-U100-002
+EQ-0015,F-1301A,LiquidFilter,Feed guard filter,PB-10,PID-U100-003
+EQ-0016,F-1301B,LiquidFilter,Feed guard filter,PB-10,PID-U100-003
+EQ-0017,TK-1301,Tank,Corrosion inhibitor tank,PB-10,PID-U100-003
+EQ-0018,P-1301A,ReciprocatingPump,Inhibitor dosing pump,PB-10,PID-U100-003
+EQ-0019,P-1301B,ReciprocatingPump,Inhibitor dosing pump,PB-10,PID-U100-003
+EQ-0020,M-1301,StaticMixer,Inhibitor injection mixer,PB-10,PID-U100-003
+EQ-0021,E-2101,TubularHeatExchanger,Feed/effluent exchanger,PB-20,PID-U200-001
+EQ-0022,E-2102,TubularHeatExchanger,Feed steam preheater,PB-20,PID-U200-001
+EQ-0023,R-2201,PressureVessel,Fixed-bed reactor,PB-20,PID-U200-002
+EQ-0024,V-2201,PressureVessel,Quench drum,PB-20,PID-U200-002
+EQ-0025,P-2201A,CentrifugalPump,Quench pump,PB-20,PID-U200-002
+EQ-0026,P-2201B,CentrifugalPump,Quench pump,PB-20,PID-U200-002
+EQ-0027,V-2202,PressureVessel,Nitrogen purge buffer drum,PB-20,PID-U200-002
+EQ-0028,EA-2301,AirCoolingSystem,Reactor effluent air cooler,PB-20,PID-U200-003
+EQ-0029,E-2301,TubularHeatExchanger,Effluent trim cooler,PB-20,PID-U200-003
+EQ-0030,V-2301,GravitationalSeparator,Product separator,PB-20,PID-U200-003
+EQ-0031,P-2301A,CentrifugalPump,Separator liquid pump,PB-20,PID-U200-003
+EQ-0032,P-2301B,CentrifugalPump,Separator liquid pump,PB-20,PID-U200-003
+EQ-0033,C-3101,ProcessColumn,Stabiliser column,PB-30,PID-U300-001
+EQ-0034,E-3101,TubularHeatExchanger,Stabiliser reboiler,PB-30,PID-U300-001
+EQ-0035,P-3101A,CentrifugalPump,Stabiliser bottoms pump,PB-30,PID-U300-001
+EQ-0036,P-3101B,CentrifugalPump,Stabiliser bottoms pump,PB-30,PID-U300-001
+EQ-0037,EA-3201,AirCoolingSystem,Stabiliser overhead condenser,PB-30,PID-U300-002
+EQ-0038,E-3201,TubularHeatExchanger,Overhead trim condenser,PB-30,PID-U300-002
+EQ-0039,V-3201,PressureVessel,Reflux drum,PB-30,PID-U300-002
+EQ-0040,P-3201A,CentrifugalPump,Reflux pump,PB-30,PID-U300-002
+EQ-0041,P-3201B,CentrifugalPump,Reflux pump,PB-30,PID-U300-002
+EQ-0042,E-3301,PlateHeatExchanger,Product cooler,PB-30,PID-U300-003
+EQ-0043,TK-3301,Tank,Product rundown tank,PB-30,PID-U300-003
+EQ-0044,TK-3302,Tank,Product rundown tank,PB-30,PID-U300-003
+EQ-0045,P-3301A,CentrifugalPump,Product loading pump,PB-30,PID-U300-003
+EQ-0046,P-3301B,CentrifugalPump,Product loading pump,PB-30,PID-U300-003
+EQ-0047,E-1101,TubularHeatExchanger,Off-spec feed recovery cooler,PB-10,PID-U100-001
+EQ-0048,V-1102,PressureVessel,Off-spec feed recovery drum,PB-10,PID-U100-001
+EQ-0049,P-1103A,CentrifugalPump,Off-spec feed recovery pump,PB-10,PID-U100-001
+EQ-0050,P-1103B,CentrifugalPump,Off-spec feed recovery pump,PB-10,PID-U100-001
+EQ-0051,V-1103,PressureVessel,Tank farm sump drum,PB-10,PID-U100-001
+EQ-0052,P-1104A,CentrifugalPump,Tank farm sump pump,PB-10,PID-U100-001
+EQ-0053,P-1104B,CentrifugalPump,Tank farm sump pump,PB-10,PID-U100-001
+EQ-0054,V-1301,PressureVessel,Feed coalescer drum,PB-10,PID-U100-003
+EQ-0055,P-1302A,CentrifugalPump,Feed coalescer pump,PB-10,PID-U100-003
+EQ-0056,P-1302B,CentrifugalPump,Feed coalescer pump,PB-10,PID-U100-003
+EQ-0057,V-2101,PressureVessel,Wash water drum,PB-20,PID-U200-001
+EQ-0058,P-2101A,CentrifugalPump,Wash water pump,PB-20,PID-U200-001
+EQ-0059,P-2101B,CentrifugalPump,Wash water pump,PB-20,PID-U200-001
+EQ-0060,V-2203,PressureVessel,Sulfiding agent drum,PB-20,PID-U200-002
+EQ-0061,P-2202A,CentrifugalPump,Sulfiding agent pump,PB-20,PID-U200-002
+EQ-0062,P-2202B,CentrifugalPump,Sulfiding agent pump,PB-20,PID-U200-002
+EQ-0063,E-2302,TubularHeatExchanger,Sour water flash cooler,PB-20,PID-U200-003
+EQ-0064,V-2302,PressureVessel,Sour water flash drum,PB-20,PID-U200-003
+EQ-0065,P-2302A,CentrifugalPump,Sour water flash pump,PB-20,PID-U200-003
+EQ-0066,P-2302B,CentrifugalPump,Sour water flash pump,PB-20,PID-U200-003
+EQ-0067,E-2303,TubularHeatExchanger,Recycle gas knockout cooler,PB-20,PID-U200-003
+EQ-0068,V-2303,PressureVessel,Recycle gas knockout drum,PB-20,PID-U200-003
+EQ-0069,P-2303A,CentrifugalPump,Recycle gas knockout pump,PB-20,PID-U200-003
+EQ-0070,P-2303B,CentrifugalPump,Recycle gas knockout pump,PB-20,PID-U200-003
+EQ-0071,E-3102,TubularHeatExchanger,Side-draw stripper cooler,PB-30,PID-U300-001
+EQ-0072,V-3101,PressureVessel,Side-draw stripper drum,PB-30,PID-U300-001
+EQ-0073,P-3102A,CentrifugalPump,Side-draw stripper pump,PB-30,PID-U300-001
+EQ-0074,P-3102B,CentrifugalPump,Side-draw stripper pump,PB-30,PID-U300-001
+EQ-0075,V-3202,PressureVessel,Overhead wash drum,PB-30,PID-U300-002
+EQ-0076,P-3202A,CentrifugalPump,Overhead wash pump,PB-30,PID-U300-002
+EQ-0077,P-3202B,CentrifugalPump,Overhead wash pump,PB-30,PID-U300-002
+EQ-0078,E-3302,TubularHeatExchanger,Off-spec product cooler,PB-30,PID-U300-003
+EQ-0079,V-3301,PressureVessel,Off-spec product drum,PB-30,PID-U300-003
+EQ-0080,P-3302A,CentrifugalPump,Off-spec product pump,PB-30,PID-U300-003
+EQ-0081,P-3302B,CentrifugalPump,Off-spec product pump,PB-30,PID-U300-003
+EQ-0082,V-3302,PressureVessel,Product recycle drum,PB-30,PID-U300-003
+EQ-0083,P-3303A,CentrifugalPump,Product recycle pump,PB-30,PID-U300-003
+EQ-0084,P-3303B,CentrifugalPump,Product recycle pump,PB-30,PID-U300-003
+EQ-0085,V-4101,PressureVessel,Cooling water blowdown drum,PB-40,PID-U400-001
+EQ-0086,P-4101A,CentrifugalPump,Cooling water blowdown pump,PB-40,PID-U400-001
+EQ-0087,P-4101B,CentrifugalPump,Cooling water blowdown pump,PB-40,PID-U400-001
+EQ-0088,V-4201,PressureVessel,Boiler feed water drum,PB-40,PID-U400-002
+EQ-0089,P-4201A,CentrifugalPump,Boiler feed water pump,PB-40,PID-U400-002
+EQ-0090,P-4201B,CentrifugalPump,Boiler feed water pump,PB-40,PID-U400-002
+EQ-0091,V-4202,PressureVessel,Sour water stripper feed drum,PB-40,PID-U400-002
+EQ-0092,P-4202A,CentrifugalPump,Sour water stripper feed pump,PB-40,PID-U400-002
+EQ-0093,P-4202B,CentrifugalPump,Sour water stripper feed pump,PB-40,PID-U400-002
+EQ-0094,V-4301,PressureVessel,Flare drain recovery drum,PB-40,PID-U400-003
+EQ-0095,P-4301A,CentrifugalPump,Flare drain recovery pump,PB-40,PID-U400-003
+EQ-0096,P-4301B,CentrifugalPump,Flare drain recovery pump,PB-40,PID-U400-003
+EQ-0097,V-1203,PressureVessel,Recovered oil drum,PB-10,PID-U100-002
+EQ-0098,P-1203A,CentrifugalPump,Recovered oil pump,PB-10,PID-U100-002
+EQ-0099,P-1203B,CentrifugalPump,Recovered oil pump,PB-10,PID-U100-002
+EQ-0100,V-2204,PressureVessel,Catalyst fines settling drum,PB-20,PID-U200-002
+EQ-0101,P-2203A,CentrifugalPump,Catalyst fines settling pump,PB-20,PID-U200-002
+EQ-0102,P-2203B,CentrifugalPump,Catalyst fines settling pump,PB-20,PID-U200-002
+EQ-0103,E-3103,TubularHeatExchanger,Bottoms recycle cooler,PB-30,PID-U300-001
+EQ-0104,V-3102,PressureVessel,Bottoms recycle drum,PB-30,PID-U300-001
+EQ-0105,P-3103A,CentrifugalPump,Bottoms recycle pump,PB-30,PID-U300-001
+EQ-0106,P-3103B,CentrifugalPump,Bottoms recycle pump,PB-30,PID-U300-001
+EQ-0107,V-4102,PressureVessel,Cooling water treatment drum,PB-40,PID-U400-001
+EQ-0108,P-4102A,CentrifugalPump,Cooling water treatment pump,PB-40,PID-U400-001
+EQ-0109,P-4102B,CentrifugalPump,Cooling water treatment pump,PB-40,PID-U400-001
+EQ-0110,CT-4101,WetCoolingTower,Cooling tower,PB-40,PID-U400-001
+EQ-0111,P-4103A,CentrifugalPump,Cooling water pump,PB-40,PID-U400-001
+EQ-0112,P-4103B,CentrifugalPump,Cooling water pump,PB-40,PID-U400-001
+EQ-0113,F-4101,Filter,Cooling water side-stream filter,PB-40,PID-U400-001
+EQ-0114,V-4203,PressureVessel,Condensate collection drum,PB-40,PID-U400-002
+EQ-0115,P-4203A,CentrifugalPump,Condensate pump,PB-40,PID-U400-002
+EQ-0116,P-4203B,CentrifugalPump,Condensate pump,PB-40,PID-U400-002
+EQ-0117,V-4204,PressureVessel,Nitrogen receiver,PB-40,PID-U400-002
+EQ-0118,V-4302,PressureVessel,Flare knockout drum,PB-40,PID-U400-003
+EQ-0119,P-4302A,CentrifugalPump,Knockout drum pump,PB-40,PID-U400-003
+EQ-0120,P-4302B,CentrifugalPump,Knockout drum pump,PB-40,PID-U400-003
+EQ-0121,FL-4301,Flare,Flare stack,PB-40,PID-U400-003

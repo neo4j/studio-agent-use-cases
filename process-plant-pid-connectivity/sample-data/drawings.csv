@@ -1,0 +1,13 @@
+drawingNumber,drawingName,revisionNumber,breakdownId
+PID-U100-001,Feed tank farm and transfer pumps,C,PB-10
+PID-U100-002,Feed surge drum and charge pumps,C,PB-10
+PID-U100-003,Feed guard filters,C,PB-10
+PID-U200-001,Reactor feed preheat,1,PB-20
+PID-U200-002,Reactor,0,PB-20
+PID-U200-003,Reactor effluent cooling and separation,1,PB-20
+PID-U300-001,Stabiliser column and reboiler,0,PB-30
+PID-U300-002,Stabiliser overhead and reflux,1,PB-30
+PID-U300-003,Product cooling and rundown,A,PB-30
+PID-U400-001,Cooling water system,A,PB-40
+PID-U400-002,Steam condensate and nitrogen,C,PB-40
+PID-U400-003,Flare header and knockout drum,B,PB-40
