@@ -443,6 +443,28 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "otc-derivatives-counterparty-exposure",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/agreement_parties.csv",
+          "sample-data/covered_affiliates.csv",
+          "sample-data/credit_support_agreements.csv",
+          "sample-data/direct_parents.csv",
+          "sample-data/jurisdictions.csv",
+          "sample-data/legal_entities.csv",
+          "sample-data/master_agreements.csv",
+          "sample-data/swap_legs.csv",
+          "sample-data/trades.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

@@ -1,0 +1,81 @@
+entityId,name,lei,entityType,creditLimit,jurisdictionId
+LE-001,Brenmoor Bank plc,TK7700PJ0TSGX8IK2843,commercial bank,,GB
+LE-002,Brenmoor Securities Inc.,UB8800EP3GVY4AYYU141,brokerage firm,,US-DE
+LE-003,Brenmoor Bank Europe AG,JP5900ZCWYOMH4RWGQ63,commercial bank,,DE
+LE-004,Wexcombe Clearing Ltd,EQ06004103MLBIJ5RG78,central counterparty clearing house,,GB
+LE-005,Calder Point Clearing Corp.,RD50004D6FNV9I2BPJ85,central counterparty clearing house,,US-NY
+LE-006,Rheinmark Clearing AG,HY2700HJ73MAOT5NXB58,central counterparty clearing house,,DE
+LE-007,Corvane Holdings plc,NK6800UTBW8SKGK5DG39,holding company,120000000,GB
+LE-008,Corvane Finance Ltd,BW6600EW56SYTVQEMH26,finance company,,GB
+LE-009,Corvane Capital Markets Ltd,DT5600ER2BYZ91E4J767,finance company,30000000,GB
+LE-010,Corvane Treasury Services Ltd,KY1100JLR23EABS65125,finance company,,IE
+LE-011,Corvane Treasury B.V.,DA1900IEECJRFU6XT587,finance company,25000000,NL
+LE-012,Corvane Funding S.A.,JJ470058LQ4DVEJQHU04,finance company,25000000,LU
+LE-013,Corvane Industries Inc.,HV7400L3AWAIWBDGCS95,non-financial company,,US-DE
+LE-014,Corvane Energy LLC,JV17009T9YZF61EYG977,non-financial company,,US-TX
+LE-015,Corvane Energy Trading LLC,CY2000TNI32AEOB4L846,non-financial company,35000000,US-TX
+LE-016,Corvane Logistics Inc.,KL4800NG9M3SD1MTTA44,non-financial company,30000000,US-DE
+LE-017,Corvane Chemicals GmbH,ZD3700ICVHV50QVJ2M92,non-financial company,25000000,DE
+LE-018,Corvane Holdings Ltd,PW3800JFAMLMEDC4L637,investment company,40000000,KY
+LE-019,Ostrevan Banking Group plc,DG5800YUPQ29L4OCXB41,bank holding company,170000000,GB
+LE-020,Ostrevan Bank plc,XD2200AC10S3BJD76H72,commercial bank,105000000,GB
+LE-021,Ostrevan Bank Finance B.V.,UJ5300XDWIPU18POQK59,finance company,,NL
+LE-022,Ostrevan Securities Inc.,BV9400Q00JQHVF61J246,investment bank,45000000,US-DE
+LE-023,Lindmarck Holding AG,MV5400LHK1V8VV5VW249,holding company,15000000,CH
+LE-024,Lindmarck Industrie GmbH,GU3000HEUTB371NJKW70,non-financial company,15000000,DE
+LE-025,Lindmarck Re AG,VL23003AE2KI61DFX220,insurance company,15000000,CH
+LE-026,Wyndrake Financial Group Inc.,MB04007TR0QH0CRI9S23,bank holding company,30000000,US-NY
+LE-027,Wyndrake Bank plc,PU4500N3L7MEJ8BJMW24,commercial bank,30000000,GB
+LE-028,Wyndrake Capital Markets LLC,KC5500LXRU1QJTA4KN06,investment bank,5000000,US-DE
+LE-029,Pellmar Group plc,ZW6500QALS11QP3HKN34,non-financial company,25000000,GB
+LE-030,Pellmar Retail Ltd,RV9200B1THWVYH3W8E65,non-financial company,10000000,GB
+LE-031,Pellmar Retail Europe B.V.,ML9900T2NN7HX75WR743,non-financial company,5000000,NL
+LE-032,Pellmar Property Ltd,MR4200IECM3J0O88KG39,non-financial company,5000000,GB
+LE-033,Kestrelmont Group AG,AX42003J1RD79YMFRW27,bank holding company,195000000,CH
+LE-034,Kestrelmont Bank AG,HA3000F7E87VKHEWJ935,commercial bank,125000000,CH
+LE-035,Kestrelmont Securities (USA) LLC,CY4100GPYP25UIALXG69,brokerage firm,35000000,US-DE
+LE-036,Kestrelmont International plc,HW5200P4F1Y2AD2OF821,investment bank,50000000,GB
+LE-037,Harrowgate Financial Holdings Inc.,XR1900QHY844ZPRL5Y89,bank holding company,100000000,US-DE
+LE-038,Harrowgate Bank Inc.,WU2700L1SMY9U3ULW943,commercial bank,80000000,US-NY
+LE-039,Harrowgate Markets Ltd,DV2900J9308BKOAKAF70,investment bank,95000000,GB
+LE-040,Banque Valdane SA,MC3600MO4SHJ0GCC6Y20,commercial bank,20000000,FR
+LE-041,Valdane Markets SA,UV5100U9R4D31NYNWF67,investment bank,20000000,FR
+LE-042,Valdane Bank Ireland DAC,JF92009DIIXWUD30RG54,commercial bank,10000000,IE
+LE-043,Tsukihara Financial Group Inc.,RP760046R0FWBV87P236,bank holding company,105000000,JP
+LE-044,Tsukihara Bank Ltd,RW33007LM2BHCYFG3Q19,commercial bank,105000000,JP
+LE-045,Tsukihara Securities Europe Ltd,QE38004W36ZGUZVI4C15,brokerage firm,40000000,GB
+LE-046,Aldmoor Energy plc,JW9200AAI0SW4FTJ5Y05,non-financial company,140000000,GB
+LE-047,Aldmoor Trading Ltd,UF4600N46F3401VHND08,non-financial company,30000000,GB
+LE-048,Aldmoor Energy Netherlands B.V.,BT1700FE8MLWEMAWQM42,non-financial company,15000000,NL
+LE-049,Fenrock Insurance Group plc,SH28002ZX9QPN51LP823,insurance company,20000000,IE
+LE-050,Fenrock Life DAC,XQ540012JDI5J4TQAS66,insurance company,20000000,IE
+LE-051,Sorrenby Motor Group AG,TR90008TB2DSBQOKK335,non-financial company,75000000,DE
+LE-052,Sorrenby Financial Services GmbH,QH17005NMT0FJ39QRK50,finance company,,DE
+LE-053,Sorrenby Motor Credit Inc.,FF7600GHT5CFGZL7AS52,finance company,40000000,US-DE
+LE-054,Tavistrand Utilities SpA,LR0700MBFYCC1XUM9039,non-financial company,40000000,IT
+LE-055,Tavistrand Energia SpA,JF620088WSDZ78F1PH52,non-financial company,10000000,IT
+LE-056,Oakhallow Pharmaceuticals Inc.,YM4500KB3DQ5MB48Q860,non-financial company,15000000,US-DE
+LE-057,Oakhallow Pharma Ireland Ltd,FH3000DUFFEMEGN2MM38,non-financial company,,IE
+LE-058,Quellmar Global Macro Fund Ltd,FW7900V7ZXU8QNUZCI42,investment company,10000000,KY
+LE-059,Brisbury Credit Opportunities Fund LP,BC7500XB5SOKRVHMZL51,investment company,40000000,KY
+LE-060,Halden Ridge Capital Partners LP,FX42009P8AAE9BIEOS50,investment company,10000000,US-DE
+LE-061,Vantris Absolute Return Fund ICAV,LU1400TXPZFMI6W7R093,investment company,15000000,IE
+LE-062,Selwyn Park Multi-Strategy Fund SICAV,YW6200VM2ZIWUXMMP128,investment company,10000000,LU
+LE-063,Calderwood Systematic Fund Ltd,ZQ1400G71Y4WRU8SWY19,investment company,10000000,KY
+LE-064,Ellerby Capital Management LLC,PL3900ZBYS2TZX0BJ840,investment company,15000000,US-DE
+LE-065,Fenwick Hollow Partners LP,KH1600A6ZG58AHOYC855,investment company,5000000,US-DE
+LE-066,Merrowfield Foods plc,BM4000TN4Y941JC8C491,non-financial company,35000000,GB
+LE-067,Duvernay Aerospace SA,GA6000IMMKXYJK8BM866,non-financial company,10000000,FR
+LE-068,Ingleton Shipping Pte. Ltd.,MB2700JIAY0CMNB5NE56,non-financial company,15000000,SG
+LE-069,Paxford Telecom Inc.,YY8100Q80DSP1ATBIX88,non-financial company,10000000,CA
+LE-070,Haverleigh Retail Inc.,HT9700Q2VSKEZOQETF09,non-financial company,35000000,US-DE
+LE-071,Ashcombe Water plc,SF3600C21G4819WP3R48,non-financial company,20000000,GB
+LE-072,Kirkwall Renewables Ltd,TH0900UST74QIDPQAJ03,non-financial company,5000000,GB
+LE-073,Montclare Hotels Inc.,ZV7800AAN113CG5ZVC94,non-financial company,55000000,US-DE
+LE-074,Torvik Metals AB,AM8000CR9S2CEHBGGW85,non-financial company,5000000,SE
+LE-075,Westerbrook Assurance Ltd,EY63007VE7OHPK4N1827,insurance company,20000000,GB
+LE-076,Cantwell Life Insurance Company,MJ3400654EVAGHQ19R92,insurance company,20000000,US-NY
+LE-077,Normark Insurance AB,RX1700IT6H4HJXXUZ269,insurance company,20000000,SE
+LE-078,Banco Ribadeo SA,PQ1800MJ7X5QSLQBEX74,commercial bank,25000000,ES
+LE-079,Stellmoor Bank AG,JA6400WKSNTO9VULDL95,commercial bank,25000000,DE
+LE-080,Grantley Leasing Ltd,NC34007XYO7NY4YIJD91,finance company,5000000,GB
