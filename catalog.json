@@ -337,6 +337,29 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "structured-finance-look-through",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/deals.csv",
+          "sample-data/funds.csv",
+          "sample-data/holdings.csv",
+          "sample-data/legal_entities.csv",
+          "sample-data/loans.csv",
+          "sample-data/pool_loans.csv",
+          "sample-data/pool_securities.csv",
+          "sample-data/pools.csv",
+          "sample-data/properties.csv",
+          "sample-data/securities.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }
