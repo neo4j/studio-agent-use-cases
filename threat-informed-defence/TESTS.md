@@ -1,14 +1,14 @@
-# Threat-Informed Defence: ATT&CK Techniques and D3FEND Coverage — Tests
+# Threat-Informed Defence: ATT&CK Techniques and Control Coverage — Tests
 
 Expected results of every query in `QUERIES.cypher` on the bundled sample data. This file is for the manual tester and the curating engineer; the runtime never loads it. Every figure below was derived from the CSVs with a script (an independent oracle that reads only `sample-data/`) and agrees with the generator's own design check.
 
 ## How to run
 
-1. Use a disposable Neo4j 5.26+ database (Aura or local). No APOC or GDS is needed. `SHORTEST` and `CALL (t) { … }` need 5.26 or later.
-2. Import the sample data through the Import flow from `ONTOLOGY.json`: all twenty-four CSVs in `sample-data/`. Every node and relationship is mapped; nothing needs adding by hand.
+1. Use a disposable Neo4j 5.26+ database (Aura or local). No APOC or GDS is needed. `SHORTEST` needs 5.26 or later.
+2. Import the sample data through the Import flow from `ONTOLOGY.json`: all seventeen CSVs in `sample-data/`. Every node and relationship is mapped; nothing needs adding by hand.
 3. No `SETUP.md` statements exist; run the queries straight after the import.
 4. Run each query in `QUERIES.cypher` with the parameters below and compare against the section of the same name. Check the invariant first: it is the contract. The expected values are a convenience that holds for the CSVs as committed.
-5. `SHOW CONSTRAINTS` should list the ten node keys at the end of `QUERIES.cypher`, plus an existence constraint for `ACTS_ON.action` (flagged `must_exist` on the Technique → Artifact entry).
+5. `SHOW CONSTRAINTS` should list the eight node keys at the end of `QUERIES.cypher`.
 
 ## Sample-data profile
 
@@ -23,9 +23,7 @@ Expected results of every query in `QUERIES.cypher` on the bundled sample data. 
 | `Software` | 842 |
 | `Mitigation` | 44 |
 | `Detection` | 706 |
-| `DefensiveTechnique` | 271 |
-| `Artifact` | 340 |
-| `Control` | 60 |
+| `Control` | 44 |
 
 | Relationship | Count | Source |
 | ------------ | ----- | ------ |
@@ -39,48 +37,41 @@ Expected results of every query in `QUERIES.cypher` on the bundled sample data. 
 | `ATTRIBUTED_TO` | 26 | `campaign_attributions.csv` |
 | `MITIGATES` | 1,477 | `mitigates.csv` |
 | `DETECTS` | 706 | `detections.csv` |
-| `ACTS_ON` (Technique → Artifact) | 502 | `technique_artifacts.csv` |
-| `ACTS_ON` (DefensiveTechnique → Artifact) | 257 | `defence_artifacts.csv` |
-| `SUBTYPE_OF` | 380 | `artifact_subtypes.csv` |
-| `RESTRICTS` | 1 | `restricts.csv` |
-| `MAPS_TO` (Mitigation → DefensiveTechnique) | 89 | `mitigation_defences.csv` |
-| `MAPS_TO` (Control → DefensiveTechnique) | 73 | `control_defences.csv` |
+| `IMPLEMENTS` | 46 | `control_mitigations.csv` |
 
-`technique_artifacts.csv` has 12 technique–artifact pairs with two actions each and `defence_artifacts.csv` has 1; the `ACTS_ON` mappings key on `action`, so each row is its own relationship. No other CSV repeats an endpoint pair. 479 techniques are sub-techniques; 747 software entries are malware and 95 tools; 25 campaigns are attributed (one of them, C0052, to two groups).
+No CSV repeats an endpoint pair. 479 techniques are sub-techniques; 747 software entries are malware and 95 tools; 25 campaigns are attributed (one of them, C0052, to two groups). 111 techniques have no ATT&CK mitigation.
 
 ### Where the data comes from
 
-The generator (`generate.py`, kept outside the package; seed `20261210`; standard library only) loads two public references as published and adds a synthetic layer for the organisation.
+The generator (`generate.py`, kept outside the package; seed `20261210`; standard library only) loads one public reference as published and adds a synthetic layer for the organisation.
 
-**Public reference content, loaded unedited.**
+**Public reference content, loaded unedited.** MITRE ATT&CK Enterprise 20.1 (`enterprise-attack-20.1.json`, tag `v20.1` of `mitre-attack/attack-stix-data`): every tactic, technique, group, campaign, software entry, mitigation and detection strategy that is neither revoked nor deprecated, and the `uses`, `subtechnique-of`, `mitigates`, `detects` and `attributed-to` relationships between them. Lists (`platforms`, `aliases`, data component names) are joined with `|`; a detection strategy's platforms and data components are the union of its analytics'.
 
-- MITRE ATT&CK Enterprise 20.1 (`enterprise-attack-20.1.json`, tag `v20.1` of `mitre-attack/attack-stix-data`): every tactic, technique, group, campaign, software entry, mitigation and detection strategy that is neither revoked nor deprecated, and the `uses`, `subtechnique-of`, `mitigates`, `detects` and `attributed-to` relationships between them. Lists (`platforms`, `aliases`, data component names) are joined with `|`; a detection strategy's platforms and data components are the union of its analytics'.
-- MITRE D3FEND 1.6.0 (`d3fend-protege.ttl`, tag `1.6.0` of `d3fend/d3fend-ontology`): every defensive technique with a D3FEND id and exactly one defensive tactic (tactic inherited down the technique hierarchy); the digital artifacts that ATT&CK Enterprise techniques or defensive techniques act on, plus all their broader types; the action restrictions on both sides (`ACTS_ON`, with D3FEND's verb as `action`); the artifact subclass links; the one direct `restricts` link to an Enterprise technique; and the `related` links from ATT&CK mitigations to defensive techniques. One D3FEND id carries a leading space in the source (`D3-APCA`); it is trimmed. SPARTA and ATLAS content is excluded.
-
-Scale against the entry's `data_scale`: the reference counts are what the standards publish. Detections are 706, not 900, because ATT&CK 20.1 publishes exactly one detection strategy per technique; artifacts are 340, not 400 (those any technique acts on plus their ancestors); groups 178, software 842 and campaigns 57 are slightly above the target.
+Scale against the entry's `data_scale`: the reference counts are what ATT&CK publishes. Detections are 706, not 900, because ATT&CK 20.1 publishes exactly one detection strategy per technique; groups 178, software 842 and campaigns 57 are slightly above the target, and mitigations 44 slightly below. Controls are 44, not 60: one control per distinct kind of measure the organisation runs or plans, each tied to the ATT&CK mitigations it implements.
 
 **Synthetic, the organisation's own state.**
 
 - `Group.priority` is true for four groups: PROMETHIUM (G0056), Volt Typhoon (G1017), UNC3886 (G1048) and NIMBUS MANTICORE (G1059). Their techniques, directly or through their software, number 225 ("priority techniques").
-- 60 controls (`CTL-001`–`CTL-060`): 46 deployed, 14 planned, mapping to 73 defensive techniques in total. The deployed controls make 59 defensive techniques deployed. Session Termination (D3-ST), System Call Analysis (D3-SCA) and System Call Filtering (D3-SCF) are deliberately covered only by planned controls.
-- `Detection.deployed`: 381 of 706 true. Designed gaps (below) are false. Of the other priority techniques, those with no D3FEND countermeasure at all are left undetected with probability 0.25 (0.5 under Reconnaissance and Resource Development), except PROMETHIUM's; those with a deployed countermeasure are detected with probability 0.6; the rest are detected. Every other technique is detected with probability 0.55.
-- Result: 514 of 706 techniques are covered (381 by a deployed detection, 291 by a deployed countermeasure, 158 by both). Of the 225 priority techniques, 54 are uncovered.
+- 44 controls (`CTL-001`–`CTL-044`): 35 deployed and 9 planned, with 46 `IMPLEMENTS` links. Deployed controls implement 32 of the 44 mitigations. Eight mitigations have only planned controls (M1020, M1025, M1028, M1034, M1043, M1044, M1057, M1060) and four have none (M1013, M1039, M1055, M1056).
+- `Detection.deployed`: 384 of 706 true. Designed gaps (below) are false, and so are T1027.013 and the parents T1070 and T1560 of two designed gaps. Of the other priority techniques: those a deployed control already mitigates are detected with probability 0.6; those only a planned control could close are left undetected with probability 0.5, each kept only if the leverage design below still holds (one was: T1547.005); those with no mitigation, or only mitigations no control implements, are left undetected with probability 0.25 (0.5 under Reconnaissance and Resource Development), except PROMETHIUM's; the rest are detected. Every other technique is detected with probability 0.55.
+- Result: 609 of 706 techniques are covered (384 by a deployed detection, 484 through a deployed control's mitigation, 259 by both). Of the 225 priority techniques, 39 are uncovered.
 
 ### Seeded signals
 
 | Id | Pattern | Detail |
 | -- | ------- | ------ |
-| S1 | Group-to-gap through one malware family | PROMETHIUM (G0056) reaches 31 techniques: 11 directly and 20 only through its software, StrongPity (S0491) and Truvasys (S0178). Exactly five are uncovered. Four, T1027.013 Encrypted/Encoded File, T1569.002 Service Execution, T1680 Local Storage Discovery and T1685 Disable or Modify Tools, are reachable only through StrongPity and have no D3FEND countermeasure. Their parents T1027 and T1569 are forced undetected, so none of the four is parent-detected. |
-| S1n | Near miss: parent coverage | T1553.002 Code Signing, used by PROMETHIUM directly and through StrongPity: its own detection DET0230 is not deployed and nothing counters it, but its parent T1553 Subvert Trust Controls has a deployed detection (DET0452). Decision: parent coverage does not count, so it is a gap, flagged `parentDetected`. Every other PROMETHIUM technique is covered. |
-| S2 | Countermeasure leverage | D3-ST Session Termination, mapped only by the planned control "Remote session idle timeout and forced logoff", acts on Session, the broad type above network, RDP and SSH sessions. It closes T1133 External Remote Services (Volt Typhoon; produces a Network Session), T1563.001 SSH Hijacking (UNC3886; accesses an SSH Session) and T1563.002 RDP Hijacking (NIMBUS MANTICORE; accesses an RDP Session): one gap for each of three priority groups. |
-| S2n | Near miss: two groups | D3-SCA and D3-SCF (planned controls "Kernel system call auditing" and "Linux system call filtering profiles") close T1049, T1106 and T1113, used by Volt Typhoon and NIMBUS MANTICORE. The generator also left three gaps that each one priority group uses and that only undeployed defences counter, checking after each that D3-ST stayed the only three-group row: T1039 and T1213.002 (NIMBUS MANTICORE) and T1070.005 (Volt Typhoon), all closed by D3-DNR and D3-NRAM, which therefore also reach two groups. |
-| S3 | Shared artifact, one covered and one not | T1021.001 Remote Desktop Protocol creates an RDP Session and produces Administrative Network Traffic; T1563.002 RDP Hijacking only accesses the RDP Session. Seven deployed network-traffic defences act on Network Traffic, one level above Administrative Network Traffic, so T1021.001 is covered (its own detection is not deployed). The only defence on the session chain is D3-ST, three levels up at Session, and it is not deployed, so T1563.002 is uncovered. |
-| S4 | Campaign linked only through a rare tool | C0043 Indian Critical Infrastructure Intrusions is attributed to no group. It uses FRP (S1144), which three groups use, one of them Volt Typhoon, and ShadowPad (S0596), which eight use. With `maxGroups = 5` the only route to a priority group is C0043 → FRP ← Volt Typhoon. |
-| S4n | Near miss: a commoner technique | C0043 also uses T1588.004 Digital Certificates, which seven groups use, including UNC3886. Excluded at 5, it appears at 8 as a second 2-hop route. |
+| S1 | Group-to-gap through one malware family | PROMETHIUM (G0056) reaches 31 techniques: 11 directly and 20 only through its software, StrongPity (S0491) and Truvasys (S0178). Exactly five are uncovered. Four, T1020 Automated Exfiltration, T1070.004 File Deletion, T1560.003 Archive via Custom Method and T1680 Local Storage Discovery, are reachable only through StrongPity, have no ATT&CK mitigation, and have no deployed detection. The parents T1070 and T1560 are forced undetected, so none of the four is parent-detected. |
+| S1n | Near miss: parent coverage | T1553.002 Code Signing, used by PROMETHIUM directly and through StrongPity: its own detection DET0230 is not deployed and ATT&CK lists no mitigation for it, but its parent T1553 Subvert Trust Controls has a deployed detection (DET0452). Decision: parent coverage does not count, so it is a gap, flagged `parentDetected`. |
+| S1c | Near miss: covered by controls, not by a detection | T1027.013 Encrypted/Encoded File is also reachable from PROMETHIUM only through StrongPity, and its detection DET0087 is not deployed. Deployed controls implement both its mitigations (CTL-001 for M1040; CTL-002 and CTL-015 for M1049), so it is covered and does not appear. Every other PROMETHIUM technique is covered. |
+| S2 | Planned control leverage | CTL-036 Endpoint and email data loss prevention is planned and implements M1057 Data Loss Prevention, the only mitigation ATT&CK lists for T1005 Data from Local System. T1005's detection DET0380 is not deployed, and Volt Typhoon uses it directly and UNC3886 and NIMBUS MANTICORE through their software: one gap, three groups. |
+| S2n | Near miss: two groups | CTL-037 Workstation and server hardening baseline is planned and implements M1028 Operating System Configuration, the only mitigation for T1087.001 Local Account, T1087.002 Domain Account (both used by Volt Typhoon and NIMBUS MANTICORE) and T1135 Network Share Discovery (Volt Typhoon, through software). It closes three gaps, more than CTL-036, but for two groups. The generator also left T1547.005 Security Support Provider (Volt Typhoon, through software) closable only by planned CTL-039 Credential isolation on workstations (M1025), and checked that CTL-036 stayed the only three-group row. |
+| S2i | Near miss: planned but redundant | CTL-043 Laptop full-disk encryption (M1041) and CTL-044 Hardware security keys for administrators (M1032) are planned, but deployed CTL-031 and CTL-024 already implement those mitigations, so every technique they mitigate is already covered and neither control has a row. |
+| S3 | Campaign linked only through a rare tool | C0043 Indian Critical Infrastructure Intrusions is attributed to no group. It uses FRP (S1144), which three groups use, one of them Volt Typhoon, and ShadowPad (S0596), which eight use. With `maxGroups = 5` the only route to a priority group is C0043 → FRP ← Volt Typhoon. |
+| S3n | Near miss: a commoner technique | C0043 also uses T1588.004 Digital Certificates, which seven groups use, including UNC3886. Excluded at 5, it appears at 8 as a second 2-hop route. |
 
-S2 to S4 use real ATT&CK and D3FEND structure; the generator picked the priority groups, campaign and countermeasure where the public data already has the shape, then set the synthetic deployment state around them. Only the deployment flags, controls and priority flags are invented.
+S1 to S3 use real ATT&CK structure; the generator picked the priority groups, campaign and planned controls where the public data already has the shape, then set the synthetic deployment state around them. Only the deployment flags, controls and priority flags are invented.
 
-**Deliberate noise.** Volt Typhoon (125 techniques, 29 gaps) and NIMBUS MANTICORE (102, 29) carry many background gaps, most in Reconnaissance and Resource Development, where D3FEND has no countermeasure, so most priority gaps appear in no leverage row. 45 of the 54 priority gaps have no D3FEND countermeasure at all. Techniques covered only by a deployed countermeasure (T1021.001 is one) and techniques covered only by a detection both occur in quantity, so neither coverage route alone predicts the result.
+**Deliberate noise.** Volt Typhoon (125 techniques, 20 gaps) and NIMBUS MANTICORE (102, 21) carry many background gaps, most in Reconnaissance and Resource Development, where ATT&CK's only mitigation is M1056 Pre-compromise, which no control implements. 34 of the 39 priority gaps have no mitigation any control implements (13 with no mitigation at all), so they appear in no leverage row. 56 priority techniques are covered only through a control and 51 only by a detection, so neither coverage route alone predicts the result.
 
 ## Group profile
 
@@ -91,78 +82,68 @@ S2 to S4 use real ATT&CK and D3FEND structure; the generator picked the priority
 
 ## Technique coverage
 
-- **Parameters:** `$techniqueId = 'T1553.002'`.
-- **Invariant:** one row; covered is false and parentDetected is true (S1n): its own detection is not deployed and no counter is deployed, while its parent has a deployed detection.
-- **Expected:** name Code Signing, tactics `Defense Impairment`, detections `DET0230 not deployed`, deployedCounters [], candidateCounters [], mitigations [], covered false, parentId T1553, parentDetected true.
-- **Sensitivity:** `$techniqueId = 'T1021.001'` gives covered true with detections `DET0327 not deployed`, deployedCounters D3-CSPP, D3-NTCD, D3-NTF, D3-NTSA, D3-PHDURA, D3-PMAD, D3-UGLPA (any order), candidateCounters D3-APCA, D3-RTSD, D3-ST, eight mitigations, parentId T1021, parentDetected false. `$techniqueId = 'T1563.002'` gives covered false, candidateCounters D3-ST only, seven mitigations, parentDetected true.
+- **Parameters:** `$techniqueId = 'T1005'`.
+- **Invariant:** one row; covered is false (S2): its detection is not deployed and the only control implementing its one mitigation is planned, so deployedControls is empty and plannedControls is not.
+- **Expected:** name Data from Local System, tactics `Collection`, detections `DET0380 not deployed`, mitigations `M1057 Data Loss Prevention`, deployedControls [], plannedControls `CTL-036 Endpoint and email data loss prevention (M1057)`, covered false, parentId null, parentDetected false.
+- **Sensitivity:** `$techniqueId = 'T1027.013'` (S1c) gives covered true with detections `DET0087 not deployed`, mitigations `M1040 Behavior Prevention on Endpoint`, `M1049 Antivirus/Antimalware`, deployedControls `CTL-001 Endpoint detection and response sensor (M1040)`, `CTL-002 Endpoint anti-malware file scanning (M1049)`, `CTL-015 Email attachment detonation sandbox (M1049)`, plannedControls [], parentId T1027, parentDetected false. `$techniqueId = 'T1553.002'` (S1n) gives covered false, detections `DET0230 not deployed`, no mitigations and no controls, parentId T1553, parentDetected true.
 
 ## Tactic coverage
 
 - **Parameters:** none.
-- **Invariant:** one row per tactic served by a priority technique (all 15 here), ordered by coveredPct ascending then tacticId; for every row coveredCount ≤ techniques and the gaps list has techniques − coveredCount entries; every S1, S1n and S2 gap appears under each of its tactics.
+- **Invariant:** one row per tactic served by a priority technique (all 15 here), ordered by coveredPct ascending then tacticId; for every row coveredCount ≤ techniques and the gaps list has techniques − coveredCount entries; every S1, S1n, S2 and S2n gap appears under each of its tactics, and T1027.013 (S1c) under none.
 - **Expected:** 15 rows (techniques, coveredCount, coveredPct, gaps):
 
   | tacticId | tactic | techniques | coveredCount | coveredPct | gaps |
   | -------- | ------ | ---------- | ------------ | ---------- | ---- |
-  | TA0042 | Resource Development | 23 | 10 | 43.5 | T1583.001, T1583.003, T1584.008, T1587.001, T1587.004, T1588.002, T1588.003, T1588.006, T1588.007, T1608.005, T1608.006, T1683.001, T1683.002 |
-  | TA0043 | Reconnaissance | 13 | 6 | 46.2 | T1589.002, T1590, T1590.004, T1590.006, T1591, T1596.005, T1598.001 |
-  | TA0008 | Lateral Movement | 10 | 7 | 70.0 | T1550.002, T1563.001, T1563.002 |
-  | TA0112 | Defense Impairment | 10 | 7 | 70.0 | T1553.002, T1553.004, T1685 |
-  | TA0007 | Discovery | 31 | 22 | 71.0 | T1016.001, T1046, T1049, T1201, T1482, T1497.001, T1654, T1673, T1680 |
-  | TA0002 | Execution | 21 | 15 | 71.4 | T1059.004, T1059.007, T1106, T1559, T1569.002, T1675 |
-  | TA0005 | Stealth | 40 | 32 | 80.0 | T1006, T1027, T1027.013, T1070.005, T1205.002, T1497.001, T1564.011, T1684.001 |
-  | TA0009 | Collection | 16 | 13 | 81.3 | T1039, T1113, T1213.002 |
-  | TA0003 | Persistence | 28 | 25 | 89.3 | T1133, T1205.002, T1505.006 |
-  | TA0001 | Initial Access | 11 | 10 | 90.9 | T1133 |
-  | TA0011 | Command and Control | 21 | 20 | 95.2 | T1205.002 |
-  | TA0006 | Credential Access | 24 | 23 | 95.8 | T1558.002 |
-  | TA0004 | Privilege Escalation | 23 | 23 | 100.0 | (none) |
-  | TA0010 | Exfiltration | 3 | 3 | 100.0 | (none) |
+  | TA0042 | Resource Development | 23 | 6 | 26.1 | T1583.001, T1583.003, T1583.006, T1584.003, T1584.004, T1584.005, T1585.001, T1587.001, T1588.001, T1588.003, T1588.004, T1588.006, T1588.007, T1608.005, T1608.006, T1683.001, T1683.002 |
+  | TA0010 | Exfiltration | 3 | 2 | 66.7 | T1020 |
+  | TA0043 | Reconnaissance | 13 | 9 | 69.2 | T1589.002, T1590.004, T1590.006, T1596.005 |
+  | TA0007 | Discovery | 31 | 22 | 71.0 | T1007, T1012, T1049, T1069.001, T1087.001, T1087.002, T1135, T1673, T1680 |
+  | TA0009 | Collection | 16 | 14 | 87.5 | T1005, T1560.003 |
+  | TA0008 | Lateral Movement | 10 | 9 | 90.0 | T1534 |
+  | TA0112 | Defense Impairment | 10 | 9 | 90.0 | T1553.002 |
+  | TA0004 | Privilege Escalation | 23 | 21 | 91.3 | T1546.007, T1547.005 |
+  | TA0003 | Persistence | 28 | 26 | 92.9 | T1546.007, T1547.005 |
+  | TA0002 | Execution | 21 | 20 | 95.2 | T1059.012 |
+  | TA0005 | Stealth | 40 | 39 | 97.5 | T1070.004 |
+  | TA0001 | Initial Access | 11 | 11 | 100.0 | (none) |
+  | TA0006 | Credential Access | 24 | 24 | 100.0 | (none) |
+  | TA0011 | Command and Control | 21 | 21 | 100.0 | (none) |
   | TA0040 | Impact | 1 | 1 | 100.0 | (none) |
 
-  coveredPct is Cypher's `round()`, which rounds half up: 13 of 16 is 81.25, shown as 81.3. Gap lists are compared as sets. 225 distinct priority techniques, 54 of them uncovered; a technique under two tactics is counted under each.
-- **Sensitivity:** coverage per tactic moves with the generator's detection probabilities, which are synthetic. The two weakest tactics, Resource Development and Reconnaissance, are weakest partly by design (background gaps there are drawn at twice the rate) and partly because D3FEND models no countermeasure for most pre-compromise techniques, so only a detection can cover them.
+  coveredPct is Cypher's `round()`, which rounds half up; none of these values sits on a half. Gap lists are compared as sets. 225 distinct priority techniques, 39 of them uncovered; a technique under two tactics is counted under each.
+- **Sensitivity:** coverage per tactic moves with the generator's detection probabilities, which are synthetic. Resource Development and Reconnaissance are weakest partly by design (background gaps there are drawn at twice the rate) and partly because ATT&CK's only mitigation for most pre-compromise techniques is the Pre-compromise category, which no control implements, so only a detection can cover them.
 
-## Countermeasure leverage
+## Planned control leverage
 
 - **Parameters:** `$limit = 10`.
-- **Invariant:** D3-ST Session Termination is the first row and the only one with groupCount 3, its groups being NIMBUS MANTICORE, UNC3886 and Volt Typhoon and its techniques T1133, T1563.001 and T1563.002; no row has groupCount above 2 after it; no returned defensive technique has a deployed control (every plannedControls entry is a planned control); rows are ordered by groupCount desc, techniqueCount desc, d3fendId.
-- **Expected:** 5 rows (lists compared as sets):
+- **Invariant:** CTL-036 Endpoint and email data loss prevention is the first row and the only one with groupCount 3, its groups being NIMBUS MANTICORE, UNC3886 and Volt Typhoon and its techniques exactly T1005; no row has groupCount above 2 after it; every returned control has deployed false; CTL-043 and CTL-044 (S2i) do not appear; rows are ordered by groupCount desc, techniqueCount desc, controlId.
+- **Expected:** 3 rows (lists compared as sets):
 
-  | d3fendId | defence | tactic | groupCount | techniqueCount | techniques | plannedControls |
-  | -------- | ------- | ------ | ---------- | -------------- | ---------- | --------------- |
-  | D3-ST | Session Termination | Evict | 3 | 3 | T1133, T1563.001, T1563.002 | Remote session idle timeout and forced logoff |
-  | D3-DNR | Decoy Network Resource | Deceive | 2 | 3 | T1039, T1070.005, T1213.002 | Decoy network shares |
-  | D3-NRAM | Network Resource Access Mediation | Isolate | 2 | 3 | T1039, T1070.005, T1213.002 | File share access brokering |
-  | D3-SCA | System Call Analysis | Detect | 2 | 3 | T1049, T1106, T1113 | Kernel system call auditing |
-  | D3-SCF | System Call Filtering | Isolate | 2 | 3 | T1049, T1106, T1113 | Linux system call filtering profiles |
+  | controlId | control | category | mitigations | groupCount | techniqueCount | groups | techniques |
+  | --------- | ------- | -------- | ----------- | ---------- | -------------- | ------ | ---------- |
+  | CTL-036 | Endpoint and email data loss prevention | Data | M1057 | 3 | 1 | NIMBUS MANTICORE, UNC3886, Volt Typhoon | T1005 |
+  | CTL-037 | Workstation and server hardening baseline | Endpoint | M1028 | 2 | 3 | NIMBUS MANTICORE, Volt Typhoon | T1087.001, T1087.002, T1135 |
+  | CTL-039 | Credential isolation on workstations | Identity | M1025 | 1 | 1 | Volt Typhoon | T1547.005 |
 
-  The four 2-group rows all name NIMBUS MANTICORE and Volt Typhoon.
-- **Sensitivity:** `$limit = 1` returns only D3-ST. Only 5 defensive techniques close any priority gap, so a larger limit adds nothing. The 45 priority gaps with no D3FEND countermeasure appear in no row.
+- **Sensitivity:** `$limit = 1` returns only CTL-036. Only 3 planned controls close any priority gap, so a larger limit adds nothing. Ranking by techniqueCount first would put CTL-037 on top. Marking CTL-036 deployed makes T1005 covered and removes its row.
 
 ## Group-to-gap path
 
 - **Parameters:** `$groupId = 'G0056'`.
-- **Invariant:** the rows cover exactly five techniques, T1027.013, T1553.002, T1569.002, T1680 and T1685, and no covered PROMETHIUM technique; T1027.013, T1569.002, T1680 and T1685 each have routeCount 1 with via StrongPity and a 2-hop path G0056 → S0491 → technique; T1553.002 has routeCount 2 (via direct, a 1-hop path, and via StrongPity) and is the only technique with parentDetected true.
+- **Invariant:** the rows cover exactly five techniques, T1020, T1070.004, T1553.002, T1560.003 and T1680, and no covered PROMETHIUM technique (T1027.013 in particular, S1c); T1020, T1070.004, T1560.003 and T1680 each have routeCount 1 with via StrongPity and a 2-hop path G0056 → S0491 → technique; T1553.002 has routeCount 2 (via direct, a 1-hop path, and via StrongPity) and is the only technique with parentDetected true.
 - **Expected:** 6 rows, in this order:
 
   | techniqueId | technique | via | routeCount | parentDetected | p |
   | ----------- | --------- | --- | ---------- | -------------- | - |
-  | T1027.013 | Encrypted/Encoded File | StrongPity | 1 | false | PROMETHIUM → StrongPity → T1027.013 |
-  | T1569.002 | Service Execution | StrongPity | 1 | false | PROMETHIUM → StrongPity → T1569.002 |
+  | T1020 | Automated Exfiltration | StrongPity | 1 | false | PROMETHIUM → StrongPity → T1020 |
+  | T1070.004 | File Deletion | StrongPity | 1 | false | PROMETHIUM → StrongPity → T1070.004 |
+  | T1560.003 | Archive via Custom Method | StrongPity | 1 | false | PROMETHIUM → StrongPity → T1560.003 |
   | T1680 | Local Storage Discovery | StrongPity | 1 | false | PROMETHIUM → StrongPity → T1680 |
-  | T1685 | Disable or Modify Tools | StrongPity | 1 | false | PROMETHIUM → StrongPity → T1685 |
   | T1553.002 | Code Signing | StrongPity | 2 | true | PROMETHIUM → StrongPity → T1553.002 |
   | T1553.002 | Code Signing | direct | 2 | true | PROMETHIUM → T1553.002 |
 
-- **Sensitivity:** counting a parent's deployed detection as coverage would drop T1553.002 and leave 4 rows, all via StrongPity. Truvasys reaches no gap. `$groupId = 'G1017'` (Volt Typhoon) returns 35 rows for 29 uncovered techniques.
-
-## Shared artifact exposure
-
-- **Parameters:** `$techniqueId = 'T1021.001'`.
-- **Invariant:** the RDP Session row comes first with overlap false, d3fendId D3-ST, deployed false, levelsUp 3 and othersOnArtifact exactly `T1563.002 uncovered`; every Administrative Network Traffic row has overlap true and deployed true; no row for Administrative Network Traffic names an undeployed defence.
-- **Expected:** 8 rows. Row 1: artifact RDP Session, actions [creates], overlap false, D3-ST Session Termination, deployed false, levelsUp 3, othersOnArtifact [T1563.002 uncovered]; its path runs T1021.001 → RDP Session → Remote Session → Network Session → Session ← D3-ST. Rows 2–8: artifact Administrative Network Traffic, actions [produces], overlap true, deployed true, levelsUp 1 (the defence acts on Network Traffic), othersOnArtifact [T1021.004 covered, T1563 covered], d3fendId in order D3-CSPP, D3-NTCD, D3-NTF, D3-NTSA, D3-PHDURA, D3-PMAD, D3-UGLPA.
-- **Sensitivity:** `$techniqueId = 'T1563.002'` returns 1 row: RDP Session, actions [accesses], overlap false, D3-ST not deployed, levelsUp 3, othersOnArtifact [T1021.001 covered]. Marking the planned session-timeout control deployed turns that row to overlap true and makes T1563.002 covered.
+- **Sensitivity:** counting a parent's deployed detection as coverage would drop T1553.002 and leave 4 rows, all via StrongPity. Counting only detections, not controls, would add the seven PROMETHIUM techniques covered only through a control: T1027.013 (S1c), T1105, T1119, T1189, T1204.002, T1205.001 and T1571. Truvasys reaches no gap. `$groupId = 'G1017'` (Volt Typhoon) returns 32 rows for 20 uncovered techniques.
 
 ## Campaign attribution chain
 
@@ -170,3 +151,14 @@ S2 to S4 use real ATT&CK and D3FEND structure; the generator picked the priority
 - **Invariant:** exactly one route, of 2 hops, C0043 → FRP (S1144) ← Volt Typhoon (G1017); no route through ShadowPad or T1588.004, and no other priority group.
 - **Expected:** 1 row: groupId G1017, group Volt Typhoon, hops 2, via [Indian Critical Infrastructure Intrusions, FRP, Volt Typhoon].
 - **Sensitivity:** with `$maxGroups = 8`, UNC3886 (G1048) is added by C0043 → T1588.004 Digital Certificates ← UNC3886 (2 hops; 2 rows). At 10, Volt Typhoon gains a 3-hop route through ShadowPad and T1680 (3 rows). At 15, PROMETHIUM and NIMBUS MANTICORE appear at 3 hops and Volt Typhoon and UNC3886 each return three routes; which 3-hop routes are shown among ties is not fixed. The starting value of 5 has no data-derived justification in `QUERIES.cypher`; for the record, in ATT&CK 20.1 the median technique used by any group is used directly by 4 groups (90th percentile 19 over all techniques), so 5 admits only uncommon intermediaries. C0043 was chosen because the public data already has this shape; nothing was edited to make it.
+
+## Review items
+
+Descriptions in `ONTOLOGY.json` that are this package's own stipulations rather than ATT&CK's, to confirm with a domain owner:
+
+- TODO(review): inferred description — `nodes.Group.properties.priority`
+- TODO(review): inferred description — `nodes.Detection.properties.deployed`
+- TODO(review): inferred description — `nodes.Control`
+- TODO(review): inferred description — `nodes.Control.properties.category`
+- TODO(review): inferred description — `nodes.Control.properties.deployed`
+- TODO(review): inferred description — `relationships.implements`

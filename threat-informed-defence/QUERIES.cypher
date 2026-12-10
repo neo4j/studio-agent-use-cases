@@ -1,16 +1,15 @@
-// # Threat-Informed Defence: ATT&CK Techniques and D3FEND Coverage — Query Guidance
+// # Threat-Informed Defence: ATT&CK Techniques and Control Coverage — Query Guidance
 
 // Cypher for the `threat-informed-defence` use case. Every query references only labels, relationship types and properties defined in the reference ontology (`ONTOLOGY.json`). No query writes to the database.
 
 // ## Prerequisites
 
-// - Neo4j 5.26 or later, or Aura: the campaign query uses `SHORTEST` with a quantified path pattern and the leverage query a scoped `CALL (t) { … }` subquery. No APOC or Graph Data Science required.
+// - Neo4j 5.26 or later, or Aura: the campaign query uses `SHORTEST` with a quantified path pattern. No APOC or Graph Data Science required.
 // - The graph is loaded through the Import flow from `ONTOLOGY.json` — the bundled `sample-data/` CSVs, or the user's own data mapped onto the reference ontology. No `SETUP.md` statements are needed, and no query creates a label, relationship type or property.
-// - **Covered** has one meaning in every query. A technique is covered when (1) a `Detection` with `deployed = true` `DETECTS` it, or (2) a `DefensiveTechnique` that a `Control` with `deployed = true` `MAPS_TO` either `RESTRICTS` it or `ACTS_ON` an `Artifact` the technique `ACTS_ON`, or a broader type of it reached up `SUBTYPE_OF`. A defensive technique counts as deployed only through a deployed control. Mitigations are shown for context and never count towards coverage.
+// - **Covered** has one meaning in every query. A technique is covered when (1) a `Detection` with `deployed = true` `DETECTS` it, or (2) a `Control` with `deployed = true` `IMPLEMENTS` a `Mitigation` that `MITIGATES` it. A planned control (`deployed = false`) never counts, and a mitigation no deployed control implements is only a candidate.
 // - A parent technique's deployed detection does not cover its sub-techniques: queries report it as `parentDetected`, a lead to check, not as coverage.
-// - The walk up `SUBTYPE_OF` is unbounded (`*0..`) because the artifact hierarchy is a type hierarchy and acyclic by construction; a bound would silently drop defences on the broadest types.
 // - A technique a group uses "through software" is one a `Software` entry the group `USES` itself `USES`. That is what the software can do, not proof the group has done it.
-// - Queries run from lookups, through portfolio aggregates, to the path queries: group to gap, artifact exposure and campaign attribution.
+// - Queries run from lookups, through portfolio aggregates, to the path queries: group to gap and campaign attribution.
 
 // ## Adapting these queries
 
@@ -61,50 +60,47 @@ RETURN g.attackId AS groupId, g.name AS name, g.aliases AS aliases, g.priority A
  * @name           Technique coverage
  * @description    Explains why one technique is or is not covered: its
  *                 tactics, its detection strategies and whether each is
- *                 deployed, the D3FEND defensive techniques that counter it
- *                 split into deployed and not deployed, the ATT&CK
- *                 mitigations that apply, and whether its parent technique
- *                 has a deployed detection.
+ *                 deployed, the ATT&CK mitigations that apply to it, the
+ *                 organisation's controls implementing those mitigations
+ *                 split into deployed and planned, and whether its parent
+ *                 technique has a deployed detection.
  * @params         techniqueId - Technique.attackId, a technique (T1234) or
  *                     sub-technique (T1234.001).
  * @prerequisites  None beyond the imported reference ontology.
  * @returns        One row: techniqueId, name, tactics, detections as
  *                 "attackId deployed" or "attackId not deployed",
- *                 deployedCounters and candidateCounters (D3FEND ids that
- *                 counter it through a shared artifact or a direct
- *                 restriction, with and without a deployed control),
- *                 mitigations, covered, parentId and parentDetected. No row
- *                 when the techniqueId does not exist.
- * @usage          Use to check a gap before acting on it. A candidate
- *                 counter is a defensive technique no deployed control
- *                 maps to; deploying one would make the technique covered.
- *                 parentDetected true with covered false means only the
- *                 broader parent behaviour is watched. Counters reached
- *                 through broad artifact types (any file, any network
- *                 traffic) can make the lists long.
- * @tags           technique, coverage, lookup, detection, countermeasure
- * @sample         Bundled sample data only: $techniqueId = 'T1553.002'
- *                 (Code Signing) returns 1 row: detection DET0230 not
- *                 deployed, no deployed or candidate counters, no
- *                 mitigations, covered false, parent T1553 with
- *                 parentDetected true.
+ *                 mitigations as "attackId name", deployedControls and
+ *                 plannedControls as "controlId name (mitigation attackId)",
+ *                 covered, parentId and parentDetected. No row when the
+ *                 techniqueId does not exist.
+ * @usage          Use to check a gap before acting on it. A planned control
+ *                 listed here would make the technique covered once
+ *                 deployed; a mitigation with no control in either list is
+ *                 one the organisation has nothing for yet. A control that
+ *                 implements several of the technique's mitigations appears
+ *                 once per mitigation. parentDetected true with covered
+ *                 false means only the broader parent behaviour is watched.
+ * @tags           technique, coverage, lookup, detection, mitigation, control
+ * @sample         Bundled sample data only: $techniqueId = 'T1005' (Data
+ *                 from Local System) returns 1 row: its detection not
+ *                 deployed, one mitigation, M1057 Data Loss Prevention, no
+ *                 deployed control and one planned control, CTL-036
+ *                 Endpoint and email data loss prevention; covered false,
+ *                 no parent.
  */
 MATCH (t:Technique {attackId: $techniqueId})
 OPTIONAL MATCH (t)-[:SUBTECHNIQUE_OF]->(parent:Technique)
-WITH t, parent,
-     COLLECT { MATCH (t)-[:ACTS_ON]->(:Artifact)-[:SUBTYPE_OF*0..]->(:Artifact)<-[:ACTS_ON]-(dt:DefensiveTechnique)
-               RETURN DISTINCT dt } +
-     COLLECT { MATCH (t)<-[:RESTRICTS]-(dt:DefensiveTechnique) RETURN dt } AS counters
-WITH t, parent,
-     [dt IN counters WHERE EXISTS { (dt)<-[:MAPS_TO]-(:Control {deployed: true}) } | dt.d3fendId] AS deployedCounters,
-     [dt IN counters WHERE NOT EXISTS { (dt)<-[:MAPS_TO]-(:Control {deployed: true}) } | dt.d3fendId] AS candidateCounters
 RETURN t.attackId AS techniqueId, t.name AS name,
        COLLECT { MATCH (t)-[:ACHIEVES]->(ta:Tactic) RETURN ta.name } AS tactics,
        COLLECT { MATCH (d:Detection)-[:DETECTS]->(t)
                  RETURN d.attackId + CASE WHEN d.deployed THEN ' deployed' ELSE ' not deployed' END } AS detections,
-       deployedCounters, candidateCounters,
-       COLLECT { MATCH (m:Mitigation)-[:MITIGATES]->(t) RETURN m.name } AS mitigations,
-       EXISTS { (t)<-[:DETECTS]-(:Detection {deployed: true}) } OR size(deployedCounters) > 0 AS covered,
+       COLLECT { MATCH (m:Mitigation)-[:MITIGATES]->(t) RETURN m.attackId + ' ' + m.name ORDER BY m.attackId } AS mitigations,
+       COLLECT { MATCH (t)<-[:MITIGATES]-(m:Mitigation)<-[:IMPLEMENTS]-(c:Control {deployed: true})
+                 RETURN c.controlId + ' ' + c.name + ' (' + m.attackId + ')' ORDER BY c.controlId, m.attackId } AS deployedControls,
+       COLLECT { MATCH (t)<-[:MITIGATES]-(m:Mitigation)<-[:IMPLEMENTS]-(c:Control {deployed: false})
+                 RETURN c.controlId + ' ' + c.name + ' (' + m.attackId + ')' ORDER BY c.controlId, m.attackId } AS plannedControls,
+       EXISTS { (t)<-[:DETECTS]-(:Detection {deployed: true}) }
+       OR EXISTS { (t)<-[:MITIGATES]-(:Mitigation)<-[:IMPLEMENTS]-(:Control {deployed: true}) } AS covered,
        parent.attackId AS parentId,
        parent IS NOT NULL AND EXISTS { (parent)<-[:DETECTS]-(:Detection {deployed: true}) } AS parentDetected;
 
@@ -127,16 +123,18 @@ RETURN t.attackId AS techniqueId, t.name AS name,
  *                 weakest tactic comes first.
  * @usage          A board-level view of where the priority threat model is
  *                 thin. A tactic with few techniques swings widely on one
- *                 gap, so read techniques next to coveredPct. Drill into a
- *                 gap with Technique coverage.
+ *                 gap, so read techniques next to coveredPct. Techniques
+ *                 that happen before an intrusion reaches the
+ *                 organisation's systems often have no mitigation a control
+ *                 can implement, so only a detection covers them. Drill into
+ *                 a gap with Technique coverage.
  * @tags           tactic, coverage, aggregate, reporting
  */
 MATCH (:Group {priority: true})-[:USES*1..2]->(t:Technique)
 WITH DISTINCT t
 WITH t,
      EXISTS { (t)<-[:DETECTS]-(:Detection {deployed: true}) }
-     OR EXISTS { (t)<-[:RESTRICTS]-(:DefensiveTechnique)<-[:MAPS_TO]-(:Control {deployed: true}) }
-     OR EXISTS { (t)-[:ACTS_ON]->(:Artifact)-[:SUBTYPE_OF*0..]->(:Artifact)<-[:ACTS_ON]-(:DefensiveTechnique)<-[:MAPS_TO]-(:Control {deployed: true}) }
+     OR EXISTS { (t)<-[:MITIGATES]-(:Mitigation)<-[:IMPLEMENTS]-(:Control {deployed: true}) }
      AS covered
 MATCH (t)-[:ACHIEVES]->(ta:Tactic)
 WITH ta, count(t) AS techniques, sum(CASE WHEN covered THEN 1 ELSE 0 END) AS coveredCount,
@@ -145,54 +143,50 @@ RETURN ta.attackId AS tacticId, ta.name AS tactic, techniques, coveredCount,
        round(100.0 * coveredCount / techniques, 1) AS coveredPct, gaps
 ORDER BY coveredPct, tacticId;
 
-// ## Countermeasure leverage
+// ## Planned control leverage
 
 /*
- * @name           Countermeasure leverage
- * @description    Ranks the D3FEND defensive techniques that would close the
- *                 most gaps for the priority groups if deployed. A gap is an
- *                 uncovered technique a priority group uses itself or through
- *                 its software; a defensive technique closes it when it acts
- *                 on an artifact the technique acts on (or a broader type of
- *                 it) or restricts the technique directly.
+ * @name           Planned control leverage
+ * @description    Ranks the organisation's planned controls by how many
+ *                 gaps they would close for the priority groups once
+ *                 deployed. A gap is an uncovered technique a priority
+ *                 group uses itself or through its software; a control
+ *                 closes it when it implements an ATT&CK mitigation that
+ *                 mitigates the technique.
  * @params         limit - Rows to return. Start at 10.
- * @prerequisites  At least one Group with priority = true.
- * @returns        One row per defensive technique: d3fendId, defence, tactic
- *                 (D3FEND defensive tactic), groupCount, techniqueCount,
- *                 groups and techniques (the gaps it closes), and
- *                 plannedControls (the organisation's controls that map to
- *                 it, none of them deployed). Ordered by groupCount, then
- *                 techniqueCount, both descending, then d3fendId.
- * @usage          Every row is a defensive technique that nothing deployed
- *                 implements, since anything deployed would already cover
- *                 the gap. Ranking by distinct groups first favours a
- *                 countermeasure that helps against several adversaries
- *                 over one that closes many gaps for one. Gaps with no
- *                 D3FEND countermeasure at all appear in no row; Tactic
+ * @prerequisites  At least one Group with priority = true, and Control
+ *                 nodes with deployed = false.
+ * @returns        One row per control: controlId, control, category,
+ *                 mitigations (the attackIds through which it closes a
+ *                 gap), groupCount, techniqueCount, groups and techniques
+ *                 (the gaps it closes). Ordered by groupCount, then
+ *                 techniqueCount, both descending, then controlId.
+ * @usage          Every row is a planned control: a deployed one
+ *                 implementing a technique's mitigation would already
+ *                 cover it. Ranking by distinct groups first favours a
+ *                 control that helps against several adversaries over one
+ *                 that closes many gaps for one. A planned control whose
+ *                 mitigations a deployed control already implements closes
+ *                 nothing and has no row. Gaps whose mitigations no control
+ *                 implements, or that have none, appear in no row; Tactic
  *                 coverage still counts them.
- * @tags           countermeasure, D3FEND, prioritisation, aggregate
- * @sample         Bundled sample data only: $limit = 10 returns 5 rows,
- *                 led by D3-ST Session Termination (3 groups, 3 techniques,
- *                 planned control "Remote session idle timeout and forced
- *                 logoff"); the other four close gaps for 2 groups each.
+ * @tags           control, mitigation, prioritisation, aggregate
+ * @sample         Bundled sample data only: $limit = 10 returns 3 rows,
+ *                 led by CTL-036 Endpoint and email data loss prevention
+ *                 (M1057; 3 groups, 1 technique), then CTL-037 Workstation
+ *                 and server hardening baseline (M1028; 2 groups, 3
+ *                 techniques).
  */
 MATCH (g:Group {priority: true})-[:USES*1..2]->(t:Technique)
 WITH DISTINCT g, t
 WHERE NOT EXISTS { (t)<-[:DETECTS]-(:Detection {deployed: true}) }
-  AND NOT EXISTS { (t)<-[:RESTRICTS]-(:DefensiveTechnique)<-[:MAPS_TO]-(:Control {deployed: true}) }
-  AND NOT EXISTS { (t)-[:ACTS_ON]->(:Artifact)-[:SUBTYPE_OF*0..]->(:Artifact)<-[:ACTS_ON]-(:DefensiveTechnique)<-[:MAPS_TO]-(:Control {deployed: true}) }
-CALL (t) {
-  MATCH (t)-[:ACTS_ON]->(:Artifact)-[:SUBTYPE_OF*0..]->(:Artifact)<-[:ACTS_ON]-(dt:DefensiveTechnique)
-  RETURN dt
-  UNION
-  MATCH (t)<-[:RESTRICTS]-(dt:DefensiveTechnique)
-  RETURN dt
-}
-WITH dt, collect(DISTINCT g.name) AS groups, collect(DISTINCT t.attackId) AS techniques
-RETURN dt.d3fendId AS d3fendId, dt.name AS defence, dt.tactic AS tactic,
-       size(groups) AS groupCount, size(techniques) AS techniqueCount, groups, techniques,
-       COLLECT { MATCH (c:Control)-[:MAPS_TO]->(dt) RETURN c.name ORDER BY c.name } AS plannedControls
-ORDER BY groupCount DESC, techniqueCount DESC, d3fendId
+  AND NOT EXISTS { (t)<-[:MITIGATES]-(:Mitigation)<-[:IMPLEMENTS]-(:Control {deployed: true}) }
+MATCH (t)<-[:MITIGATES]-(m:Mitigation)<-[:IMPLEMENTS]-(c:Control)
+WITH c, collect(DISTINCT m.attackId) AS mitigations, collect(DISTINCT g.name) AS groups,
+     collect(DISTINCT t.attackId) AS techniques
+RETURN c.controlId AS controlId, c.name AS control, c.category AS category, mitigations,
+       size(groups) AS groupCount, size(techniques) AS techniqueCount, groups, techniques
+ORDER BY groupCount DESC, techniqueCount DESC, controlId
 LIMIT $limit;
 
 // ## Group-to-gap path
@@ -222,16 +216,15 @@ LIMIT $limit;
  *                 detection does not watch the sub-technique's behaviour.
  * @tags           group, gap, path, dependency, coverage
  * @sample         Bundled sample data only: $groupId = 'G0056' (PROMETHIUM)
- *                 returns 6 rows for 5 techniques: T1027.013, T1569.002,
- *                 T1680 and T1685, each reachable only via StrongPity; and
- *                 T1553.002 Code Signing, direct and via StrongPity, the
+ *                 returns 6 rows for 5 techniques: T1020, T1070.004,
+ *                 T1560.003 and T1680, each reachable only via StrongPity;
+ *                 and T1553.002 Code Signing, direct and via StrongPity, the
  *                 only row with parentDetected true.
  */
 MATCH p = (g:Group {attackId: $groupId})-[:USES*1..2]->(t:Technique)
 WITH t, collect(p) AS routes
 WHERE NOT EXISTS { (t)<-[:DETECTS]-(:Detection {deployed: true}) }
-  AND NOT EXISTS { (t)<-[:RESTRICTS]-(:DefensiveTechnique)<-[:MAPS_TO]-(:Control {deployed: true}) }
-  AND NOT EXISTS { (t)-[:ACTS_ON]->(:Artifact)-[:SUBTYPE_OF*0..]->(:Artifact)<-[:ACTS_ON]-(:DefensiveTechnique)<-[:MAPS_TO]-(:Control {deployed: true}) }
+  AND NOT EXISTS { (t)<-[:MITIGATES]-(:Mitigation)<-[:IMPLEMENTS]-(:Control {deployed: true}) }
 OPTIONAL MATCH (t)-[:SUBTECHNIQUE_OF]->(parent:Technique)
 WITH t, routes, parent IS NOT NULL AND EXISTS { (parent)<-[:DETECTS]-(:Detection {deployed: true}) } AS parentDetected
 UNWIND routes AS p
@@ -239,70 +232,6 @@ RETURN t.attackId AS techniqueId, t.name AS technique,
        CASE length(p) WHEN 1 THEN 'direct' ELSE nodes(p)[1].name END AS via,
        size(routes) AS routeCount, parentDetected, p
 ORDER BY routeCount, techniqueId, via;
-
-// ## Shared artifact exposure
-
-/*
- * @name           Shared artifact exposure
- * @description    For one technique, the digital artifacts it acts on and,
- *                 for each, the defensive techniques acting on that artifact
- *                 or a broader type of it. Where a deployed defence acts on
- *                 the artifact (overlap) it lists the deployed defences;
- *                 where none does it lists the defences that would, and so
- *                 shows where the attack and the deployed defences do not
- *                 meet. Each row also names the other techniques acting on
- *                 the same artifact, with their coverage.
- * @params         techniqueId - Technique.attackId of the technique to
- *                     examine.
- * @prerequisites  None beyond the imported reference ontology.
- * @returns        One row per artifact and defensive technique: artifact,
- *                 actions (how the technique acts on it), overlap, d3fendId,
- *                 defence, deployed, levelsUp (SUBTYPE_OF steps from the
- *                 artifact to the one the defence acts on), othersOnArtifact
- *                 as "attackId covered|uncovered", and p, the technique's
- *                 path to the defence through the artifact, for display.
- *                 An artifact no defence acts on returns one row with
- *                 d3fendId null. Non-overlapping artifacts come first.
- * @usage          The SUBTYPE_OF walk is unbounded and relies on the
- *                 artifact hierarchy being acyclic. Each defence appears
- *                 once per artifact, by its shortest path. An artifact can
- *                 overlap while the technique still has a blind spot on
- *                 another artifact, and a technique that touches only that
- *                 blind spot is uncovered: othersOnArtifact shows which.
- *                 Broad artifacts (files, processes, network traffic) carry
- *                 many deployed defences; that length is the overlap.
- * @tags           artifact, D3FEND, surroundings, path, exposure
- * @sample         Bundled sample data only: $techniqueId = 'T1021.001'
- *                 (Remote Desktop Protocol) returns 8 rows: RDP Session
- *                 first, with no overlap and one candidate, D3-ST three
- *                 levels up, and T1563.002 uncovered on the same artifact;
- *                 then Administrative Network Traffic, overlapping through
- *                 7 deployed network-traffic defences.
- */
-MATCH (t:Technique {attackId: $techniqueId})-[a:ACTS_ON]->(art:Artifact)
-WITH t, art, collect(a.action) AS actions
-OPTIONAL MATCH p = (t)-[:ACTS_ON]->(art)-[:SUBTYPE_OF*0..]->(:Artifact)<-[:ACTS_ON]-(dt:DefensiveTechnique)
-WITH t, art, actions, dt, p
-ORDER BY length(p)
-WITH t, art, actions, dt, head(collect(p)) AS p
-WITH t, art, actions,
-     collect({dt: dt, p: p,
-              deployed: dt IS NOT NULL AND EXISTS { (dt)<-[:MAPS_TO]-(:Control {deployed: true}) }}) AS defences
-WITH t, art, actions, defences, any(d IN defences WHERE d.deployed) AS overlap
-UNWIND defences AS d
-WITH t, art, actions, overlap, d
-WHERE d.deployed OR NOT overlap
-RETURN art.name AS artifact, actions, overlap,
-       d.dt.d3fendId AS d3fendId, d.dt.name AS defence, d.deployed AS deployed,
-       length(d.p) - 2 AS levelsUp,
-       COLLECT { MATCH (art)<-[:ACTS_ON]-(o:Technique) WHERE o <> t
-                 RETURN DISTINCT o.attackId + CASE
-                   WHEN EXISTS { (o)<-[:DETECTS]-(:Detection {deployed: true}) }
-                     OR EXISTS { (o)<-[:RESTRICTS]-(:DefensiveTechnique)<-[:MAPS_TO]-(:Control {deployed: true}) }
-                     OR EXISTS { (o)-[:ACTS_ON]->(:Artifact)-[:SUBTYPE_OF*0..]->(:Artifact)<-[:ACTS_ON]-(:DefensiveTechnique)<-[:MAPS_TO]-(:Control {deployed: true}) }
-                   THEN ' covered' ELSE ' uncovered' END } AS othersOnArtifact,
-       d.p AS p
-ORDER BY overlap, artifact, deployed DESC, d3fendId;
 
 // ## Campaign attribution chain
 
@@ -359,6 +288,4 @@ CREATE CONSTRAINT campaign_attackId_key IF NOT EXISTS FOR (n:Campaign) REQUIRE n
 CREATE CONSTRAINT software_attackId_key IF NOT EXISTS FOR (n:Software) REQUIRE n.attackId IS NODE KEY;
 CREATE CONSTRAINT mitigation_attackId_key IF NOT EXISTS FOR (n:Mitigation) REQUIRE n.attackId IS NODE KEY;
 CREATE CONSTRAINT detection_attackId_key IF NOT EXISTS FOR (n:Detection) REQUIRE n.attackId IS NODE KEY;
-CREATE CONSTRAINT defensive_technique_d3fendId_key IF NOT EXISTS FOR (n:DefensiveTechnique) REQUIRE n.d3fendId IS NODE KEY;
-CREATE CONSTRAINT artifact_uri_key IF NOT EXISTS FOR (n:Artifact) REQUIRE n.uri IS NODE KEY;
 CREATE CONSTRAINT control_controlId_key IF NOT EXISTS FOR (n:Control) REQUIRE n.controlId IS NODE KEY;

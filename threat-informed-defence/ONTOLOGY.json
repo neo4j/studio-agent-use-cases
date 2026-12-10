@@ -3,11 +3,11 @@
   "id": "threat-informed-defence",
   "version": "1",
   "name": "Threat-Informed Defence",
-  "description": "Adversary behaviour from MITRE ATT&CK Enterprise (tactics, techniques, groups, campaigns, software, mitigations and detection strategies) joined to MITRE D3FEND's defensive techniques and the digital artifacts both sides act on, with the organisation's own security controls and what it has deployed. It answers which techniques a threat group can use that nothing deployed detects or counters, which countermeasure would close the most of those gaps, and how a campaign connects to a group the organisation tracks.",
+  "description": "Adversary behaviour from MITRE ATT&CK Enterprise (tactics, techniques, groups, campaigns, software, mitigations and detection strategies), joined to the organisation's own security controls, the ATT&CK mitigations they implement and the detection strategies it runs. It answers which techniques a threat group can use that nothing deployed detects or mitigates, which planned control would close the most of those gaps, and how a campaign connects to a group the organisation tracks.",
   "nodes": {
     "Tactic": {
       "label": "Tactic",
-      "description": "An ATT&CK tactic: the adversary's tactical goal, the reason a technique is performed, such as gaining initial access, moving laterally or exfiltrating data.",
+      "description": "An ATT&CK tactic: the objective an adversary is pursuing when it performs a technique, the why behind the action, such as getting in, staying in, moving between systems or taking data out.",
       "aliases": ["Kill chain phase"],
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/tactic.schema",
       "properties": {
@@ -25,7 +25,7 @@
         },
         "shortname": {
           "type": "STRING",
-          "description": "Lower-case, hyphenated form of the tactic name, which ATT&CK uses as the kill-chain phase name on techniques. e.g. `discovery`.",
+          "description": "Lower-case, hyphenated form of the tactic name; ATT&CK uses it as the phase name when it places a technique under the tactic. e.g. `discovery`.",
           "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/tactic.schema"
         }
       },
@@ -33,8 +33,8 @@
     },
     "Technique": {
       "label": "Technique",
-      "description": "An ATT&CK technique or sub-technique: one way an adversary achieves a tactical goal. A sub-technique is a more specific variant of one parent technique. D3FEND's offensive technique classes for ATT&CK Enterprise are the same concepts and are joined here on the ATT&CK identifier, so one node carries both. A technique is covered when a deployed detection detects it, or a defensive technique that a deployed control maps to restricts it or acts on the artifact it acts on (or a broader type of that artifact).",
-      "aliases": ["Attack pattern", "Offensive technique"],
+      "description": "An ATT&CK technique or sub-technique: the how, one way an adversary acts to reach a tactic's objective. A sub-technique is one specific way of carrying out its parent technique. A technique counts as covered when a deployed detection strategy detects it, or a deployed control implements a mitigation that mitigates it; a parent technique's coverage does not extend to its sub-techniques.",
+      "aliases": ["Attack pattern"],
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/technique.schema",
       "properties": {
         "attackId": {
@@ -64,7 +64,7 @@
     },
     "Group": {
       "label": "Group",
-      "description": "An ATT&CK group: a cluster of related intrusion activity that the security community tracks under a common name, whether or not it is tied to a known actor. ATT&CK records groups as STIX intrusion sets.",
+      "description": "An ATT&CK group: related intrusion activity that security researchers follow under one name, whether or not anyone has tied it to a known actor. ATT&CK stores groups as STIX intrusion sets.",
       "aliases": ["Intrusion set", "Threat actor", "Threat group"],
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/group.schema",
       "properties": {
@@ -87,14 +87,14 @@
         },
         "priority": {
           "type": "BOOLEAN",
-          "description": "True when the organisation treats the group as a priority threat, one its threat model and coverage reporting focus on. Set by the organisation, not by ATT&CK. TODO(review): inferred description. e.g. `false`."
+          "description": "True when the organisation treats the group as a priority threat, one its threat model and coverage reporting focus on. Set by the organisation, not by ATT&CK. e.g. `false`."
         }
       },
       "extensions": {"display": {"x": -130, "y": -130}}
     },
     "Campaign": {
       "label": "Campaign",
-      "description": "An ATT&CK campaign: intrusion activity over a defined period with common targets and objectives. A campaign may be attributed to one or more groups, or to none.",
+      "description": "An ATT&CK campaign: intrusion activity carried out over a particular period against common targets for common ends. ATT&CK attributes some campaigns to one or more groups and leaves others unattributed.",
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/campaign.schema",
       "properties": {
         "attackId": {
@@ -124,7 +124,7 @@
     },
     "Software": {
       "label": "Software",
-      "description": "An ATT&CK software entry: code adversaries use during an intrusion. Malware is code written for malicious purposes; a tool is legitimate or publicly available software that adversaries also use.",
+      "description": "An ATT&CK software entry: a program an adversary runs during an intrusion. Malware is written for malicious use; a tool is commercial, open-source, built-in or otherwise available software that adversaries also put to use.",
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/software.schema",
       "properties": {
         "attackId": {
@@ -160,7 +160,7 @@
     },
     "Mitigation": {
       "label": "Mitigation",
-      "description": "An ATT&CK mitigation: a security concept or class of technology, such as multi-factor authentication or network segmentation, that can stop a technique from succeeding. ATT&CK records mitigations as STIX courses of action; D3FEND's ATT&CK mitigation entries are the same concepts and are joined here on the ATT&CK identifier.",
+      "description": "An ATT&CK mitigation: a kind of security measure or technology, such as multi-factor authentication or network segmentation, that can stop a technique from working or blunt its effect. ATT&CK stores mitigations as STIX courses of action. A few are categories rather than measures, for techniques that happen outside the organisation's systems.",
       "aliases": ["Course of action"],
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/mitigation.schema",
       "properties": {
@@ -177,11 +177,11 @@
           "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/mitigation.schema"
         }
       },
-      "extensions": {"display": {"x": 130, "y": -130}}
+      "extensions": {"display": {"x": 130, "y": 0}}
     },
     "Detection": {
       "label": "Detection",
-      "description": "An ATT&CK detection strategy: a technique-specific approach to detecting it, made of analytics that read named data components (telemetry sources) on given platforms. It also records whether the organisation runs it.",
+      "description": "An ATT&CK detection strategy: an approach to spotting one technique, built from analytics that each read named data components (kinds of telemetry) on given platforms. The deployed flag records whether the organisation runs it.",
       "aliases": ["Detection strategy"],
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/detection-strategy.schema",
       "properties": {
@@ -209,61 +209,14 @@
         },
         "deployed": {
           "type": "BOOLEAN",
-          "description": "True when the organisation runs the detection strategy in production, so the technique it detects counts as covered. Set by the organisation, not by ATT&CK. TODO(review): inferred description. e.g. `true`."
+          "description": "True when the organisation runs the detection strategy in production, so the technique it detects counts as covered. Set by the organisation, not by ATT&CK. e.g. `false`."
         }
       },
       "extensions": {"display": {"x": 0, "y": 130}}
     },
-    "DefensiveTechnique": {
-      "label": "DefensiveTechnique",
-      "description": "A D3FEND defensive technique: a countermeasure, such as analysing network traffic or terminating a session, serving one D3FEND defensive tactic. It counters an offensive technique by acting on the same digital artifact or on a broader type of it, and in a few cases by restricting the technique directly.",
-      "aliases": ["Countermeasure"],
-      "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#DefensiveTechnique",
-      "properties": {
-        "d3fendId": {
-          "type": "STRING",
-          "description": "D3FEND identifier: D3- followed by an upper-case abbreviation of the technique name. e.g. `D3-AA`.",
-          "key": true,
-          "pattern": "^D3-[A-Z0-9]+$",
-          "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#d3fend-id"
-        },
-        "name": {
-          "type": "STRING",
-          "description": "Defensive technique name, D3FEND's label for it. e.g. `Agent Authentication`.",
-          "reference": "http://www.w3.org/2000/01/rdf-schema#label"
-        },
-        "tactic": {
-          "type": "STRING",
-          "description": "The D3FEND defensive tactic the technique serves. e.g. `Harden`.",
-          "one_of": ["Model", "Harden", "Detect", "Isolate", "Deceive", "Evict", "Restore"],
-          "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#DefensiveTactic"
-        }
-      },
-      "extensions": {"display": {"x": 130, "y": 0}}
-    },
-    "Artifact": {
-      "label": "Artifact",
-      "description": "A D3FEND digital artifact: a kind of thing in a computing environment, such as a file, a process, a network session or a user account, that offensive and defensive techniques act on. Artifacts form a type hierarchy, from specific (RDP session) to general (session).",
-      "aliases": ["Digital artifact"],
-      "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalArtifact",
-      "properties": {
-        "uri": {
-          "type": "STRING",
-          "description": "The artifact class's D3FEND IRI, which identifies it. e.g. `http://d3fend.mitre.org/ontologies/d3fend.owl#AccessControlConfiguration`.",
-          "key": true,
-          "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#DigitalArtifact"
-        },
-        "name": {
-          "type": "STRING",
-          "description": "Artifact name, D3FEND's label for it. e.g. `Access Control Configuration`.",
-          "reference": "http://www.w3.org/2000/01/rdf-schema#label"
-        }
-      },
-      "extensions": {"display": {"x": 130, "y": 130}}
-    },
     "Control": {
       "label": "Control",
-      "description": "One of the organisation's security controls: a product, service or configuration, in production or planned, that implements one or more D3FEND defensive techniques. Not part of ATT&CK or D3FEND. TODO(review): inferred description.",
+      "description": "One of the organisation's own security controls: a product, service, configuration or process, in production or planned, that puts one or more ATT&CK mitigations into practice. Not part of ATT&CK.",
       "aliases": ["Security control"],
       "properties": {
         "controlId": {
@@ -274,11 +227,11 @@
         "name": {"type": "STRING", "description": "Name of the control. e.g. `Endpoint anti-malware file scanning`."},
         "category": {
           "type": "STRING",
-          "description": "The organisation's grouping of the control by security domain, such as endpoint, network, identity or email; an open list. TODO(review): inferred description. e.g. `Endpoint`."
+          "description": "The organisation's grouping of the control by security domain, such as endpoint, network, identity or email; an open list. e.g. `Endpoint`."
         },
         "deployed": {
           "type": "BOOLEAN",
-          "description": "True when the control is in production; false when it is planned or proposed. Only a deployed control makes the defensive techniques it maps to count as deployed. TODO(review): inferred description. e.g. `true`."
+          "description": "True when the control is in production; false when it is planned or proposed. Only a deployed control makes the mitigations it implements count towards coverage. e.g. `true`."
         }
       },
       "extensions": {"display": {"x": 260, "y": 0}}
@@ -287,7 +240,7 @@
   "relationships": {
     "achieves": {
       "type": "ACHIEVES",
-      "description": "The technique serves the tactic's goal. Every technique serves at least one tactic and may serve several; a tactic is served by many techniques.",
+      "description": "The technique serves the tactic's objective; ATT&CK records this as the phase the technique sits under. Every technique serves at least one tactic and may serve several; a tactic is served by many techniques.",
       "from": {"node": "Technique", "min_count": 1},
       "to": {"node": "Tactic"},
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/sdo/technique.schema"
@@ -329,7 +282,7 @@
     },
     "softwareUsesTechnique": {
       "type": "USES",
-      "description": "The software implements or has been used to carry out the technique, so a group using the software can use the technique through it. A software entry uses many techniques; a technique is used by any number of software entries.",
+      "description": "The software has been reported carrying out the technique, so a group or campaign using the software can reach the technique through it. A software entry uses many techniques; a technique is used by any number of software entries.",
       "from": {"node": "Software"},
       "to": {"node": "Technique"},
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
@@ -343,7 +296,7 @@
     },
     "mitigates": {
       "type": "MITIGATES",
-      "description": "The mitigation can prevent the technique from succeeding. A mitigation applies to many techniques; a technique has any number of mitigations, or none.",
+      "description": "The mitigation can stop the technique from working or limit its effect. A mitigation applies to one or more techniques; a technique has any number of mitigations, or none.",
       "from": {"node": "Mitigation"},
       "to": {"node": "Technique"},
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
@@ -355,61 +308,11 @@
       "to": {"node": "Technique"},
       "reference": "https://mitre-attack.github.io/attack-data-model/schemas/relationship-types"
     },
-    "techniqueActsOn": {
-      "type": "ACTS_ON",
-      "description": "The offensive technique acts on the artifact in the way action names, as D3FEND records it. A technique acts on any number of artifacts, and may act on one artifact in more than one way, so a pair can carry several ACTS_ON relationships told apart by action; an artifact is acted on by any number of techniques.",
-      "from": {"node": "Technique"},
-      "to": {"node": "Artifact"},
-      "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#may-be-associated-with",
-      "properties": {
-        "action": {
-          "type": "STRING",
-          "description": "D3FEND's verb for how the technique uses the artifact, lower-case and hyphenated as D3FEND writes it (accesses, creates, modifies, produces and others). A may- prefix means the technique can act on the artifact this way but need not. e.g. `produces`.",
-          "must_exist": true,
-          "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#may-be-associated-with"
-        }
-      }
-    },
-    "defenceActsOn": {
-      "type": "ACTS_ON",
-      "description": "The defensive technique acts on the artifact in the way action names. A defence on an artifact also bears on every narrower type below it, so it counters any offensive technique that acts on that artifact or on one of its SUBTYPE_OF descendants. A defensive technique acts on any number of artifacts, a pair is told apart by action, and an artifact is acted on by any number of defensive techniques.",
-      "from": {"node": "DefensiveTechnique"},
-      "to": {"node": "Artifact"},
-      "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#may-be-associated-with",
-      "properties": {
-        "action": {
-          "type": "STRING",
-          "description": "D3FEND's verb for what the defensive technique does to the artifact, lower-case and hyphenated as D3FEND writes it (analyzes, filters, isolates, terminates and others). Expected on every ACTS_ON relationship. e.g. `isolates`.",
-          "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#may-be-associated-with"
-        }
-      }
-    },
-    "subtypeOf": {
-      "type": "SUBTYPE_OF",
-      "description": "The from artifact is a narrower kind of the to artifact (an RDP session is a remote session). An artifact may have several broader types and many narrower ones, or none; the hierarchy never loops back on itself.",
-      "from": {"node": "Artifact"},
-      "to": {"node": "Artifact"},
-      "reference": "http://www.w3.org/2000/01/rdf-schema#subClassOf"
-    },
-    "restricts": {
-      "type": "RESTRICTS",
-      "description": "D3FEND records that the defensive technique restricts the offensive technique directly, independent of any shared artifact. Most countering goes through artifacts instead; either end may have any number of these, or none.",
-      "from": {"node": "DefensiveTechnique"},
-      "to": {"node": "Technique"},
-      "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#restricts"
-    },
-    "mitigationMapsTo": {
-      "type": "MAPS_TO",
-      "description": "D3FEND relates the ATT&CK mitigation to the defensive technique as a way of implementing it. A mitigation maps to any number of defensive techniques, and a defensive technique to any number of mitigations.",
-      "from": {"node": "Mitigation"},
-      "to": {"node": "DefensiveTechnique"},
-      "reference": "http://d3fend.mitre.org/ontologies/d3fend.owl#related"
-    },
-    "controlMapsTo": {
-      "type": "MAPS_TO",
-      "description": "The organisation's control implements the defensive technique. A control implements one or more; a defensive technique is implemented by any number of controls, or none, and counts as deployed when at least one deployed control maps to it. TODO(review): inferred description.",
+    "implements": {
+      "type": "IMPLEMENTS",
+      "description": "The organisation's control puts the ATT&CK mitigation into practice. A control implements one or more mitigations; a mitigation is implemented by any number of controls, or none. While at least one deployed control implements a mitigation, every technique the mitigation mitigates counts as covered.",
       "from": {"node": "Control"},
-      "to": {"node": "DefensiveTechnique"}
+      "to": {"node": "Mitigation"}
     }
   },
   "extensions": {
@@ -507,43 +410,6 @@
           {"name": "deployed", "type": "string"}
         ]
       },
-      "defensive_techniques.csv": {
-        "source": "local",
-        "columns": [
-          {"name": "d3fendId", "type": "string"},
-          {"name": "name", "type": "string"},
-          {"name": "tactic", "type": "string"}
-        ]
-      },
-      "artifacts.csv": {"source": "local", "columns": [{"name": "uri", "type": "string"}, {"name": "name", "type": "string"}]},
-      "artifact_subtypes.csv": {
-        "source": "local",
-        "columns": [{"name": "artifactUri", "type": "string"}, {"name": "parentUri", "type": "string"}]
-      },
-      "technique_artifacts.csv": {
-        "source": "local",
-        "columns": [
-          {"name": "techniqueId", "type": "string"},
-          {"name": "artifactUri", "type": "string"},
-          {"name": "action", "type": "string"}
-        ]
-      },
-      "defence_artifacts.csv": {
-        "source": "local",
-        "columns": [
-          {"name": "d3fendId", "type": "string"},
-          {"name": "artifactUri", "type": "string"},
-          {"name": "action", "type": "string"}
-        ]
-      },
-      "restricts.csv": {
-        "source": "local",
-        "columns": [{"name": "d3fendId", "type": "string"}, {"name": "techniqueId", "type": "string"}]
-      },
-      "mitigation_defences.csv": {
-        "source": "local",
-        "columns": [{"name": "mitigationId", "type": "string"}, {"name": "d3fendId", "type": "string"}]
-      },
       "controls.csv": {
         "source": "local",
         "columns": [
@@ -553,9 +419,9 @@
           {"name": "deployed", "type": "string"}
         ]
       },
-      "control_defences.csv": {
+      "control_mitigations.csv": {
         "source": "local",
-        "columns": [{"name": "controlId", "type": "string"}, {"name": "d3fendId", "type": "string"}]
+        "columns": [{"name": "controlId", "type": "string"}, {"name": "mitigationId", "type": "string"}]
       }
     },
     "data_source_mappings": {
@@ -646,22 +512,6 @@
             "dataComponents": {"column": "dataComponents"},
             "deployed": {"column": "deployed"}
           }
-        },
-        {
-          "type": "NODE",
-          "node": "DefensiveTechnique",
-          "table": "defensive_techniques.csv",
-          "mode": "MERGE",
-          "key": ["d3fendId"],
-          "properties": {"d3fendId": {"column": "d3fendId"}, "name": {"column": "name"}, "tactic": {"column": "tactic"}}
-        },
-        {
-          "type": "NODE",
-          "node": "Artifact",
-          "table": "artifacts.csv",
-          "mode": "MERGE",
-          "key": ["uri"],
-          "properties": {"uri": {"column": "uri"}, "name": {"column": "name"}}
         },
         {
           "type": "NODE",
@@ -768,59 +618,12 @@
         },
         {
           "type": "RELATIONSHIP",
-          "relationship": "techniqueActsOn",
-          "table": "technique_artifacts.csv",
-          "mode": "MERGE",
-          "key": ["action"],
-          "from_node": {"label": "Technique", "properties": {"attackId": {"column": "techniqueId"}}},
-          "to_node": {"label": "Artifact", "properties": {"uri": {"column": "artifactUri"}}},
-          "properties": {"action": {"column": "action"}}
-        },
-        {
-          "type": "RELATIONSHIP",
-          "relationship": "defenceActsOn",
-          "table": "defence_artifacts.csv",
-          "mode": "MERGE",
-          "key": ["action"],
-          "from_node": {"label": "DefensiveTechnique", "properties": {"d3fendId": {"column": "d3fendId"}}},
-          "to_node": {"label": "Artifact", "properties": {"uri": {"column": "artifactUri"}}},
-          "properties": {"action": {"column": "action"}}
-        },
-        {
-          "type": "RELATIONSHIP",
-          "relationship": "subtypeOf",
-          "table": "artifact_subtypes.csv",
-          "mode": "MERGE",
-          "key": [],
-          "from_node": {"label": "Artifact", "properties": {"uri": {"column": "artifactUri"}}},
-          "to_node": {"label": "Artifact", "properties": {"uri": {"column": "parentUri"}}}
-        },
-        {
-          "type": "RELATIONSHIP",
-          "relationship": "restricts",
-          "table": "restricts.csv",
-          "mode": "MERGE",
-          "key": [],
-          "from_node": {"label": "DefensiveTechnique", "properties": {"d3fendId": {"column": "d3fendId"}}},
-          "to_node": {"label": "Technique", "properties": {"attackId": {"column": "techniqueId"}}}
-        },
-        {
-          "type": "RELATIONSHIP",
-          "relationship": "mitigationMapsTo",
-          "table": "mitigation_defences.csv",
-          "mode": "MERGE",
-          "key": [],
-          "from_node": {"label": "Mitigation", "properties": {"attackId": {"column": "mitigationId"}}},
-          "to_node": {"label": "DefensiveTechnique", "properties": {"d3fendId": {"column": "d3fendId"}}}
-        },
-        {
-          "type": "RELATIONSHIP",
-          "relationship": "controlMapsTo",
-          "table": "control_defences.csv",
+          "relationship": "implements",
+          "table": "control_mitigations.csv",
           "mode": "MERGE",
           "key": [],
           "from_node": {"label": "Control", "properties": {"controlId": {"column": "controlId"}}},
-          "to_node": {"label": "DefensiveTechnique", "properties": {"d3fendId": {"column": "d3fendId"}}}
+          "to_node": {"label": "Mitigation", "properties": {"attackId": {"column": "mitigationId"}}}
         }
       ]
     }
