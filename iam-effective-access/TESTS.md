@@ -154,7 +154,7 @@ SOD-004 (Merge code and deploy to production) and SOD-005 (Prepare and release b
 
 `rolesInLoop` is a collected list with no fixed order.
 
-**Sensitivity:** A lower bound of 2 instead of 1 returns the same two rows, since the sample has no group that is a direct member of itself. An upper bound below 4 loses the four-group loop.
+**Sensitivity:** A lower bound of 2 instead of 1 returns the same two rows, since the sample has no group that is a direct member of itself. An upper bound below 4 loses the four-group loop. No sample user is a direct member of two groups in the same loop, so the sample cannot tell user–group pairs from users: `directUserMembers` must count each user once. Adding a second membership for a user already in Finance Systems Admins, to ERP Support, must leave that row's `directUserMembers` at 4; dropping `RETURN DISTINCT u` from the `COUNT {}` makes it 5.
 
 ## Review items
 

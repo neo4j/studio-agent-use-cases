@@ -319,9 +319,10 @@ LIMIT $limit;
  * @returns        One row per loop: anchorGroupId, anchorGroup, cycle (group
  *                 names around the loop, ending where it started), groups
  *                 (the number of groups in the loop), rolesInLoop (roles
- *                 ASSIGNED to any group in it), directUserMembers (users who
- *                 are direct members of a group in it), and p, the loop
- *                 itself, for display. Ordered by loop size.
+ *                 ASSIGNED to any group in it), directUserMembers (distinct
+ *                 users who are direct members of a group in it, each
+ *                 counted once however many of its groups they belong to),
+ *                 and p, the loop itself, for display. Ordered by loop size.
  * @usage          A loop usually comes from two teams each adding the other's
  *                 group for convenience. Break it at the MEMBER_OF link nobody
  *                 can justify, then re-run "Blast radius of a role change" for
@@ -341,7 +342,7 @@ WHERE all(n IN ns[1..-1] WHERE n.groupId > g.groupId)
 RETURN g.groupId AS anchorGroupId, g.displayName AS anchorGroup,
        [n IN ns | n.displayName] AS cycle, length(p) AS groups,
        COLLECT { MATCH (m:Group)-[:ASSIGNED]->(r:Role) WHERE m IN ns RETURN DISTINCT r.name } AS rolesInLoop,
-       COUNT { MATCH (u:User)-[:MEMBER_OF]->(m:Group) WHERE m IN ns } AS directUserMembers,
+       COUNT { MATCH (u:User)-[:MEMBER_OF]->(m:Group) WHERE m IN ns RETURN DISTINCT u } AS directUserMembers,
        p
 ORDER BY groups, anchorGroupId
 LIMIT $limit;
