@@ -1,0 +1,61 @@
+processSegmentId,description,operationsType
+PS-DISP-MAJ,Dispense major raw materials,Production
+PS-DISP-MIN,Dispense minor ingredients,Production
+PS-DISP-ALG,Dispense allergen-containing ingredients,Production
+PS-DISP-POW,Dispense powders,Production
+PS-PREP-AQ,Prepare aqueous phase,Production
+PS-PREP-OIL,Prepare oil phase,Production
+PS-PREMIX,Pre-mix powders,Production
+PS-DISSOLVE,Dissolve thickener,Production
+PS-HSE,High-shear emulsify,Production
+PS-BLEND-2K,Blend in 2000 L mixer,Production
+PS-BLEND-5K,Blend in 5000 L mixer,Production
+PS-HOMOG,Homogenise,Production
+PS-COOL,Cool batch,Production
+PS-PASTEUR,Pasteurise,Production
+PS-DEAERATE,De-aerate bulk,Production
+PS-FILTER,Filter bulk,Production
+PS-MILL,Mill pigment paste,Production
+PS-QC-SAMPLE,Take in-process sample,Production
+PS-QC-TEST,In-process laboratory testing,Production
+PS-HOLD,Hold bulk in storage tank,Production
+PS-TRANSFER,Transfer bulk to filling,Production
+PS-CIP-FILL,Clean filling line in place,Production
+PS-PKG-STAGE,Stage packaging components,Production
+PS-FILL-BTL,"Fill, cap and label bottles",Production
+PS-FILL-TUBE,"Fill, seal and code tubes",Production
+PS-FILL-JAR,"Fill, lid and label jars",Production
+PS-FILL-POUCH,Fill and seal pouches,Production
+PS-FILL-DRUM,Fill drums,Production
+PS-SLEEVE,Shrink-sleeve bottles,Production
+PS-BUNDLE,Bundle multipacks,Production
+PS-CASE,Case-pack,Production
+PS-PALLET,Palletise and stretch-wrap,Production
+PS-RELEASE,Final quality release,Production
+PS-PUTAWAY,Put away finished goods,Production
+PS-REWORK,Rework off-specification bulk,Production
+PS-LOTO,Isolate and lock out equipment,Maintenance
+PS-PM-MIXER,Preventive maintenance of a mixer,Maintenance
+PS-PM-LINE,Preventive maintenance of a bottle filling line,Maintenance
+PS-PM-PALLET,Preventive maintenance of the palletiser,Maintenance
+PS-PM-HOMOG,Preventive maintenance of a homogeniser,Maintenance
+PS-INSPECT-SEAL,Inspect and replace mixer seals,Maintenance
+PS-CALIB,Calibrate laboratory analyser,Maintenance
+PS-CIP-VESSEL,Clean vessel in place,Maintenance
+PS-SANITISE,Sanitise filling line,Maintenance
+PS-RETURN-SVC,Return equipment to service,Maintenance
+PS-STAB-PULL,Pull stability samples,Quality
+PS-STAB-TEST,Test stability samples,Quality
+PS-MICRO,Plate microbiological tests,Quality
+PS-MICRO-READ,Read and record plate counts,Quality
+PS-ENV-MON,Swab filling hall for environmental monitoring,Quality
+PS-RETAIN,Store retained samples,Quality
+PS-LAB-REVIEW,Review laboratory results,Quality
+PS-COA,Issue certificate of analysis,Quality
+PS-RECEIVE,Receive raw material delivery,Inventory
+PS-RM-SAMPLE,Sample incoming raw material,Inventory
+PS-RM-TEST,Test incoming raw material,Inventory
+PS-RM-RELEASE,Release raw material for use,Inventory
+PS-REPLENISH,Replenish line-side stock,Inventory
+PS-CYCLE-COUNT,Cycle-count a warehouse zone,Inventory
+PS-SHIP-STAGE,Stage finished goods for dispatch,Inventory
