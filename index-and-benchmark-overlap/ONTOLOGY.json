@@ -1,0 +1,893 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "index-and-benchmark-overlap",
+  "version": "1",
+  "name": "Indices and Benchmarks: Constituents and Fund Overlap",
+  "description": "A pragmatic reading of the FIBO Indices and Indicators (IND) domain, with the Securities (SEC) baskets and funds it builds on, for index and benchmark analysis: equity, credit and blended indices and their providers; the securities that are constituents of each index, with weights and dated membership; blended indices made of other indices; issuers and their corporate groups; and the funds that track an index or are benchmarked against one, with their weighted holdings. Answers index composition at a date, fund-versus-benchmark overlap and active share, overlap between funds with different benchmarks, crowded positions outside every index, issuer-group concentration inside an index across share classes and subsidiaries, and which funds an index rebalance reaches, directly or through a blended benchmark. Adapted from FIBO (Financial Industry Business Ontology), https://github.com/edmcouncil/fibo, Copyright (c) 2013-2026 EDM Council, Inc. (also EDM Association dba EDM Council, Inc.) and Copyright (c) 2013-2026 Object Management Group, Inc., used under the MIT License (https://opensource.org/licenses/MIT). A simplification for demonstration, not FIBO itself, and not endorsed by the EDM Council.",
+  "nodes": {
+    "LegalEntity": {
+      "label": "LegalEntity",
+      "description": "An organisation that plays a role around indices and funds: it issues securities (a company, a financing subsidiary, an intermediate holding company), calculates and publishes indices as an index provider, or manages funds. Roles are relationships, not labels, so one entity can be issuer, index provider and fund manager at once. Corporate groups are trees of these nodes joined by DIRECTLY_CONSOLIDATED_BY; the top of the tree is the ultimate parent, against which the index weight of all the group's securities is combined.",
+      "aliases": [
+        "Issuer",
+        "Party",
+        "Organisation",
+        "Company"
+      ],
+      "properties": {
+        "entityId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the legal entity, unique within the dataset and stable across loads. Distinct from the LEI, which not every entity has. e.g. `LE-0240`."
+        },
+        "name": {
+          "type": "STRING",
+          "must_exist": true,
+          "description": "Registered legal name of the entity, including its legal-form suffix (Inc., plc, AG, K.K., B.V.). e.g. `Neskavia Chemicals S.A.`."
+        },
+        "lei": {
+          "type": "STRING",
+          "pattern": "^[A-Z0-9]{18}[0-9]{2}$",
+          "description": "ISO 17442 Legal Entity Identifier: 18 alphanumeric characters and two check digits. Empty when the entity has no LEI. e.g. `6CUBFY1IVCUYC38RW036`."
+        },
+        "countryCode": {
+          "type": "STRING",
+          "pattern": "^[A-Z]{2}$",
+          "description": "Country of incorporation (for a sovereign issuer, the sovereign itself), as an ISO 3166-1 alpha-2 code. e.g. `FR`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Index": {
+      "label": "Index",
+      "description": "A reference index, or benchmark: a published measure that follows the changing value of a weighted basket of holdings over time, calculated by an index provider under its own methodology. An equity index's basket holds listed shares; a credit index's basket holds debt instruments whose value moves with the credit risk of their issuers; a blended index's basket holds other indices at fixed weights. Constituents and their weights arrive through incoming CONSTITUENT_OF relationships, and the funds that replicate the index or are measured against it through TRACKS and BENCHMARKED_AGAINST.",
+      "aliases": [
+        "Benchmark",
+        "Reference index",
+        "Market index"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/ReferenceIndex",
+      "properties": {
+        "indexId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the index, unique within the dataset and stable across loads. Distinct from the provider's own index code or a vendor ticker, which can change when an index is renamed or re-licensed. e.g. `IDX-003`."
+        },
+        "name": {
+          "type": "STRING",
+          "must_exist": true,
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/IND/MarketIndices/BasketIndices/hasIndexName",
+          "description": "Formal name of the index as its provider publishes it, including any family, region or asset-class qualifier. e.g. `Quillmere Global Corporate Bond Index`."
+        },
+        "indexType": {
+          "type": "STRING",
+          "must_exist": true,
+          "description": "Kind of index, by what its basket holds: equity index (listed shares only), credit index (debt instruments such as corporate bonds, whose value moves with their issuers' credit risk), or blended index (a fixed-weight combination of other indices, also called a composite or multi-asset benchmark). An open set: commodity, volatility and other kinds keep their own lower-case names. e.g. `credit index`."
+        },
+        "currency": {
+          "type": "STRING",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Currency in which the index level is calculated and published, as an ISO 4217 alphabetic code. A currency-hedged or other-currency variant of an index is a separate index. e.g. `EUR`."
+        },
+        "weightingMethod": {
+          "type": "STRING",
+          "description": "How the provider sets constituent weights, in lower case: free-float market capitalization (share price times the shares available to public investors, a capitalization-based weighting), market value (price times amount outstanding, for bonds), equal, or fixed (weights reset to set targets at each rebalance, as in a blended index). An open set; capping rules are part of the provider's methodology, not of this value. e.g. `market value`."
+        },
+        "weightingDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date of the weights carried by the index's current CONSTITUENT_OF relationships: the provider's latest weight snapshot. Compare fund holdings with index weights only when this date and the fund's reportingDate are close. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2026-10-30T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "Security": {
+      "label": "Security",
+      "description": "A tradable financial instrument issued by one legal entity: here chiefly shares, the constituents of equity indices, and bonds, the constituents of credit indices. A company with several share classes has one Security per class. FIBO's security class hierarchy is carried as the securityType property. Its issuer, the indices it belongs to and the funds that hold it are all reached through relationships.",
+      "aliases": [
+        "Financial instrument",
+        "Instrument",
+        "Issue"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Security",
+      "properties": {
+        "securityId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Internal identifier of the security, unique within the dataset and stable across loads. Market identifiers (ISIN, CUSIP, SEDOL, FIGI) are separate Identifier nodes, because they can be missing, change or collide. e.g. `SEC-00191`."
+        },
+        "name": {
+          "type": "STRING",
+          "must_exist": true,
+          "description": "Descriptive name of the security: issuer short name plus instrument description, in the spirit of an ISO 18774 financial instrument short name. e.g. `Delvaven Energy Ordinary Shares`."
+        },
+        "securityType": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "common share",
+            "preferred share",
+            "depositary receipt",
+            "corporate bond",
+            "government bond",
+            "municipal bond",
+            "convertible bond",
+            "asset-backed security",
+            "mortgage-backed security",
+            "money market instrument",
+            "fund unit"
+          ],
+          "description": "Kind of security, using FIBO class labels: common share, preferred share, depositary receipt (evidence of deposited shares of another issuer), corporate, government or municipal bond, convertible bond (also exchangeable bonds that convert into another issuer's shares), asset-backed or mortgage-backed security, money market instrument (traded short-term debt), or fund unit (a share of a pooled fund). e.g. `corporate bond`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 130
+        }
+      }
+    },
+    "Fund": {
+      "label": "Fund",
+      "description": "A pooled investment vehicle with a portfolio of holdings: a mutual fund, exchange-traded fund, closed-end fund, hedge fund or pension fund. A passive fund tracks an index and holds its constituents at close to index weight; an active fund is measured against a benchmark index and departs from it by choice; some funds have neither.",
+      "aliases": [
+        "Collective investment vehicle",
+        "Investment fund",
+        "Portfolio"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/CollectiveInvestmentVehicle",
+      "properties": {
+        "fundId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the fund, unique within the dataset and stable across loads. e.g. `FND-012`."
+        },
+        "name": {
+          "type": "STRING",
+          "must_exist": true,
+          "description": "Name of the fund. e.g. `Zorvora Global Value Equity Fund`."
+        },
+        "fundType": {
+          "type": "STRING",
+          "one_of": [
+            "mutual fund",
+            "exchange-traded fund",
+            "closed-end investment",
+            "hedge fund",
+            "fund of funds",
+            "pension fund"
+          ],
+          "description": "Kind of fund, using FIBO fund class labels: mutual fund (open-end, units issued and redeemed on demand), exchange-traded fund (units traded on an exchange), closed-end investment (fixed number of units after its initial offering), hedge fund (total-return fund, usually for qualified investors), fund of funds (invests mainly in other funds' units) or pension fund. e.g. `mutual fund`."
+        },
+        "reportingDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date of the holdings snapshot that the fund's HOLDS relationships describe. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2026-10-30T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 130
+        }
+      }
+    }
+  },
+  "relationships": {
+    "issuedBy": {
+      "type": "ISSUED_BY",
+      "description": "The security was issued by this legal entity — for a bond the obligor, for a share the company, for a depositary receipt the depositary bank, for a fund unit the fund vehicle. Every security has exactly one issuer; an entity may issue many securities, or none.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Issuer",
+      "from": {
+        "node": "Security",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "directlyConsolidatedBy": {
+      "type": "DIRECTLY_CONSOLIDATED_BY",
+      "description": "The entity reports this entity as its direct accounting consolidating parent, as in LEI Level 2 relationship records. Following these links upward reaches the group's ultimate parent, against which issuer exposure is aggregated. An entity reports at most one direct parent; a parent may have many subsidiaries.",
+      "aliases": [
+        "Direct parent",
+        "Subsidiary of"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/isDirectlyConsolidatedBy",
+      "from": {
+        "node": "LegalEntity",
+        "max_count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "securityConstituentOf": {
+      "type": "CONSTITUENT_OF",
+      "description": "The security is, or was, a constituent of the index's basket from fromDate up to, but not including, toDate, at the weight given. A security may be a constituent of many indices, and one that leaves an index and later rejoins it has a second CONSTITUENT_OF relationship to that index with a later fromDate; an index has many constituents. An equity index's constituents are shares, a credit index's are bonds. A membership with no toDate is current; one whose fromDate or toDate lies after the index's weightingDate records an announced rebalance.",
+      "aliases": [
+        "Index constituent",
+        "Index member",
+        "Basket constituent"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/SecuritiesBasketConstituent",
+      "from": {
+        "node": "Security"
+      },
+      "to": {
+        "node": "Index"
+      },
+      "properties": {
+        "weightPct": {
+          "type": "FLOAT",
+          "must_exist": true,
+          "aliases": [
+            "Index weight",
+            "Constituent weight"
+          ],
+          "description": "Weight of the constituent in the index, as a percentage of the index's total value (0-100). For a current membership, the weight at the index's weightingDate; for an ended membership, the last weight before it left; for an announced addition, the pro-forma weight the provider published. The weights of one index's memberships in force on its weightingDate sum to 100. e.g. `0.3104`."
+        },
+        "fromDate": {
+          "type": "ZONED DATETIME",
+          "must_exist": true,
+          "description": "Date the membership starts: the effective date of the rebalance that added the security, or the index's base date for an original constituent. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2015-12-31T00:00:00Z`."
+        },
+        "toDate": {
+          "type": "ZONED DATETIME",
+          "description": "Effective date of the rebalance that removed the security: it is no longer a constituent from this date. Empty while the security remains a constituent. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2025-12-22T00:00:00Z`."
+        }
+      }
+    },
+    "indexConstituentOf": {
+      "type": "CONSTITUENT_OF",
+      "description": "The index is, or was, a component of a blended index from fromDate up to, but not including, toDate, at a fixed weight. A blended index's weight in a security is the component's weight times the security's weight in the component, summed over its components. A blended index has two or more components in force on any date; an index may be a component of many blended indices, or none. Components never lead back to the index they make up. weightPct and fromDate are expected on every CONSTITUENT_OF relationship.",
+      "aliases": [
+        "Component index",
+        "Blended benchmark component"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Baskets/BasketOfIndicesConstituent",
+      "from": {
+        "node": "Index"
+      },
+      "to": {
+        "node": "Index"
+      },
+      "properties": {
+        "weightPct": {
+          "type": "FLOAT",
+          "description": "Fixed weight of the component in the blended index, as a percentage (0-100), restored at each rebalance. The weights of a blended index's components in force on any date sum to 100. Expected on every CONSTITUENT_OF relationship. e.g. `40.0000`."
+        },
+        "fromDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the component entered the blended index, or the blended index's base date. Expected on every CONSTITUENT_OF relationship. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2019-12-31T00:00:00Z`."
+        },
+        "toDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the component left the blended index, for example when the provider replaced it with another index; it is no longer a component from this date. Empty while it remains a component. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2026-07-01T00:00:00Z`."
+        }
+      }
+    },
+    "publishedBy": {
+      "type": "PUBLISHED_BY",
+      "description": "The index is calculated and published by this legal entity, its index provider (under EU and UK benchmark regulation, its administrator), which owns the methodology and decides rebalances. Every index has exactly one provider; a provider may publish many indices.",
+      "aliases": [
+        "Index provider",
+        "Benchmark administrator"
+      ],
+      "from": {
+        "node": "Index",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "tracks": {
+      "type": "TRACKS",
+      "description": "The fund is managed passively to replicate this index's performance, holding its constituents at close to index weight, as an index fund or exchange-traded fund does. A fund tracks at most one index and then has no separate benchmark; an index may be tracked by many funds, or none.",
+      "aliases": [
+        "Tracked index",
+        "Underlying index"
+      ],
+      "from": {
+        "node": "Fund",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Index"
+      }
+    },
+    "benchmarkedAgainst": {
+      "type": "BENCHMARKED_AGAINST",
+      "description": "The fund is actively managed and its performance is measured against this index, its benchmark as stated in its prospectus; the manager may weight constituents differently and hold securities outside the index. A fund has at most one benchmark here; an index may be the benchmark of many funds, or none.",
+      "aliases": [
+        "Benchmark",
+        "Performance benchmark"
+      ],
+      "from": {
+        "node": "Fund",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Index"
+      }
+    },
+    "holds": {
+      "type": "HOLDS",
+      "description": "The fund holds a position in this security at its reporting date. Where the security is another fund's unit, the holding is a look-through link: the fund is exposed to that fund's holdings in proportion to its weight. A fund holds many securities; a security may be held by many funds, or none.",
+      "aliases": [
+        "Position",
+        "Portfolio holding"
+      ],
+      "from": {
+        "node": "Fund"
+      },
+      "to": {
+        "node": "Security"
+      },
+      "properties": {
+        "weightPct": {
+          "type": "FLOAT",
+          "must_exist": true,
+          "aliases": [
+            "Portfolio weight"
+          ],
+          "description": "Market value of the position as a percentage of the fund's total net assets (0-100), at the fund's reporting date. Weights of one fund sum to at most 100; the rest is cash and other assets. Look-through weight is the product of weights along a chain of fund units. e.g. `1.1989`."
+        }
+      }
+    },
+    "managedBy": {
+      "type": "MANAGED_BY",
+      "description": "The fund's portfolio is managed by this legal entity, its fund manager, which makes the investment decisions. Every fund has exactly one manager; a manager may manage many funds.",
+      "aliases": [
+        "Fund manager",
+        "Investment adviser"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Funds/Funds/FundManager",
+      "from": {
+        "node": "Fund",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "legal_entities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "lei",
+            "type": "string"
+          },
+          {
+            "name": "countryCode",
+            "type": "string"
+          }
+        ]
+      },
+      "entity_parents.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "parentEntityId",
+            "type": "string"
+          }
+        ]
+      },
+      "securities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "securityType",
+            "type": "string"
+          },
+          {
+            "name": "issuerEntityId",
+            "type": "string"
+          }
+        ]
+      },
+      "indices.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "indexId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "indexType",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "weightingMethod",
+            "type": "string"
+          },
+          {
+            "name": "weightingDate",
+            "type": "string"
+          },
+          {
+            "name": "publisherEntityId",
+            "type": "string"
+          }
+        ]
+      },
+      "index_constituents.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "indexId",
+            "type": "string"
+          },
+          {
+            "name": "weightPct",
+            "type": "string"
+          },
+          {
+            "name": "fromDate",
+            "type": "string"
+          },
+          {
+            "name": "toDate",
+            "type": "string"
+          }
+        ]
+      },
+      "index_components.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "componentIndexId",
+            "type": "string"
+          },
+          {
+            "name": "indexId",
+            "type": "string"
+          },
+          {
+            "name": "weightPct",
+            "type": "string"
+          },
+          {
+            "name": "fromDate",
+            "type": "string"
+          },
+          {
+            "name": "toDate",
+            "type": "string"
+          }
+        ]
+      },
+      "funds.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "fundId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "fundType",
+            "type": "string"
+          },
+          {
+            "name": "reportingDate",
+            "type": "string"
+          },
+          {
+            "name": "managerEntityId",
+            "type": "string"
+          },
+          {
+            "name": "trackedIndexId",
+            "type": "string"
+          },
+          {
+            "name": "benchmarkIndexId",
+            "type": "string"
+          }
+        ]
+      },
+      "holdings.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "fundId",
+            "type": "string"
+          },
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "weightPct",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "LegalEntity",
+          "table": "legal_entities.csv",
+          "mode": "MERGE",
+          "key": [
+            "entityId"
+          ],
+          "properties": {
+            "entityId": {
+              "column": "entityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "lei": {
+              "column": "lei"
+            },
+            "countryCode": {
+              "column": "countryCode"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Security",
+          "table": "securities.csv",
+          "mode": "MERGE",
+          "key": [
+            "securityId"
+          ],
+          "properties": {
+            "securityId": {
+              "column": "securityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "securityType": {
+              "column": "securityType"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Index",
+          "table": "indices.csv",
+          "mode": "MERGE",
+          "key": [
+            "indexId"
+          ],
+          "properties": {
+            "indexId": {
+              "column": "indexId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "indexType": {
+              "column": "indexType"
+            },
+            "currency": {
+              "column": "currency"
+            },
+            "weightingMethod": {
+              "column": "weightingMethod"
+            },
+            "weightingDate": {
+              "column": "weightingDate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Fund",
+          "table": "funds.csv",
+          "mode": "MERGE",
+          "key": [
+            "fundId"
+          ],
+          "properties": {
+            "fundId": {
+              "column": "fundId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "fundType": {
+              "column": "fundType"
+            },
+            "reportingDate": {
+              "column": "reportingDate"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "issuedBy",
+          "table": "securities.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "issuerEntityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "directlyConsolidatedBy",
+          "table": "entity_parents.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "entityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "parentEntityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "securityConstituentOf",
+          "table": "index_constituents.csv",
+          "mode": "MERGE",
+          "key": [
+            "fromDate"
+          ],
+          "from_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Index",
+            "properties": {
+              "indexId": {
+                "column": "indexId"
+              }
+            }
+          },
+          "properties": {
+            "weightPct": {
+              "column": "weightPct"
+            },
+            "fromDate": {
+              "column": "fromDate"
+            },
+            "toDate": {
+              "column": "toDate"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "indexConstituentOf",
+          "table": "index_components.csv",
+          "mode": "MERGE",
+          "key": [
+            "fromDate"
+          ],
+          "from_node": {
+            "label": "Index",
+            "properties": {
+              "indexId": {
+                "column": "componentIndexId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Index",
+            "properties": {
+              "indexId": {
+                "column": "indexId"
+              }
+            }
+          },
+          "properties": {
+            "weightPct": {
+              "column": "weightPct"
+            },
+            "fromDate": {
+              "column": "fromDate"
+            },
+            "toDate": {
+              "column": "toDate"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "publishedBy",
+          "table": "indices.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Index",
+            "properties": {
+              "indexId": {
+                "column": "indexId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "publisherEntityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "tracks",
+          "table": "funds.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Fund",
+            "properties": {
+              "fundId": {
+                "column": "fundId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Index",
+            "properties": {
+              "indexId": {
+                "column": "trackedIndexId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "benchmarkedAgainst",
+          "table": "funds.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Fund",
+            "properties": {
+              "fundId": {
+                "column": "fundId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Index",
+            "properties": {
+              "indexId": {
+                "column": "benchmarkIndexId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "holds",
+          "table": "holdings.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Fund",
+            "properties": {
+              "fundId": {
+                "column": "fundId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "properties": {
+            "weightPct": {
+              "column": "weightPct"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "managedBy",
+          "table": "funds.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Fund",
+            "properties": {
+              "fundId": {
+                "column": "fundId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "managerEntityId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

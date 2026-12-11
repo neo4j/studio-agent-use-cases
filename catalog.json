@@ -443,6 +443,27 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "index-and-benchmark-overlap",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/entity_parents.csv",
+          "sample-data/funds.csv",
+          "sample-data/holdings.csv",
+          "sample-data/index_components.csv",
+          "sample-data/index_constituents.csv",
+          "sample-data/indices.csv",
+          "sample-data/legal_entities.csv",
+          "sample-data/securities.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }
