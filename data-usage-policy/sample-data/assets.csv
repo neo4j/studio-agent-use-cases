@@ -1,0 +1,801 @@
+assetId,name,kind,assetType
+AST-0001,All enterprise data,collection,catalogue
+AST-0002,Customer data domain,collection,data domain
+AST-0003,Finance data domain,collection,data domain
+AST-0004,Marketing data domain,collection,data domain
+AST-0005,People data domain,collection,data domain
+AST-0006,Product data domain,collection,data domain
+AST-0007,Reference data domain,collection,data domain
+AST-0008,Risk data domain,collection,data domain
+AST-0009,Sales data domain,collection,data domain
+AST-0010,Confidential financials,collection,classification
+AST-0011,Licensed third-party data,collection,classification
+AST-0012,Personal data,collection,classification
+AST-0013,Absence records,collection,data product
+AST-0014,Accounts receivable,collection,data product
+AST-0015,App store reviews,collection,data product
+AST-0016,Brand tracking,collection,data product
+AST-0017,Budget and forecast,collection,data product
+AST-0018,Calendar,collection,data product
+AST-0019,Campaign audiences,collection,data product
+AST-0020,Campaign performance,collection,data product
+AST-0021,Channel partner sales,collection,data product
+AST-0022,Collections,collection,data product
+AST-0023,Country codes,collection,data product
+AST-0024,Credit scoring,collection,data product
+AST-0025,Currency rates,collection,data product
+AST-0026,Customer 360,collection,data product
+AST-0027,Customer feedback,collection,data product
+AST-0028,Customer identity,collection,data product
+AST-0029,Customer interactions,collection,data product
+AST-0030,Customer segments,collection,data product
+AST-0031,Engagement survey,collection,data product
+AST-0032,Expense claims,collection,data product
+AST-0033,Experiment results,collection,data product
+AST-0034,Feature adoption,collection,data product
+AST-0035,Fraud signals,collection,data product
+AST-0036,General ledger,collection,data product
+AST-0037,Learning records,collection,data product
+AST-0038,Loyalty programme,collection,data product
+AST-0039,Marketing spend,collection,data product
+AST-0040,Order book,collection,data product
+AST-0041,Organisation hierarchy,collection,data product
+AST-0042,Payroll records,collection,data product
+AST-0043,Price lists,collection,data product
+AST-0044,Product catalogue,collection,data product
+AST-0045,Product taxonomy,collection,data product
+AST-0046,Product usage,collection,data product
+AST-0047,Recruitment pipeline,collection,data product
+AST-0048,Regulatory returns,collection,data product
+AST-0049,Release metrics,collection,data product
+AST-0050,Revenue reporting,collection,data product
+AST-0051,Risk appetite,collection,data product
+AST-0052,Sales pipeline,collection,data product
+AST-0053,Sales quotes,collection,data product
+AST-0054,Social listening,collection,data product
+AST-0055,Store locations,collection,data product
+AST-0056,Territory plans,collection,data product
+AST-0057,Transaction monitoring,collection,data product
+AST-0058,Treasury positions,collection,data product
+AST-0059,Web analytics,collection,data product
+AST-0060,Workforce roster,collection,data product
+AST-0061,Absence records API feed,asset,API
+AST-0062,Absence records archive,asset,dataset
+AST-0063,Absence records audit log,asset,dataset
+AST-0064,Absence records core table,asset,table
+AST-0065,Absence records curated dataset,asset,dataset
+AST-0066,Absence records daily snapshot,asset,table
+AST-0067,Absence records dashboard,asset,dashboard
+AST-0068,Absence records data extract,asset,dataset
+AST-0069,Absence records feature set,asset,feature set
+AST-0070,Absence records forecast model,asset,model
+AST-0071,Absence records history table,asset,table
+AST-0072,Absence records lookup table,asset,table
+AST-0073,Absence records monthly report,asset,report
+AST-0074,Absence records quality metrics,asset,report
+AST-0075,Absence records raw events,asset,dataset
+AST-0076,Absence records summary view,asset,dataset
+AST-0077,Accounts receivable API feed,asset,API
+AST-0078,Accounts receivable audit log,asset,dataset
+AST-0079,Accounts receivable core table,asset,table
+AST-0080,Accounts receivable curated dataset,asset,dataset
+AST-0081,Accounts receivable daily snapshot,asset,table
+AST-0082,Accounts receivable dashboard,asset,dashboard
+AST-0083,Accounts receivable data extract,asset,dataset
+AST-0084,Accounts receivable feature set,asset,feature set
+AST-0085,Accounts receivable forecast model,asset,model
+AST-0086,Accounts receivable history table,asset,table
+AST-0087,Accounts receivable lookup table,asset,table
+AST-0088,Accounts receivable monthly report,asset,report
+AST-0089,Accounts receivable quality metrics,asset,report
+AST-0090,Accounts receivable raw events,asset,dataset
+AST-0091,Accounts receivable summary view,asset,dataset
+AST-0092,App store reviews API feed,asset,API
+AST-0093,App store reviews audit log,asset,dataset
+AST-0094,App store reviews core table,asset,table
+AST-0095,App store reviews curated dataset,asset,dataset
+AST-0096,App store reviews daily snapshot,asset,table
+AST-0097,App store reviews dashboard,asset,dashboard
+AST-0098,App store reviews data extract,asset,dataset
+AST-0099,App store reviews feature set,asset,feature set
+AST-0100,App store reviews forecast model,asset,model
+AST-0101,App store reviews history table,asset,table
+AST-0102,App store reviews lookup table,asset,table
+AST-0103,App store reviews monthly report,asset,report
+AST-0104,App store reviews quality metrics,asset,report
+AST-0105,App store reviews raw events,asset,dataset
+AST-0106,App store reviews summary view,asset,dataset
+AST-0107,Audience overlap report,asset,report
+AST-0108,Audience size forecasts,asset,model
+AST-0109,Brand tracking API feed,asset,API
+AST-0110,Brand tracking archive,asset,dataset
+AST-0111,Brand tracking audit log,asset,dataset
+AST-0112,Brand tracking core table,asset,table
+AST-0113,Brand tracking curated dataset,asset,dataset
+AST-0114,Brand tracking daily snapshot,asset,table
+AST-0115,Brand tracking dashboard,asset,dashboard
+AST-0116,Brand tracking data extract,asset,dataset
+AST-0117,Brand tracking feature set,asset,feature set
+AST-0118,Brand tracking forecast model,asset,model
+AST-0119,Brand tracking history table,asset,table
+AST-0120,Brand tracking lookup table,asset,table
+AST-0121,Brand tracking monthly report,asset,report
+AST-0122,Brand tracking quality metrics,asset,report
+AST-0123,Brand tracking raw events,asset,dataset
+AST-0124,Brand tracking summary view,asset,dataset
+AST-0125,Budget and forecast API feed,asset,API
+AST-0126,Budget and forecast archive,asset,dataset
+AST-0127,Budget and forecast audit log,asset,dataset
+AST-0128,Budget and forecast core table,asset,table
+AST-0129,Budget and forecast curated dataset,asset,dataset
+AST-0130,Budget and forecast daily snapshot,asset,table
+AST-0131,Budget and forecast dashboard,asset,dashboard
+AST-0132,Budget and forecast data extract,asset,dataset
+AST-0133,Budget and forecast feature set,asset,feature set
+AST-0134,Budget and forecast forecast model,asset,model
+AST-0135,Budget and forecast history table,asset,table
+AST-0136,Budget and forecast lookup table,asset,table
+AST-0137,Budget and forecast monthly report,asset,report
+AST-0138,Budget and forecast quality metrics,asset,report
+AST-0139,Budget and forecast raw events,asset,dataset
+AST-0140,Budget and forecast summary view,asset,dataset
+AST-0141,Calendar API feed,asset,API
+AST-0142,Calendar audit log,asset,dataset
+AST-0143,Calendar core table,asset,table
+AST-0144,Calendar curated dataset,asset,dataset
+AST-0145,Calendar daily snapshot,asset,table
+AST-0146,Calendar dashboard,asset,dashboard
+AST-0147,Calendar data extract,asset,dataset
+AST-0148,Calendar feature set,asset,feature set
+AST-0149,Calendar forecast model,asset,model
+AST-0150,Calendar history table,asset,table
+AST-0151,Calendar lookup table,asset,table
+AST-0152,Calendar monthly report,asset,report
+AST-0153,Calendar quality metrics,asset,report
+AST-0154,Calendar raw events,asset,dataset
+AST-0155,Calendar summary view,asset,dataset
+AST-0156,Campaign audiences API feed,asset,API
+AST-0157,Campaign audiences archive,asset,dataset
+AST-0158,Campaign audiences audit log,asset,dataset
+AST-0159,Campaign audiences dashboard,asset,dashboard
+AST-0160,Campaign audiences feature set,asset,feature set
+AST-0161,Campaign audiences lookup table,asset,table
+AST-0162,Campaign audiences quality metrics,asset,report
+AST-0163,Campaign audiences raw events,asset,dataset
+AST-0164,Campaign audiences summary view,asset,dataset
+AST-0165,Campaign performance API feed,asset,API
+AST-0166,Campaign performance audit log,asset,dataset
+AST-0167,Campaign performance core table,asset,table
+AST-0168,Campaign performance curated dataset,asset,dataset
+AST-0169,Campaign performance daily snapshot,asset,table
+AST-0170,Campaign performance dashboard,asset,dashboard
+AST-0171,Campaign performance data extract,asset,dataset
+AST-0172,Campaign performance feature set,asset,feature set
+AST-0173,Campaign performance forecast model,asset,model
+AST-0174,Campaign performance history table,asset,table
+AST-0175,Campaign performance lookup table,asset,table
+AST-0176,Campaign performance monthly report,asset,report
+AST-0177,Campaign performance quality metrics,asset,report
+AST-0178,Campaign performance raw events,asset,dataset
+AST-0179,Campaign performance summary view,asset,dataset
+AST-0180,Channel partner sales API feed,asset,API
+AST-0181,Channel partner sales audit log,asset,dataset
+AST-0182,Channel partner sales core table,asset,table
+AST-0183,Channel partner sales curated dataset,asset,dataset
+AST-0184,Channel partner sales daily snapshot,asset,table
+AST-0185,Channel partner sales dashboard,asset,dashboard
+AST-0186,Channel partner sales data extract,asset,dataset
+AST-0187,Channel partner sales feature set,asset,feature set
+AST-0188,Channel partner sales forecast model,asset,model
+AST-0189,Channel partner sales history table,asset,table
+AST-0190,Channel partner sales lookup table,asset,table
+AST-0191,Channel partner sales monthly report,asset,report
+AST-0192,Channel partner sales quality metrics,asset,report
+AST-0193,Channel partner sales raw events,asset,dataset
+AST-0194,Channel partner sales summary view,asset,dataset
+AST-0195,Collections API feed,asset,API
+AST-0196,Collections audit log,asset,dataset
+AST-0197,Collections core table,asset,table
+AST-0198,Collections curated dataset,asset,dataset
+AST-0199,Collections daily snapshot,asset,table
+AST-0200,Collections dashboard,asset,dashboard
+AST-0201,Collections data extract,asset,dataset
+AST-0202,Collections feature set,asset,feature set
+AST-0203,Collections forecast model,asset,model
+AST-0204,Collections history table,asset,table
+AST-0205,Collections lookup table,asset,table
+AST-0206,Collections monthly report,asset,report
+AST-0207,Collections quality metrics,asset,report
+AST-0208,Collections raw events,asset,dataset
+AST-0209,Collections summary view,asset,dataset
+AST-0210,Country codes API feed,asset,API
+AST-0211,Country codes archive,asset,dataset
+AST-0212,Country codes audit log,asset,dataset
+AST-0213,Country codes core table,asset,table
+AST-0214,Country codes curated dataset,asset,dataset
+AST-0215,Country codes daily snapshot,asset,table
+AST-0216,Country codes dashboard,asset,dashboard
+AST-0217,Country codes data extract,asset,dataset
+AST-0218,Country codes feature set,asset,feature set
+AST-0219,Country codes forecast model,asset,model
+AST-0220,Country codes history table,asset,table
+AST-0221,Country codes lookup table,asset,table
+AST-0222,Country codes monthly report,asset,report
+AST-0223,Country codes quality metrics,asset,report
+AST-0224,Country codes raw events,asset,dataset
+AST-0225,Country codes summary view,asset,dataset
+AST-0226,Credit scoring API feed,asset,API
+AST-0227,Credit scoring archive,asset,dataset
+AST-0228,Credit scoring audit log,asset,dataset
+AST-0229,Credit scoring core table,asset,table
+AST-0230,Credit scoring curated dataset,asset,dataset
+AST-0231,Credit scoring daily snapshot,asset,table
+AST-0232,Credit scoring dashboard,asset,dashboard
+AST-0233,Credit scoring data extract,asset,dataset
+AST-0234,Credit scoring feature set,asset,feature set
+AST-0235,Credit scoring forecast model,asset,model
+AST-0236,Credit scoring history table,asset,table
+AST-0237,Credit scoring lookup table,asset,table
+AST-0238,Credit scoring monthly report,asset,report
+AST-0239,Credit scoring quality metrics,asset,report
+AST-0240,Credit scoring raw events,asset,dataset
+AST-0241,Credit scoring summary view,asset,dataset
+AST-0242,Currency rates API feed,asset,API
+AST-0243,Currency rates audit log,asset,dataset
+AST-0244,Currency rates core table,asset,table
+AST-0245,Currency rates curated dataset,asset,dataset
+AST-0246,Currency rates daily snapshot,asset,table
+AST-0247,Currency rates dashboard,asset,dashboard
+AST-0248,Currency rates data extract,asset,dataset
+AST-0249,Currency rates feature set,asset,feature set
+AST-0250,Currency rates forecast model,asset,model
+AST-0251,Currency rates history table,asset,table
+AST-0252,Currency rates lookup table,asset,table
+AST-0253,Currency rates monthly report,asset,report
+AST-0254,Currency rates quality metrics,asset,report
+AST-0255,Currency rates raw events,asset,dataset
+AST-0256,Currency rates summary view,asset,dataset
+AST-0257,Customer 360 API feed,asset,API
+AST-0258,Customer 360 audit log,asset,dataset
+AST-0259,Customer 360 core table,asset,table
+AST-0260,Customer 360 curated dataset,asset,dataset
+AST-0261,Customer 360 daily snapshot,asset,table
+AST-0262,Customer 360 dashboard,asset,dashboard
+AST-0263,Customer 360 data extract,asset,dataset
+AST-0264,Customer 360 forecast model,asset,model
+AST-0265,Customer 360 history table,asset,table
+AST-0266,Customer 360 lookup table,asset,table
+AST-0267,Customer 360 monthly report,asset,report
+AST-0268,Customer 360 quality metrics,asset,report
+AST-0269,Customer 360 raw events,asset,dataset
+AST-0270,Customer 360 summary view,asset,dataset
+AST-0271,Customer churn features,asset,feature set
+AST-0272,Customer feedback API feed,asset,API
+AST-0273,Customer feedback archive,asset,dataset
+AST-0274,Customer feedback audit log,asset,dataset
+AST-0275,Customer feedback core table,asset,table
+AST-0276,Customer feedback curated dataset,asset,dataset
+AST-0277,Customer feedback daily snapshot,asset,table
+AST-0278,Customer feedback dashboard,asset,dashboard
+AST-0279,Customer feedback data extract,asset,dataset
+AST-0280,Customer feedback feature set,asset,feature set
+AST-0281,Customer feedback forecast model,asset,model
+AST-0282,Customer feedback history table,asset,table
+AST-0283,Customer feedback lookup table,asset,table
+AST-0284,Customer feedback monthly report,asset,report
+AST-0285,Customer feedback quality metrics,asset,report
+AST-0286,Customer feedback raw events,asset,dataset
+AST-0287,Customer feedback summary view,asset,dataset
+AST-0288,Customer identity API feed,asset,API
+AST-0289,Customer identity archive,asset,dataset
+AST-0290,Customer identity audit log,asset,dataset
+AST-0291,Customer identity core table,asset,table
+AST-0292,Customer identity curated dataset,asset,dataset
+AST-0293,Customer identity daily snapshot,asset,table
+AST-0294,Customer identity dashboard,asset,dashboard
+AST-0295,Customer identity data extract,asset,dataset
+AST-0296,Customer identity feature set,asset,feature set
+AST-0297,Customer identity forecast model,asset,model
+AST-0298,Customer identity history table,asset,table
+AST-0299,Customer identity lookup table,asset,table
+AST-0300,Customer identity monthly report,asset,report
+AST-0301,Customer identity quality metrics,asset,report
+AST-0302,Customer identity raw events,asset,dataset
+AST-0303,Customer identity summary view,asset,dataset
+AST-0304,Customer interactions API feed,asset,API
+AST-0305,Customer interactions archive,asset,dataset
+AST-0306,Customer interactions audit log,asset,dataset
+AST-0307,Customer interactions core table,asset,table
+AST-0308,Customer interactions curated dataset,asset,dataset
+AST-0309,Customer interactions daily snapshot,asset,table
+AST-0310,Customer interactions dashboard,asset,dashboard
+AST-0311,Customer interactions data extract,asset,dataset
+AST-0312,Customer interactions feature set,asset,feature set
+AST-0313,Customer interactions forecast model,asset,model
+AST-0314,Customer interactions history table,asset,table
+AST-0315,Customer interactions lookup table,asset,table
+AST-0316,Customer interactions monthly report,asset,report
+AST-0317,Customer interactions quality metrics,asset,report
+AST-0318,Customer interactions raw events,asset,dataset
+AST-0319,Customer interactions summary view,asset,dataset
+AST-0320,Customer segments API feed,asset,API
+AST-0321,Customer segments audit log,asset,dataset
+AST-0322,Customer segments core table,asset,table
+AST-0323,Customer segments curated dataset,asset,dataset
+AST-0324,Customer segments daily snapshot,asset,table
+AST-0325,Customer segments dashboard,asset,dashboard
+AST-0326,Customer segments data extract,asset,dataset
+AST-0327,Customer segments feature set,asset,feature set
+AST-0328,Customer segments forecast model,asset,model
+AST-0329,Customer segments history table,asset,table
+AST-0330,Customer segments lookup table,asset,table
+AST-0331,Customer segments monthly report,asset,report
+AST-0332,Customer segments quality metrics,asset,report
+AST-0333,Customer segments raw events,asset,dataset
+AST-0334,Customer segments summary view,asset,dataset
+AST-0335,Email subscriber audience,asset,table
+AST-0336,Engagement survey API feed,asset,API
+AST-0337,Engagement survey audit log,asset,dataset
+AST-0338,Engagement survey core table,asset,table
+AST-0339,Engagement survey curated dataset,asset,dataset
+AST-0340,Engagement survey daily snapshot,asset,table
+AST-0341,Engagement survey dashboard,asset,dashboard
+AST-0342,Engagement survey data extract,asset,dataset
+AST-0343,Engagement survey feature set,asset,feature set
+AST-0344,Engagement survey forecast model,asset,model
+AST-0345,Engagement survey history table,asset,table
+AST-0346,Engagement survey lookup table,asset,table
+AST-0347,Engagement survey monthly report,asset,report
+AST-0348,Engagement survey quality metrics,asset,report
+AST-0349,Engagement survey raw events,asset,dataset
+AST-0350,Engagement survey summary view,asset,dataset
+AST-0351,Expense claims API feed,asset,API
+AST-0352,Expense claims archive,asset,dataset
+AST-0353,Expense claims audit log,asset,dataset
+AST-0354,Expense claims core table,asset,table
+AST-0355,Expense claims curated dataset,asset,dataset
+AST-0356,Expense claims daily snapshot,asset,table
+AST-0357,Expense claims dashboard,asset,dashboard
+AST-0358,Expense claims data extract,asset,dataset
+AST-0359,Expense claims feature set,asset,feature set
+AST-0360,Expense claims forecast model,asset,model
+AST-0361,Expense claims history table,asset,table
+AST-0362,Expense claims lookup table,asset,table
+AST-0363,Expense claims monthly report,asset,report
+AST-0364,Expense claims quality metrics,asset,report
+AST-0365,Expense claims raw events,asset,dataset
+AST-0366,Expense claims summary view,asset,dataset
+AST-0367,Experiment results API feed,asset,API
+AST-0368,Experiment results audit log,asset,dataset
+AST-0369,Experiment results core table,asset,table
+AST-0370,Experiment results curated dataset,asset,dataset
+AST-0371,Experiment results daily snapshot,asset,table
+AST-0372,Experiment results dashboard,asset,dashboard
+AST-0373,Experiment results data extract,asset,dataset
+AST-0374,Experiment results feature set,asset,feature set
+AST-0375,Experiment results forecast model,asset,model
+AST-0376,Experiment results history table,asset,table
+AST-0377,Experiment results lookup table,asset,table
+AST-0378,Experiment results monthly report,asset,report
+AST-0379,Experiment results quality metrics,asset,report
+AST-0380,Experiment results raw events,asset,dataset
+AST-0381,Experiment results summary view,asset,dataset
+AST-0382,Feature adoption API feed,asset,API
+AST-0383,Feature adoption audit log,asset,dataset
+AST-0384,Feature adoption core table,asset,table
+AST-0385,Feature adoption curated dataset,asset,dataset
+AST-0386,Feature adoption daily snapshot,asset,table
+AST-0387,Feature adoption dashboard,asset,dashboard
+AST-0388,Feature adoption data extract,asset,dataset
+AST-0389,Feature adoption feature set,asset,feature set
+AST-0390,Feature adoption forecast model,asset,model
+AST-0391,Feature adoption history table,asset,table
+AST-0392,Feature adoption lookup table,asset,table
+AST-0393,Feature adoption monthly report,asset,report
+AST-0394,Feature adoption quality metrics,asset,report
+AST-0395,Feature adoption raw events,asset,dataset
+AST-0396,Feature adoption summary view,asset,dataset
+AST-0397,Fraud signals API feed,asset,API
+AST-0398,Fraud signals audit log,asset,dataset
+AST-0399,Fraud signals core table,asset,table
+AST-0400,Fraud signals curated dataset,asset,dataset
+AST-0401,Fraud signals daily snapshot,asset,table
+AST-0402,Fraud signals dashboard,asset,dashboard
+AST-0403,Fraud signals data extract,asset,dataset
+AST-0404,Fraud signals feature set,asset,feature set
+AST-0405,Fraud signals forecast model,asset,model
+AST-0406,Fraud signals history table,asset,table
+AST-0407,Fraud signals lookup table,asset,table
+AST-0408,Fraud signals monthly report,asset,report
+AST-0409,Fraud signals quality metrics,asset,report
+AST-0410,Fraud signals raw events,asset,dataset
+AST-0411,Fraud signals summary view,asset,dataset
+AST-0412,General ledger API feed,asset,API
+AST-0413,General ledger archive,asset,dataset
+AST-0414,General ledger audit log,asset,dataset
+AST-0415,General ledger core table,asset,table
+AST-0416,General ledger curated dataset,asset,dataset
+AST-0417,General ledger daily snapshot,asset,table
+AST-0418,General ledger dashboard,asset,dashboard
+AST-0419,General ledger data extract,asset,dataset
+AST-0420,General ledger feature set,asset,feature set
+AST-0421,General ledger forecast model,asset,model
+AST-0422,General ledger history table,asset,table
+AST-0423,General ledger lookup table,asset,table
+AST-0424,General ledger monthly report,asset,report
+AST-0425,General ledger quality metrics,asset,report
+AST-0426,General ledger raw events,asset,dataset
+AST-0427,General ledger summary view,asset,dataset
+AST-0428,Learning records API feed,asset,API
+AST-0429,Learning records audit log,asset,dataset
+AST-0430,Learning records core table,asset,table
+AST-0431,Learning records curated dataset,asset,dataset
+AST-0432,Learning records daily snapshot,asset,table
+AST-0433,Learning records dashboard,asset,dashboard
+AST-0434,Learning records data extract,asset,dataset
+AST-0435,Learning records feature set,asset,feature set
+AST-0436,Learning records forecast model,asset,model
+AST-0437,Learning records history table,asset,table
+AST-0438,Learning records lookup table,asset,table
+AST-0439,Learning records monthly report,asset,report
+AST-0440,Learning records quality metrics,asset,report
+AST-0441,Learning records raw events,asset,dataset
+AST-0442,Learning records summary view,asset,dataset
+AST-0443,Lookalike audience segments,asset,table
+AST-0444,Loyalty programme API feed,asset,API
+AST-0445,Loyalty programme archive,asset,dataset
+AST-0446,Loyalty programme audit log,asset,dataset
+AST-0447,Loyalty programme core table,asset,table
+AST-0448,Loyalty programme curated dataset,asset,dataset
+AST-0449,Loyalty programme daily snapshot,asset,table
+AST-0450,Loyalty programme dashboard,asset,dashboard
+AST-0451,Loyalty programme data extract,asset,dataset
+AST-0452,Loyalty programme feature set,asset,feature set
+AST-0453,Loyalty programme forecast model,asset,model
+AST-0454,Loyalty programme history table,asset,table
+AST-0455,Loyalty programme lookup table,asset,table
+AST-0456,Loyalty programme monthly report,asset,report
+AST-0457,Loyalty programme quality metrics,asset,report
+AST-0458,Loyalty programme raw events,asset,dataset
+AST-0459,Loyalty programme summary view,asset,dataset
+AST-0460,Marketing spend API feed,asset,API
+AST-0461,Marketing spend archive,asset,dataset
+AST-0462,Marketing spend audit log,asset,dataset
+AST-0463,Marketing spend core table,asset,table
+AST-0464,Marketing spend curated dataset,asset,dataset
+AST-0465,Marketing spend daily snapshot,asset,table
+AST-0466,Marketing spend dashboard,asset,dashboard
+AST-0467,Marketing spend data extract,asset,dataset
+AST-0468,Marketing spend feature set,asset,feature set
+AST-0469,Marketing spend forecast model,asset,model
+AST-0470,Marketing spend history table,asset,table
+AST-0471,Marketing spend lookup table,asset,table
+AST-0472,Marketing spend monthly report,asset,report
+AST-0473,Marketing spend quality metrics,asset,report
+AST-0474,Marketing spend raw events,asset,dataset
+AST-0475,Marketing spend summary view,asset,dataset
+AST-0476,Order book API feed,asset,API
+AST-0477,Order book audit log,asset,dataset
+AST-0478,Order book core table,asset,table
+AST-0479,Order book curated dataset,asset,dataset
+AST-0480,Order book daily snapshot,asset,table
+AST-0481,Order book dashboard,asset,dashboard
+AST-0482,Order book data extract,asset,dataset
+AST-0483,Order book feature set,asset,feature set
+AST-0484,Order book forecast model,asset,model
+AST-0485,Order book history table,asset,table
+AST-0486,Order book lookup table,asset,table
+AST-0487,Order book monthly report,asset,report
+AST-0488,Order book quality metrics,asset,report
+AST-0489,Order book raw events,asset,dataset
+AST-0490,Order book summary view,asset,dataset
+AST-0491,Organisation hierarchy API feed,asset,API
+AST-0492,Organisation hierarchy archive,asset,dataset
+AST-0493,Organisation hierarchy audit log,asset,dataset
+AST-0494,Organisation hierarchy core table,asset,table
+AST-0495,Organisation hierarchy curated dataset,asset,dataset
+AST-0496,Organisation hierarchy daily snapshot,asset,table
+AST-0497,Organisation hierarchy dashboard,asset,dashboard
+AST-0498,Organisation hierarchy data extract,asset,dataset
+AST-0499,Organisation hierarchy feature set,asset,feature set
+AST-0500,Organisation hierarchy forecast model,asset,model
+AST-0501,Organisation hierarchy history table,asset,table
+AST-0502,Organisation hierarchy lookup table,asset,table
+AST-0503,Organisation hierarchy monthly report,asset,report
+AST-0504,Organisation hierarchy quality metrics,asset,report
+AST-0505,Organisation hierarchy raw events,asset,dataset
+AST-0506,Organisation hierarchy summary view,asset,dataset
+AST-0507,Partner audience match table,asset,table
+AST-0508,Payroll records API feed,asset,API
+AST-0509,Payroll records audit log,asset,dataset
+AST-0510,Payroll records core table,asset,table
+AST-0511,Payroll records curated dataset,asset,dataset
+AST-0512,Payroll records daily snapshot,asset,table
+AST-0513,Payroll records dashboard,asset,dashboard
+AST-0514,Payroll records data extract,asset,dataset
+AST-0515,Payroll records feature set,asset,feature set
+AST-0516,Payroll records forecast model,asset,model
+AST-0517,Payroll records history table,asset,table
+AST-0518,Payroll records lookup table,asset,table
+AST-0519,Payroll records monthly report,asset,report
+AST-0520,Payroll records quality metrics,asset,report
+AST-0521,Payroll records raw events,asset,dataset
+AST-0522,Payroll records summary view,asset,dataset
+AST-0523,Price lists API feed,asset,API
+AST-0524,Price lists archive,asset,dataset
+AST-0525,Price lists audit log,asset,dataset
+AST-0526,Price lists core table,asset,table
+AST-0527,Price lists curated dataset,asset,dataset
+AST-0528,Price lists daily snapshot,asset,table
+AST-0529,Price lists dashboard,asset,dashboard
+AST-0530,Price lists data extract,asset,dataset
+AST-0531,Price lists feature set,asset,feature set
+AST-0532,Price lists forecast model,asset,model
+AST-0533,Price lists history table,asset,table
+AST-0534,Price lists lookup table,asset,table
+AST-0535,Price lists monthly report,asset,report
+AST-0536,Price lists quality metrics,asset,report
+AST-0537,Price lists raw events,asset,dataset
+AST-0538,Price lists summary view,asset,dataset
+AST-0539,Product catalogue API feed,asset,API
+AST-0540,Product catalogue audit log,asset,dataset
+AST-0541,Product catalogue core table,asset,table
+AST-0542,Product catalogue curated dataset,asset,dataset
+AST-0543,Product catalogue daily snapshot,asset,table
+AST-0544,Product catalogue dashboard,asset,dashboard
+AST-0545,Product catalogue data extract,asset,dataset
+AST-0546,Product catalogue feature set,asset,feature set
+AST-0547,Product catalogue forecast model,asset,model
+AST-0548,Product catalogue history table,asset,table
+AST-0549,Product catalogue lookup table,asset,table
+AST-0550,Product catalogue monthly report,asset,report
+AST-0551,Product catalogue quality metrics,asset,report
+AST-0552,Product catalogue raw events,asset,dataset
+AST-0553,Product catalogue summary view,asset,dataset
+AST-0554,Product taxonomy API feed,asset,API
+AST-0555,Product taxonomy archive,asset,dataset
+AST-0556,Product taxonomy audit log,asset,dataset
+AST-0557,Product taxonomy core table,asset,table
+AST-0558,Product taxonomy curated dataset,asset,dataset
+AST-0559,Product taxonomy daily snapshot,asset,table
+AST-0560,Product taxonomy dashboard,asset,dashboard
+AST-0561,Product taxonomy data extract,asset,dataset
+AST-0562,Product taxonomy feature set,asset,feature set
+AST-0563,Product taxonomy forecast model,asset,model
+AST-0564,Product taxonomy history table,asset,table
+AST-0565,Product taxonomy lookup table,asset,table
+AST-0566,Product taxonomy monthly report,asset,report
+AST-0567,Product taxonomy quality metrics,asset,report
+AST-0568,Product taxonomy raw events,asset,dataset
+AST-0569,Product taxonomy summary view,asset,dataset
+AST-0570,Product usage API feed,asset,API
+AST-0571,Product usage audit log,asset,dataset
+AST-0572,Product usage core table,asset,table
+AST-0573,Product usage curated dataset,asset,dataset
+AST-0574,Product usage daily snapshot,asset,table
+AST-0575,Product usage dashboard,asset,dashboard
+AST-0576,Product usage data extract,asset,dataset
+AST-0577,Product usage feature set,asset,feature set
+AST-0578,Product usage forecast model,asset,model
+AST-0579,Product usage history table,asset,table
+AST-0580,Product usage lookup table,asset,table
+AST-0581,Product usage monthly report,asset,report
+AST-0582,Product usage quality metrics,asset,report
+AST-0583,Product usage raw events,asset,dataset
+AST-0584,Product usage summary view,asset,dataset
+AST-0585,Purchased interest segments,asset,dataset
+AST-0586,Recruitment pipeline API feed,asset,API
+AST-0587,Recruitment pipeline audit log,asset,dataset
+AST-0588,Recruitment pipeline core table,asset,table
+AST-0589,Recruitment pipeline curated dataset,asset,dataset
+AST-0590,Recruitment pipeline daily snapshot,asset,table
+AST-0591,Recruitment pipeline dashboard,asset,dashboard
+AST-0592,Recruitment pipeline data extract,asset,dataset
+AST-0593,Recruitment pipeline feature set,asset,feature set
+AST-0594,Recruitment pipeline forecast model,asset,model
+AST-0595,Recruitment pipeline history table,asset,table
+AST-0596,Recruitment pipeline lookup table,asset,table
+AST-0597,Recruitment pipeline monthly report,asset,report
+AST-0598,Recruitment pipeline quality metrics,asset,report
+AST-0599,Recruitment pipeline raw events,asset,dataset
+AST-0600,Recruitment pipeline summary view,asset,dataset
+AST-0601,Regulatory returns API feed,asset,API
+AST-0602,Regulatory returns audit log,asset,dataset
+AST-0603,Regulatory returns core table,asset,table
+AST-0604,Regulatory returns curated dataset,asset,dataset
+AST-0605,Regulatory returns daily snapshot,asset,table
+AST-0606,Regulatory returns dashboard,asset,dashboard
+AST-0607,Regulatory returns data extract,asset,dataset
+AST-0608,Regulatory returns feature set,asset,feature set
+AST-0609,Regulatory returns forecast model,asset,model
+AST-0610,Regulatory returns history table,asset,table
+AST-0611,Regulatory returns lookup table,asset,table
+AST-0612,Regulatory returns monthly report,asset,report
+AST-0613,Regulatory returns quality metrics,asset,report
+AST-0614,Regulatory returns raw events,asset,dataset
+AST-0615,Regulatory returns summary view,asset,dataset
+AST-0616,Release metrics API feed,asset,API
+AST-0617,Release metrics audit log,asset,dataset
+AST-0618,Release metrics core table,asset,table
+AST-0619,Release metrics curated dataset,asset,dataset
+AST-0620,Release metrics daily snapshot,asset,table
+AST-0621,Release metrics dashboard,asset,dashboard
+AST-0622,Release metrics data extract,asset,dataset
+AST-0623,Release metrics feature set,asset,feature set
+AST-0624,Release metrics forecast model,asset,model
+AST-0625,Release metrics history table,asset,table
+AST-0626,Release metrics lookup table,asset,table
+AST-0627,Release metrics monthly report,asset,report
+AST-0628,Release metrics quality metrics,asset,report
+AST-0629,Release metrics raw events,asset,dataset
+AST-0630,Release metrics summary view,asset,dataset
+AST-0631,Retargeting audience list,asset,table
+AST-0632,Revenue reporting API feed,asset,API
+AST-0633,Revenue reporting archive,asset,dataset
+AST-0634,Revenue reporting audit log,asset,dataset
+AST-0635,Revenue reporting core table,asset,table
+AST-0636,Revenue reporting curated dataset,asset,dataset
+AST-0637,Revenue reporting daily snapshot,asset,table
+AST-0638,Revenue reporting dashboard,asset,dashboard
+AST-0639,Revenue reporting data extract,asset,dataset
+AST-0640,Revenue reporting feature set,asset,feature set
+AST-0641,Revenue reporting forecast model,asset,model
+AST-0642,Revenue reporting history table,asset,table
+AST-0643,Revenue reporting lookup table,asset,table
+AST-0644,Revenue reporting monthly report,asset,report
+AST-0645,Revenue reporting quality metrics,asset,report
+AST-0646,Revenue reporting raw events,asset,dataset
+AST-0647,Revenue reporting summary view,asset,dataset
+AST-0648,Risk appetite API feed,asset,API
+AST-0649,Risk appetite audit log,asset,dataset
+AST-0650,Risk appetite core table,asset,table
+AST-0651,Risk appetite curated dataset,asset,dataset
+AST-0652,Risk appetite daily snapshot,asset,table
+AST-0653,Risk appetite dashboard,asset,dashboard
+AST-0654,Risk appetite data extract,asset,dataset
+AST-0655,Risk appetite feature set,asset,feature set
+AST-0656,Risk appetite forecast model,asset,model
+AST-0657,Risk appetite history table,asset,table
+AST-0658,Risk appetite lookup table,asset,table
+AST-0659,Risk appetite monthly report,asset,report
+AST-0660,Risk appetite quality metrics,asset,report
+AST-0661,Risk appetite raw events,asset,dataset
+AST-0662,Risk appetite summary view,asset,dataset
+AST-0663,Sales pipeline API feed,asset,API
+AST-0664,Sales pipeline audit log,asset,dataset
+AST-0665,Sales pipeline core table,asset,table
+AST-0666,Sales pipeline curated dataset,asset,dataset
+AST-0667,Sales pipeline daily snapshot,asset,table
+AST-0668,Sales pipeline dashboard,asset,dashboard
+AST-0669,Sales pipeline data extract,asset,dataset
+AST-0670,Sales pipeline feature set,asset,feature set
+AST-0671,Sales pipeline forecast model,asset,model
+AST-0672,Sales pipeline history table,asset,table
+AST-0673,Sales pipeline lookup table,asset,table
+AST-0674,Sales pipeline monthly report,asset,report
+AST-0675,Sales pipeline quality metrics,asset,report
+AST-0676,Sales pipeline raw events,asset,dataset
+AST-0677,Sales pipeline summary view,asset,dataset
+AST-0678,Sales quotes API feed,asset,API
+AST-0679,Sales quotes audit log,asset,dataset
+AST-0680,Sales quotes core table,asset,table
+AST-0681,Sales quotes curated dataset,asset,dataset
+AST-0682,Sales quotes daily snapshot,asset,table
+AST-0683,Sales quotes dashboard,asset,dashboard
+AST-0684,Sales quotes data extract,asset,dataset
+AST-0685,Sales quotes feature set,asset,feature set
+AST-0686,Sales quotes forecast model,asset,model
+AST-0687,Sales quotes history table,asset,table
+AST-0688,Sales quotes lookup table,asset,table
+AST-0689,Sales quotes monthly report,asset,report
+AST-0690,Sales quotes quality metrics,asset,report
+AST-0691,Sales quotes raw events,asset,dataset
+AST-0692,Sales quotes summary view,asset,dataset
+AST-0693,Social listening API feed,asset,API
+AST-0694,Social listening archive,asset,dataset
+AST-0695,Social listening audit log,asset,dataset
+AST-0696,Social listening core table,asset,table
+AST-0697,Social listening curated dataset,asset,dataset
+AST-0698,Social listening daily snapshot,asset,table
+AST-0699,Social listening dashboard,asset,dashboard
+AST-0700,Social listening data extract,asset,dataset
+AST-0701,Social listening feature set,asset,feature set
+AST-0702,Social listening forecast model,asset,model
+AST-0703,Social listening history table,asset,table
+AST-0704,Social listening lookup table,asset,table
+AST-0705,Social listening monthly report,asset,report
+AST-0706,Social listening quality metrics,asset,report
+AST-0707,Social listening raw events,asset,dataset
+AST-0708,Social listening summary view,asset,dataset
+AST-0709,Store locations API feed,asset,API
+AST-0710,Store locations audit log,asset,dataset
+AST-0711,Store locations core table,asset,table
+AST-0712,Store locations curated dataset,asset,dataset
+AST-0713,Store locations daily snapshot,asset,table
+AST-0714,Store locations dashboard,asset,dashboard
+AST-0715,Store locations data extract,asset,dataset
+AST-0716,Store locations feature set,asset,feature set
+AST-0717,Store locations forecast model,asset,model
+AST-0718,Store locations history table,asset,table
+AST-0719,Store locations lookup table,asset,table
+AST-0720,Store locations monthly report,asset,report
+AST-0721,Store locations quality metrics,asset,report
+AST-0722,Store locations raw events,asset,dataset
+AST-0723,Store locations summary view,asset,dataset
+AST-0724,Territory plans API feed,asset,API
+AST-0725,Territory plans audit log,asset,dataset
+AST-0726,Territory plans core table,asset,table
+AST-0727,Territory plans curated dataset,asset,dataset
+AST-0728,Territory plans daily snapshot,asset,table
+AST-0729,Territory plans dashboard,asset,dashboard
+AST-0730,Territory plans data extract,asset,dataset
+AST-0731,Territory plans feature set,asset,feature set
+AST-0732,Territory plans forecast model,asset,model
+AST-0733,Territory plans history table,asset,table
+AST-0734,Territory plans lookup table,asset,table
+AST-0735,Territory plans monthly report,asset,report
+AST-0736,Territory plans quality metrics,asset,report
+AST-0737,Territory plans raw events,asset,dataset
+AST-0738,Territory plans summary view,asset,dataset
+AST-0739,Transaction monitoring API feed,asset,API
+AST-0740,Transaction monitoring audit log,asset,dataset
+AST-0741,Transaction monitoring core table,asset,table
+AST-0742,Transaction monitoring curated dataset,asset,dataset
+AST-0743,Transaction monitoring daily snapshot,asset,table
+AST-0744,Transaction monitoring dashboard,asset,dashboard
+AST-0745,Transaction monitoring data extract,asset,dataset
+AST-0746,Transaction monitoring feature set,asset,feature set
+AST-0747,Transaction monitoring forecast model,asset,model
+AST-0748,Transaction monitoring history table,asset,table
+AST-0749,Transaction monitoring lookup table,asset,table
+AST-0750,Transaction monitoring monthly report,asset,report
+AST-0751,Transaction monitoring quality metrics,asset,report
+AST-0752,Transaction monitoring raw events,asset,dataset
+AST-0753,Transaction monitoring summary view,asset,dataset
+AST-0754,Treasury positions API feed,asset,API
+AST-0755,Treasury positions archive,asset,dataset
+AST-0756,Treasury positions audit log,asset,dataset
+AST-0757,Treasury positions core table,asset,table
+AST-0758,Treasury positions curated dataset,asset,dataset
+AST-0759,Treasury positions daily snapshot,asset,table
+AST-0760,Treasury positions dashboard,asset,dashboard
+AST-0761,Treasury positions data extract,asset,dataset
+AST-0762,Treasury positions feature set,asset,feature set
+AST-0763,Treasury positions forecast model,asset,model
+AST-0764,Treasury positions history table,asset,table
+AST-0765,Treasury positions lookup table,asset,table
+AST-0766,Treasury positions monthly report,asset,report
+AST-0767,Treasury positions quality metrics,asset,report
+AST-0768,Treasury positions raw events,asset,dataset
+AST-0769,Treasury positions summary view,asset,dataset
+AST-0770,Web analytics API feed,asset,API
+AST-0771,Web analytics audit log,asset,dataset
+AST-0772,Web analytics core table,asset,table
+AST-0773,Web analytics curated dataset,asset,dataset
+AST-0774,Web analytics daily snapshot,asset,table
+AST-0775,Web analytics dashboard,asset,dashboard
+AST-0776,Web analytics data extract,asset,dataset
+AST-0777,Web analytics feature set,asset,feature set
+AST-0778,Web analytics forecast model,asset,model
+AST-0779,Web analytics history table,asset,table
+AST-0780,Web analytics lookup table,asset,table
+AST-0781,Web analytics monthly report,asset,report
+AST-0782,Web analytics quality metrics,asset,report
+AST-0783,Web analytics raw events,asset,dataset
+AST-0784,Web analytics summary view,asset,dataset
+AST-0785,Workforce roster API feed,asset,API
+AST-0786,Workforce roster archive,asset,dataset
+AST-0787,Workforce roster audit log,asset,dataset
+AST-0788,Workforce roster core table,asset,table
+AST-0789,Workforce roster curated dataset,asset,dataset
+AST-0790,Workforce roster daily snapshot,asset,table
+AST-0791,Workforce roster dashboard,asset,dashboard
+AST-0792,Workforce roster data extract,asset,dataset
+AST-0793,Workforce roster feature set,asset,feature set
+AST-0794,Workforce roster forecast model,asset,model
+AST-0795,Workforce roster history table,asset,table
+AST-0796,Workforce roster lookup table,asset,table
+AST-0797,Workforce roster monthly report,asset,report
+AST-0798,Workforce roster quality metrics,asset,report
+AST-0799,Workforce roster raw events,asset,dataset
+AST-0800,Workforce roster summary view,asset,dataset

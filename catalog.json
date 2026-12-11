@@ -443,6 +443,37 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "data-usage-policy",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/asset_membership.csv",
+          "sample-data/assets.csv",
+          "sample-data/constraints.csv",
+          "sample-data/duty_consequences.csv",
+          "sample-data/parties.csv",
+          "sample-data/party_membership.csv",
+          "sample-data/policies.csv",
+          "sample-data/policy_assignees.csv",
+          "sample-data/policy_assigners.csv",
+          "sample-data/policy_inheritance.csv",
+          "sample-data/policy_rules.csv",
+          "sample-data/rule_assignees.csv",
+          "sample-data/rule_constraints.csv",
+          "sample-data/rule_duties.csv",
+          "sample-data/rule_refinements.csv",
+          "sample-data/rule_remedies.csv",
+          "sample-data/rule_targets.csv",
+          "sample-data/rules.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }
