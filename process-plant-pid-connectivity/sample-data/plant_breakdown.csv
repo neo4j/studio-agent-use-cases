@@ -1,0 +1,8 @@
+breakdownId,kind,code,name,parentId
+PB-01,Enterprise,EX,Example Operating Company,
+PB-02,Site,S1,Example Site,PB-01
+PB-03,ProcessPlant,P1,Process Plant 1,PB-02
+PB-10,PlantSection,U100,Feed and storage,PB-03
+PB-20,PlantSection,U200,Reaction,PB-03
+PB-30,PlantSection,U300,Fractionation,PB-03
+PB-40,PlantSection,U400,Utilities and flare,PB-03

@@ -443,6 +443,31 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "process-plant-pid-connectivity",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/drawings.csv",
+          "sample-data/equipment.csv",
+          "sample-data/flows_component_to_component.csv",
+          "sample-data/flows_component_to_nozzle.csv",
+          "sample-data/flows_nozzle_to_component.csv",
+          "sample-data/instrument_functions.csv",
+          "sample-data/instrument_loops.csv",
+          "sample-data/nozzles.csv",
+          "sample-data/offpage_continuations.csv",
+          "sample-data/piping_components.csv",
+          "sample-data/piping_segments.csv",
+          "sample-data/plant_breakdown.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

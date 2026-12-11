@@ -1,0 +1,810 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "process-plant-pid-connectivity",
+  "version": "1",
+  "name": "Process Plant P&ID Connectivity",
+  "description": "Piping and instrumentation diagrams (P&IDs) as a connected network, aligned with DEXPI 2.0.1: process equipment and nozzles, piping components and segments joined by directed piping connections (FLOWS_TO) across drawings, with instrument functions and loops, drawings and the plant breakdown. Walking FLOWS_TO finds flow paths, isolating valves, feeding sources, control loop layouts and line continuations.",
+  "nodes": {
+    "PlantBreakdown": {
+      "label": "PlantBreakdown",
+      "description": "An item in the plant breakdown, from enterprise and site down to plant section, or a plant area, system or train. Items nest through PART_OF; equipment, loops and drawings are assigned to them, usually per plant section.",
+      "aliases": ["Plant structure item", "Plant hierarchy item"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantStructure/PlantStructureItem.html",
+      "properties": {
+        "breakdownId": {"type": "STRING", "description": "Identifier of the item in the source system. e.g. `PB-30`.", "key": true},
+        "kind": {
+          "type": "STRING",
+          "description": "DEXPI 2.0.1 plant structure class, from Enterprise down to PlantSection, or a cross-cutting PlantArea, PlantSystem or PlantTrain. e.g. `PlantSection`.",
+          "one_of": [
+            "Enterprise", "Site", "IndustrialComplex", "ProcessPlant", "PlantSection", "PlantArea", "PlantSystem",
+            "PlantTrain"
+          ],
+          "must_exist": true,
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantStructure/package-index.html"
+        },
+        "code": {
+          "type": "STRING",
+          "description": "Identification code used in tag, line and drawing numbering, such as a unit code. e.g. `U300`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantStructure/PlantSection.html#sp:plant.plantstructure.plantsection.plantsectionidentificationcode"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the item. e.g. `Fractionation`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantStructure/PlantSection.html#sp:plant.plantstructure.plantsection.plantsectionname"
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": -130}}
+    },
+    "Drawing": {
+      "label": "Drawing",
+      "description": "A P&ID sheet, identified by its drawing number, showing equipment and piping segments. Lines run from sheet to sheet through pairs of off-page connectors.",
+      "aliases": ["P&ID", "Piping and instrumentation diagram", "P&ID sheet"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Diagram/PlantMetaData.html",
+      "properties": {
+        "drawingNumber": {
+          "type": "STRING",
+          "description": "Drawing number, unique in the plant's document register; off-page connectors name the sheet they continue on by it. e.g. `PID-U300-002`.",
+          "key": true,
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Core/Diagram/MetaData.html#sp:core.diagram.metadata.drawingnumber"
+        },
+        "drawingName": {
+          "type": "STRING",
+          "description": "Title of the drawing from its title block. e.g. `Stabiliser overhead and reflux`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Core/Diagram/MetaData.html#sp:core.diagram.metadata.drawingname"
+        },
+        "revisionNumber": {
+          "type": "STRING",
+          "description": "Revision code as issued, a letter or number by the project's convention. e.g. `A`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Core/Diagram/MetaData.html#sp:core.diagram.metadata.revisionnumber"
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": -130}}
+    },
+    "Equipment": {
+      "label": "Equipment",
+      "description": "A tagged item of process equipment (vessel, tank, column, pump, compressor, exchanger, filter) that piping connects to through its nozzles; process, not electrical, equipment. Flow through the item is not modelled: piping walks start and stop at its nozzles.",
+      "aliases": ["Process equipment", "Equipment item"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/ProcessEquipment/ProcessEquipment.html",
+      "properties": {
+        "equipmentId": {"type": "STRING", "description": "Identifier of the item in the source system. e.g. `EQ-0040`.", "key": true},
+        "tagName": {
+          "type": "STRING",
+          "description": "Equipment tag as printed on the P&ID, unique within the plant. e.g. `P-3201A`.",
+          "must_exist": true,
+          "aliases": ["Equipment tag", "Tag number"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/ProcessEquipment/TaggedPlantItem.html#sp:plant.processequipment.taggedplantitem.tagname"
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "DEXPI 2.0.1 process equipment class, one of its 99 concrete classes, such as PressureVessel or TubularHeatExchanger. e.g. `CentrifugalPump`.",
+          "one_of": [
+            "Agglomerator", "Agitator", "AirCoolingSystem", "AirEjector", "AlternatingCurrentGenerator",
+            "AlternatingCurrentMotor", "AxialBlower", "AxialCompressor", "AxialFan", "BatchWeigher", "Blower",
+            "Boiler", "Burner", "CentrifugalBlower", "CentrifugalCompressor", "CentrifugalPump", "Centrifuge",
+            "Chimney", "CombustionEngine", "Compressor", "ContinuousWeigher", "ConvectionDryer", "Conveyor",
+            "CoolingTower", "Crusher", "DirectCurrentGenerator", "DirectCurrentMotor", "DryCoolingTower", "Dryer",
+            "EjectorPump", "ElectricGenerator", "ElectricHeater", "ElectricalSeparator", "Extruder", "Fan", "Feeder",
+            "Filter", "FilteringCentrifuge", "Flare", "ForkliftTruck", "Furnace", "GasFilter", "GasTurbine",
+            "GravitationalSeparator", "Grinder", "HeatExchanger", "HeatedSurfaceDryer", "Heater", "Kneader", "Lift",
+            "LiquidFilter", "LoadingUnloadingSystem", "MechanicalSeparator", "Mill", "Mixer",
+            "MobileTransportSystem", "Motor", "PackagingSystem", "PlateHeatExchanger", "PressureVessel",
+            "ProcessColumn", "Pump", "RadialFan", "RailWaggon", "ReciprocatingCompressor", "ReciprocatingExtruder",
+            "ReciprocatingPressureAgglomerator", "ReciprocatingPump", "RevolvingSieve", "RotaryCompressor",
+            "RotaryMixer", "RotaryPump", "RotatingExtruder", "RotatingGrowthAgglomerator",
+            "RotatingPressureAgglomerator", "ScrubbingSeparator", "SedimentalCentrifuge", "Separator", "Ship",
+            "Sieve", "Silo", "SpiralHeatExchanger", "SprayCooler", "StaticMixer", "StationarySieve",
+            "StationaryTransportSystem", "SteamGenerator", "SteamTurbine", "Tank", "ThinFilmEvaporator",
+            "TransportableContainer", "Truck", "TubularHeatExchanger", "Turbine", "Vessel", "VibratingSieve",
+            "WasteGasEmitter", "Weigher", "WetCoolingTower"
+          ],
+          "must_exist": true,
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/ProcessEquipment/package-index.html"
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Short description of the item's service. e.g. `Reflux pump`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/ProcessEquipment/ProcessEquipment.html#sp:plant.processequipment.processequipment.equipmentdescription"
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": 0}}
+    },
+    "Nozzle": {
+      "label": "Nozzle",
+      "description": "A connection point on a process equipment item: a process nozzle where a line starts or ends, an instrument nozzle, or an access opening such as a manway. A process nozzle has at most one piping connection.",
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/ProcessEquipment/Nozzle.html",
+      "properties": {
+        "nozzleId": {
+          "type": "STRING",
+          "description": "Identifier of the nozzle in the source system. e.g. `NZ-0150`.",
+          "key": true
+        },
+        "subTagName": {
+          "type": "STRING",
+          "description": "Nozzle mark, unique within its item: N1 for a process nozzle, L1 for a level instrument nozzle, M1 for a manway. e.g. `N2`.",
+          "must_exist": true,
+          "aliases": ["Nozzle mark"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/ProcessEquipment/Nozzle.html#sp:plant.processequipment.nozzle.subtagname"
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "DEXPI 2.0.1 nozzle class: ProcessNozzle (piping), InstrumentNozzle, AccessNozzle (manway or inspection opening) or Nozzle (purpose not stated). e.g. `ProcessNozzle`.",
+          "one_of": ["AccessNozzle", "InstrumentNozzle", "Nozzle", "ProcessNozzle"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/ProcessEquipment/Nozzle.html"
+        },
+        "nominalDiameter": {
+          "type": "STRING",
+          "description": "Nominal size as written on the P&ID: DN followed by the nominal diameter in millimetres. e.g. `DN 100`.",
+          "aliases": ["Nominal size"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNode.html#sp:plant.piping.pipingnode.nominaldiameterrepresentation"
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": 130}}
+    },
+    "PipingComponent": {
+      "label": "PipingComponent",
+      "description": "An item along a line that fluid passes through or that closes it: valve, tee, reducer, strainer, flange, blind, flow element, sensorwell. Also holds off-page connectors, so walks continue across drawings.",
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingComponent.html",
+      "properties": {
+        "componentId": {
+          "type": "STRING",
+          "description": "Identifier of the item in the source system. e.g. `PC-00518`.",
+          "key": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "DEXPI 2.0.1 class: one of 56 piping component classes, such as GateValve or PipeTee, or an off-page connector class, which DEXPI keeps separate. e.g. `GateValve`.",
+          "one_of": [
+            "AngleBallValve", "AngleGlobeValve", "AnglePlugValve", "AngleValve", "BallValve", "BlindFlange",
+            "BreatherValve", "ButterflyValve", "CheckValve", "ClampedFlangeCoupling", "Compensator",
+            "ConicalStrainer", "ElectromagneticFlowMeter", "FlameArrestor", "Flange", "FlangedConnection",
+            "FlowInPipeOffPageConnector", "FlowMeasuringElement", "FlowNozzle", "FlowOutPipeOffPageConnector",
+            "Funnel", "GateValve", "GlobeCheckValve", "GlobeValve", "Hose", "IlluminatedSightGlass", "InLineMixer",
+            "InlineMeasuringElement", "LineBlind", "MassFlowMeasuringElement", "NeedleValve", "OperatedValve",
+            "Penetration", "PipeCoupling", "PipeFitting", "PipeFlangeSpacer", "PipeFlangeSpade", "PipeReducer",
+            "PipeTee", "PlugValve", "PositiveDisplacementFlowMeter", "RestrictionOrifice", "RuptureDisc",
+            "SafetyValveOrFitting", "Sensorwell", "SightGlass", "Silencer", "SpringLoadedAngleGlobeSafetyValve",
+            "SpringLoadedGlobeSafetyValve", "SteamTrap", "StraightwayValve", "Strainer", "SwingCheckValve",
+            "TurbineFlowMeter", "VariableAreaFlowMeter", "VentLine", "VenturiTube", "VolumeFlowMeasuringElement"
+          ],
+          "must_exist": true,
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/package-index.html"
+        },
+        "componentNumber": {
+          "type": "STRING",
+          "description": "Number printed beside the item, such as a valve number or a control valve's instrument tag; empty for fittings and connectors. e.g. `GA-32003`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/OperatedValve.html#sp:plant.piping.operatedvalve.pipingcomponentnumber"
+        },
+        "nominalDiameter": {
+          "type": "STRING",
+          "description": "Nominal size: DN followed by the nominal diameter in millimetres, normally that of its segment. e.g. `DN 80`.",
+          "aliases": ["Nominal size"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNode.html#sp:plant.piping.pipingnode.nominaldiameterrepresentation"
+        },
+        "connectorNumber": {
+          "type": "STRING",
+          "description": "Off-page connectors only: the connector's number, unique within its drawing. e.g. `02`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipeOffPageConnector.html#sp:plant.piping.pipeoffpageconnector.pipeconnectornumber"
+        },
+        "toDrawing": {
+          "type": "STRING",
+          "description": "Off-page connectors only: the sheet the line continues on (out) or comes from (in); a number matching no Drawing is outside the model, such as another unit at the battery limit. e.g. `PID-U300-001`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipeOffPageConnectorReferenceByNumber.html#sp:plant.piping.pipeoffpageconnectorreferencebynumber.referenceddrawingnumber"
+        },
+        "toConnector": {
+          "type": "STRING",
+          "description": "Off-page connectors only: number of the matching connector on the toDrawing sheet. e.g. `03`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipeOffPageConnectorReferenceByNumber.html#sp:plant.piping.pipeoffpageconnectorreferencebynumber.referencedconnectornumber"
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": 130}}
+    },
+    "PipingSegment": {
+      "label": "PipingSegment",
+      "description": "A run of a line on one drawing with uniform size, fluid and piping class, holding the components drawn along it. A line that branches or crosses drawings has several segments sharing its line number.",
+      "aliases": ["Piping network segment", "Line segment"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNetworkSegment.html",
+      "properties": {
+        "segmentId": {
+          "type": "STRING",
+          "description": "Identifier of the segment in the source system. e.g. `SEG-0186`.",
+          "key": true
+        },
+        "segmentNumber": {
+          "type": "STRING",
+          "description": "Number of the segment within its line. e.g. `S2`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNetworkSegment.html#sp:plant.piping.pipingnetworksegment.segmentnumber"
+        },
+        "lineNumber": {
+          "type": "STRING",
+          "description": "Line number printed along the line, the same on all its segments on every drawing; by project convention, typically nominal size, fluid code, sequence number and piping class. e.g. `80-P-3206-A1A`.",
+          "must_exist": true,
+          "aliases": ["Line designation"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNetworkSystem.html#sp:plant.piping.pipingnetworksystem.linenumber"
+        },
+        "fluidCode": {
+          "type": "STRING",
+          "description": "Project code for the fluid or service carried, such as P (process), CWS (cooling water supply) or N (nitrogen). e.g. `P`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNetworkSegment.html#sp:plant.piping.pipingnetworksegment.fluidcode"
+        },
+        "nominalDiameter": {
+          "type": "STRING",
+          "description": "Nominal size: DN followed by the nominal diameter in millimetres. e.g. `DN 80`.",
+          "aliases": ["Nominal size"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNetworkSegment.html#sp:plant.piping.pipingnetworksegment.nominaldiameterrepresentation"
+        },
+        "pipingClassCode": {
+          "type": "STRING",
+          "description": "Piping class (pipe specification) that sets the segment's materials and pressure rating. e.g. `A1A`.",
+          "aliases": ["Pipe spec", "Piping specification"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNetworkSegment.html#sp:plant.piping.pipingnetworksegment.pipingclasscode"
+        },
+        "flowDirection": {
+          "type": "STRING",
+          "description": "SingleFlowPipingNetworkSegment (one way) or DualFlowPipingNetworkSegment (either way); on a dual-flow segment FLOWS_TO gives the drawn direction only. e.g. `SingleFlowPipingNetworkSegment`.",
+          "one_of": ["DualFlowPipingNetworkSegment", "SingleFlowPipingNetworkSegment"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNetworkSegment.html#sp:plant.piping.pipingnetworksegment.flowdirection"
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": 0}}
+    },
+    "InstrumentFunction": {
+      "label": "InstrumentFunction",
+      "description": "A process instrumentation function on a P&ID: signal-generating (transmitter, sensor), control, safety, actuating (a valve's actuator), or indication and alarm. It may attach to where it measures (element, nozzle or segment) or to the valve it operates.",
+      "aliases": ["Process instrumentation function", "Instrument"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/ProcessInstrumentationFunction.html",
+      "properties": {
+        "functionId": {
+          "type": "STRING",
+          "description": "Identifier of the function in the source system. e.g. `IF-0312`.",
+          "key": true
+        },
+        "functionNumber": {
+          "type": "STRING",
+          "description": "Tag in the instrument bubble, usually function letters then the loop number. e.g. `FIC-3314`.",
+          "must_exist": true,
+          "aliases": ["Instrument tag"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/ProcessInstrumentationFunction.html#sp:plant.instrumentation.processinstrumentationfunction.processinstrumentationfunctionnumber"
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "DEXPI 2.0.1 instrumentation class: ProcessSignalGeneratingFunction (transmitter, sensor), ActuatingFunction (valve actuator), ProcessControlFunction, ProcessSafetyFunction or ProcessInstrumentationFunction (indication, alarm, other). e.g. `ProcessControlFunction`.",
+          "one_of": [
+            "ActuatingFunction", "ProcessControlFunction", "ProcessInstrumentationFunction", "ProcessSafetyFunction",
+            "ProcessSignalGeneratingFunction"
+          ],
+          "must_exist": true,
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/package-index.html"
+        },
+        "category": {
+          "type": "STRING",
+          "description": "Category letter for the measured or initiating variable, such as F (flow), L (level), P (pressure) or T (temperature). DEXPI sets no value list. e.g. `F`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/ProcessInstrumentationFunction.html#sp:plant.instrumentation.processinstrumentationfunction.processinstrumentationfunctioncategory"
+        },
+        "functions": {
+          "type": "STRING",
+          "description": "Function letters after the category, such as T (transmit), I (indicate), IC (indicate and control), V (valve), AH/AL (alarm high/low), SHH (switch high-high). e.g. `IC`.",
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/ProcessInstrumentationFunction.html#sp:plant.instrumentation.processinstrumentationfunction.processinstrumentationfunctions"
+        },
+        "location": {
+          "type": "STRING",
+          "description": "Where the function sits: Field, CentralLocation (central control room) or ControlPanel (local panel). e.g. `CentralLocation`.",
+          "one_of": ["CentralLocation", "ControlPanel", "Field"],
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/ProcessInstrumentationFunction.html#sp:plant.instrumentation.processinstrumentationfunction.location"
+        }
+      },
+      "extensions": {"display": {"x": 130, "y": 0}}
+    },
+    "InstrumentLoop": {
+      "label": "InstrumentLoop",
+      "description": "The instrument functions that work together for one purpose, such as measuring, controlling and alarming on a level, under one loop number.",
+      "aliases": ["Instrumentation loop function", "Loop"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/InstrumentationLoopFunction.html",
+      "properties": {
+        "loopId": {"type": "STRING", "description": "Identifier of the loop in the source system. e.g. `IL-0090`.", "key": true},
+        "loopNumber": {
+          "type": "STRING",
+          "description": "Loop number, unique within the plant, carried in its functions' tags. e.g. `3314`.",
+          "must_exist": true,
+          "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/InstrumentationLoopFunction.html#sp:plant.instrumentation.instrumentationloopfunction.instrumentationloopfunctionnumber"
+        }
+      },
+      "extensions": {"display": {"x": 130, "y": -130}}
+    }
+  },
+  "relationships": {
+    "breakdownPartOf": {
+      "type": "PART_OF",
+      "description": "Places a plant structure item under its parent, such as a section under its plant. At most one parent, none at the top; a parent may have many children.",
+      "from": {"node": "PlantBreakdown", "max_count": 1},
+      "to": {"node": "PlantBreakdown"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantStructure/PlantSection.html#sp:plant.plantstructure.plantsection.parentstructure"
+    },
+    "equipmentLocatedIn": {
+      "type": "LOCATED_IN",
+      "description": "Assigns a process equipment item to its plant structure item, usually a plant section. Exactly one per item; a structure item may hold many.",
+      "from": {"node": "Equipment", "count": 1},
+      "to": {"node": "PlantBreakdown"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantStructure/TechnicalItem.html#sp:plant.plantstructure.technicalitem.parentstructure"
+    },
+    "loopLocatedIn": {
+      "type": "LOCATED_IN",
+      "description": "Assigns an instrumentation loop to its plant structure item, usually a plant section. Exactly one per loop; a structure item may hold many.",
+      "from": {"node": "InstrumentLoop", "count": 1},
+      "to": {"node": "PlantBreakdown"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantStructure/TechnicalItem.html#sp:plant.plantstructure.technicalitem.parentstructure"
+    },
+    "drawingCovers": {
+      "type": "COVERS",
+      "description": "The plant structure item a drawing is drawn for, usually a plant section, from its title block. Exactly one per drawing; a section may have several.",
+      "from": {"node": "Drawing", "count": 1},
+      "to": {"node": "PlantBreakdown"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Diagram/PlantMetaData.html"
+    },
+    "equipmentShownOn": {
+      "type": "SHOWN_ON",
+      "description": "Places a process equipment item on its main sheet, where it is drawn with its nozzles. Exactly one per item; a drawing may show many.",
+      "from": {"node": "Equipment", "count": 1},
+      "to": {"node": "Drawing"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantModel.html"
+    },
+    "segmentShownOn": {
+      "type": "SHOWN_ON",
+      "description": "Places a piping segment on its drawing. Exactly one per segment, and a drawing shows many; a line that crosses drawings has a segment on each.",
+      "from": {"node": "PipingSegment", "count": 1},
+      "to": {"node": "Drawing"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/PlantModel.html"
+    },
+    "hasNozzle": {
+      "type": "HAS_NOZZLE",
+      "description": "Links a process equipment item to one of its nozzles. Each nozzle belongs to exactly one item; an item may have many.",
+      "from": {"node": "Equipment"},
+      "to": {"node": "Nozzle", "count": 1},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/ProcessEquipment/NozzleOwner.html#sp:plant.processequipment.nozzleowner.nozzles"
+    },
+    "componentInSegment": {
+      "type": "IN_SEGMENT",
+      "description": "Places a piping component or off-page connector in the segment it is drawn in. Exactly one per component; a segment holds many.",
+      "from": {"node": "PipingComponent", "count": 1},
+      "to": {"node": "PipingSegment"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingNetworkSegment.html#sp:plant.piping.pipingnetworksegment.items"
+    },
+    "nozzleFlowsToComponent": {
+      "type": "FLOWS_TO",
+      "description": "Piping connection from an equipment nozzle to the first component of the line leaving it, in the drawn flow direction. At most one per nozzle; a tee may receive several.",
+      "from": {"node": "Nozzle", "max_count": 1},
+      "to": {"node": "PipingComponent"},
+      "aliases": ["Piping connection"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingConnection.html"
+    },
+    "componentFlowsToComponent": {
+      "type": "FLOWS_TO",
+      "description": "Piping connection between two components on one drawing, in the drawn flow direction. A tee has several connections on one side; a blind flange or dead end has none out.",
+      "from": {"node": "PipingComponent"},
+      "to": {"node": "PipingComponent"},
+      "aliases": ["Piping connection"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingConnection.html"
+    },
+    "componentFlowsToNozzle": {
+      "type": "FLOWS_TO",
+      "description": "Piping connection from the last component of a line into an equipment nozzle, in the drawn flow direction. At most one per nozzle; normally one per component.",
+      "from": {"node": "PipingComponent"},
+      "to": {"node": "Nozzle", "max_count": 1},
+      "aliases": ["Piping connection"],
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Piping/PipingConnection.html"
+    },
+    "continuesOnDrawing": {
+      "type": "FLOWS_TO",
+      "description": "Joins a flow-out off-page connector to the flow-in connector continuing its line on another drawing, so FLOWS_TO walks cross sheets. At most one each way; none where the reference does not match or names a sheet outside the model. Not in DEXPI, which records only a connector reference.",
+      "from": {"node": "PipingComponent"},
+      "to": {"node": "PipingComponent"}
+    },
+    "functionInLoop": {
+      "type": "IN_LOOP",
+      "description": "Makes an instrument function part of a loop. At most one loop per function; a loop has at least one. Signal-generating and actuating functions attach directly, not through their instrument bubble.",
+      "from": {"node": "InstrumentFunction", "max_count": 1},
+      "to": {"node": "InstrumentLoop", "min_count": 1},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/InstrumentationLoopFunction.html#sp:plant.instrumentation.instrumentationloopfunction.processinstrumentationfunctions"
+    },
+    "measuresWith": {
+      "type": "MEASURES_WITH",
+      "description": "Links a signal-generating function to the in-line component it senses through, such as a flow element or sensorwell. At most one per function; a component may serve several.",
+      "from": {"node": "InstrumentFunction", "max_count": 1},
+      "to": {"node": "PipingComponent"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/ProcessSignalGeneratingFunction.html#sp:plant.instrumentation.processsignalgeneratingfunction.sensinglocation"
+    },
+    "locatedOnNozzle": {
+      "type": "LOCATED_ON",
+      "description": "Places a signal-generating function on the nozzle it is mounted on, such as a level transmitter on a vessel. At most one per function; a nozzle may carry several.",
+      "from": {"node": "InstrumentFunction", "max_count": 1},
+      "to": {"node": "Nozzle"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/ProcessSignalGeneratingFunction.html#sp:plant.instrumentation.processsignalgeneratingfunction.sensinglocation"
+    },
+    "locatedOnSegment": {
+      "type": "LOCATED_ON",
+      "description": "Places a signal-generating function on the segment it senses where no in-line element is drawn, such as a pressure transmitter on a line. At most one per function; a segment may carry several.",
+      "from": {"node": "InstrumentFunction", "max_count": 1},
+      "to": {"node": "PipingSegment"},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/ProcessSignalGeneratingFunction.html#sp:plant.instrumentation.processsignalgeneratingfunction.sensinglocation"
+    },
+    "operates": {
+      "type": "OPERATES",
+      "description": "Links an actuating function to the valve it moves, such as a control valve's actuator. One valve per function and one function per valve.",
+      "from": {"node": "InstrumentFunction", "max_count": 1},
+      "to": {"node": "PipingComponent", "max_count": 1},
+      "reference": "https://dexpi.org/specification/2.0.1/html/models/Plant/Instrumentation/OperatedValveReference.html#sp:plant.instrumentation.operatedvalvereference.valve"
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "plant_breakdown.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "breakdownId", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "code", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "parentId", "type": "string"}
+        ]
+      },
+      "drawings.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "drawingNumber", "type": "string"},
+          {"name": "drawingName", "type": "string"},
+          {"name": "revisionNumber", "type": "string"},
+          {"name": "breakdownId", "type": "string"}
+        ]
+      },
+      "equipment.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "equipmentId", "type": "string"},
+          {"name": "tagName", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "description", "type": "string"},
+          {"name": "breakdownId", "type": "string"},
+          {"name": "drawingNumber", "type": "string"}
+        ]
+      },
+      "nozzles.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "nozzleId", "type": "string"},
+          {"name": "equipmentId", "type": "string"},
+          {"name": "subTagName", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "nominalDiameter", "type": "string"}
+        ]
+      },
+      "piping_segments.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "segmentId", "type": "string"},
+          {"name": "segmentNumber", "type": "string"},
+          {"name": "lineNumber", "type": "string"},
+          {"name": "fluidCode", "type": "string"},
+          {"name": "nominalDiameter", "type": "string"},
+          {"name": "pipingClassCode", "type": "string"},
+          {"name": "flowDirection", "type": "string"},
+          {"name": "drawingNumber", "type": "string"}
+        ]
+      },
+      "piping_components.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "componentId", "type": "string"},
+          {"name": "segmentId", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "componentNumber", "type": "string"},
+          {"name": "nominalDiameter", "type": "string"},
+          {"name": "connectorNumber", "type": "string"},
+          {"name": "toDrawing", "type": "string"},
+          {"name": "toConnector", "type": "string"}
+        ]
+      },
+      "flows_nozzle_to_component.csv": {
+        "source": "local",
+        "columns": [{"name": "nozzleId", "type": "string"}, {"name": "componentId", "type": "string"}]
+      },
+      "flows_component_to_component.csv": {
+        "source": "local",
+        "columns": [{"name": "fromComponentId", "type": "string"}, {"name": "toComponentId", "type": "string"}]
+      },
+      "flows_component_to_nozzle.csv": {
+        "source": "local",
+        "columns": [{"name": "componentId", "type": "string"}, {"name": "nozzleId", "type": "string"}]
+      },
+      "offpage_continuations.csv": {
+        "source": "local",
+        "columns": [{"name": "outConnectorId", "type": "string"}, {"name": "inConnectorId", "type": "string"}]
+      },
+      "instrument_loops.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "loopId", "type": "string"},
+          {"name": "loopNumber", "type": "string"},
+          {"name": "breakdownId", "type": "string"}
+        ]
+      },
+      "instrument_functions.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "functionId", "type": "string"},
+          {"name": "loopId", "type": "string"},
+          {"name": "functionNumber", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "functions", "type": "string"},
+          {"name": "location", "type": "string"},
+          {"name": "measuredComponentId", "type": "string"},
+          {"name": "nozzleId", "type": "string"},
+          {"name": "segmentId", "type": "string"},
+          {"name": "operatedComponentId", "type": "string"}
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "PlantBreakdown",
+          "table": "plant_breakdown.csv",
+          "mode": "MERGE",
+          "key": ["breakdownId"],
+          "properties": {
+            "breakdownId": {"column": "breakdownId"},
+            "kind": {"column": "kind"},
+            "code": {"column": "code"},
+            "name": {"column": "name"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Drawing",
+          "table": "drawings.csv",
+          "mode": "MERGE",
+          "key": ["drawingNumber"],
+          "properties": {
+            "drawingNumber": {"column": "drawingNumber"},
+            "drawingName": {"column": "drawingName"},
+            "revisionNumber": {"column": "revisionNumber"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Equipment",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": ["equipmentId"],
+          "properties": {
+            "equipmentId": {"column": "equipmentId"},
+            "tagName": {"column": "tagName"},
+            "kind": {"column": "kind"},
+            "description": {"column": "description"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Nozzle",
+          "table": "nozzles.csv",
+          "mode": "MERGE",
+          "key": ["nozzleId"],
+          "properties": {
+            "nozzleId": {"column": "nozzleId"},
+            "subTagName": {"column": "subTagName"},
+            "kind": {"column": "kind"},
+            "nominalDiameter": {"column": "nominalDiameter"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "PipingSegment",
+          "table": "piping_segments.csv",
+          "mode": "MERGE",
+          "key": ["segmentId"],
+          "properties": {
+            "segmentId": {"column": "segmentId"},
+            "segmentNumber": {"column": "segmentNumber"},
+            "lineNumber": {"column": "lineNumber"},
+            "fluidCode": {"column": "fluidCode"},
+            "nominalDiameter": {"column": "nominalDiameter"},
+            "pipingClassCode": {"column": "pipingClassCode"},
+            "flowDirection": {"column": "flowDirection"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "PipingComponent",
+          "table": "piping_components.csv",
+          "mode": "MERGE",
+          "key": ["componentId"],
+          "properties": {
+            "componentId": {"column": "componentId"},
+            "kind": {"column": "kind"},
+            "componentNumber": {"column": "componentNumber"},
+            "nominalDiameter": {"column": "nominalDiameter"},
+            "connectorNumber": {"column": "connectorNumber"},
+            "toDrawing": {"column": "toDrawing"},
+            "toConnector": {"column": "toConnector"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "InstrumentLoop",
+          "table": "instrument_loops.csv",
+          "mode": "MERGE",
+          "key": ["loopId"],
+          "properties": {"loopId": {"column": "loopId"}, "loopNumber": {"column": "loopNumber"}}
+        },
+        {
+          "type": "NODE",
+          "node": "InstrumentFunction",
+          "table": "instrument_functions.csv",
+          "mode": "MERGE",
+          "key": ["functionId"],
+          "properties": {
+            "functionId": {"column": "functionId"},
+            "functionNumber": {"column": "functionNumber"},
+            "kind": {"column": "kind"},
+            "category": {"column": "category"},
+            "functions": {"column": "functions"},
+            "location": {"column": "location"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "breakdownPartOf",
+          "table": "plant_breakdown.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "PlantBreakdown", "properties": {"breakdownId": {"column": "breakdownId"}}},
+          "to_node": {"label": "PlantBreakdown", "properties": {"breakdownId": {"column": "parentId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "equipmentLocatedIn",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Equipment", "properties": {"equipmentId": {"column": "equipmentId"}}},
+          "to_node": {"label": "PlantBreakdown", "properties": {"breakdownId": {"column": "breakdownId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "loopLocatedIn",
+          "table": "instrument_loops.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "InstrumentLoop", "properties": {"loopId": {"column": "loopId"}}},
+          "to_node": {"label": "PlantBreakdown", "properties": {"breakdownId": {"column": "breakdownId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "drawingCovers",
+          "table": "drawings.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Drawing", "properties": {"drawingNumber": {"column": "drawingNumber"}}},
+          "to_node": {"label": "PlantBreakdown", "properties": {"breakdownId": {"column": "breakdownId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "equipmentShownOn",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Equipment", "properties": {"equipmentId": {"column": "equipmentId"}}},
+          "to_node": {"label": "Drawing", "properties": {"drawingNumber": {"column": "drawingNumber"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "segmentShownOn",
+          "table": "piping_segments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "PipingSegment", "properties": {"segmentId": {"column": "segmentId"}}},
+          "to_node": {"label": "Drawing", "properties": {"drawingNumber": {"column": "drawingNumber"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasNozzle",
+          "table": "nozzles.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Equipment", "properties": {"equipmentId": {"column": "equipmentId"}}},
+          "to_node": {"label": "Nozzle", "properties": {"nozzleId": {"column": "nozzleId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentInSegment",
+          "table": "piping_components.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "componentId"}}},
+          "to_node": {"label": "PipingSegment", "properties": {"segmentId": {"column": "segmentId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "nozzleFlowsToComponent",
+          "table": "flows_nozzle_to_component.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Nozzle", "properties": {"nozzleId": {"column": "nozzleId"}}},
+          "to_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "componentId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentFlowsToComponent",
+          "table": "flows_component_to_component.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "fromComponentId"}}},
+          "to_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "toComponentId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentFlowsToNozzle",
+          "table": "flows_component_to_nozzle.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "componentId"}}},
+          "to_node": {"label": "Nozzle", "properties": {"nozzleId": {"column": "nozzleId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "continuesOnDrawing",
+          "table": "offpage_continuations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "outConnectorId"}}},
+          "to_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "inConnectorId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "functionInLoop",
+          "table": "instrument_functions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "InstrumentFunction", "properties": {"functionId": {"column": "functionId"}}},
+          "to_node": {"label": "InstrumentLoop", "properties": {"loopId": {"column": "loopId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "measuresWith",
+          "table": "instrument_functions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "InstrumentFunction", "properties": {"functionId": {"column": "functionId"}}},
+          "to_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "measuredComponentId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "locatedOnNozzle",
+          "table": "instrument_functions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "InstrumentFunction", "properties": {"functionId": {"column": "functionId"}}},
+          "to_node": {"label": "Nozzle", "properties": {"nozzleId": {"column": "nozzleId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "locatedOnSegment",
+          "table": "instrument_functions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "InstrumentFunction", "properties": {"functionId": {"column": "functionId"}}},
+          "to_node": {"label": "PipingSegment", "properties": {"segmentId": {"column": "segmentId"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "operates",
+          "table": "instrument_functions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "InstrumentFunction", "properties": {"functionId": {"column": "functionId"}}},
+          "to_node": {"label": "PipingComponent", "properties": {"componentId": {"column": "operatedComponentId"}}}
+        }
+      ]
+    }
+  }
+}
