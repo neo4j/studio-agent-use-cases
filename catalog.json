@@ -443,6 +443,31 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "multi-tier-supplier-risk",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/certificates.csv",
+          "sample-data/components.csv",
+          "sample-data/facilities.csv",
+          "sample-data/items.csv",
+          "sample-data/locations.csv",
+          "sample-data/organizations.csv",
+          "sample-data/produces.csv",
+          "sample-data/shipment_items.csv",
+          "sample-data/shipments.csv",
+          "sample-data/specification_requirements.csv",
+          "sample-data/specifications.csv",
+          "sample-data/supplies.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

@@ -1,0 +1,2499 @@
+itemId,name,kind,unitOfMeasure,productFamily,specificationId
+ITM-00001,Housing assembly HA-1200,assembly,each,,SPEC-00001
+ITM-00002,Motor assembly MA-1205,assembly,each,,SPEC-00002
+ITM-00003,Gearbox assembly GA-1206,assembly,each,,SPEC-00003
+ITM-00004,Battery pack BP-1214,assembly,each,,SPEC-00004
+ITM-00005,Keyless chuck assembly KC-1222,assembly,each,,SPEC-00005
+ITM-00006,Trigger switch module TS-1227,assembly,each,,SPEC-00006
+ITM-00007,Hammer mechanism HM-1234,assembly,each,,SPEC-00007
+ITM-00008,Work light module WL-1241,assembly,each,,SPEC-00008
+ITM-00009,Torque clutch assembly TC-1247,assembly,each,,SPEC-00009
+ITM-00010,Compressor assembly CA-1248,assembly,each,,SPEC-00010
+ITM-00011,Fan assembly FA-1253,assembly,each,,SPEC-00011
+ITM-00012,Heat exchanger assembly HE-1255,assembly,each,,SPEC-00012
+ITM-00013,Refrigerant circuit assembly RC-1260,assembly,each,,SPEC-00013
+ITM-00014,User interface panel UI-1264,assembly,each,,SPEC-00014
+ITM-00015,Hydraulic module HM-1271,assembly,each,,SPEC-00015
+ITM-00016,Inverter drive module ID-1274,assembly,each,,SPEC-00016
+ITM-00017,Defrost control module DC-1275,assembly,each,,SPEC-00017
+ITM-00018,Buffer tank assembly BT-1280,assembly,each,,SPEC-00018
+ITM-00019,Drum assembly DA-1285,assembly,each,,SPEC-00019
+ITM-00020,Drive unit DU-1290,assembly,each,,SPEC-00020
+ITM-00021,Drain pump assembly DP-1297,assembly,each,,SPEC-00021
+ITM-00022,Control module CM-1302,assembly,each,,SPEC-00022
+ITM-00023,User interface panel UI-1311,assembly,each,,SPEC-00023
+ITM-00024,Steam generator module SG-1320,assembly,each,,SPEC-00024
+ITM-00025,Detergent dosing module DD-1329,assembly,each,,SPEC-00025
+ITM-00026,Door assembly DA-1335,assembly,each,,SPEC-00026
+ITM-00027,Display module DM-1337,assembly,each,,SPEC-00027
+ITM-00028,Brake assembly BA-1340,assembly,each,,SPEC-00028
+ITM-00029,Drive unit DU-1349,assembly,each,,SPEC-00029
+ITM-00030,Battery pack BP-1355,assembly,each,,SPEC-00030
+ITM-00031,Frame assembly FA-1364,assembly,each,,SPEC-00031
+ITM-00032,Wheel assembly WA-1367,assembly,each,,SPEC-00032
+ITM-00033,Display console DC-1373,assembly,each,,SPEC-00033
+ITM-00034,Suspension fork SF-1379,assembly,each,,SPEC-00034
+ITM-00035,Light module LM-1384,assembly,each,,SPEC-00035
+ITM-00036,Cargo rack assembly CR-1386,assembly,each,,SPEC-00036
+ITM-00037,Fan assembly FA-1390,assembly,each,,SPEC-00037
+ITM-00038,Filter assembly FA-1394,assembly,each,,SPEC-00038
+ITM-00039,Sensor module SM-1402,assembly,each,,SPEC-00039
+ITM-00040,Housing assembly HA-1407,assembly,each,,SPEC-00040
+ITM-00041,User interface panel UI-1414,assembly,each,,SPEC-00041
+ITM-00042,Smart control module SC-1420,assembly,each,,SPEC-00042
+ITM-00043,Humidifier module HM-1426,assembly,each,,SPEC-00043
+ITM-00044,UV lamp module UL-1435,assembly,each,,SPEC-00044
+ITM-00045,Ioniser module IM-1437,assembly,each,,SPEC-00045
+ITM-00046,Housing assembly HA-1445,assembly,each,,SPEC-00046
+ITM-00047,Drive wheel assembly DW-1450,assembly,each,,SPEC-00047
+ITM-00048,Battery pack BP-1454,assembly,each,,SPEC-00048
+ITM-00049,Sensor module SM-1461,assembly,each,,SPEC-00049
+ITM-00050,Brush assembly BA-1468,assembly,each,,SPEC-00050
+ITM-00051,Mop module MM-1469,assembly,each,,SPEC-00051
+ITM-00052,Navigation module NM-1471,assembly,each,,SPEC-00052
+ITM-00053,Docking station DS-1476,assembly,each,,SPEC-00053
+ITM-00054,Suction unit SU-1481,assembly,each,,SPEC-00054
+ITM-00055,Tank assembly TA-1483,assembly,each,,SPEC-00055
+ITM-00056,Heating element assembly HE-1492,assembly,each,,SPEC-00056
+ITM-00057,Control module CM-1493,assembly,each,,SPEC-00057
+ITM-00058,Pump assembly PA-1499,assembly,each,,SPEC-00058
+ITM-00059,Anode module AM-1501,assembly,each,,SPEC-00059
+ITM-00060,Mixing valve assembly MV-1503,assembly,each,,SPEC-00060
+ITM-00061,Display module DM-1505,assembly,each,,SPEC-00061
+ITM-00062,Inverter heat pump module IH-1508,assembly,each,,SPEC-00062
+ITM-00063,Expansion vessel assembly EV-1515,assembly,each,,SPEC-00063
+ITM-00064,Deck assembly DA-1517,assembly,each,,SPEC-00064
+ITM-00065,Blade assembly BA-1522,assembly,each,,SPEC-00065
+ITM-00066,Motor assembly MA-1526,assembly,each,,SPEC-00066
+ITM-00067,Battery pack BP-1527,assembly,each,,SPEC-00067
+ITM-00068,Wheel assembly WA-1536,assembly,each,,SPEC-00068
+ITM-00069,Grass collector assembly GC-1537,assembly,each,,SPEC-00069
+ITM-00070,Mulching kit MK-1543,assembly,each,,SPEC-00070
+ITM-00071,Handle assembly HA-1547,assembly,each,,SPEC-00071
+ITM-00072,Charger module CM-1552,assembly,each,,SPEC-00072
+ITM-00073,Sheet-metal frame SM-1556,assembly,each,,SPEC-00073
+ITM-00074,Wiring harness WH-1560,assembly,each,,SPEC-00074
+ITM-00075,Cell module CM-1562,assembly,each,,SPEC-00075
+ITM-00076,Printed circuit board assembly PC-1564,assembly,each,,SPEC-00076
+ITM-00077,Fan impeller FI-1571,assembly,each,,SPEC-00077
+ITM-00078,Cell module CM-1580,material component,each,,SPEC-00078
+ITM-00079,Sensor board SB-1583,assembly,each,,SPEC-00079
+ITM-00080,Fan impeller FI-1584,assembly,each,,SPEC-00080
+ITM-00081,Spring set SS-1585,assembly,each,,SPEC-00081
+ITM-00082,Heat sink HS-1587,assembly,each,,SPEC-00082
+ITM-00083,Fan impeller FI-1590,assembly,each,,SPEC-00083
+ITM-00084,Molded housing MH-1593,assembly,each,,SPEC-00084
+ITM-00085,Gearbox G-1594,assembly,each,,SPEC-00085
+ITM-00086,Seal kit SK-1602,assembly,each,,SPEC-00086
+ITM-00087,Rotor R-1606,assembly,each,,SPEC-00087
+ITM-00088,Spring set SS-1607,material component,each,,SPEC-00088
+ITM-00089,Wiring harness WH-1609,assembly,each,,SPEC-00089
+ITM-00090,Heat sink HS-1614,material component,each,,SPEC-00090
+ITM-00091,Heat sink HS-1623,assembly,each,,SPEC-00091
+ITM-00092,Wiring harness WH-1632,assembly,each,,SPEC-00092
+ITM-00093,Fan impeller FI-1636,assembly,each,,SPEC-00093
+ITM-00094,Seal kit SK-1638,assembly,each,,SPEC-00094
+ITM-00095,Wiring harness WH-1643,assembly,each,,SPEC-00095
+ITM-00096,Motor stator MS-1651,assembly,each,,SPEC-00096
+ITM-00097,Drive shaft DS-1660,assembly,each,,SPEC-00097
+ITM-00098,Rotor R-1669,material component,each,,SPEC-00098
+ITM-00099,Rotor R-1671,assembly,each,,SPEC-00099
+ITM-00100,Fan impeller FI-1677,assembly,each,,SPEC-00100
+ITM-00101,Printed circuit board assembly PC-1680,assembly,each,,SPEC-00101
+ITM-00102,Coil assembly CA-1687,assembly,each,,SPEC-00102
+ITM-00103,Molded housing MH-1696,assembly,each,,SPEC-00103
+ITM-00104,Sensor board SB-1698,assembly,each,,SPEC-00104
+ITM-00105,Cell module CM-1704,material component,each,,SPEC-00105
+ITM-00106,Rotor R-1709,assembly,each,,SPEC-00106
+ITM-00107,Display panel DP-1718,assembly,each,,SPEC-00107
+ITM-00108,Sensor board SB-1725,assembly,each,,SPEC-00108
+ITM-00109,Coil assembly CA-1729,material component,each,,SPEC-00109
+ITM-00110,Coil assembly CA-1737,assembly,each,,SPEC-00110
+ITM-00111,Motor stator MS-1744,material component,each,,SPEC-00111
+ITM-00112,Valve body VB-1753,material component,each,,SPEC-00112
+ITM-00113,Spring set SS-1760,assembly,each,,SPEC-00113
+ITM-00114,Fan impeller FI-1761,assembly,each,,SPEC-00114
+ITM-00115,Molded housing MH-1768,material component,each,,SPEC-00115
+ITM-00116,Pressure switch PS-1770,assembly,each,,SPEC-00116
+ITM-00117,Sheet-metal frame SM-1778,assembly,each,,SPEC-00117
+ITM-00118,Drive shaft DS-1787,assembly,each,,SPEC-00118
+ITM-00119,Motor stator MS-1791,assembly,each,,SPEC-00119
+ITM-00120,Motor stator MS-1792,assembly,each,,SPEC-00120
+ITM-00121,Motor stator MS-1793,assembly,each,,SPEC-00121
+ITM-00122,Bearing set BS-1801,assembly,each,,SPEC-00122
+ITM-00123,Bearing set BS-1802,assembly,each,,SPEC-00123
+ITM-00124,Printed circuit board assembly PC-1808,assembly,each,,SPEC-00124
+ITM-00125,Coil assembly CA-1811,assembly,each,,SPEC-00125
+ITM-00126,Cell module CM-1819,assembly,each,,SPEC-00126
+ITM-00127,Sensor board SB-1827,assembly,each,,SPEC-00127
+ITM-00128,Rotor R-1832,assembly,each,,SPEC-00128
+ITM-00129,Molded housing MH-1838,assembly,each,,SPEC-00129
+ITM-00130,Sensor board SB-1840,assembly,each,,SPEC-00130
+ITM-00131,Drive shaft DS-1842,assembly,each,,SPEC-00131
+ITM-00132,Valve body VB-1849,assembly,each,,SPEC-00132
+ITM-00133,Coil assembly CA-1854,assembly,each,,SPEC-00133
+ITM-00134,Coil assembly CA-1855,assembly,each,,SPEC-00134
+ITM-00135,Seal kit SK-1859,assembly,each,,SPEC-00135
+ITM-00136,Seal kit SK-1862,assembly,each,,SPEC-00136
+ITM-00137,Coil assembly CA-1866,assembly,each,,SPEC-00137
+ITM-00138,Gearbox G-1867,assembly,each,,SPEC-00138
+ITM-00139,Pressure switch PS-1876,assembly,each,,SPEC-00139
+ITM-00140,Pressure switch PS-1879,assembly,each,,SPEC-00140
+ITM-00141,Pressure switch PS-1887,assembly,each,,SPEC-00141
+ITM-00142,Drive shaft DS-1891,assembly,each,,SPEC-00142
+ITM-00143,Wiring harness WH-1897,assembly,each,,SPEC-00143
+ITM-00144,Display panel DP-1903,assembly,each,,SPEC-00144
+ITM-00145,Motor driver board MD-1911,assembly,each,,SPEC-00145
+ITM-00146,Pressure switch PS-1919,assembly,each,,SPEC-00146
+ITM-00147,Seal kit SK-1925,assembly,each,,SPEC-00147
+ITM-00148,Valve body VB-1927,assembly,each,,SPEC-00148
+ITM-00149,Valve body VB-1934,assembly,each,,SPEC-00149
+ITM-00150,Sensor board SB-1936,assembly,each,,SPEC-00150
+ITM-00151,Rotor R-1940,assembly,each,,SPEC-00151
+ITM-00152,Molded housing MH-1947,assembly,each,,SPEC-00152
+ITM-00153,Rotor R-1948,assembly,each,,SPEC-00153
+ITM-00154,Printed circuit board assembly PC-1957,assembly,each,,SPEC-00154
+ITM-00155,Gearbox G-1963,material component,each,,SPEC-00155
+ITM-00156,Sheet-metal frame SM-1969,assembly,each,,SPEC-00156
+ITM-00157,Drive shaft DS-1970,assembly,each,,SPEC-00157
+ITM-00158,Cell module CM-1971,assembly,each,,SPEC-00158
+ITM-00159,Valve body VB-1972,assembly,each,,SPEC-00159
+ITM-00160,Sheet-metal frame SM-1975,assembly,each,,SPEC-00160
+ITM-00161,Heat sink HS-1984,assembly,each,,SPEC-00161
+ITM-00162,Fan impeller FI-1988,assembly,each,,SPEC-00162
+ITM-00163,Bearing set BS-1990,assembly,each,,SPEC-00163
+ITM-00164,Sheet-metal frame SM-1997,assembly,each,,SPEC-00164
+ITM-00165,Sheet-metal frame SM-2001,assembly,each,,SPEC-00165
+ITM-00166,Molded housing MH-2009,assembly,each,,SPEC-00166
+ITM-00167,Motor stator MS-2015,assembly,each,,SPEC-00167
+ITM-00168,Cell module CM-2017,assembly,each,,SPEC-00168
+ITM-00169,Pressure switch PS-2019,assembly,each,,SPEC-00169
+ITM-00170,Rotor R-2022,material component,each,,SPEC-00170
+ITM-00171,Motor driver board MD-2024,assembly,each,,SPEC-00171
+ITM-00172,Cell module CM-2027,assembly,each,,SPEC-00172
+ITM-00173,Fan impeller FI-2028,assembly,each,,SPEC-00173
+ITM-00174,Display panel DP-2037,assembly,each,,SPEC-00174
+ITM-00175,Drive shaft DS-2042,assembly,each,,SPEC-00175
+ITM-00176,Printed circuit board assembly PC-2047,assembly,each,,SPEC-00176
+ITM-00177,Pressure switch PS-2056,assembly,each,,SPEC-00177
+ITM-00178,Motor driver board MD-2062,assembly,each,,SPEC-00178
+ITM-00179,Drive shaft DS-2066,assembly,each,,SPEC-00179
+ITM-00180,Seal kit SK-2068,material component,each,,SPEC-00180
+ITM-00181,Heat sink HS-2069,assembly,each,,SPEC-00181
+ITM-00182,Sensor board SB-2076,assembly,each,,SPEC-00182
+ITM-00183,Wiring harness WH-2081,assembly,each,,SPEC-00183
+ITM-00184,Heat sink HS-2088,assembly,each,,SPEC-00184
+ITM-00185,Motor driver board MD-2089,assembly,each,,SPEC-00185
+ITM-00186,Wiring harness WH-2096,assembly,each,,SPEC-00186
+ITM-00187,Motor driver board MD-2101,material component,each,,SPEC-00187
+ITM-00188,Spring set SS-2102,material component,each,,SPEC-00188
+ITM-00189,Valve body VB-2107,assembly,each,,SPEC-00189
+ITM-00190,Motor driver board MD-2111,assembly,each,,SPEC-00190
+ITM-00191,Pressure switch PS-2119,assembly,each,,SPEC-00191
+ITM-00192,Fan impeller FI-2127,assembly,each,,SPEC-00192
+ITM-00193,Bearing set BS-2128,assembly,each,,SPEC-00193
+ITM-00194,Heat sink HS-2134,assembly,each,,SPEC-00194
+ITM-00195,Drive shaft DS-2143,assembly,each,,SPEC-00195
+ITM-00196,Molded housing MH-2149,assembly,each,,SPEC-00196
+ITM-00197,Fan impeller FI-2150,assembly,each,,SPEC-00197
+ITM-00198,Fan impeller FI-2152,assembly,each,,SPEC-00198
+ITM-00199,Drive shaft DS-2157,assembly,each,,SPEC-00199
+ITM-00200,Coil assembly CA-2160,assembly,each,,SPEC-00200
+ITM-00201,Rotor R-2166,assembly,each,,SPEC-00201
+ITM-00202,Wiring harness WH-2174,assembly,each,,SPEC-00202
+ITM-00203,Molded housing MH-2179,material component,each,,SPEC-00203
+ITM-00204,Fan impeller FI-2188,assembly,each,,SPEC-00204
+ITM-00205,Cell module CM-2193,assembly,each,,SPEC-00205
+ITM-00206,Gearbox G-2196,assembly,each,,SPEC-00206
+ITM-00207,Heat sink HS-2198,assembly,each,,SPEC-00207
+ITM-00208,Cell module CM-2201,assembly,each,,SPEC-00208
+ITM-00209,Coil assembly CA-2203,assembly,each,,SPEC-00209
+ITM-00210,Pressure switch PS-2207,assembly,each,,SPEC-00210
+ITM-00211,Gearbox G-2212,assembly,each,,SPEC-00211
+ITM-00212,Cell module CM-2216,assembly,each,,SPEC-00212
+ITM-00213,Motor driver board MD-2217,assembly,each,,SPEC-00213
+ITM-00214,Drive shaft DS-2225,material component,each,,SPEC-00214
+ITM-00215,Cell module CM-2227,assembly,each,,SPEC-00215
+ITM-00216,Motor stator MS-2228,assembly,each,,SPEC-00216
+ITM-00217,Motor stator MS-2236,assembly,each,,SPEC-00217
+ITM-00218,Gearbox G-2240,assembly,each,,SPEC-00218
+ITM-00219,Valve body VB-2244,material component,each,,SPEC-00219
+ITM-00220,Rotor R-2253,assembly,each,,SPEC-00220
+ITM-00221,Bearing set BS-2255,assembly,each,,SPEC-00221
+ITM-00222,Rotor R-2264,assembly,each,,SPEC-00222
+ITM-00223,Cell module CM-2273,assembly,each,,SPEC-00223
+ITM-00224,Cell module CM-2276,assembly,each,,SPEC-00224
+ITM-00225,Motor driver board MD-2282,assembly,each,,SPEC-00225
+ITM-00226,Motor driver board MD-2291,assembly,each,,SPEC-00226
+ITM-00227,Molded housing MH-2295,assembly,each,,SPEC-00227
+ITM-00228,Fan impeller FI-2297,material component,each,,SPEC-00228
+ITM-00229,Rotor R-2303,assembly,each,,SPEC-00229
+ITM-00230,Gearbox G-2306,assembly,each,,SPEC-00230
+ITM-00231,Pressure switch PS-2314,assembly,each,,SPEC-00231
+ITM-00232,Display panel DP-2318,assembly,each,,SPEC-00232
+ITM-00233,Valve body VB-2322,assembly,each,,SPEC-00233
+ITM-00234,Display panel DP-2325,assembly,each,,SPEC-00234
+ITM-00235,Display panel DP-2326,assembly,each,,SPEC-00235
+ITM-00236,Display panel DP-2328,material component,each,,SPEC-00236
+ITM-00237,Spring set SS-2334,material component,each,,SPEC-00237
+ITM-00238,Spring set SS-2336,assembly,each,,SPEC-00238
+ITM-00239,Drive shaft DS-2341,assembly,each,,SPEC-00239
+ITM-00240,Spring set SS-2346,assembly,each,,SPEC-00240
+ITM-00241,Drive shaft DS-2353,assembly,each,,SPEC-00241
+ITM-00242,Molded housing MH-2360,assembly,each,,SPEC-00242
+ITM-00243,Pressure switch PS-2365,assembly,each,,SPEC-00243
+ITM-00244,Display panel DP-2366,assembly,each,,SPEC-00244
+ITM-00245,Spring set SS-2370,assembly,each,,SPEC-00245
+ITM-00246,Bearing set BS-2375,assembly,each,,SPEC-00246
+ITM-00247,Cell module CM-2383,assembly,each,,SPEC-00247
+ITM-00248,Printed circuit board assembly PC-2392,assembly,each,,SPEC-00248
+ITM-00249,Motor driver board MD-2399,assembly,each,,SPEC-00249
+ITM-00250,Motor stator MS-2403,assembly,each,,SPEC-00250
+ITM-00251,Rotor R-2405,assembly,each,,SPEC-00251
+ITM-00252,Display panel DP-2406,assembly,each,,SPEC-00252
+ITM-00253,Sensor board SB-2407,assembly,each,,SPEC-00253
+ITM-00254,Motor stator MS-2410,assembly,each,,SPEC-00254
+ITM-00255,Motor stator MS-2416,assembly,each,,SPEC-00255
+ITM-00256,Coil assembly CA-2418,assembly,each,,SPEC-00256
+ITM-00257,Wiring harness WH-2427,assembly,each,,SPEC-00257
+ITM-00258,Printed circuit board assembly PC-2432,assembly,each,,SPEC-00258
+ITM-00259,Pressure switch PS-2438,assembly,each,,SPEC-00259
+ITM-00260,Sheet-metal frame SM-2443,material component,each,,SPEC-00260
+ITM-00261,Drive shaft DS-2446,assembly,each,,SPEC-00261
+ITM-00262,Rotor R-2453,assembly,each,,SPEC-00262
+ITM-00263,Sensor board SB-2461,assembly,each,,SPEC-00263
+ITM-00264,Printed circuit board assembly PC-2463,assembly,each,,SPEC-00264
+ITM-00265,Printed circuit board assembly PC-2469,assembly,each,,SPEC-00265
+ITM-00266,Sheet-metal frame SM-2470,material component,each,,SPEC-00266
+ITM-00267,Rotor R-2473,assembly,each,,SPEC-00267
+ITM-00268,Gearbox G-2481,assembly,each,,SPEC-00268
+ITM-00269,Rotor R-2490,assembly,each,,SPEC-00269
+ITM-00270,Coil assembly CA-2493,assembly,each,,SPEC-00270
+ITM-00271,Spring set SS-2500,assembly,each,,SPEC-00271
+ITM-00272,Sensor board SB-2501,material component,each,,SPEC-00272
+ITM-00273,Coil assembly CA-2504,assembly,each,,SPEC-00273
+ITM-00274,Bearing set BS-2512,assembly,each,,SPEC-00274
+ITM-00275,Spring set SS-2518,material component,each,,SPEC-00275
+ITM-00276,Gearbox G-2526,material component,each,,SPEC-00276
+ITM-00277,Molded housing MH-2535,assembly,each,,SPEC-00277
+ITM-00278,Sensor board SB-2544,assembly,each,,SPEC-00278
+ITM-00279,Molded housing MH-2550,assembly,each,,SPEC-00279
+ITM-00280,Display panel DP-2553,assembly,each,,SPEC-00280
+ITM-00281,Drive shaft DS-2555,assembly,each,,SPEC-00281
+ITM-00282,Fan impeller FI-2563,assembly,each,,SPEC-00282
+ITM-00283,Gearbox G-2565,assembly,each,,SPEC-00283
+ITM-00284,Wiring harness WH-2574,assembly,each,,SPEC-00284
+ITM-00285,Sheet-metal frame SM-2575,assembly,each,,SPEC-00285
+ITM-00286,Bearing set BS-2579,assembly,each,,SPEC-00286
+ITM-00287,Wiring harness WH-2588,assembly,each,,SPEC-00287
+ITM-00288,Seal kit SK-2590,assembly,each,,SPEC-00288
+ITM-00289,Spring set SS-2594,assembly,each,,SPEC-00289
+ITM-00290,Display panel DP-2595,assembly,each,,SPEC-00290
+ITM-00291,Sheet-metal frame SM-2599,assembly,each,,SPEC-00291
+ITM-00292,Fan impeller FI-2606,assembly,each,,SPEC-00292
+ITM-00293,Molded housing MH-2611,assembly,each,,SPEC-00293
+ITM-00294,Heat sink HS-2615,assembly,each,,SPEC-00294
+ITM-00295,Spring set SS-2617,assembly,each,,SPEC-00295
+ITM-00296,Pressure switch PS-2619,assembly,each,,SPEC-00296
+ITM-00297,Motor stator MS-2621,material component,each,,SPEC-00297
+ITM-00298,Heat sink HS-2627,assembly,each,,SPEC-00298
+ITM-00299,Printed circuit board assembly PC-2636,assembly,each,,SPEC-00299
+ITM-00300,Display panel DP-2640,assembly,each,,SPEC-00300
+ITM-00301,Gearbox G-2646,assembly,each,,SPEC-00301
+ITM-00302,Display panel DP-2648,assembly,each,,SPEC-00302
+ITM-00303,Display panel DP-2653,assembly,each,,SPEC-00303
+ITM-00304,Fan impeller FI-2657,assembly,each,,SPEC-00304
+ITM-00305,Molded housing MH-2662,assembly,each,,SPEC-00305
+ITM-00306,Cell module CM-2667,assembly,each,,SPEC-00306
+ITM-00307,Cell module CM-2670,material component,each,,SPEC-00307
+ITM-00308,Rotor R-2674,material component,each,,SPEC-00308
+ITM-00309,Printed circuit board assembly PC-2680,assembly,each,,SPEC-00309
+ITM-00310,Rotor R-2686,material component,each,,SPEC-00310
+ITM-00311,Fan impeller FI-2692,assembly,each,,SPEC-00311
+ITM-00312,Wiring harness WH-2694,assembly,each,,SPEC-00312
+ITM-00313,Seal kit SK-2695,assembly,each,,SPEC-00313
+ITM-00314,Sheet-metal frame SM-2702,assembly,each,,SPEC-00314
+ITM-00315,Bearing set BS-2706,material component,each,,SPEC-00315
+ITM-00316,Molded housing MH-2708,assembly,each,,SPEC-00316
+ITM-00317,Rotor R-2716,assembly,each,,SPEC-00317
+ITM-00318,Sensor board SB-2720,material component,each,,SPEC-00318
+ITM-00319,Sheet-metal frame SM-2729,assembly,each,,SPEC-00319
+ITM-00320,Motor driver board MD-2734,assembly,each,,SPEC-00320
+ITM-00321,Printed circuit board assembly PC-2737,assembly,each,,SPEC-00321
+ITM-00322,Spring set SS-2739,assembly,each,,SPEC-00322
+ITM-00323,Motor stator MS-2743,assembly,each,,SPEC-00323
+ITM-00324,Display panel DP-2744,assembly,each,,SPEC-00324
+ITM-00325,Pressure switch PS-2748,assembly,each,,SPEC-00325
+ITM-00326,Sheet-metal frame SM-2752,assembly,each,,SPEC-00326
+ITM-00327,Spring set SS-2756,assembly,each,,SPEC-00327
+ITM-00328,Pressure switch PS-2765,assembly,each,,SPEC-00328
+ITM-00329,Motor stator MS-2772,assembly,each,,SPEC-00329
+ITM-00330,Printed circuit board assembly PC-2774,assembly,each,,SPEC-00330
+ITM-00331,Microcontroller M-2775,assembly,each,,SPEC-00331
+ITM-00332,Microcontroller M-2776,material component,each,,SPEC-00332
+ITM-00333,Aluminium die casting AD-2779,material component,each,,SPEC-00333
+ITM-00334,Gasket G-2781,material component,each,,SPEC-00334
+ITM-00335,Lithium-ion cell LI-2783,material component,each,,SPEC-00335
+ITM-00336,Steel shaft blank SS-2787,assembly,each,,SPEC-00336
+ITM-00337,Cover glass CG-2790,assembly,each,,SPEC-00337
+ITM-00338,Steel shaft blank SS-2792,material component,each,,SPEC-00338
+ITM-00339,Injection-molded part IM-2799,assembly,each,,SPEC-00339
+ITM-00340,Injection-molded part IM-2807,assembly,each,,SPEC-00340
+ITM-00341,Steel shaft blank SS-2810,material component,each,,SPEC-00341
+ITM-00342,Gasket G-2818,material component,each,,SPEC-00342
+ITM-00343,Lithium-ion cell LI-2820,material component,each,,SPEC-00343
+ITM-00344,Capacitor set CS-2825,material component,each,,SPEC-00344
+ITM-00345,Capacitor set CS-2830,material component,each,,SPEC-00345
+ITM-00346,Ball bearing BB-2831,material component,each,,SPEC-00346
+ITM-00347,Gasket G-2835,assembly,each,,SPEC-00347
+ITM-00348,Cover glass CG-2837,assembly,each,,SPEC-00348
+ITM-00349,Microcontroller M-2838,assembly,each,,SPEC-00349
+ITM-00350,Thermistor T-2843,assembly,each,,SPEC-00350
+ITM-00351,Capacitor set CS-2845,assembly,each,,SPEC-00351
+ITM-00352,Thermistor T-2846,assembly,each,,SPEC-00352
+ITM-00353,Gasket G-2854,material component,each,,SPEC-00353
+ITM-00354,Microcontroller M-2856,assembly,each,,SPEC-00354
+ITM-00355,Cover glass CG-2863,material component,each,,SPEC-00355
+ITM-00356,Fastener set FS-2868,material component,each,,SPEC-00356
+ITM-00357,Steel shaft blank SS-2871,assembly,each,,SPEC-00357
+ITM-00358,Power transistor PT-2880,material component,each,,SPEC-00358
+ITM-00359,Gasket G-2885,assembly,each,,SPEC-00359
+ITM-00360,Power transistor PT-2887,material component,each,,SPEC-00360
+ITM-00361,Stamped bracket SB-2894,material component,each,,SPEC-00361
+ITM-00362,Thermistor T-2901,assembly,each,,SPEC-00362
+ITM-00363,Injection-molded part IM-2907,material component,each,,SPEC-00363
+ITM-00364,PBT resin PR-2916,assembly,kg,,SPEC-00364
+ITM-00365,Elastomer compound EC-2921,assembly,kg,,SPEC-00365
+ITM-00366,Copper magnet wire CM-2929,assembly,m,,SPEC-00366
+ITM-00367,Capacitor set CS-2931,material component,each,,SPEC-00367
+ITM-00368,PBT resin PR-2932,raw material,kg,,SPEC-00368
+ITM-00369,Ferrite core FC-2936,material component,each,,SPEC-00369
+ITM-00370,Cover glass CG-2942,material component,each,,SPEC-00370
+ITM-00371,Fastener set FS-2947,assembly,each,,SPEC-00371
+ITM-00372,Aluminium die casting AD-2953,assembly,each,,SPEC-00372
+ITM-00373,PBT resin PR-2962,assembly,kg,,SPEC-00373
+ITM-00374,Bare circuit board BC-2971,material component,each,,SPEC-00374
+ITM-00375,Ferrite core FC-2974,assembly,each,,SPEC-00375
+ITM-00376,Capacitor set CS-2975,material component,each,,SPEC-00376
+ITM-00377,Stamped bracket SB-2984,material component,each,,SPEC-00377
+ITM-00378,Lithium-ion cell LI-2991,assembly,each,,SPEC-00378
+ITM-00379,Aluminium die casting AD-2999,material component,each,,SPEC-00379
+ITM-00380,Power transistor PT-3000,assembly,each,,SPEC-00380
+ITM-00381,Cover glass CG-3003,assembly,each,,SPEC-00381
+ITM-00382,Stamped bracket SB-3007,material component,each,,SPEC-00382
+ITM-00383,Steel shaft blank SS-3014,material component,each,,SPEC-00383
+ITM-00384,Elastomer compound EC-3017,assembly,kg,,SPEC-00384
+ITM-00385,Ferrite core FC-3026,assembly,each,,SPEC-00385
+ITM-00386,Thermistor T-3034,assembly,each,,SPEC-00386
+ITM-00387,Cover glass CG-3035,assembly,each,,SPEC-00387
+ITM-00388,Stamped bracket SB-3040,material component,each,,SPEC-00388
+ITM-00389,Power transistor PT-3046,assembly,each,,SPEC-00389
+ITM-00390,Steel shaft blank SS-3055,assembly,each,,SPEC-00390
+ITM-00391,Ball bearing BB-3062,assembly,each,,SPEC-00391
+ITM-00392,Gasket G-3064,material component,each,,SPEC-00392
+ITM-00393,Aluminium die casting AD-3070,material component,each,,SPEC-00393
+ITM-00394,Thermistor T-3073,material component,each,,SPEC-00394
+ITM-00395,Ball bearing BB-3079,material component,each,,SPEC-00395
+ITM-00396,Cable C-3086,assembly,m,,SPEC-00396
+ITM-00397,Ferrite core FC-3089,material component,each,,SPEC-00397
+ITM-00398,Fastener set FS-3098,material component,each,,SPEC-00398
+ITM-00399,Gasket G-3099,assembly,each,,SPEC-00399
+ITM-00400,Cable C-3101,material component,m,,SPEC-00400
+ITM-00401,Steel shaft blank SS-3107,material component,each,,SPEC-00401
+ITM-00402,Copper magnet wire CM-3112,material component,m,,SPEC-00402
+ITM-00403,Fastener set FS-3117,material component,each,,SPEC-00403
+ITM-00404,Steel shaft blank SS-3124,assembly,each,,SPEC-00404
+ITM-00405,Injection-molded part IM-3133,material component,each,,SPEC-00405
+ITM-00406,Stamped bracket SB-3139,assembly,each,,SPEC-00406
+ITM-00407,Copper magnet wire CM-3147,material component,m,,SPEC-00407
+ITM-00408,Stamped bracket SB-3150,assembly,each,,SPEC-00408
+ITM-00409,Injection-molded part IM-3154,material component,each,,SPEC-00409
+ITM-00410,Steel shaft blank SS-3157,material component,each,,SPEC-00410
+ITM-00411,Copper magnet wire CM-3165,assembly,m,,SPEC-00411
+ITM-00412,Steel shaft blank SS-3174,material component,each,,SPEC-00412
+ITM-00413,Copper magnet wire CM-3180,assembly,m,,SPEC-00413
+ITM-00414,Ball bearing BB-3184,assembly,each,,SPEC-00414
+ITM-00415,Capacitor set CS-3188,assembly,each,,SPEC-00415
+ITM-00416,Ferrite core FC-3195,material component,each,,SPEC-00416
+ITM-00417,Lithium-ion cell LI-3201,material component,each,,SPEC-00417
+ITM-00418,Thermistor T-3206,assembly,each,,SPEC-00418
+ITM-00419,Thermistor T-3211,assembly,each,,SPEC-00419
+ITM-00420,Aluminium die casting AD-3218,assembly,each,,SPEC-00420
+ITM-00421,Thermistor T-3219,material component,each,,SPEC-00421
+ITM-00422,Microcontroller M-3224,material component,each,,SPEC-00422
+ITM-00423,Gasket G-3232,assembly,each,,SPEC-00423
+ITM-00424,Power transistor PT-3240,assembly,each,,SPEC-00424
+ITM-00425,Stamped bracket SB-3244,assembly,each,,SPEC-00425
+ITM-00426,Fastener set FS-3251,assembly,each,,SPEC-00426
+ITM-00427,PBT resin PR-3260,assembly,kg,,SPEC-00427
+ITM-00428,Steel shaft blank SS-3261,assembly,each,,SPEC-00428
+ITM-00429,Gasket G-3267,material component,each,,SPEC-00429
+ITM-00430,Microcontroller M-3270,assembly,each,,SPEC-00430
+ITM-00431,Fastener set FS-3277,material component,each,,SPEC-00431
+ITM-00432,Ferrite core FC-3278,material component,each,,SPEC-00432
+ITM-00433,Gasket G-3284,material component,each,,SPEC-00433
+ITM-00434,Connector C-3286,material component,each,,SPEC-00434
+ITM-00435,Capacitor set CS-3291,assembly,each,,SPEC-00435
+ITM-00436,Lithium-ion cell LI-3295,material component,each,,SPEC-00436
+ITM-00437,Connector C-3299,material component,each,,SPEC-00437
+ITM-00438,Connector C-3305,assembly,each,,SPEC-00438
+ITM-00439,Ferrite core FC-3312,assembly,each,,SPEC-00439
+ITM-00440,Injection-molded part IM-3314,assembly,each,,SPEC-00440
+ITM-00441,Gasket G-3323,assembly,each,,SPEC-00441
+ITM-00442,Aluminium die casting AD-3325,material component,each,,SPEC-00442
+ITM-00443,Elastomer compound EC-3334,assembly,kg,,SPEC-00443
+ITM-00444,Lithium-ion cell LI-3337,assembly,each,,SPEC-00444
+ITM-00445,Power transistor PT-3341,material component,each,,SPEC-00445
+ITM-00446,Bare circuit board BC-3345,assembly,each,,SPEC-00446
+ITM-00447,Microcontroller M-3353,assembly,each,,SPEC-00447
+ITM-00448,Copper magnet wire CM-3354,material component,m,,SPEC-00448
+ITM-00449,Cable C-3360,material component,m,,SPEC-00449
+ITM-00450,Microcontroller M-3367,material component,each,,SPEC-00450
+ITM-00451,Bare circuit board BC-3373,assembly,each,,SPEC-00451
+ITM-00452,Copper magnet wire CM-3374,assembly,m,,SPEC-00452
+ITM-00453,Copper magnet wire CM-3380,material component,m,,SPEC-00453
+ITM-00454,Aluminium die casting AD-3385,assembly,each,,SPEC-00454
+ITM-00455,Elastomer compound EC-3388,material component,kg,,SPEC-00455
+ITM-00456,Fastener set FS-3389,material component,each,,SPEC-00456
+ITM-00457,Gasket G-3398,assembly,each,,SPEC-00457
+ITM-00458,Ferrite core FC-3403,assembly,each,,SPEC-00458
+ITM-00459,Cover glass CG-3408,material component,each,,SPEC-00459
+ITM-00460,Fastener set FS-3415,assembly,each,,SPEC-00460
+ITM-00461,Thermistor T-3423,material component,each,,SPEC-00461
+ITM-00462,Gasket G-3428,material component,each,,SPEC-00462
+ITM-00463,Elastomer compound EC-3432,raw material,kg,,SPEC-00463
+ITM-00464,Ferrite core FC-3438,assembly,each,,SPEC-00464
+ITM-00465,Fastener set FS-3439,assembly,each,,SPEC-00465
+ITM-00466,Microcontroller M-3443,material component,each,,SPEC-00466
+ITM-00467,Cable C-3444,assembly,m,,SPEC-00467
+ITM-00468,Injection-molded part IM-3449,material component,each,,SPEC-00468
+ITM-00469,Microcontroller M-3452,assembly,each,,SPEC-00469
+ITM-00470,Bare circuit board BC-3460,assembly,each,,SPEC-00470
+ITM-00471,Bare circuit board BC-3465,material component,each,,SPEC-00471
+ITM-00472,Stamped bracket SB-3466,material component,each,,SPEC-00472
+ITM-00473,Injection-molded part IM-3472,material component,each,,SPEC-00473
+ITM-00474,Microcontroller M-3476,material component,each,,SPEC-00474
+ITM-00475,Injection-molded part IM-3477,assembly,each,,SPEC-00475
+ITM-00476,PBT resin PR-3483,raw material,kg,,SPEC-00476
+ITM-00477,Stamped bracket SB-3487,assembly,each,,SPEC-00477
+ITM-00478,Aluminium die casting AD-3495,assembly,each,,SPEC-00478
+ITM-00479,Thermistor T-3498,assembly,each,,SPEC-00479
+ITM-00480,Power transistor PT-3500,assembly,each,,SPEC-00480
+ITM-00481,Aluminium die casting AD-3501,material component,each,,SPEC-00481
+ITM-00482,Cover glass CG-3503,assembly,each,,SPEC-00482
+ITM-00483,Injection-molded part IM-3507,assembly,each,,SPEC-00483
+ITM-00484,Injection-molded part IM-3510,material component,each,,SPEC-00484
+ITM-00485,Aluminium die casting AD-3511,material component,each,,SPEC-00485
+ITM-00486,Copper magnet wire CM-3520,material component,m,,SPEC-00486
+ITM-00487,Stamped bracket SB-3529,assembly,each,,SPEC-00487
+ITM-00488,Cover glass CG-3532,assembly,each,,SPEC-00488
+ITM-00489,Bare circuit board BC-3537,material component,each,,SPEC-00489
+ITM-00490,PBT resin PR-3538,raw material,kg,,SPEC-00490
+ITM-00491,Cable C-3545,material component,m,,SPEC-00491
+ITM-00492,Copper magnet wire CM-3552,assembly,m,,SPEC-00492
+ITM-00493,Cable C-3558,assembly,m,,SPEC-00493
+ITM-00494,Steel shaft blank SS-3563,material component,each,,SPEC-00494
+ITM-00495,Stamped bracket SB-3566,assembly,each,,SPEC-00495
+ITM-00496,Aluminium die casting AD-3573,assembly,each,,SPEC-00496
+ITM-00497,Ball bearing BB-3581,assembly,each,,SPEC-00497
+ITM-00498,Gasket G-3589,assembly,each,,SPEC-00498
+ITM-00499,Steel shaft blank SS-3597,assembly,each,,SPEC-00499
+ITM-00500,Stamped bracket SB-3602,material component,each,,SPEC-00500
+ITM-00501,Copper magnet wire CM-3608,assembly,m,,SPEC-00501
+ITM-00502,Capacitor set CS-3614,assembly,each,,SPEC-00502
+ITM-00503,Ferrite core FC-3620,material component,each,,SPEC-00503
+ITM-00504,Capacitor set CS-3625,assembly,each,,SPEC-00504
+ITM-00505,Microcontroller M-3629,assembly,each,,SPEC-00505
+ITM-00506,Steel shaft blank SS-3633,assembly,each,,SPEC-00506
+ITM-00507,Capacitor set CS-3640,material component,each,,SPEC-00507
+ITM-00508,Cable C-3646,material component,m,,SPEC-00508
+ITM-00509,Copper magnet wire CM-3649,assembly,m,,SPEC-00509
+ITM-00510,Ferrite core FC-3654,assembly,each,,SPEC-00510
+ITM-00511,Cable C-3662,material component,m,,SPEC-00511
+ITM-00512,Cable C-3671,assembly,m,,SPEC-00512
+ITM-00513,Power transistor PT-3675,material component,each,,SPEC-00513
+ITM-00514,Power transistor PT-3677,assembly,each,,SPEC-00514
+ITM-00515,Aluminium die casting AD-3680,assembly,each,,SPEC-00515
+ITM-00516,Gasket G-3689,material component,each,,SPEC-00516
+ITM-00517,Copper magnet wire CM-3693,material component,m,,SPEC-00517
+ITM-00518,Power transistor PT-3701,assembly,each,,SPEC-00518
+ITM-00519,Ball bearing BB-3702,material component,each,,SPEC-00519
+ITM-00520,Steel shaft blank SS-3707,assembly,each,,SPEC-00520
+ITM-00521,Thermistor T-3715,assembly,each,,SPEC-00521
+ITM-00522,Fastener set FS-3719,material component,each,,SPEC-00522
+ITM-00523,Ball bearing BB-3721,assembly,each,,SPEC-00523
+ITM-00524,Bare circuit board BC-3726,material component,each,,SPEC-00524
+ITM-00525,Aluminium die casting AD-3734,material component,each,,SPEC-00525
+ITM-00526,Power transistor PT-3737,material component,each,,SPEC-00526
+ITM-00527,Lithium-ion cell LI-3742,assembly,each,,SPEC-00527
+ITM-00528,Bare circuit board BC-3751,material component,each,,SPEC-00528
+ITM-00529,Ball bearing BB-3757,material component,each,,SPEC-00529
+ITM-00530,Lithium-ion cell LI-3765,material component,each,,SPEC-00530
+ITM-00531,Cover glass CG-3772,material component,each,,SPEC-00531
+ITM-00532,Stamped bracket SB-3777,assembly,each,,SPEC-00532
+ITM-00533,Ferrite core FC-3779,material component,each,,SPEC-00533
+ITM-00534,Gasket G-3783,assembly,each,,SPEC-00534
+ITM-00535,Ferrite core FC-3784,material component,each,,SPEC-00535
+ITM-00536,Injection-molded part IM-3792,material component,each,,SPEC-00536
+ITM-00537,Aluminium die casting AD-3795,material component,each,,SPEC-00537
+ITM-00538,Ferrite core FC-3799,assembly,each,,SPEC-00538
+ITM-00539,Microcontroller M-3808,material component,each,,SPEC-00539
+ITM-00540,Power transistor PT-3809,assembly,each,,SPEC-00540
+ITM-00541,Cable C-3818,material component,m,,SPEC-00541
+ITM-00542,Aluminium die casting AD-3822,material component,each,,SPEC-00542
+ITM-00543,Aluminium die casting AD-3826,assembly,each,,SPEC-00543
+ITM-00544,Thermistor T-3834,assembly,each,,SPEC-00544
+ITM-00545,Ferrite core FC-3839,material component,each,,SPEC-00545
+ITM-00546,Aluminium die casting AD-3848,assembly,each,,SPEC-00546
+ITM-00547,Steel shaft blank SS-3850,assembly,each,,SPEC-00547
+ITM-00548,Injection-molded part IM-3856,assembly,each,,SPEC-00548
+ITM-00549,Stamped bracket SB-3860,material component,each,,SPEC-00549
+ITM-00550,Cable C-3869,assembly,m,,SPEC-00550
+ITM-00551,Power transistor PT-3875,material component,each,,SPEC-00551
+ITM-00552,Copper magnet wire CM-3876,material component,m,,SPEC-00552
+ITM-00553,Capacitor set CS-3883,assembly,each,,SPEC-00553
+ITM-00554,Power transistor PT-3884,material component,each,,SPEC-00554
+ITM-00555,Fastener set FS-3890,assembly,each,,SPEC-00555
+ITM-00556,Elastomer compound EC-3897,assembly,kg,,SPEC-00556
+ITM-00557,Microcontroller M-3905,material component,each,,SPEC-00557
+ITM-00558,Ball bearing BB-3909,material component,each,,SPEC-00558
+ITM-00559,Fastener set FS-3918,assembly,each,,SPEC-00559
+ITM-00560,Cable C-3920,assembly,m,,SPEC-00560
+ITM-00561,Microcontroller M-3921,material component,each,,SPEC-00561
+ITM-00562,Injection-molded part IM-3926,material component,each,,SPEC-00562
+ITM-00563,Gasket G-3929,assembly,each,,SPEC-00563
+ITM-00564,Copper magnet wire CM-3936,assembly,m,,SPEC-00564
+ITM-00565,Cover glass CG-3940,assembly,each,,SPEC-00565
+ITM-00566,Elastomer compound EC-3947,assembly,kg,,SPEC-00566
+ITM-00567,Cable C-3956,assembly,m,,SPEC-00567
+ITM-00568,Injection-molded part IM-3958,assembly,each,,SPEC-00568
+ITM-00569,Ferrite core FC-3962,assembly,each,,SPEC-00569
+ITM-00570,Elastomer compound EC-3966,material component,kg,,SPEC-00570
+ITM-00571,Power transistor PT-3974,material component,each,,SPEC-00571
+ITM-00572,Thermistor T-3981,assembly,each,,SPEC-00572
+ITM-00573,Cover glass CG-3989,material component,each,,SPEC-00573
+ITM-00574,Elastomer compound EC-3996,raw material,kg,,SPEC-00574
+ITM-00575,Bare circuit board BC-4004,material component,each,,SPEC-00575
+ITM-00576,PBT resin PR-4013,assembly,kg,,SPEC-00576
+ITM-00577,Stamped bracket SB-4018,assembly,each,,SPEC-00577
+ITM-00578,Injection-molded part IM-4020,assembly,each,,SPEC-00578
+ITM-00579,PBT resin PR-4023,material component,kg,,SPEC-00579
+ITM-00580,Copper magnet wire CM-4029,assembly,m,,SPEC-00580
+ITM-00581,Fastener set FS-4034,material component,each,,SPEC-00581
+ITM-00582,Microcontroller M-4038,material component,each,,SPEC-00582
+ITM-00583,Copper magnet wire CM-4043,material component,m,,SPEC-00583
+ITM-00584,Copper magnet wire CM-4048,material component,m,,SPEC-00584
+ITM-00585,Connector C-4054,material component,each,,SPEC-00585
+ITM-00586,Microcontroller M-4056,material component,each,,SPEC-00586
+ITM-00587,Aluminium die casting AD-4064,material component,each,,SPEC-00587
+ITM-00588,Injection-molded part IM-4069,material component,each,,SPEC-00588
+ITM-00589,Aluminium die casting AD-4076,material component,each,,SPEC-00589
+ITM-00590,Cable C-4084,material component,m,,SPEC-00590
+ITM-00591,Copper magnet wire CM-4087,material component,m,,SPEC-00591
+ITM-00592,Aluminium die casting AD-4096,assembly,each,,SPEC-00592
+ITM-00593,Gasket G-4105,material component,each,,SPEC-00593
+ITM-00594,PBT resin PR-4107,raw material,kg,,SPEC-00594
+ITM-00595,Lithium-ion cell LI-4113,material component,each,,SPEC-00595
+ITM-00596,Capacitor set CS-4120,material component,each,,SPEC-00596
+ITM-00597,Fastener set FS-4129,assembly,each,,SPEC-00597
+ITM-00598,Microcontroller M-4137,assembly,each,,SPEC-00598
+ITM-00599,Bare circuit board BC-4140,assembly,each,,SPEC-00599
+ITM-00600,Lithium-ion cell LI-4145,material component,each,,SPEC-00600
+ITM-00601,Cable C-4149,material component,m,,SPEC-00601
+ITM-00602,Connector C-4154,assembly,each,,SPEC-00602
+ITM-00603,Connector C-4157,material component,each,,SPEC-00603
+ITM-00604,Fastener set FS-4163,assembly,each,,SPEC-00604
+ITM-00605,Cover glass CG-4168,material component,each,,SPEC-00605
+ITM-00606,Lithium-ion cell LI-4177,material component,each,,SPEC-00606
+ITM-00607,PBT resin PR-4183,raw material,kg,,SPEC-00607
+ITM-00608,Copper magnet wire CM-4189,assembly,m,,SPEC-00608
+ITM-00609,Microcontroller M-4198,material component,each,,SPEC-00609
+ITM-00610,Aluminium die casting AD-4199,material component,each,,SPEC-00610
+ITM-00611,Aluminium die casting AD-4201,material component,each,,SPEC-00611
+ITM-00612,Aluminium die casting AD-4209,material component,each,,SPEC-00612
+ITM-00613,Aluminium die casting AD-4212,assembly,each,,SPEC-00613
+ITM-00614,Lithium-ion cell LI-4216,material component,each,,SPEC-00614
+ITM-00615,Microcontroller M-4225,assembly,each,,SPEC-00615
+ITM-00616,PBT resin PR-4229,assembly,kg,,SPEC-00616
+ITM-00617,Cable C-4232,material component,m,,SPEC-00617
+ITM-00618,Fastener set FS-4234,assembly,each,,SPEC-00618
+ITM-00619,Power transistor PT-4235,material component,each,,SPEC-00619
+ITM-00620,Power transistor PT-4238,material component,each,,SPEC-00620
+ITM-00621,Thermistor T-4244,assembly,each,,SPEC-00621
+ITM-00622,Cable C-4248,assembly,m,,SPEC-00622
+ITM-00623,Cover glass CG-4250,material component,each,,SPEC-00623
+ITM-00624,Gasket G-4251,material component,each,,SPEC-00624
+ITM-00625,Lithium-ion cell LI-4253,assembly,each,,SPEC-00625
+ITM-00626,Bare circuit board BC-4261,material component,each,,SPEC-00626
+ITM-00627,Connector C-4268,material component,each,,SPEC-00627
+ITM-00628,Gasket G-4277,material component,each,,SPEC-00628
+ITM-00629,Cable C-4280,material component,m,,SPEC-00629
+ITM-00630,Power transistor PT-4289,material component,each,,SPEC-00630
+ITM-00631,Lithium-ion cell LI-4296,assembly,each,,SPEC-00631
+ITM-00632,Ball bearing BB-4301,assembly,each,,SPEC-00632
+ITM-00633,Steel shaft blank SS-4303,assembly,each,,SPEC-00633
+ITM-00634,Lithium-ion cell LI-4306,material component,each,,SPEC-00634
+ITM-00635,Thermistor T-4314,material component,each,,SPEC-00635
+ITM-00636,Power transistor PT-4319,material component,each,,SPEC-00636
+ITM-00637,Ferrite core FC-4320,assembly,each,,SPEC-00637
+ITM-00638,Lithium-ion cell LI-4325,material component,each,,SPEC-00638
+ITM-00639,Gasket G-4330,material component,each,,SPEC-00639
+ITM-00640,Injection-molded part IM-4337,assembly,each,,SPEC-00640
+ITM-00641,Lithium-ion cell LI-4341,material component,each,,SPEC-00641
+ITM-00642,Thermistor T-4349,assembly,each,,SPEC-00642
+ITM-00643,Copper magnet wire CM-4355,assembly,m,,SPEC-00643
+ITM-00644,Copper magnet wire CM-4361,assembly,m,,SPEC-00644
+ITM-00645,PBT resin PR-4362,material component,kg,,SPEC-00645
+ITM-00646,Cable C-4363,material component,m,,SPEC-00646
+ITM-00647,Lithium-ion cell LI-4369,assembly,each,,SPEC-00647
+ITM-00648,Thermistor T-4372,assembly,each,,SPEC-00648
+ITM-00649,Thermistor T-4375,material component,each,,SPEC-00649
+ITM-00650,Gasket G-4384,assembly,each,,SPEC-00650
+ITM-00651,Ball bearing BB-4393,material component,each,,SPEC-00651
+ITM-00652,Aluminium die casting AD-4395,material component,each,,SPEC-00652
+ITM-00653,Power transistor PT-4398,assembly,each,,SPEC-00653
+ITM-00654,Injection-molded part IM-4401,assembly,each,,SPEC-00654
+ITM-00655,Fastener set FS-4408,material component,each,,SPEC-00655
+ITM-00656,Fastener set FS-4410,assembly,each,,SPEC-00656
+ITM-00657,Fastener set FS-4419,material component,each,,SPEC-00657
+ITM-00658,Copper magnet wire CM-4424,assembly,m,,SPEC-00658
+ITM-00659,Ball bearing BB-4432,material component,each,,SPEC-00659
+ITM-00660,Gasket G-4440,assembly,each,,SPEC-00660
+ITM-00661,Gasket G-4442,material component,each,,SPEC-00661
+ITM-00662,PBT resin PR-4446,raw material,kg,,SPEC-00662
+ITM-00663,Bare circuit board BC-4453,assembly,each,,SPEC-00663
+ITM-00664,Gasket G-4454,assembly,each,,SPEC-00664
+ITM-00665,Injection-molded part IM-4457,material component,each,,SPEC-00665
+ITM-00666,Cover glass CG-4460,material component,each,,SPEC-00666
+ITM-00667,Capacitor set CS-4464,assembly,each,,SPEC-00667
+ITM-00668,Copper magnet wire CM-4467,assembly,m,,SPEC-00668
+ITM-00669,Gasket G-4471,material component,each,,SPEC-00669
+ITM-00670,Bare circuit board BC-4480,assembly,each,,SPEC-00670
+ITM-00671,Connector C-4484,material component,each,,SPEC-00671
+ITM-00672,Steel shaft blank SS-4491,assembly,each,,SPEC-00672
+ITM-00673,Power transistor PT-4498,material component,each,,SPEC-00673
+ITM-00674,Ferrite core FC-4507,material component,each,,SPEC-00674
+ITM-00675,Connector C-4510,material component,each,,SPEC-00675
+ITM-00676,Aluminium die casting AD-4512,assembly,each,,SPEC-00676
+ITM-00677,Cover glass CG-4513,material component,each,,SPEC-00677
+ITM-00678,Cover glass CG-4522,material component,each,,SPEC-00678
+ITM-00679,Thermistor T-4524,material component,each,,SPEC-00679
+ITM-00680,PBT resin PR-4529,assembly,kg,,SPEC-00680
+ITM-00681,Microcontroller M-4537,assembly,each,,SPEC-00681
+ITM-00682,Copper magnet wire CM-4538,assembly,m,,SPEC-00682
+ITM-00683,Capacitor set CS-4545,assembly,each,,SPEC-00683
+ITM-00684,Elastomer compound EC-4548,raw material,kg,,SPEC-00684
+ITM-00685,Injection-molded part IM-4552,assembly,each,,SPEC-00685
+ITM-00686,Elastomer compound EC-4560,assembly,kg,,SPEC-00686
+ITM-00687,Cable C-4563,material component,m,,SPEC-00687
+ITM-00688,Steel shaft blank SS-4565,assembly,each,,SPEC-00688
+ITM-00689,Bare circuit board BC-4569,material component,each,,SPEC-00689
+ITM-00690,Fastener set FS-4575,assembly,each,,SPEC-00690
+ITM-00691,Capacitor set CS-4582,material component,each,,SPEC-00691
+ITM-00692,Microcontroller M-4589,material component,each,,SPEC-00692
+ITM-00693,Cable C-4591,material component,m,,SPEC-00693
+ITM-00694,Injection-molded part IM-4593,material component,each,,SPEC-00694
+ITM-00695,Injection-molded part IM-4596,material component,each,,SPEC-00695
+ITM-00696,Gasket G-4598,assembly,each,,SPEC-00696
+ITM-00697,Thermistor T-4599,assembly,each,,SPEC-00697
+ITM-00698,Microcontroller M-4602,assembly,each,,SPEC-00698
+ITM-00699,Microcontroller M-4608,material component,each,,SPEC-00699
+ITM-00700,Steel shaft blank SS-4614,assembly,each,,SPEC-00700
+ITM-00701,Gasket G-4619,material component,each,,SPEC-00701
+ITM-00702,Bare circuit board BC-4625,assembly,each,,SPEC-00702
+ITM-00703,Ball bearing BB-4626,material component,each,,SPEC-00703
+ITM-00704,Thermistor T-4634,material component,each,,SPEC-00704
+ITM-00705,Lithium-ion cell LI-4636,material component,each,,SPEC-00705
+ITM-00706,Capacitor set CS-4637,material component,each,,SPEC-00706
+ITM-00707,Elastomer compound EC-4646,assembly,kg,,SPEC-00707
+ITM-00708,Aluminium die casting AD-4651,assembly,each,,SPEC-00708
+ITM-00709,Connector C-4656,assembly,each,,SPEC-00709
+ITM-00710,Steel shaft blank SS-4660,assembly,each,,SPEC-00710
+ITM-00711,Bare circuit board BC-4665,assembly,each,,SPEC-00711
+ITM-00712,Elastomer compound EC-4667,assembly,kg,,SPEC-00712
+ITM-00713,Bare circuit board BC-4668,assembly,each,,SPEC-00713
+ITM-00714,Aluminium die casting AD-4677,assembly,each,,SPEC-00714
+ITM-00715,Cover glass CG-4685,material component,each,,SPEC-00715
+ITM-00716,Copper magnet wire CM-4693,assembly,m,,SPEC-00716
+ITM-00717,Bare circuit board BC-4695,assembly,each,,SPEC-00717
+ITM-00718,Fastener set FS-4701,material component,each,,SPEC-00718
+ITM-00719,PBT resin PR-4704,assembly,kg,,SPEC-00719
+ITM-00720,Gasket G-4711,assembly,each,,SPEC-00720
+ITM-00721,Fastener set FS-4719,assembly,each,,SPEC-00721
+ITM-00722,Stamped bracket SB-4728,assembly,each,,SPEC-00722
+ITM-00723,Fastener set FS-4734,material component,each,,SPEC-00723
+ITM-00724,Lithium-ion cell LI-4743,material component,each,,SPEC-00724
+ITM-00725,Ball bearing BB-4752,assembly,each,,SPEC-00725
+ITM-00726,Injection-molded part IM-4758,material component,each,,SPEC-00726
+ITM-00727,Power transistor PT-4763,material component,each,,SPEC-00727
+ITM-00728,Thermistor T-4765,assembly,each,,SPEC-00728
+ITM-00729,Connector C-4768,assembly,each,,SPEC-00729
+ITM-00730,Ferrite core FC-4769,material component,each,,SPEC-00730
+ITM-00731,Power transistor PT-4770,assembly,each,,SPEC-00731
+ITM-00732,Aluminium die casting AD-4779,material component,each,,SPEC-00732
+ITM-00733,Power transistor PT-4781,material component,each,,SPEC-00733
+ITM-00734,PBT resin PR-4787,assembly,kg,,SPEC-00734
+ITM-00735,Fastener set FS-4788,assembly,each,,SPEC-00735
+ITM-00736,Stamped bracket SB-4789,assembly,each,,SPEC-00736
+ITM-00737,Fastener set FS-4792,assembly,each,,SPEC-00737
+ITM-00738,Cover glass CG-4801,assembly,each,,SPEC-00738
+ITM-00739,Bare circuit board BC-4809,assembly,each,,SPEC-00739
+ITM-00740,Copper magnet wire CM-4818,assembly,m,,SPEC-00740
+ITM-00741,Thermistor T-4823,material component,each,,SPEC-00741
+ITM-00742,Cover glass CG-4831,material component,each,,SPEC-00742
+ITM-00743,PBT resin PR-4840,material component,kg,,SPEC-00743
+ITM-00744,Aluminium die casting AD-4848,assembly,each,,SPEC-00744
+ITM-00745,Ferrite core FC-4852,material component,each,,SPEC-00745
+ITM-00746,Thermistor T-4855,material component,each,,SPEC-00746
+ITM-00747,Fastener set FS-4857,material component,each,,SPEC-00747
+ITM-00748,Thermistor T-4865,material component,each,,SPEC-00748
+ITM-00749,Elastomer compound EC-4872,material component,kg,,SPEC-00749
+ITM-00750,Copper magnet wire CM-4880,assembly,m,,SPEC-00750
+ITM-00751,Aluminium die casting AD-4881,material component,each,,SPEC-00751
+ITM-00752,Cable C-4889,material component,m,,SPEC-00752
+ITM-00753,Fastener set FS-4892,assembly,each,,SPEC-00753
+ITM-00754,Ball bearing BB-4898,material component,each,,SPEC-00754
+ITM-00755,Cover glass CG-4900,material component,each,,SPEC-00755
+ITM-00756,Thermistor T-4908,assembly,each,,SPEC-00756
+ITM-00757,Capacitor set CS-4912,assembly,each,,SPEC-00757
+ITM-00758,Ferrite core FC-4918,assembly,each,,SPEC-00758
+ITM-00759,Connector C-4924,material component,each,,SPEC-00759
+ITM-00760,Stamped bracket SB-4926,material component,each,,SPEC-00760
+ITM-00761,Capacitor set CS-4933,material component,each,,SPEC-00761
+ITM-00762,Elastomer compound EC-4935,raw material,kg,,SPEC-00762
+ITM-00763,Aluminium die casting AD-4940,assembly,each,,SPEC-00763
+ITM-00764,Capacitor set CS-4945,material component,each,,SPEC-00764
+ITM-00765,Lithium-ion cell LI-4952,assembly,each,,SPEC-00765
+ITM-00766,Ferrite core FC-4958,assembly,each,,SPEC-00766
+ITM-00767,Steel shaft blank SS-4967,material component,each,,SPEC-00767
+ITM-00768,Ferrite core FC-4970,material component,each,,SPEC-00768
+ITM-00769,Capacitor set CS-4979,assembly,each,,SPEC-00769
+ITM-00770,Microcontroller M-4988,assembly,each,,SPEC-00770
+ITM-00771,Elastomer compound EC-4991,assembly,kg,,SPEC-00771
+ITM-00772,Stamped bracket SB-4998,material component,each,,SPEC-00772
+ITM-00773,Fastener set FS-5003,material component,each,,SPEC-00773
+ITM-00774,Fastener set FS-5004,material component,each,,SPEC-00774
+ITM-00775,Cover glass CG-5011,material component,each,,SPEC-00775
+ITM-00776,Connector C-5014,material component,each,,SPEC-00776
+ITM-00777,Aluminium die casting AD-5016,assembly,each,,SPEC-00777
+ITM-00778,Cable C-5025,assembly,m,,SPEC-00778
+ITM-00779,Ball bearing BB-5026,material component,each,,SPEC-00779
+ITM-00780,Lithium-ion cell LI-5035,material component,each,,SPEC-00780
+ITM-00781,Bare circuit board BC-5040,material component,each,,SPEC-00781
+ITM-00782,Injection-molded part IM-5046,assembly,each,,SPEC-00782
+ITM-00783,Gasket G-5053,assembly,each,,SPEC-00783
+ITM-00784,Steel shaft blank SS-5054,material component,each,,SPEC-00784
+ITM-00785,Steel shaft blank SS-5063,material component,each,,SPEC-00785
+ITM-00786,Copper magnet wire CM-5071,material component,m,,SPEC-00786
+ITM-00787,Bare circuit board BC-5075,material component,each,,SPEC-00787
+ITM-00788,Power transistor PT-5076,assembly,each,,SPEC-00788
+ITM-00789,Elastomer compound EC-5081,assembly,kg,,SPEC-00789
+ITM-00790,Cable C-5084,assembly,m,,SPEC-00790
+ITM-00791,PBT resin PR-5087,assembly,kg,,SPEC-00791
+ITM-00792,Microcontroller M-5095,material component,each,,SPEC-00792
+ITM-00793,Elastomer compound EC-5096,material component,kg,,SPEC-00793
+ITM-00794,Gasket G-5100,material component,each,,SPEC-00794
+ITM-00795,Steel shaft blank SS-5102,material component,each,,SPEC-00795
+ITM-00796,Elastomer compound EC-5104,raw material,kg,,SPEC-00796
+ITM-00797,Connector C-5108,material component,each,,SPEC-00797
+ITM-00798,Thermistor T-5117,assembly,each,,SPEC-00798
+ITM-00799,Connector C-5124,material component,each,,SPEC-00799
+ITM-00800,Connector C-5127,material component,each,,SPEC-00800
+ITM-00801,Injection-molded part IM-5133,material component,each,,SPEC-00801
+ITM-00802,Steel shaft blank SS-5139,assembly,each,,SPEC-00802
+ITM-00803,Aluminium die casting AD-5148,assembly,each,,SPEC-00803
+ITM-00804,Bare circuit board BC-5154,assembly,each,,SPEC-00804
+ITM-00805,Cable C-5163,material component,m,,SPEC-00805
+ITM-00806,Steel shaft blank SS-5167,assembly,each,,SPEC-00806
+ITM-00807,PBT resin PR-5173,material component,kg,,SPEC-00807
+ITM-00808,Injection-molded part IM-5182,assembly,each,,SPEC-00808
+ITM-00809,Lithium-ion cell LI-5185,assembly,each,,SPEC-00809
+ITM-00810,Injection-molded part IM-5187,material component,each,,SPEC-00810
+ITM-00811,Microcontroller M-5194,assembly,each,,SPEC-00811
+ITM-00812,Bare circuit board BC-5198,material component,each,,SPEC-00812
+ITM-00813,PBT resin PR-5202,material component,kg,,SPEC-00813
+ITM-00814,Aluminium die casting AD-5211,assembly,each,,SPEC-00814
+ITM-00815,Stamped bracket SB-5215,material component,each,,SPEC-00815
+ITM-00816,Ball bearing BB-5219,assembly,each,,SPEC-00816
+ITM-00817,Microcontroller M-5227,assembly,each,,SPEC-00817
+ITM-00818,Capacitor set CS-5235,assembly,each,,SPEC-00818
+ITM-00819,Stamped bracket SB-5237,material component,each,,SPEC-00819
+ITM-00820,Cable C-5245,material component,m,,SPEC-00820
+ITM-00821,Thermistor T-5253,material component,each,,SPEC-00821
+ITM-00822,Ball bearing BB-5257,material component,each,,SPEC-00822
+ITM-00823,Bare circuit board BC-5262,material component,each,,SPEC-00823
+ITM-00824,Elastomer compound EC-5265,assembly,kg,,SPEC-00824
+ITM-00825,Ferrite core FC-5267,assembly,each,,SPEC-00825
+ITM-00826,Stamped bracket SB-5274,assembly,each,,SPEC-00826
+ITM-00827,Connector C-5281,material component,each,,SPEC-00827
+ITM-00828,Aluminium die casting AD-5287,material component,each,,SPEC-00828
+ITM-00829,Ball bearing BB-5296,assembly,each,,SPEC-00829
+ITM-00830,Capacitor set CS-5301,assembly,each,,SPEC-00830
+ITM-00831,Gasket G-5307,assembly,each,,SPEC-00831
+ITM-00832,Ball bearing BB-5310,assembly,each,,SPEC-00832
+ITM-00833,Ferrite core FC-5317,material component,each,,SPEC-00833
+ITM-00834,Microcontroller M-5318,assembly,each,,SPEC-00834
+ITM-00835,Power transistor PT-5319,assembly,each,,SPEC-00835
+ITM-00836,Ferrite core FC-5322,assembly,each,,SPEC-00836
+ITM-00837,Capacitor set CS-5325,assembly,each,,SPEC-00837
+ITM-00838,Injection-molded part IM-5328,assembly,each,,SPEC-00838
+ITM-00839,Copper magnet wire CM-5332,assembly,m,,SPEC-00839
+ITM-00840,PBT resin PR-5336,raw material,kg,,SPEC-00840
+ITM-00841,Copper magnet wire CM-5339,assembly,m,,SPEC-00841
+ITM-00842,Microcontroller M-5348,assembly,each,,SPEC-00842
+ITM-00843,Cable C-5350,material component,m,,SPEC-00843
+ITM-00844,Elastomer compound EC-5359,raw material,kg,,SPEC-00844
+ITM-00845,Gasket G-5362,material component,each,,SPEC-00845
+ITM-00846,Fastener set FS-5365,material component,each,,SPEC-00846
+ITM-00847,Connector C-5367,material component,each,,SPEC-00847
+ITM-00848,Stamped bracket SB-5373,material component,each,,SPEC-00848
+ITM-00849,Gasket G-5374,material component,each,,SPEC-00849
+ITM-00850,PBT resin PR-5379,assembly,kg,,SPEC-00850
+ITM-00851,Power transistor PT-5387,assembly,each,,SPEC-00851
+ITM-00852,Elastomer compound EC-5388,material component,kg,,SPEC-00852
+ITM-00853,Stamped bracket SB-5394,assembly,each,,SPEC-00853
+ITM-00854,Connector C-5395,material component,each,,SPEC-00854
+ITM-00855,Steel shaft blank SS-5400,material component,each,,SPEC-00855
+ITM-00856,Copper magnet wire CM-5404,assembly,m,,SPEC-00856
+ITM-00857,Microcontroller M-5407,assembly,each,,SPEC-00857
+ITM-00858,Fastener set FS-5412,assembly,each,,SPEC-00858
+ITM-00859,Copper magnet wire CM-5413,assembly,m,,SPEC-00859
+ITM-00860,Microcontroller M-5418,assembly,each,,SPEC-00860
+ITM-00861,Gasket G-5427,assembly,each,,SPEC-00861
+ITM-00862,Capacitor set CS-5432,assembly,each,,SPEC-00862
+ITM-00863,Elastomer compound EC-5439,raw material,kg,,SPEC-00863
+ITM-00864,Steel shaft blank SS-5443,assembly,each,,SPEC-00864
+ITM-00865,Lithium-ion cell LI-5450,assembly,each,,SPEC-00865
+ITM-00866,Fastener set FS-5453,assembly,each,,SPEC-00866
+ITM-00867,Gasket G-5458,material component,each,,SPEC-00867
+ITM-00868,Thermistor T-5459,assembly,each,,SPEC-00868
+ITM-00869,Injection-molded part IM-5466,material component,each,,SPEC-00869
+ITM-00870,Steel shaft blank SS-5467,assembly,each,,SPEC-00870
+ITM-00871,Ball bearing BB-5470,assembly,each,,SPEC-00871
+ITM-00872,Injection-molded part IM-5479,material component,each,,SPEC-00872
+ITM-00873,Steel shaft blank SS-5481,material component,each,,SPEC-00873
+ITM-00874,Elastomer compound EC-5482,assembly,kg,,SPEC-00874
+ITM-00875,Cover glass CG-5489,material component,each,,SPEC-00875
+ITM-00876,Steel shaft blank SS-5492,material component,each,,SPEC-00876
+ITM-00877,Connector C-5497,material component,each,,SPEC-00877
+ITM-00878,Ball bearing BB-5500,material component,each,,SPEC-00878
+ITM-00879,Lithium-ion cell LI-5507,material component,each,,SPEC-00879
+ITM-00880,Fastener set FS-5511,material component,each,,SPEC-00880
+ITM-00881,Ferrite core FC-5516,assembly,each,,SPEC-00881
+ITM-00882,Aluminium die casting AD-5518,assembly,each,,SPEC-00882
+ITM-00883,PBT resin PR-5524,material component,kg,,SPEC-00883
+ITM-00884,Power transistor PT-5525,assembly,each,,SPEC-00884
+ITM-00885,Injection-molded part IM-5530,material component,each,,SPEC-00885
+ITM-00886,Ball bearing BB-5539,assembly,each,,SPEC-00886
+ITM-00887,PBT resin PR-5541,assembly,kg,,SPEC-00887
+ITM-00888,Steel shaft blank SS-5542,material component,each,,SPEC-00888
+ITM-00889,Connector C-5545,assembly,each,,SPEC-00889
+ITM-00890,Injection-molded part IM-5547,material component,each,,SPEC-00890
+ITM-00891,Ball bearing BB-5551,assembly,each,,SPEC-00891
+ITM-00892,Thermistor T-5556,material component,each,,SPEC-00892
+ITM-00893,Fastener set FS-5563,material component,each,,SPEC-00893
+ITM-00894,Injection-molded part IM-5567,material component,each,,SPEC-00894
+ITM-00895,Microcontroller M-5573,assembly,each,,SPEC-00895
+ITM-00896,Aluminium die casting AD-5581,assembly,each,,SPEC-00896
+ITM-00897,Capacitor set CS-5590,assembly,each,,SPEC-00897
+ITM-00898,Thermistor T-5597,material component,each,,SPEC-00898
+ITM-00899,Fastener set FS-5605,assembly,each,,SPEC-00899
+ITM-00900,Gasket G-5608,assembly,each,,SPEC-00900
+ITM-00901,Gasket G-5617,assembly,each,,SPEC-00901
+ITM-00902,Stamped bracket SB-5622,material component,each,,SPEC-00902
+ITM-00903,Ferrite core FC-5629,assembly,each,,SPEC-00903
+ITM-00904,Stamped bracket SB-5637,material component,each,,SPEC-00904
+ITM-00905,Connector C-5640,material component,each,,SPEC-00905
+ITM-00906,Microcontroller M-5647,assembly,each,,SPEC-00906
+ITM-00907,Microcontroller M-5652,material component,each,,SPEC-00907
+ITM-00908,Fastener set FS-5661,assembly,each,,SPEC-00908
+ITM-00909,Lithium-ion cell LI-5664,assembly,each,,SPEC-00909
+ITM-00910,Stamped bracket SB-5666,assembly,each,,SPEC-00910
+ITM-00911,Aluminium die casting AD-5670,assembly,each,,SPEC-00911
+ITM-00912,Lithium-ion cell LI-5672,assembly,each,,SPEC-00912
+ITM-00913,Elastomer compound EC-5674,assembly,kg,,SPEC-00913
+ITM-00914,Steel shaft blank SS-5683,assembly,each,,SPEC-00914
+ITM-00915,Ferrite core FC-5687,material component,each,,SPEC-00915
+ITM-00916,Injection-molded part IM-5689,assembly,each,,SPEC-00916
+ITM-00917,Capacitor set CS-5693,material component,each,,SPEC-00917
+ITM-00918,PBT resin PR-5698,assembly,kg,,SPEC-00918
+ITM-00919,Bare circuit board BC-5699,assembly,each,,SPEC-00919
+ITM-00920,Steel shaft blank SS-5706,assembly,each,,SPEC-00920
+ITM-00921,Connector C-5713,material component,each,,SPEC-00921
+ITM-00922,Aluminium die casting AD-5714,assembly,each,,SPEC-00922
+ITM-00923,Injection-molded part IM-5720,material component,each,,SPEC-00923
+ITM-00924,Steel shaft blank SS-5725,assembly,each,,SPEC-00924
+ITM-00925,Cable C-5731,material component,m,,SPEC-00925
+ITM-00926,Lithium-ion cell LI-5738,assembly,each,,SPEC-00926
+ITM-00927,Injection-molded part IM-5746,assembly,each,,SPEC-00927
+ITM-00928,Cable C-5751,material component,m,,SPEC-00928
+ITM-00929,Ball bearing BB-5759,assembly,each,,SPEC-00929
+ITM-00930,Cable C-5765,material component,m,,SPEC-00930
+ITM-00931,Injection-molded part IM-5770,material component,each,,SPEC-00931
+ITM-00932,Capacitor set CS-5775,material component,each,,SPEC-00932
+ITM-00933,Ball bearing BB-5779,assembly,each,,SPEC-00933
+ITM-00934,Capacitor set CS-5780,material component,each,,SPEC-00934
+ITM-00935,Copper magnet wire CM-5784,material component,m,,SPEC-00935
+ITM-00936,Stamped bracket SB-5792,material component,each,,SPEC-00936
+ITM-00937,Stamped bracket SB-5795,assembly,each,,SPEC-00937
+ITM-00938,Cable C-5802,material component,m,,SPEC-00938
+ITM-00939,Bare circuit board BC-5804,material component,each,,SPEC-00939
+ITM-00940,Gasket G-5811,assembly,each,,SPEC-00940
+ITM-00941,Injection-molded part IM-5816,material component,each,,SPEC-00941
+ITM-00942,Cable C-5824,assembly,m,,SPEC-00942
+ITM-00943,Cable C-5830,assembly,m,,SPEC-00943
+ITM-00944,Cable C-5832,material component,m,,SPEC-00944
+ITM-00945,Fastener set FS-5833,material component,each,,SPEC-00945
+ITM-00946,Aluminium die casting AD-5835,assembly,each,,SPEC-00946
+ITM-00947,Elastomer compound EC-5842,material component,kg,,SPEC-00947
+ITM-00948,Magnet alloy MA-5845,assembly,kg,,SPEC-00948
+ITM-00949,Steel coil SC-5849,assembly,kg,,SPEC-00949
+ITM-00950,Ceramic powder CP-5854,assembly,kg,,SPEC-00950
+ITM-00951,Copper rod CR-5856,raw material,kg,,SPEC-00951
+ITM-00952,Rubber compound RC-5858,material component,kg,,SPEC-00952
+ITM-00953,Ceramic powder CP-5859,raw material,kg,,SPEC-00953
+ITM-00954,Polymer pellets PP-5862,material component,kg,,SPEC-00954
+ITM-00955,Glass fibre GF-5863,assembly,kg,,SPEC-00955
+ITM-00956,Glass fibre GF-5868,raw material,kg,,SPEC-00956
+ITM-00957,Glass fibre GF-5875,assembly,kg,,SPEC-00957
+ITM-00958,Epoxy compound EC-5881,material component,kg,,SPEC-00958
+ITM-00959,Aluminium ingot AI-5885,assembly,kg,,SPEC-00959
+ITM-00960,Silicon wafer SW-5889,material component,each,,SPEC-00960
+ITM-00961,Cathode powder CP-5892,material component,kg,,SPEC-00961
+ITM-00962,Cathode powder CP-5898,assembly,kg,,SPEC-00962
+ITM-00963,Silicon wafer SW-5904,material component,each,,SPEC-00963
+ITM-00964,Rubber compound RC-5910,raw material,kg,,SPEC-00964
+ITM-00965,Silicon wafer SW-5914,assembly,each,,SPEC-00965
+ITM-00966,Glass-epoxy laminate GE-5917,material component,kg,,SPEC-00966
+ITM-00967,Copper rod CR-5919,assembly,kg,,SPEC-00967
+ITM-00968,Epoxy compound EC-5920,raw material,kg,,SPEC-00968
+ITM-00969,Copper rod CR-5926,material component,kg,,SPEC-00969
+ITM-00970,Glass-epoxy laminate GE-5927,assembly,kg,,SPEC-00970
+ITM-00971,Epoxy compound EC-5934,assembly,kg,,SPEC-00971
+ITM-00972,Ceramic powder CP-5938,assembly,kg,,SPEC-00972
+ITM-00973,Glass fibre GF-5945,raw material,kg,,SPEC-00973
+ITM-00974,Polymer pellets PP-5954,assembly,kg,,SPEC-00974
+ITM-00975,Copper rod CR-5958,assembly,kg,,SPEC-00975
+ITM-00976,Aluminium ingot AI-5963,assembly,kg,,SPEC-00976
+ITM-00977,Rubber compound RC-5972,raw material,kg,,SPEC-00977
+ITM-00978,Tin solder TS-5973,raw material,kg,,SPEC-00978
+ITM-00979,Copper rod CR-5975,assembly,kg,,SPEC-00979
+ITM-00980,Cathode powder CP-5983,assembly,kg,,SPEC-00980
+ITM-00981,Cathode powder CP-5986,assembly,kg,,SPEC-00981
+ITM-00982,Steel coil SC-5991,material component,kg,,SPEC-00982
+ITM-00983,Rubber compound RC-5994,assembly,kg,,SPEC-00983
+ITM-00984,Silicon wafer SW-5995,assembly,each,,SPEC-00984
+ITM-00985,Copper rod CR-5999,assembly,kg,,SPEC-00985
+ITM-00986,Silicon wafer SW-6004,material component,each,,SPEC-00986
+ITM-00987,Ceramic powder CP-6009,assembly,kg,,SPEC-00987
+ITM-00988,Cathode powder CP-6017,raw material,kg,,SPEC-00988
+ITM-00989,Electrolyte E-6018,material component,kg,,SPEC-00989
+ITM-00990,Steel bar SB-6019,material component,kg,,SPEC-00990
+ITM-00991,Epoxy compound EC-6021,assembly,kg,,SPEC-00991
+ITM-00992,Rubber compound RC-6028,assembly,kg,,SPEC-00992
+ITM-00993,Cathode powder CP-6029,material component,kg,,SPEC-00993
+ITM-00994,Glass-epoxy laminate GE-6033,assembly,kg,,SPEC-00994
+ITM-00995,Glass fibre GF-6042,assembly,kg,,SPEC-00995
+ITM-00996,Cathode powder CP-6047,assembly,kg,,SPEC-00996
+ITM-00997,Glass fibre GF-6053,material component,kg,,SPEC-00997
+ITM-00998,Glass fibre GF-6057,material component,kg,,SPEC-00998
+ITM-00999,Tin solder TS-6061,raw material,kg,,SPEC-00999
+ITM-01000,Ceramic powder CP-6062,assembly,kg,,SPEC-01000
+ITM-01001,Rubber compound RC-6064,raw material,kg,,SPEC-01001
+ITM-01002,Copper rod CR-6070,assembly,kg,,SPEC-01002
+ITM-01003,Steel coil SC-6077,assembly,kg,,SPEC-01003
+ITM-01004,Polymer pellets PP-6078,assembly,kg,,SPEC-01004
+ITM-01005,Ceramic powder CP-6087,assembly,kg,,SPEC-01005
+ITM-01006,Magnet alloy MA-6093,assembly,kg,,SPEC-01006
+ITM-01007,Rubber compound RC-6097,raw material,kg,,SPEC-01007
+ITM-01008,Aluminium ingot AI-6105,assembly,kg,,SPEC-01008
+ITM-01009,Aluminium ingot AI-6110,material component,kg,,SPEC-01009
+ITM-01010,Steel bar SB-6113,raw material,kg,,SPEC-01010
+ITM-01011,Silicon wafer SW-6120,material component,each,,SPEC-01011
+ITM-01012,Glass-epoxy laminate GE-6125,assembly,kg,,SPEC-01012
+ITM-01013,Aluminium ingot AI-6133,raw material,kg,,SPEC-01013
+ITM-01014,Rubber compound RC-6134,raw material,kg,,SPEC-01014
+ITM-01015,Aluminium ingot AI-6137,material component,kg,,SPEC-01015
+ITM-01016,Aluminium ingot AI-6141,raw material,kg,,SPEC-01016
+ITM-01017,Polymer pellets PP-6146,assembly,kg,,SPEC-01017
+ITM-01018,Glass fibre GF-6154,assembly,kg,,SPEC-01018
+ITM-01019,Magnet alloy MA-6157,raw material,kg,,SPEC-01019
+ITM-01020,Steel bar SB-6165,assembly,kg,,SPEC-01020
+ITM-01021,Polymer pellets PP-6166,assembly,kg,,SPEC-01021
+ITM-01022,Electrolyte E-6167,raw material,kg,,SPEC-01022
+ITM-01023,Rubber compound RC-6175,assembly,kg,,SPEC-01023
+ITM-01024,Copper rod CR-6182,assembly,kg,,SPEC-01024
+ITM-01025,Glass-epoxy laminate GE-6189,material component,kg,,SPEC-01025
+ITM-01026,Silicon wafer SW-6191,material component,each,,SPEC-01026
+ITM-01027,Glass fibre GF-6196,raw material,kg,,SPEC-01027
+ITM-01028,Epoxy compound EC-6201,assembly,kg,,SPEC-01028
+ITM-01029,Epoxy compound EC-6205,assembly,kg,,SPEC-01029
+ITM-01030,Magnet alloy MA-6213,raw material,kg,,SPEC-01030
+ITM-01031,Electrolyte E-6219,raw material,kg,,SPEC-01031
+ITM-01032,Electrolyte E-6222,material component,kg,,SPEC-01032
+ITM-01033,Polymer pellets PP-6226,raw material,kg,,SPEC-01033
+ITM-01034,Glass fibre GF-6230,assembly,kg,,SPEC-01034
+ITM-01035,Glass-epoxy laminate GE-6237,assembly,kg,,SPEC-01035
+ITM-01036,Rubber compound RC-6244,material component,kg,,SPEC-01036
+ITM-01037,Steel coil SC-6249,raw material,kg,,SPEC-01037
+ITM-01038,Epoxy compound EC-6255,raw material,kg,,SPEC-01038
+ITM-01039,Steel coil SC-6264,raw material,kg,,SPEC-01039
+ITM-01040,Tin solder TS-6273,assembly,kg,,SPEC-01040
+ITM-01041,Silicon wafer SW-6274,material component,each,,SPEC-01041
+ITM-01042,Epoxy compound EC-6278,material component,kg,,SPEC-01042
+ITM-01043,Rubber compound RC-6285,assembly,kg,,SPEC-01043
+ITM-01044,Glass-epoxy laminate GE-6292,assembly,kg,,SPEC-01044
+ITM-01045,Steel coil SC-6297,assembly,kg,,SPEC-01045
+ITM-01046,Ceramic powder CP-6305,assembly,kg,,SPEC-01046
+ITM-01047,Electrolyte E-6313,material component,kg,,SPEC-01047
+ITM-01048,Polymer pellets PP-6317,raw material,kg,,SPEC-01048
+ITM-01049,Steel coil SC-6322,assembly,kg,,SPEC-01049
+ITM-01050,Steel bar SB-6326,raw material,kg,,SPEC-01050
+ITM-01051,Polymer pellets PP-6333,raw material,kg,,SPEC-01051
+ITM-01052,Silicon wafer SW-6339,assembly,each,,SPEC-01052
+ITM-01053,Steel coil SC-6347,assembly,kg,,SPEC-01053
+ITM-01054,Steel bar SB-6356,material component,kg,,SPEC-01054
+ITM-01055,Silicon wafer SW-6359,material component,each,,SPEC-01055
+ITM-01056,Cathode powder CP-6363,raw material,kg,,SPEC-01056
+ITM-01057,Silicon wafer SW-6365,assembly,each,,SPEC-01057
+ITM-01058,Electrolyte E-6371,assembly,kg,,SPEC-01058
+ITM-01059,Electrolyte E-6379,raw material,kg,,SPEC-01059
+ITM-01060,Glass fibre GF-6385,raw material,kg,,SPEC-01060
+ITM-01061,Epoxy compound EC-6394,material component,kg,,SPEC-01061
+ITM-01062,Epoxy compound EC-6400,material component,kg,,SPEC-01062
+ITM-01063,Polymer pellets PP-6403,assembly,kg,,SPEC-01063
+ITM-01064,Epoxy compound EC-6411,material component,kg,,SPEC-01064
+ITM-01065,Steel bar SB-6412,assembly,kg,,SPEC-01065
+ITM-01066,Epoxy compound EC-6420,raw material,kg,,SPEC-01066
+ITM-01067,Epoxy compound EC-6429,raw material,kg,,SPEC-01067
+ITM-01068,Glass-epoxy laminate GE-6431,assembly,kg,,SPEC-01068
+ITM-01069,Copper rod CR-6438,material component,kg,,SPEC-01069
+ITM-01070,Rubber compound RC-6441,assembly,kg,,SPEC-01070
+ITM-01071,Epoxy compound EC-6445,assembly,kg,,SPEC-01071
+ITM-01072,Glass fibre GF-6453,raw material,kg,,SPEC-01072
+ITM-01073,Tin solder TS-6460,assembly,kg,,SPEC-01073
+ITM-01074,Ceramic powder CP-6469,raw material,kg,,SPEC-01074
+ITM-01075,Magnet alloy MA-6474,assembly,kg,,SPEC-01075
+ITM-01076,Polymer pellets PP-6479,material component,kg,,SPEC-01076
+ITM-01077,Epoxy compound EC-6482,assembly,kg,,SPEC-01077
+ITM-01078,Steel coil SC-6483,assembly,kg,,SPEC-01078
+ITM-01079,Rubber compound RC-6487,assembly,kg,,SPEC-01079
+ITM-01080,Tin solder TS-6491,material component,kg,,SPEC-01080
+ITM-01081,Cathode powder CP-6492,assembly,kg,,SPEC-01081
+ITM-01082,Steel bar SB-6501,assembly,kg,,SPEC-01082
+ITM-01083,Steel bar SB-6503,assembly,kg,,SPEC-01083
+ITM-01084,Epoxy compound EC-6512,raw material,kg,,SPEC-01084
+ITM-01085,Copper rod CR-6513,assembly,kg,,SPEC-01085
+ITM-01086,Cathode powder CP-6515,raw material,kg,,SPEC-01086
+ITM-01087,Steel coil SC-6517,assembly,kg,,SPEC-01087
+ITM-01088,Cathode powder CP-6522,raw material,kg,,SPEC-01088
+ITM-01089,Cathode powder CP-6530,assembly,kg,,SPEC-01089
+ITM-01090,Glass-epoxy laminate GE-6534,raw material,kg,,SPEC-01090
+ITM-01091,Magnet alloy MA-6543,assembly,kg,,SPEC-01091
+ITM-01092,Cathode powder CP-6548,raw material,kg,,SPEC-01092
+ITM-01093,Glass fibre GF-6550,raw material,kg,,SPEC-01093
+ITM-01094,Ceramic powder CP-6557,material component,kg,,SPEC-01094
+ITM-01095,Rubber compound RC-6566,assembly,kg,,SPEC-01095
+ITM-01096,Glass fibre GF-6573,material component,kg,,SPEC-01096
+ITM-01097,Magnet alloy MA-6574,assembly,kg,,SPEC-01097
+ITM-01098,Aluminium ingot AI-6580,raw material,kg,,SPEC-01098
+ITM-01099,Rubber compound RC-6587,material component,kg,,SPEC-01099
+ITM-01100,Silicon wafer SW-6588,material component,each,,SPEC-01100
+ITM-01101,Cathode powder CP-6596,assembly,kg,,SPEC-01101
+ITM-01102,Polymer pellets PP-6597,raw material,kg,,SPEC-01102
+ITM-01103,Aluminium ingot AI-6601,raw material,kg,,SPEC-01103
+ITM-01104,Electrolyte E-6610,raw material,kg,,SPEC-01104
+ITM-01105,Rubber compound RC-6611,material component,kg,,SPEC-01105
+ITM-01106,Magnet alloy MA-6614,raw material,kg,,SPEC-01106
+ITM-01107,Steel coil SC-6621,assembly,kg,,SPEC-01107
+ITM-01108,Copper rod CR-6628,material component,kg,,SPEC-01108
+ITM-01109,Aluminium ingot AI-6635,assembly,kg,,SPEC-01109
+ITM-01110,Electrolyte E-6637,assembly,kg,,SPEC-01110
+ITM-01111,Cathode powder CP-6638,assembly,kg,,SPEC-01111
+ITM-01112,Copper rod CR-6644,raw material,kg,,SPEC-01112
+ITM-01113,Silicon wafer SW-6651,assembly,each,,SPEC-01113
+ITM-01114,Copper rod CR-6654,assembly,kg,,SPEC-01114
+ITM-01115,Magnet alloy MA-6662,raw material,kg,,SPEC-01115
+ITM-01116,Steel bar SB-6663,raw material,kg,,SPEC-01116
+ITM-01117,Polymer pellets PP-6671,assembly,kg,,SPEC-01117
+ITM-01118,Rubber compound RC-6673,material component,kg,,SPEC-01118
+ITM-01119,Polymer pellets PP-6681,assembly,kg,,SPEC-01119
+ITM-01120,Polymer pellets PP-6682,assembly,kg,,SPEC-01120
+ITM-01121,Tin solder TS-6688,raw material,kg,,SPEC-01121
+ITM-01122,Polymer pellets PP-6695,assembly,kg,,SPEC-01122
+ITM-01123,Silicon wafer SW-6697,assembly,each,,SPEC-01123
+ITM-01124,Cathode powder CP-6700,raw material,kg,,SPEC-01124
+ITM-01125,Glass-epoxy laminate GE-6706,assembly,kg,,SPEC-01125
+ITM-01126,Glass fibre GF-6713,assembly,kg,,SPEC-01126
+ITM-01127,Polymer pellets PP-6722,raw material,kg,,SPEC-01127
+ITM-01128,Ceramic powder CP-6724,material component,kg,,SPEC-01128
+ITM-01129,Epoxy compound EC-6730,assembly,kg,,SPEC-01129
+ITM-01130,Polymer pellets PP-6735,raw material,kg,,SPEC-01130
+ITM-01131,Glass fibre GF-6740,material component,kg,,SPEC-01131
+ITM-01132,Aluminium ingot AI-6743,raw material,kg,,SPEC-01132
+ITM-01133,Epoxy compound EC-6751,raw material,kg,,SPEC-01133
+ITM-01134,Aluminium ingot AI-6755,raw material,kg,,SPEC-01134
+ITM-01135,Steel bar SB-6760,material component,kg,,SPEC-01135
+ITM-01136,Electrolyte E-6761,assembly,kg,,SPEC-01136
+ITM-01137,Glass fibre GF-6769,material component,kg,,SPEC-01137
+ITM-01138,Rubber compound RC-6773,raw material,kg,,SPEC-01138
+ITM-01139,Polymer pellets PP-6780,material component,kg,,SPEC-01139
+ITM-01140,Copper rod CR-6784,assembly,kg,,SPEC-01140
+ITM-01141,Steel coil SC-6790,raw material,kg,,SPEC-01141
+ITM-01142,Electrolyte E-6794,assembly,kg,,SPEC-01142
+ITM-01143,Rubber compound RC-6801,assembly,kg,,SPEC-01143
+ITM-01144,Cathode powder CP-6809,raw material,kg,,SPEC-01144
+ITM-01145,Ceramic powder CP-6811,material component,kg,,SPEC-01145
+ITM-01146,Silicon wafer SW-6812,assembly,each,,SPEC-01146
+ITM-01147,Tin solder TS-6816,material component,kg,,SPEC-01147
+ITM-01148,Steel coil SC-6819,material component,kg,,SPEC-01148
+ITM-01149,Glass-epoxy laminate GE-6820,assembly,kg,,SPEC-01149
+ITM-01150,Magnet alloy MA-6826,assembly,kg,,SPEC-01150
+ITM-01151,Glass-epoxy laminate GE-6835,assembly,kg,,SPEC-01151
+ITM-01152,Copper rod CR-6838,assembly,kg,,SPEC-01152
+ITM-01153,Glass-epoxy laminate GE-6847,assembly,kg,,SPEC-01153
+ITM-01154,Silicon wafer SW-6856,assembly,each,,SPEC-01154
+ITM-01155,Electrolyte E-6861,material component,kg,,SPEC-01155
+ITM-01156,Electrolyte E-6870,raw material,kg,,SPEC-01156
+ITM-01157,Rubber compound RC-6873,material component,kg,,SPEC-01157
+ITM-01158,Cathode powder CP-6877,assembly,kg,,SPEC-01158
+ITM-01159,Glass-epoxy laminate GE-6885,raw material,kg,,SPEC-01159
+ITM-01160,Epoxy compound EC-6894,material component,kg,,SPEC-01160
+ITM-01161,Glass fibre GF-6897,assembly,kg,,SPEC-01161
+ITM-01162,Rubber compound RC-6905,material component,kg,,SPEC-01162
+ITM-01163,Rubber compound RC-6912,assembly,kg,,SPEC-01163
+ITM-01164,Cathode powder CP-6918,raw material,kg,,SPEC-01164
+ITM-01165,Epoxy compound EC-6924,assembly,kg,,SPEC-01165
+ITM-01166,Tin solder TS-6928,raw material,kg,,SPEC-01166
+ITM-01167,Rubber compound RC-6931,assembly,kg,,SPEC-01167
+ITM-01168,Aluminium ingot AI-6935,material component,kg,,SPEC-01168
+ITM-01169,Glass-epoxy laminate GE-6940,assembly,kg,,SPEC-01169
+ITM-01170,Rubber compound RC-6942,material component,kg,,SPEC-01170
+ITM-01171,Copper rod CR-6951,raw material,kg,,SPEC-01171
+ITM-01172,Epoxy compound EC-6960,assembly,kg,,SPEC-01172
+ITM-01173,Aluminium ingot AI-6966,assembly,kg,,SPEC-01173
+ITM-01174,Cathode powder CP-6967,assembly,kg,,SPEC-01174
+ITM-01175,Magnet alloy MA-6975,assembly,kg,,SPEC-01175
+ITM-01176,Copper rod CR-6979,material component,kg,,SPEC-01176
+ITM-01177,Ceramic powder CP-6982,assembly,kg,,SPEC-01177
+ITM-01178,Epoxy compound EC-6987,material component,kg,,SPEC-01178
+ITM-01179,Magnet alloy MA-6995,assembly,kg,,SPEC-01179
+ITM-01180,Steel bar SB-7002,assembly,kg,,SPEC-01180
+ITM-01181,Glass fibre GF-7006,assembly,kg,,SPEC-01181
+ITM-01182,Aluminium ingot AI-7010,assembly,kg,,SPEC-01182
+ITM-01183,Steel coil SC-7018,assembly,kg,,SPEC-01183
+ITM-01184,Polymer pellets PP-7025,raw material,kg,,SPEC-01184
+ITM-01185,Magnet alloy MA-7030,material component,kg,,SPEC-01185
+ITM-01186,Steel coil SC-7031,assembly,kg,,SPEC-01186
+ITM-01187,Electrolyte E-7040,material component,kg,,SPEC-01187
+ITM-01188,Silicon wafer SW-7042,material component,each,,SPEC-01188
+ITM-01189,Steel coil SC-7045,assembly,kg,,SPEC-01189
+ITM-01190,Steel coil SC-7050,material component,kg,,SPEC-01190
+ITM-01191,Magnet alloy MA-7058,assembly,kg,,SPEC-01191
+ITM-01192,Copper rod CR-7067,material component,kg,,SPEC-01192
+ITM-01193,Glass-epoxy laminate GE-7075,raw material,kg,,SPEC-01193
+ITM-01194,Steel coil SC-7083,assembly,kg,,SPEC-01194
+ITM-01195,Glass fibre GF-7091,assembly,kg,,SPEC-01195
+ITM-01196,Ceramic powder CP-7094,material component,kg,,SPEC-01196
+ITM-01197,Silicon wafer SW-7101,assembly,each,,SPEC-01197
+ITM-01198,Ceramic powder CP-7105,raw material,kg,,SPEC-01198
+ITM-01199,Copper rod CR-7109,raw material,kg,,SPEC-01199
+ITM-01200,Polymer pellets PP-7113,material component,kg,,SPEC-01200
+ITM-01201,Magnet alloy MA-7121,raw material,kg,,SPEC-01201
+ITM-01202,Aluminium ingot AI-7127,material component,kg,,SPEC-01202
+ITM-01203,Epoxy compound EC-7128,assembly,kg,,SPEC-01203
+ITM-01204,Electrolyte E-7135,raw material,kg,,SPEC-01204
+ITM-01205,Polymer pellets PP-7144,assembly,kg,,SPEC-01205
+ITM-01206,Glass-epoxy laminate GE-7147,assembly,kg,,SPEC-01206
+ITM-01207,Glass fibre GF-7151,material component,kg,,SPEC-01207
+ITM-01208,Glass fibre GF-7155,raw material,kg,,SPEC-01208
+ITM-01209,Glass fibre GF-7159,assembly,kg,,SPEC-01209
+ITM-01210,Electrolyte E-7162,material component,kg,,SPEC-01210
+ITM-01211,Steel coil SC-7167,material component,kg,,SPEC-01211
+ITM-01212,Silicon wafer SW-7170,material component,each,,SPEC-01212
+ITM-01213,Steel coil SC-7178,assembly,kg,,SPEC-01213
+ITM-01214,Glass-epoxy laminate GE-7182,raw material,kg,,SPEC-01214
+ITM-01215,Electrolyte E-7188,assembly,kg,,SPEC-01215
+ITM-01216,Steel coil SC-7190,raw material,kg,,SPEC-01216
+ITM-01217,Glass fibre GF-7198,raw material,kg,,SPEC-01217
+ITM-01218,Polymer pellets PP-7207,material component,kg,,SPEC-01218
+ITM-01219,Rubber compound RC-7209,material component,kg,,SPEC-01219
+ITM-01220,Steel bar SB-7213,assembly,kg,,SPEC-01220
+ITM-01221,Electrolyte E-7220,assembly,kg,,SPEC-01221
+ITM-01222,Copper rod CR-7226,raw material,kg,,SPEC-01222
+ITM-01223,Copper rod CR-7231,assembly,kg,,SPEC-01223
+ITM-01224,Glass-epoxy laminate GE-7232,assembly,kg,,SPEC-01224
+ITM-01225,Cathode powder CP-7233,assembly,kg,,SPEC-01225
+ITM-01226,Cathode powder CP-7237,assembly,kg,,SPEC-01226
+ITM-01227,Glass-epoxy laminate GE-7241,raw material,kg,,SPEC-01227
+ITM-01228,Silicon wafer SW-7244,assembly,each,,SPEC-01228
+ITM-01229,Tin solder TS-7245,assembly,kg,,SPEC-01229
+ITM-01230,Silicon wafer SW-7250,material component,each,,SPEC-01230
+ITM-01231,Steel coil SC-7251,material component,kg,,SPEC-01231
+ITM-01232,Glass-epoxy laminate GE-7259,raw material,kg,,SPEC-01232
+ITM-01233,Epoxy compound EC-7263,material component,kg,,SPEC-01233
+ITM-01234,Magnet alloy MA-7267,assembly,kg,,SPEC-01234
+ITM-01235,Ceramic powder CP-7273,raw material,kg,,SPEC-01235
+ITM-01236,Silicon wafer SW-7279,assembly,each,,SPEC-01236
+ITM-01237,Cathode powder CP-7288,raw material,kg,,SPEC-01237
+ITM-01238,Epoxy compound EC-7297,assembly,kg,,SPEC-01238
+ITM-01239,Glass fibre GF-7299,material component,kg,,SPEC-01239
+ITM-01240,Epoxy compound EC-7306,raw material,kg,,SPEC-01240
+ITM-01241,Electrolyte E-7315,assembly,kg,,SPEC-01241
+ITM-01242,Copper rod CR-7317,assembly,kg,,SPEC-01242
+ITM-01243,Glass fibre GF-7318,raw material,kg,,SPEC-01243
+ITM-01244,Silicon wafer SW-7326,assembly,each,,SPEC-01244
+ITM-01245,Electrolyte E-7328,material component,kg,,SPEC-01245
+ITM-01246,Rubber compound RC-7329,assembly,kg,,SPEC-01246
+ITM-01247,Aluminium ingot AI-7330,raw material,kg,,SPEC-01247
+ITM-01248,Glass-epoxy laminate GE-7339,raw material,kg,,SPEC-01248
+ITM-01249,Rubber compound RC-7342,assembly,kg,,SPEC-01249
+ITM-01250,Aluminium ingot AI-7346,raw material,kg,,SPEC-01250
+ITM-01251,Glass fibre GF-7349,material component,kg,,SPEC-01251
+ITM-01252,Tin solder TS-7350,assembly,kg,,SPEC-01252
+ITM-01253,Tin solder TS-7352,assembly,kg,,SPEC-01253
+ITM-01254,Copper rod CR-7359,material component,kg,,SPEC-01254
+ITM-01255,Steel coil SC-7360,assembly,kg,,SPEC-01255
+ITM-01256,Magnet alloy MA-7366,assembly,kg,,SPEC-01256
+ITM-01257,Silicon wafer SW-7368,material component,each,,SPEC-01257
+ITM-01258,Copper rod CR-7377,assembly,kg,,SPEC-01258
+ITM-01259,Steel coil SC-7386,assembly,kg,,SPEC-01259
+ITM-01260,Silicon wafer SW-7387,material component,each,,SPEC-01260
+ITM-01261,Glass fibre GF-7390,raw material,kg,,SPEC-01261
+ITM-01262,Aluminium ingot AI-7399,material component,kg,,SPEC-01262
+ITM-01263,Steel coil SC-7403,assembly,kg,,SPEC-01263
+ITM-01264,Tin solder TS-7409,assembly,kg,,SPEC-01264
+ITM-01265,Polymer pellets PP-7411,assembly,kg,,SPEC-01265
+ITM-01266,Ceramic powder CP-7419,assembly,kg,,SPEC-01266
+ITM-01267,Steel coil SC-7422,raw material,kg,,SPEC-01267
+ITM-01268,Cathode powder CP-7430,assembly,kg,,SPEC-01268
+ITM-01269,Steel bar SB-7435,assembly,kg,,SPEC-01269
+ITM-01270,Copper rod CR-7437,assembly,kg,,SPEC-01270
+ITM-01271,Cathode powder CP-7442,material component,kg,,SPEC-01271
+ITM-01272,Steel bar SB-7445,assembly,kg,,SPEC-01272
+ITM-01273,Steel bar SB-7449,raw material,kg,,SPEC-01273
+ITM-01274,Epoxy compound EC-7453,assembly,kg,,SPEC-01274
+ITM-01275,Copper rod CR-7454,raw material,kg,,SPEC-01275
+ITM-01276,Steel bar SB-7460,assembly,kg,,SPEC-01276
+ITM-01277,Ceramic powder CP-7467,assembly,kg,,SPEC-01277
+ITM-01278,Glass fibre GF-7476,material component,kg,,SPEC-01278
+ITM-01279,Copper rod CR-7484,assembly,kg,,SPEC-01279
+ITM-01280,Glass fibre GF-7491,assembly,kg,,SPEC-01280
+ITM-01281,Magnet alloy MA-7495,assembly,kg,,SPEC-01281
+ITM-01282,Magnet alloy MA-7496,material component,kg,,SPEC-01282
+ITM-01283,Silicon wafer SW-7502,material component,each,,SPEC-01283
+ITM-01284,Silicon wafer SW-7511,material component,each,,SPEC-01284
+ITM-01285,Rubber compound RC-7512,material component,kg,,SPEC-01285
+ITM-01286,Glass fibre GF-7517,raw material,kg,,SPEC-01286
+ITM-01287,Steel coil SC-7523,assembly,kg,,SPEC-01287
+ITM-01288,Magnet alloy MA-7532,raw material,kg,,SPEC-01288
+ITM-01289,Steel bar SB-7533,raw material,kg,,SPEC-01289
+ITM-01290,Aluminium ingot AI-7535,material component,kg,,SPEC-01290
+ITM-01291,Silicon wafer SW-7540,material component,each,,SPEC-01291
+ITM-01292,Steel coil SC-7544,assembly,kg,,SPEC-01292
+ITM-01293,Silicon wafer SW-7545,assembly,each,,SPEC-01293
+ITM-01294,Magnet alloy MA-7552,material component,kg,,SPEC-01294
+ITM-01295,Silicon wafer SW-7557,material component,each,,SPEC-01295
+ITM-01296,Cathode powder CP-7563,material component,kg,,SPEC-01296
+ITM-01297,Glass-epoxy laminate GE-7570,raw material,kg,,SPEC-01297
+ITM-01298,Glass fibre GF-7575,raw material,kg,,SPEC-01298
+ITM-01299,Tin solder TS-7583,raw material,kg,,SPEC-01299
+ITM-01300,Tin solder TS-7592,assembly,kg,,SPEC-01300
+ITM-01301,Epoxy compound EC-7597,raw material,kg,,SPEC-01301
+ITM-01302,Silicon wafer SW-7606,assembly,each,,SPEC-01302
+ITM-01303,Electrolyte E-7609,assembly,kg,,SPEC-01303
+ITM-01304,Epoxy compound EC-7610,material component,kg,,SPEC-01304
+ITM-01305,Polymer pellets PP-7616,assembly,kg,,SPEC-01305
+ITM-01306,Epoxy compound EC-7620,raw material,kg,,SPEC-01306
+ITM-01307,Polymer pellets PP-7628,material component,kg,,SPEC-01307
+ITM-01308,Magnet alloy MA-7635,assembly,kg,,SPEC-01308
+ITM-01309,Electrolyte E-7636,assembly,kg,,SPEC-01309
+ITM-01310,Rubber compound RC-7639,material component,kg,,SPEC-01310
+ITM-01311,Rubber compound RC-7643,assembly,kg,,SPEC-01311
+ITM-01312,Tin solder TS-7645,material component,kg,,SPEC-01312
+ITM-01313,Cathode powder CP-7650,raw material,kg,,SPEC-01313
+ITM-01314,Silicon wafer SW-7655,material component,each,,SPEC-01314
+ITM-01315,Electrolyte E-7656,material component,kg,,SPEC-01315
+ITM-01316,Epoxy compound EC-7660,raw material,kg,,SPEC-01316
+ITM-01317,Electrolyte E-7663,raw material,kg,,SPEC-01317
+ITM-01318,Tin solder TS-7669,assembly,kg,,SPEC-01318
+ITM-01319,Epoxy compound EC-7670,raw material,kg,,SPEC-01319
+ITM-01320,Tin solder TS-7675,assembly,kg,,SPEC-01320
+ITM-01321,Glass fibre GF-7681,assembly,kg,,SPEC-01321
+ITM-01322,Tin solder TS-7684,material component,kg,,SPEC-01322
+ITM-01323,Glass fibre GF-7691,assembly,kg,,SPEC-01323
+ITM-01324,Glass-epoxy laminate GE-7696,assembly,kg,,SPEC-01324
+ITM-01325,Copper rod CR-7703,raw material,kg,,SPEC-01325
+ITM-01326,Ceramic powder CP-7710,raw material,kg,,SPEC-01326
+ITM-01327,Tin solder TS-7714,assembly,kg,,SPEC-01327
+ITM-01328,Glass fibre GF-7720,material component,kg,,SPEC-01328
+ITM-01329,Silicon wafer SW-7729,assembly,each,,SPEC-01329
+ITM-01330,Electrolyte E-7732,raw material,kg,,SPEC-01330
+ITM-01331,Copper rod CR-7740,material component,kg,,SPEC-01331
+ITM-01332,Copper rod CR-7742,raw material,kg,,SPEC-01332
+ITM-01333,Ceramic powder CP-7746,material component,kg,,SPEC-01333
+ITM-01334,Glass fibre GF-7755,raw material,kg,,SPEC-01334
+ITM-01335,Rubber compound RC-7761,assembly,kg,,SPEC-01335
+ITM-01336,Electrolyte E-7770,material component,kg,,SPEC-01336
+ITM-01337,Aluminium ingot AI-7773,assembly,kg,,SPEC-01337
+ITM-01338,Polymer pellets PP-7776,raw material,kg,,SPEC-01338
+ITM-01339,Magnet alloy MA-7780,assembly,kg,,SPEC-01339
+ITM-01340,Copper rod CR-7786,assembly,kg,,SPEC-01340
+ITM-01341,Copper rod CR-7790,raw material,kg,,SPEC-01341
+ITM-01342,Copper rod CR-7795,assembly,kg,,SPEC-01342
+ITM-01343,Magnet alloy MA-7797,assembly,kg,,SPEC-01343
+ITM-01344,Steel coil SC-7805,assembly,kg,,SPEC-01344
+ITM-01345,Glass-epoxy laminate GE-7814,raw material,kg,,SPEC-01345
+ITM-01346,Aluminium ingot AI-7821,assembly,kg,,SPEC-01346
+ITM-01347,Cathode powder CP-7823,material component,kg,,SPEC-01347
+ITM-01348,Magnet alloy MA-7827,material component,kg,,SPEC-01348
+ITM-01349,Silicon wafer SW-7833,material component,each,,SPEC-01349
+ITM-01350,Rubber compound RC-7841,raw material,kg,,SPEC-01350
+ITM-01351,Silicon wafer SW-7848,material component,each,,SPEC-01351
+ITM-01352,Glass fibre GF-7851,material component,kg,,SPEC-01352
+ITM-01353,Electrolyte E-7856,material component,kg,,SPEC-01353
+ITM-01354,Magnet alloy MA-7860,assembly,kg,,SPEC-01354
+ITM-01355,Steel coil SC-7869,assembly,kg,,SPEC-01355
+ITM-01356,Ceramic powder CP-7871,material component,kg,,SPEC-01356
+ITM-01357,Electrolyte E-7880,material component,kg,,SPEC-01357
+ITM-01358,Ceramic powder CP-7883,material component,kg,,SPEC-01358
+ITM-01359,Epoxy compound EC-7892,assembly,kg,,SPEC-01359
+ITM-01360,Rubber compound RC-7897,raw material,kg,,SPEC-01360
+ITM-01361,Magnet alloy MA-7906,assembly,kg,,SPEC-01361
+ITM-01362,Rubber compound RC-7912,raw material,kg,,SPEC-01362
+ITM-01363,Electrolyte E-7916,assembly,kg,,SPEC-01363
+ITM-01364,Polymer pellets PP-7920,assembly,kg,,SPEC-01364
+ITM-01365,Tin solder TS-7927,assembly,kg,,SPEC-01365
+ITM-01366,Copper rod CR-7935,assembly,kg,,SPEC-01366
+ITM-01367,Copper rod CR-7937,material component,kg,,SPEC-01367
+ITM-01368,Glass-epoxy laminate GE-7938,assembly,kg,,SPEC-01368
+ITM-01369,Epoxy compound EC-7943,assembly,kg,,SPEC-01369
+ITM-01370,Copper rod CR-7946,raw material,kg,,SPEC-01370
+ITM-01371,Glass fibre GF-7947,assembly,kg,,SPEC-01371
+ITM-01372,Steel bar SB-7955,raw material,kg,,SPEC-01372
+ITM-01373,Aluminium ingot AI-7963,raw material,kg,,SPEC-01373
+ITM-01374,Epoxy compound EC-7964,material component,kg,,SPEC-01374
+ITM-01375,Epoxy compound EC-7967,material component,kg,,SPEC-01375
+ITM-01376,Epoxy compound EC-7969,assembly,kg,,SPEC-01376
+ITM-01377,Steel bar SB-7972,material component,kg,,SPEC-01377
+ITM-01378,Aluminium ingot AI-7977,assembly,kg,,SPEC-01378
+ITM-01379,Glass-epoxy laminate GE-7984,raw material,kg,,SPEC-01379
+ITM-01380,Cathode powder CP-7986,assembly,kg,,SPEC-01380
+ITM-01381,Copper rod CR-7990,raw material,kg,,SPEC-01381
+ITM-01382,Glass fibre GF-7992,raw material,kg,,SPEC-01382
+ITM-01383,Cathode powder CP-7994,material component,kg,,SPEC-01383
+ITM-01384,Glass fibre GF-8003,material component,kg,,SPEC-01384
+ITM-01385,Silicon wafer SW-8007,assembly,each,,SPEC-01385
+ITM-01386,Magnet alloy MA-8010,material component,kg,,SPEC-01386
+ITM-01387,Epoxy compound EC-8016,assembly,kg,,SPEC-01387
+ITM-01388,Epoxy compound EC-8024,assembly,kg,,SPEC-01388
+ITM-01389,Copper rod CR-8029,assembly,kg,,SPEC-01389
+ITM-01390,Epoxy compound EC-8037,assembly,kg,,SPEC-01390
+ITM-01391,Tin solder TS-8044,raw material,kg,,SPEC-01391
+ITM-01392,Polymer pellets PP-8045,assembly,kg,,SPEC-01392
+ITM-01393,Silicon wafer SW-8050,material component,each,,SPEC-01393
+ITM-01394,Rubber compound RC-8059,material component,kg,,SPEC-01394
+ITM-01395,Glass fibre GF-8062,assembly,kg,,SPEC-01395
+ITM-01396,Steel coil SC-8065,assembly,kg,,SPEC-01396
+ITM-01397,Electrolyte E-8074,material component,kg,,SPEC-01397
+ITM-01398,Cathode powder CP-8075,assembly,kg,,SPEC-01398
+ITM-01399,Rubber compound RC-8083,assembly,kg,,SPEC-01399
+ITM-01400,Magnet alloy MA-8087,assembly,kg,,SPEC-01400
+ITM-01401,Steel bar SB-8092,raw material,kg,,SPEC-01401
+ITM-01402,Tin solder TS-8095,assembly,kg,,SPEC-01402
+ITM-01403,Rubber compound RC-8096,material component,kg,,SPEC-01403
+ITM-01404,Steel bar SB-8098,assembly,kg,,SPEC-01404
+ITM-01405,Glass fibre GF-8099,assembly,kg,,SPEC-01405
+ITM-01406,Rubber compound RC-8100,assembly,kg,,SPEC-01406
+ITM-01407,Electrolyte E-8107,assembly,kg,,SPEC-01407
+ITM-01408,Cathode powder CP-8115,assembly,kg,,SPEC-01408
+ITM-01409,Aluminium ingot AI-8124,assembly,kg,,SPEC-01409
+ITM-01410,Polymer pellets PP-8133,material component,kg,,SPEC-01410
+ITM-01411,Copper rod CR-8141,raw material,kg,,SPEC-01411
+ITM-01412,Epoxy compound EC-8145,assembly,kg,,SPEC-01412
+ITM-01413,Silicon wafer SW-8146,assembly,each,,SPEC-01413
+ITM-01414,Silicon wafer SW-8149,material component,each,,SPEC-01414
+ITM-01415,Silicon wafer SW-8158,material component,each,,SPEC-01415
+ITM-01416,Aluminium ingot AI-8160,material component,kg,,SPEC-01416
+ITM-01417,Cathode powder CP-8167,material component,kg,,SPEC-01417
+ITM-01418,Silicon wafer SW-8176,material component,each,,SPEC-01418
+ITM-01419,Electrolyte E-8184,raw material,kg,,SPEC-01419
+ITM-01420,Aluminium ingot AI-8190,assembly,kg,,SPEC-01420
+ITM-01421,Steel bar SB-8192,raw material,kg,,SPEC-01421
+ITM-01422,Aluminium ingot AI-8197,assembly,kg,,SPEC-01422
+ITM-01423,Tin solder TS-8206,material component,kg,,SPEC-01423
+ITM-01424,Steel bar SB-8213,material component,kg,,SPEC-01424
+ITM-01425,Electrolyte E-8216,raw material,kg,,SPEC-01425
+ITM-01426,Polymer pellets PP-8225,raw material,kg,,SPEC-01426
+ITM-01427,Glass-epoxy laminate GE-8234,assembly,kg,,SPEC-01427
+ITM-01428,Polymer pellets PP-8242,raw material,kg,,SPEC-01428
+ITM-01429,Magnet alloy MA-8245,material component,kg,,SPEC-01429
+ITM-01430,Silicon wafer SW-8251,assembly,each,,SPEC-01430
+ITM-01431,Magnet alloy MA-8258,raw material,kg,,SPEC-01431
+ITM-01432,Ceramic powder CP-8259,assembly,kg,,SPEC-01432
+ITM-01433,Polymer pellets PP-8261,material component,kg,,SPEC-01433
+ITM-01434,Aluminium ingot AI-8267,material component,kg,,SPEC-01434
+ITM-01435,Rubber compound RC-8276,assembly,kg,,SPEC-01435
+ITM-01436,Copper rod CR-8284,raw material,kg,,SPEC-01436
+ITM-01437,Ceramic powder CP-8285,raw material,kg,,SPEC-01437
+ITM-01438,Steel bar SB-8288,assembly,kg,,SPEC-01438
+ITM-01439,Aluminium ingot AI-8291,material component,kg,,SPEC-01439
+ITM-01440,Glass fibre GF-8300,material component,kg,,SPEC-01440
+ITM-01441,Electrolyte E-8301,raw material,kg,,SPEC-01441
+ITM-01442,Steel coil SC-8303,assembly,kg,,SPEC-01442
+ITM-01443,Aluminium ingot AI-8305,assembly,kg,,SPEC-01443
+ITM-01444,Glass-epoxy laminate GE-8308,material component,kg,,SPEC-01444
+ITM-01445,Glass fibre GF-8317,raw material,kg,,SPEC-01445
+ITM-01446,Glass fibre GF-8326,raw material,kg,,SPEC-01446
+ITM-01447,Rubber compound RC-8332,material component,kg,,SPEC-01447
+ITM-01448,Steel coil SC-8341,assembly,kg,,SPEC-01448
+ITM-01449,Aluminium ingot AI-8342,raw material,kg,,SPEC-01449
+ITM-01450,Silicon wafer SW-8350,material component,each,,SPEC-01450
+ITM-01451,Cathode powder CP-8351,assembly,kg,,SPEC-01451
+ITM-01452,Ceramic powder CP-8352,assembly,kg,,SPEC-01452
+ITM-01453,Copper rod CR-8355,raw material,kg,,SPEC-01453
+ITM-01454,Electrolyte E-8357,material component,kg,,SPEC-01454
+ITM-01455,Aluminium ingot AI-8365,material component,kg,,SPEC-01455
+ITM-01456,Steel bar SB-8372,assembly,kg,,SPEC-01456
+ITM-01457,Steel coil SC-8377,assembly,kg,,SPEC-01457
+ITM-01458,Glass-epoxy laminate GE-8380,material component,kg,,SPEC-01458
+ITM-01459,Polymer pellets PP-8386,material component,kg,,SPEC-01459
+ITM-01460,Epoxy compound EC-8394,assembly,kg,,SPEC-01460
+ITM-01461,Copper rod CR-8399,material component,kg,,SPEC-01461
+ITM-01462,Magnet alloy MA-8403,raw material,kg,,SPEC-01462
+ITM-01463,Polymer pellets PP-8406,raw material,kg,,SPEC-01463
+ITM-01464,Magnet alloy MA-8411,assembly,kg,,SPEC-01464
+ITM-01465,Steel coil SC-8419,raw material,kg,,SPEC-01465
+ITM-01466,Copper rod CR-8421,material component,kg,,SPEC-01466
+ITM-01467,Rubber compound RC-8430,raw material,kg,,SPEC-01467
+ITM-01468,Copper rod CR-8436,raw material,kg,,SPEC-01468
+ITM-01469,Copper rod CR-8438,raw material,kg,,SPEC-01469
+ITM-01470,Aluminium ingot AI-8439,assembly,kg,,SPEC-01470
+ITM-01471,Copper rod CR-8441,material component,kg,,SPEC-01471
+ITM-01472,Magnet alloy MA-8443,material component,kg,,SPEC-01472
+ITM-01473,Steel coil SC-8449,raw material,kg,,SPEC-01473
+ITM-01474,Polymer pellets PP-8456,raw material,kg,,SPEC-01474
+ITM-01475,Electrolyte E-8463,material component,kg,,SPEC-01475
+ITM-01476,Polymer pellets PP-8464,material component,kg,,SPEC-01476
+ITM-01477,Rubber compound RC-8469,assembly,kg,,SPEC-01477
+ITM-01478,Copper rod CR-8478,assembly,kg,,SPEC-01478
+ITM-01479,Ceramic powder CP-8482,material component,kg,,SPEC-01479
+ITM-01480,Rubber compound RC-8487,assembly,kg,,SPEC-01480
+ITM-01481,Rubber compound RC-8490,material component,kg,,SPEC-01481
+ITM-01482,Copper rod CR-8492,raw material,kg,,SPEC-01482
+ITM-01483,Glass-epoxy laminate GE-8497,assembly,kg,,SPEC-01483
+ITM-01484,Steel bar SB-8506,material component,kg,,SPEC-01484
+ITM-01485,Cathode powder CP-8508,raw material,kg,,SPEC-01485
+ITM-01486,Magnet alloy MA-8514,material component,kg,,SPEC-01486
+ITM-01487,Copper rod CR-8516,material component,kg,,SPEC-01487
+ITM-01488,Steel coil SC-8521,assembly,kg,,SPEC-01488
+ITM-01489,Epoxy compound EC-8526,assembly,kg,,SPEC-01489
+ITM-01490,Polymer pellets PP-8531,raw material,kg,,SPEC-01490
+ITM-01491,Cathode powder CP-8534,material component,kg,,SPEC-01491
+ITM-01492,Silicon wafer SW-8535,assembly,each,,SPEC-01492
+ITM-01493,Electrolyte E-8538,raw material,kg,,SPEC-01493
+ITM-01494,Cathode powder CP-8546,raw material,kg,,SPEC-01494
+ITM-01495,Glass fibre GF-8552,raw material,kg,,SPEC-01495
+ITM-01496,Cathode powder CP-8560,raw material,kg,,SPEC-01496
+ITM-01497,Glass fibre GF-8563,assembly,kg,,SPEC-01497
+ITM-01498,Aluminium ingot AI-8565,assembly,kg,,SPEC-01498
+ITM-01499,Glass-epoxy laminate GE-8571,assembly,kg,,SPEC-01499
+ITM-01500,Cathode powder CP-8580,raw material,kg,,SPEC-01500
+ITM-01501,Rubber compound RC-8581,assembly,kg,,SPEC-01501
+ITM-01502,Steel bar SB-8582,raw material,kg,,SPEC-01502
+ITM-01503,Rubber compound RC-8589,assembly,kg,,SPEC-01503
+ITM-01504,Aluminium ingot AI-8593,assembly,kg,,SPEC-01504
+ITM-01505,Silicon wafer SW-8595,material component,each,,SPEC-01505
+ITM-01506,Magnet alloy MA-8600,assembly,kg,,SPEC-01506
+ITM-01507,Glass-epoxy laminate GE-8607,assembly,kg,,SPEC-01507
+ITM-01508,Steel coil SC-8615,assembly,kg,,SPEC-01508
+ITM-01509,Steel bar SB-8618,assembly,kg,,SPEC-01509
+ITM-01510,Magnet alloy MA-8622,assembly,kg,,SPEC-01510
+ITM-01511,Silicon wafer SW-8623,material component,each,,SPEC-01511
+ITM-01512,Rubber compound RC-8627,raw material,kg,,SPEC-01512
+ITM-01513,Steel bar SB-8631,material component,kg,,SPEC-01513
+ITM-01514,Aluminium ingot AI-8639,material component,kg,,SPEC-01514
+ITM-01515,Rubber compound RC-8640,raw material,kg,,SPEC-01515
+ITM-01516,Ceramic powder CP-8643,material component,kg,,SPEC-01516
+ITM-01517,Glass fibre GF-8652,assembly,kg,,SPEC-01517
+ITM-01518,Steel bar SB-8657,assembly,kg,,SPEC-01518
+ITM-01519,Copper rod CR-8659,raw material,kg,,SPEC-01519
+ITM-01520,Copper rod CR-8663,assembly,kg,,SPEC-01520
+ITM-01521,Epoxy compound EC-8670,material component,kg,,SPEC-01521
+ITM-01522,Glass fibre GF-8679,raw material,kg,,SPEC-01522
+ITM-01523,Glass-epoxy laminate GE-8685,material component,kg,,SPEC-01523
+ITM-01524,Glass fibre GF-8686,assembly,kg,,SPEC-01524
+ITM-01525,Silicon wafer SW-8688,assembly,each,,SPEC-01525
+ITM-01526,Steel coil SC-8693,material component,kg,,SPEC-01526
+ITM-01527,Cathode powder CP-8701,raw material,kg,,SPEC-01527
+ITM-01528,Glass-epoxy laminate GE-8709,raw material,kg,,SPEC-01528
+ITM-01529,Polymer pellets PP-8716,raw material,kg,,SPEC-01529
+ITM-01530,Steel coil SC-8720,assembly,kg,,SPEC-01530
+ITM-01531,Steel bar SB-8727,material component,kg,,SPEC-01531
+ITM-01532,Aluminium ingot AI-8732,material component,kg,,SPEC-01532
+ITM-01533,Cathode powder CP-8735,raw material,kg,,SPEC-01533
+ITM-01534,Cathode powder CP-8740,assembly,kg,,SPEC-01534
+ITM-01535,Epoxy compound EC-8749,assembly,kg,,SPEC-01535
+ITM-01536,Aluminium ingot AI-8753,raw material,kg,,SPEC-01536
+ITM-01537,Aluminium ingot AI-8754,raw material,kg,,SPEC-01537
+ITM-01538,Electrolyte E-8759,assembly,kg,,SPEC-01538
+ITM-01539,Rubber compound RC-8762,raw material,kg,,SPEC-01539
+ITM-01540,Aluminium ingot AI-8767,material component,kg,,SPEC-01540
+ITM-01541,Steel bar SB-8774,assembly,kg,,SPEC-01541
+ITM-01542,Polymer pellets PP-8781,raw material,kg,,SPEC-01542
+ITM-01543,Rubber compound RC-8784,assembly,kg,,SPEC-01543
+ITM-01544,Tin solder TS-8788,assembly,kg,,SPEC-01544
+ITM-01545,Glass-epoxy laminate GE-8797,raw material,kg,,SPEC-01545
+ITM-01546,Rubber compound RC-8805,raw material,kg,,SPEC-01546
+ITM-01547,Magnet alloy MA-8811,assembly,kg,,SPEC-01547
+ITM-01548,Steel bar SB-8818,raw material,kg,,SPEC-01548
+ITM-01549,Epoxy compound EC-8825,raw material,kg,,SPEC-01549
+ITM-01550,Electrolyte E-8831,material component,kg,,SPEC-01550
+ITM-01551,Polymer pellets PP-8840,raw material,kg,,SPEC-01551
+ITM-01552,Rubber compound RC-8848,raw material,kg,,SPEC-01552
+ITM-01553,Glass-epoxy laminate GE-8849,material component,kg,,SPEC-01553
+ITM-01554,Rubber compound RC-8855,assembly,kg,,SPEC-01554
+ITM-01555,Ceramic powder CP-8857,material component,kg,,SPEC-01555
+ITM-01556,Magnet alloy MA-8864,raw material,kg,,SPEC-01556
+ITM-01557,Ceramic powder CP-8865,raw material,kg,,SPEC-01557
+ITM-01558,Rubber compound RC-8869,raw material,kg,,SPEC-01558
+ITM-01559,Magnet alloy MA-8871,material component,kg,,SPEC-01559
+ITM-01560,Silicon wafer SW-8873,assembly,each,,SPEC-01560
+ITM-01561,Ceramic powder CP-8875,raw material,kg,,SPEC-01561
+ITM-01562,Polymer pellets PP-8882,assembly,kg,,SPEC-01562
+ITM-01563,Cathode powder CP-8889,assembly,kg,,SPEC-01563
+ITM-01564,Copper rod CR-8896,material component,kg,,SPEC-01564
+ITM-01565,Steel bar SB-8900,assembly,kg,,SPEC-01565
+ITM-01566,Cathode powder CP-8909,assembly,kg,,SPEC-01566
+ITM-01567,Electrolyte E-8915,raw material,kg,,SPEC-01567
+ITM-01568,Polymer pellets PP-8919,raw material,kg,,SPEC-01568
+ITM-01569,Magnet alloy MA-8925,assembly,kg,,SPEC-01569
+ITM-01570,Silicon wafer SW-8928,material component,each,,SPEC-01570
+ITM-01571,Cathode powder CP-8931,assembly,kg,,SPEC-01571
+ITM-01572,Glass-epoxy laminate GE-8934,raw material,kg,,SPEC-01572
+ITM-01573,Aluminium ingot AI-8936,assembly,kg,,SPEC-01573
+ITM-01574,Rubber compound RC-8941,assembly,kg,,SPEC-01574
+ITM-01575,Copper rod CR-8950,raw material,kg,,SPEC-01575
+ITM-01576,Epoxy compound EC-8952,assembly,kg,,SPEC-01576
+ITM-01577,Polymer pellets PP-8956,assembly,kg,,SPEC-01577
+ITM-01578,Epoxy compound EC-8965,assembly,kg,,SPEC-01578
+ITM-01579,Cathode powder CP-8974,assembly,kg,,SPEC-01579
+ITM-01580,Electrolyte E-8983,material component,kg,,SPEC-01580
+ITM-01581,Glass-epoxy laminate GE-8990,assembly,kg,,SPEC-01581
+ITM-01582,Electrolyte E-8999,material component,kg,,SPEC-01582
+ITM-01583,Glass fibre GF-9000,raw material,kg,,SPEC-01583
+ITM-01584,Ceramic powder CP-9007,raw material,kg,,SPEC-01584
+ITM-01585,Steel bar SB-9011,material component,kg,,SPEC-01585
+ITM-01586,Tin solder TS-9013,assembly,kg,,SPEC-01586
+ITM-01587,Aluminium ingot AI-9021,raw material,kg,,SPEC-01587
+ITM-01588,Glass-epoxy laminate GE-9023,assembly,kg,,SPEC-01588
+ITM-01589,Aluminium ingot AI-9030,raw material,kg,,SPEC-01589
+ITM-01590,Glass-epoxy laminate GE-9031,raw material,kg,,SPEC-01590
+ITM-01591,Glass-epoxy laminate GE-9034,assembly,kg,,SPEC-01591
+ITM-01592,Copper rod CR-9043,material component,kg,,SPEC-01592
+ITM-01593,Cathode powder CP-9052,material component,kg,,SPEC-01593
+ITM-01594,Glass fibre GF-9053,assembly,kg,,SPEC-01594
+ITM-01595,Steel bar SB-9059,raw material,kg,,SPEC-01595
+ITM-01596,Magnet alloy MA-9060,assembly,kg,,SPEC-01596
+ITM-01597,Magnet alloy MA-9066,raw material,kg,,SPEC-01597
+ITM-01598,Silicon wafer SW-9068,material component,each,,SPEC-01598
+ITM-01599,Ceramic powder CP-9071,raw material,kg,,SPEC-01599
+ITM-01600,Aluminium ingot AI-9076,raw material,kg,,SPEC-01600
+ITM-01601,Polymer pellets PP-9083,assembly,kg,,SPEC-01601
+ITM-01602,Silicon wafer SW-9084,assembly,each,,SPEC-01602
+ITM-01603,Epoxy compound EC-9088,material component,kg,,SPEC-01603
+ITM-01604,Aluminium ingot AI-9095,raw material,kg,,SPEC-01604
+ITM-01605,Magnet alloy MA-9097,assembly,kg,,SPEC-01605
+ITM-01606,Cathode powder CP-9101,material component,kg,,SPEC-01606
+ITM-01607,Rubber compound RC-9102,raw material,kg,,SPEC-01607
+ITM-01608,Magnet alloy MA-9109,assembly,kg,,SPEC-01608
+ITM-01609,Glass-epoxy laminate GE-9110,raw material,kg,,SPEC-01609
+ITM-01610,Polymer pellets PP-9112,assembly,kg,,SPEC-01610
+ITM-01611,Magnet alloy MA-9117,raw material,kg,,SPEC-01611
+ITM-01612,Ceramic powder CP-9123,material component,kg,,SPEC-01612
+ITM-01613,Steel bar SB-9125,assembly,kg,,SPEC-01613
+ITM-01614,Magnet alloy MA-9127,assembly,kg,,SPEC-01614
+ITM-01615,Glass fibre GF-9128,assembly,kg,,SPEC-01615
+ITM-01616,Steel coil SC-9130,assembly,kg,,SPEC-01616
+ITM-01617,Steel bar SB-9132,material component,kg,,SPEC-01617
+ITM-01618,Polymer pellets PP-9138,raw material,kg,,SPEC-01618
+ITM-01619,Polymer pellets PP-9139,assembly,kg,,SPEC-01619
+ITM-01620,Electrolyte E-9143,raw material,kg,,SPEC-01620
+ITM-01621,Ceramic powder CP-9150,assembly,kg,,SPEC-01621
+ITM-01622,Magnet alloy MA-9152,material component,kg,,SPEC-01622
+ITM-01623,Silicon wafer SW-9161,material component,each,,SPEC-01623
+ITM-01624,Tin solder TS-9167,assembly,kg,,SPEC-01624
+ITM-01625,Magnet alloy MA-9171,assembly,kg,,SPEC-01625
+ITM-01626,Epoxy compound EC-9177,assembly,kg,,SPEC-01626
+ITM-01627,Steel coil SC-9182,assembly,kg,,SPEC-01627
+ITM-01628,Glass fibre GF-9190,raw material,kg,,SPEC-01628
+ITM-01629,Glass-epoxy laminate GE-9198,assembly,kg,,SPEC-01629
+ITM-01630,Steel bar SB-9207,raw material,kg,,SPEC-01630
+ITM-01631,Steel coil SC-9208,assembly,kg,,SPEC-01631
+ITM-01632,Cathode powder CP-9213,raw material,kg,,SPEC-01632
+ITM-01633,Magnet alloy MA-9220,assembly,kg,,SPEC-01633
+ITM-01634,Magnet alloy MA-9222,assembly,kg,,SPEC-01634
+ITM-01635,Glass fibre GF-9228,raw material,kg,,SPEC-01635
+ITM-01636,Epoxy compound EC-9233,material component,kg,,SPEC-01636
+ITM-01637,Glass fibre GF-9237,raw material,kg,,SPEC-01637
+ITM-01638,Copper rod CR-9246,assembly,kg,,SPEC-01638
+ITM-01639,Aluminium ingot AI-9248,material component,kg,,SPEC-01639
+ITM-01640,Glass-epoxy laminate GE-9250,assembly,kg,,SPEC-01640
+ITM-01641,Tin solder TS-9251,assembly,kg,,SPEC-01641
+ITM-01642,Copper rod CR-9253,material component,kg,,SPEC-01642
+ITM-01643,Glass-epoxy laminate GE-9260,assembly,kg,,SPEC-01643
+ITM-01644,Glass fibre GF-9262,raw material,kg,,SPEC-01644
+ITM-01645,Electrolyte E-9271,assembly,kg,,SPEC-01645
+ITM-01646,Copper rod CR-9276,assembly,kg,,SPEC-01646
+ITM-01647,Cathode powder CP-9284,raw material,kg,,SPEC-01647
+ITM-01648,Epoxy compound EC-9288,raw material,kg,,SPEC-01648
+ITM-01649,Rubber compound RC-9295,raw material,kg,,SPEC-01649
+ITM-01650,Glass fibre GF-9298,material component,kg,,SPEC-01650
+ITM-01651,Rubber compound RC-9304,material component,kg,,SPEC-01651
+ITM-01652,Copper rod CR-9305,raw material,kg,,SPEC-01652
+ITM-01653,Aluminium ingot AI-9307,material component,kg,,SPEC-01653
+ITM-01654,Glass fibre GF-9314,raw material,kg,,SPEC-01654
+ITM-01655,Epoxy compound EC-9321,raw material,kg,,SPEC-01655
+ITM-01656,Silicon wafer SW-9330,material component,each,,SPEC-01656
+ITM-01657,Copper rod CR-9335,assembly,kg,,SPEC-01657
+ITM-01658,Aluminium ingot AI-9337,raw material,kg,,SPEC-01658
+ITM-01659,Cathode powder CP-9346,raw material,kg,,SPEC-01659
+ITM-01660,Steel bar SB-9350,material component,kg,,SPEC-01660
+ITM-01661,Polymer pellets PP-9355,assembly,kg,,SPEC-01661
+ITM-01662,Copper rod CR-9358,assembly,kg,,SPEC-01662
+ITM-01663,Steel bar SB-9362,raw material,kg,,SPEC-01663
+ITM-01664,Steel bar SB-9367,raw material,kg,,SPEC-01664
+ITM-01665,Polymer pellets PP-9373,assembly,kg,,SPEC-01665
+ITM-01666,Polymer pellets PP-9374,assembly,kg,,SPEC-01666
+ITM-01667,Steel bar SB-9376,raw material,kg,,SPEC-01667
+ITM-01668,Steel coil SC-9384,assembly,kg,,SPEC-01668
+ITM-01669,Glass fibre GF-9386,assembly,kg,,SPEC-01669
+ITM-01670,Steel coil SC-9388,material component,kg,,SPEC-01670
+ITM-01671,Steel bar SB-9389,raw material,kg,,SPEC-01671
+ITM-01672,Epoxy compound EC-9392,raw material,kg,,SPEC-01672
+ITM-01673,Electrolyte E-9399,assembly,kg,,SPEC-01673
+ITM-01674,Polymer pellets PP-9404,material component,kg,,SPEC-01674
+ITM-01675,Steel coil SC-9408,assembly,kg,,SPEC-01675
+ITM-01676,Cathode powder CP-9417,assembly,kg,,SPEC-01676
+ITM-01677,Epoxy compound EC-9423,raw material,kg,,SPEC-01677
+ITM-01678,Epoxy compound EC-9429,raw material,kg,,SPEC-01678
+ITM-01679,Magnet alloy MA-9434,assembly,kg,,SPEC-01679
+ITM-01680,Copper rod CR-9443,assembly,kg,,SPEC-01680
+ITM-01681,Ceramic powder CP-9449,assembly,kg,,SPEC-01681
+ITM-01682,Cathode powder CP-9452,raw material,kg,,SPEC-01682
+ITM-01683,Magnet alloy MA-9454,assembly,kg,,SPEC-01683
+ITM-01684,Aluminium ingot AI-9456,raw material,kg,,SPEC-01684
+ITM-01685,Silicon wafer SW-9463,assembly,each,,SPEC-01685
+ITM-01686,Epoxy compound EC-9467,raw material,kg,,SPEC-01686
+ITM-01687,Epoxy compound EC-9471,raw material,kg,,SPEC-01687
+ITM-01688,Rubber compound RC-9475,assembly,kg,,SPEC-01688
+ITM-01689,Epoxy compound EC-9479,raw material,kg,,SPEC-01689
+ITM-01690,Rubber compound RC-9486,assembly,kg,,SPEC-01690
+ITM-01691,Polymer pellets PP-9490,assembly,kg,,SPEC-01691
+ITM-01692,Steel coil SC-9498,assembly,kg,,SPEC-01692
+ITM-01693,Polymer pellets PP-9502,assembly,kg,,SPEC-01693
+ITM-01694,Copper rod CR-9511,material component,kg,,SPEC-01694
+ITM-01695,Ceramic powder CP-9519,material component,kg,,SPEC-01695
+ITM-01696,Magnet alloy MA-9523,material component,kg,,SPEC-01696
+ITM-01697,Steel coil SC-9524,assembly,kg,,SPEC-01697
+ITM-01698,Rubber compound RC-9528,assembly,kg,,SPEC-01698
+ITM-01699,Rubber compound RC-9530,assembly,kg,,SPEC-01699
+ITM-01700,Glass fibre GF-9539,material component,kg,,SPEC-01700
+ITM-01701,Glass fibre GF-9541,material component,kg,,SPEC-01701
+ITM-01702,Glass fibre GF-9546,raw material,kg,,SPEC-01702
+ITM-01703,Epoxy compound EC-9548,raw material,kg,,SPEC-01703
+ITM-01704,Polymer pellets PP-9553,raw material,kg,,SPEC-01704
+ITM-01705,Silicon wafer SW-9556,material component,each,,SPEC-01705
+ITM-01706,Ceramic powder CP-9563,raw material,kg,,SPEC-01706
+ITM-01707,Steel bar SB-9564,assembly,kg,,SPEC-01707
+ITM-01708,Steel bar SB-9565,assembly,kg,,SPEC-01708
+ITM-01709,Copper rod CR-9567,assembly,kg,,SPEC-01709
+ITM-01710,Steel bar SB-9574,assembly,kg,,SPEC-01710
+ITM-01711,Rubber compound RC-9577,raw material,kg,,SPEC-01711
+ITM-01712,Steel bar SB-9585,assembly,kg,,SPEC-01712
+ITM-01713,Steel coil SC-9592,raw material,kg,,SPEC-01713
+ITM-01714,Magnet alloy MA-9601,assembly,kg,,SPEC-01714
+ITM-01715,Polymer pellets PP-9608,material component,kg,,SPEC-01715
+ITM-01716,Ceramic powder CP-9609,assembly,kg,,SPEC-01716
+ITM-01717,Silicon wafer SW-9613,material component,each,,SPEC-01717
+ITM-01718,Aluminium ingot AI-9618,assembly,kg,,SPEC-01718
+ITM-01719,Copper rod CR-9626,assembly,kg,,SPEC-01719
+ITM-01720,Silicon wafer SW-9634,material component,each,,SPEC-01720
+ITM-01721,Cathode powder CP-9639,assembly,kg,,SPEC-01721
+ITM-01722,Copper rod CR-9644,material component,kg,,SPEC-01722
+ITM-01723,Steel bar SB-9648,material component,kg,,SPEC-01723
+ITM-01724,Ceramic powder CP-9650,assembly,kg,,SPEC-01724
+ITM-01725,Silicon wafer SW-9652,assembly,each,,SPEC-01725
+ITM-01726,Epoxy compound EC-9658,raw material,kg,,SPEC-01726
+ITM-01727,Silicon wafer SW-9662,material component,each,,SPEC-01727
+ITM-01728,Cathode powder CP-9663,assembly,kg,,SPEC-01728
+ITM-01729,Rubber compound RC-9670,raw material,kg,,SPEC-01729
+ITM-01730,Copper rod CR-9676,assembly,kg,,SPEC-01730
+ITM-01731,Glass fibre GF-9679,material component,kg,,SPEC-01731
+ITM-01732,Steel bar SB-9685,raw material,kg,,SPEC-01732
+ITM-01733,Aluminium ingot AI-9686,material component,kg,,SPEC-01733
+ITM-01734,Steel bar SB-9692,raw material,kg,,SPEC-01734
+ITM-01735,Glass-epoxy laminate GE-9695,assembly,kg,,SPEC-01735
+ITM-01736,Tin solder TS-9701,assembly,kg,,SPEC-01736
+ITM-01737,Electrolyte E-9709,raw material,kg,,SPEC-01737
+ITM-01738,Steel bar SB-9715,raw material,kg,,SPEC-01738
+ITM-01739,Aluminium ingot AI-9724,assembly,kg,,SPEC-01739
+ITM-01740,Rubber compound RC-9727,raw material,kg,,SPEC-01740
+ITM-01741,Glass fibre GF-9733,assembly,kg,,SPEC-01741
+ITM-01742,Glass-epoxy laminate GE-9736,assembly,kg,,SPEC-01742
+ITM-01743,Ceramic powder CP-9743,material component,kg,,SPEC-01743
+ITM-01744,Steel bar SB-9748,assembly,kg,,SPEC-01744
+ITM-01745,Cathode powder CP-9750,raw material,kg,,SPEC-01745
+ITM-01746,Ceramic powder CP-9756,raw material,kg,,SPEC-01746
+ITM-01747,Magnet alloy MA-9764,raw material,kg,,SPEC-01747
+ITM-01748,Silicon wafer SW-9768,material component,each,,SPEC-01748
+ITM-01749,Silicon wafer SW-9775,assembly,each,,SPEC-01749
+ITM-01750,Epoxy compound EC-9779,raw material,kg,,SPEC-01750
+ITM-01751,Electrolyte E-9782,assembly,kg,,SPEC-01751
+ITM-01752,Tin solder TS-9786,assembly,kg,,SPEC-01752
+ITM-01753,Cathode powder CP-9787,raw material,kg,,SPEC-01753
+ITM-01754,Epoxy compound EC-9792,material component,kg,,SPEC-01754
+ITM-01755,Aluminium ingot AI-9799,assembly,kg,,SPEC-01755
+ITM-01756,Polymer pellets PP-9802,raw material,kg,,SPEC-01756
+ITM-01757,Cathode powder CP-9807,raw material,kg,,SPEC-01757
+ITM-01758,Copper rod CR-9811,assembly,kg,,SPEC-01758
+ITM-01759,Electrolyte E-9819,assembly,kg,,SPEC-01759
+ITM-01760,Glass-epoxy laminate GE-9826,raw material,kg,,SPEC-01760
+ITM-01761,Glass fibre GF-9835,assembly,kg,,SPEC-01761
+ITM-01762,Tin solder TS-9837,assembly,kg,,SPEC-01762
+ITM-01763,Ceramic powder CP-9844,assembly,kg,,SPEC-01763
+ITM-01764,Steel bar SB-9853,material component,kg,,SPEC-01764
+ITM-01765,Epoxy compound EC-9858,assembly,kg,,SPEC-01765
+ITM-01766,Naphtha N-9859,raw material,kg,,SPEC-01766
+ITM-01767,Silica sand SS-9868,raw material,kg,,SPEC-01767
+ITM-01768,Rare-earth oxide RE-9872,raw material,kg,,SPEC-01768
+ITM-01769,Zinc ingot ZI-9874,raw material,kg,,SPEC-01769
+ITM-01770,Lithium carbonate LC-9875,raw material,kg,,SPEC-01770
+ITM-01771,Polymer feedstock PF-9884,raw material,kg,,SPEC-01771
+ITM-01772,Zinc ingot ZI-9887,raw material,kg,,SPEC-01772
+ITM-01773,Naphtha N-9888,raw material,kg,,SPEC-01773
+ITM-01774,Tin concentrate TC-9896,raw material,kg,,SPEC-01774
+ITM-01775,Zinc ingot ZI-9903,raw material,kg,,SPEC-01775
+ITM-01776,Lithium carbonate LC-9905,raw material,kg,,SPEC-01776
+ITM-01777,Naphtha N-9906,raw material,kg,,SPEC-01777
+ITM-01778,Cobalt hydroxide CH-9915,raw material,kg,,SPEC-01778
+ITM-01779,Cobalt hydroxide CH-9922,raw material,kg,,SPEC-01779
+ITM-01780,Naphtha N-9925,raw material,kg,,SPEC-01780
+ITM-01781,Alumina A-9933,raw material,kg,,SPEC-01781
+ITM-01782,Natural rubber NR-9938,raw material,kg,,SPEC-01782
+ITM-01783,Graphite G-9942,raw material,kg,,SPEC-01783
+ITM-01784,Zinc ingot ZI-9945,raw material,kg,,SPEC-01784
+ITM-01785,Iron ore pellets IO-9948,raw material,kg,,SPEC-01785
+ITM-01786,Naphtha N-9954,raw material,kg,,SPEC-01786
+ITM-01787,Cobalt hydroxide CH-9957,raw material,kg,,SPEC-01787
+ITM-01788,Naphtha N-9963,raw material,kg,,SPEC-01788
+ITM-01789,Cobalt hydroxide CH-9971,raw material,kg,,SPEC-01789
+ITM-01790,Tin concentrate TC-9975,raw material,kg,,SPEC-01790
+ITM-01791,Rare-earth oxide RE-9977,raw material,kg,,SPEC-01791
+ITM-01792,Silica sand SS-9986,raw material,kg,,SPEC-01792
+ITM-01793,Zinc ingot ZI-9992,raw material,kg,,SPEC-01793
+ITM-01794,Zinc ingot ZI-9997,raw material,kg,,SPEC-01794
+ITM-01795,Natural rubber NR-10005,raw material,kg,,SPEC-01795
+ITM-01796,Zinc ingot ZI-10013,raw material,kg,,SPEC-01796
+ITM-01797,Alumina A-10014,raw material,kg,,SPEC-01797
+ITM-01798,Naphtha N-10021,raw material,kg,,SPEC-01798
+ITM-01799,Copper cathode CC-10026,raw material,kg,,SPEC-01799
+ITM-01800,Iron ore pellets IO-10028,raw material,kg,,SPEC-01800
+ITM-01801,Silica sand SS-10031,raw material,kg,,SPEC-01801
+ITM-01802,Silica sand SS-10038,raw material,kg,,SPEC-01802
+ITM-01803,Silica sand SS-10046,raw material,kg,,SPEC-01803
+ITM-01804,Copper cathode CC-10055,raw material,kg,,SPEC-01804
+ITM-01805,Natural rubber NR-10064,raw material,kg,,SPEC-01805
+ITM-01806,Rare-earth oxide RE-10073,raw material,kg,,SPEC-01806
+ITM-01807,Iron ore pellets IO-10079,raw material,kg,,SPEC-01807
+ITM-01808,Nickel sulphate NS-10085,raw material,kg,,SPEC-01808
+ITM-01809,Nickel sulphate NS-10091,raw material,kg,,SPEC-01809
+ITM-01810,Graphite G-10097,raw material,kg,,SPEC-01810
+ITM-01811,Natural rubber NR-10098,raw material,kg,,SPEC-01811
+ITM-01812,Rare-earth oxide RE-10107,raw material,kg,,SPEC-01812
+ITM-01813,Rare-earth oxide RE-10112,raw material,kg,,SPEC-01813
+ITM-01814,Polymer feedstock PF-10117,raw material,kg,,SPEC-01814
+ITM-01815,Silica sand SS-10118,raw material,kg,,SPEC-01815
+ITM-01816,Polymer feedstock PF-10120,raw material,kg,,SPEC-01816
+ITM-01817,Rare-earth oxide RE-10122,raw material,kg,,SPEC-01817
+ITM-01818,Naphtha N-10131,raw material,kg,,SPEC-01818
+ITM-01819,Iron ore pellets IO-10139,raw material,kg,,SPEC-01819
+ITM-01820,Polymer feedstock PF-10145,raw material,kg,,SPEC-01820
+ITM-01821,Rare-earth oxide RE-10153,raw material,kg,,SPEC-01821
+ITM-01822,Naphtha N-10156,raw material,kg,,SPEC-01822
+ITM-01823,Polymer feedstock PF-10162,raw material,kg,,SPEC-01823
+ITM-01824,Silica sand SS-10170,raw material,kg,,SPEC-01824
+ITM-01825,Naphtha N-10177,raw material,kg,,SPEC-01825
+ITM-01826,Rare-earth oxide RE-10181,raw material,kg,,SPEC-01826
+ITM-01827,Iron ore pellets IO-10186,raw material,kg,,SPEC-01827
+ITM-01828,Lithium carbonate LC-10192,raw material,kg,,SPEC-01828
+ITM-01829,Nickel sulphate NS-10200,raw material,kg,,SPEC-01829
+ITM-01830,Tin concentrate TC-10204,raw material,kg,,SPEC-01830
+ITM-01831,Nickel sulphate NS-10207,raw material,kg,,SPEC-01831
+ITM-01832,Natural rubber NR-10209,raw material,kg,,SPEC-01832
+ITM-01833,Lithium carbonate LC-10213,raw material,kg,,SPEC-01833
+ITM-01834,Zinc ingot ZI-10221,raw material,kg,,SPEC-01834
+ITM-01835,Naphtha N-10226,raw material,kg,,SPEC-01835
+ITM-01836,Silica sand SS-10228,raw material,kg,,SPEC-01836
+ITM-01837,Nickel sulphate NS-10236,raw material,kg,,SPEC-01837
+ITM-01838,Copper cathode CC-10245,raw material,kg,,SPEC-01838
+ITM-01839,Zinc ingot ZI-10254,raw material,kg,,SPEC-01839
+ITM-01840,Iron ore pellets IO-10259,raw material,kg,,SPEC-01840
+ITM-01841,Iron ore pellets IO-10262,raw material,kg,,SPEC-01841
+ITM-01842,Naphtha N-10269,raw material,kg,,SPEC-01842
+ITM-01843,Nickel sulphate NS-10274,raw material,kg,,SPEC-01843
+ITM-01844,Polymer feedstock PF-10276,raw material,kg,,SPEC-01844
+ITM-01845,Alumina A-10283,raw material,kg,,SPEC-01845
+ITM-01846,Nickel sulphate NS-10288,raw material,kg,,SPEC-01846
+ITM-01847,Iron ore pellets IO-10291,raw material,kg,,SPEC-01847
+ITM-01848,Cobalt hydroxide CH-10295,raw material,kg,,SPEC-01848
+ITM-01849,Silica sand SS-10296,raw material,kg,,SPEC-01849
+ITM-01850,Zinc ingot ZI-10302,raw material,kg,,SPEC-01850
+ITM-01851,Polymer feedstock PF-10304,raw material,kg,,SPEC-01851
+ITM-01852,Cobalt hydroxide CH-10311,raw material,kg,,SPEC-01852
+ITM-01853,Alumina A-10317,raw material,kg,,SPEC-01853
+ITM-01854,Zinc ingot ZI-10318,raw material,kg,,SPEC-01854
+ITM-01855,Nickel sulphate NS-10325,raw material,kg,,SPEC-01855
+ITM-01856,Polymer feedstock PF-10333,raw material,kg,,SPEC-01856
+ITM-01857,Naphtha N-10342,raw material,kg,,SPEC-01857
+ITM-01858,Zinc ingot ZI-10347,raw material,kg,,SPEC-01858
+ITM-01859,Nickel sulphate NS-10354,raw material,kg,,SPEC-01859
+ITM-01860,Natural rubber NR-10359,raw material,kg,,SPEC-01860
+ITM-01861,Copper cathode CC-10360,raw material,kg,,SPEC-01861
+ITM-01862,Nickel sulphate NS-10364,raw material,kg,,SPEC-01862
+ITM-01863,Natural rubber NR-10372,raw material,kg,,SPEC-01863
+ITM-01864,Tin concentrate TC-10380,raw material,kg,,SPEC-01864
+ITM-01865,Zinc ingot ZI-10386,raw material,kg,,SPEC-01865
+ITM-01866,Naphtha N-10390,raw material,kg,,SPEC-01866
+ITM-01867,Copper cathode CC-10394,raw material,kg,,SPEC-01867
+ITM-01868,Polymer feedstock PF-10399,raw material,kg,,SPEC-01868
+ITM-01869,Nickel sulphate NS-10404,raw material,kg,,SPEC-01869
+ITM-01870,Copper cathode CC-10410,raw material,kg,,SPEC-01870
+ITM-01871,Copper cathode CC-10419,raw material,kg,,SPEC-01871
+ITM-01872,Natural rubber NR-10423,raw material,kg,,SPEC-01872
+ITM-01873,Alumina A-10431,raw material,kg,,SPEC-01873
+ITM-01874,Naphtha N-10438,raw material,kg,,SPEC-01874
+ITM-01875,Polymer feedstock PF-10439,raw material,kg,,SPEC-01875
+ITM-01876,Rare-earth oxide RE-10446,raw material,kg,,SPEC-01876
+ITM-01877,Copper cathode CC-10453,raw material,kg,,SPEC-01877
+ITM-01878,Polymer feedstock PF-10460,raw material,kg,,SPEC-01878
+ITM-01879,Tin concentrate TC-10468,raw material,kg,,SPEC-01879
+ITM-01880,Nickel sulphate NS-10476,raw material,kg,,SPEC-01880
+ITM-01881,Zinc ingot ZI-10477,raw material,kg,,SPEC-01881
+ITM-01882,Rare-earth oxide RE-10482,raw material,kg,,SPEC-01882
+ITM-01883,Polymer feedstock PF-10485,raw material,kg,,SPEC-01883
+ITM-01884,Polymer feedstock PF-10489,raw material,kg,,SPEC-01884
+ITM-01885,Natural rubber NR-10491,raw material,kg,,SPEC-01885
+ITM-01886,Rare-earth oxide RE-10495,raw material,kg,,SPEC-01886
+ITM-01887,Lithium carbonate LC-10502,raw material,kg,,SPEC-01887
+ITM-01888,Graphite G-10509,raw material,kg,,SPEC-01888
+ITM-01889,Alumina A-10510,raw material,kg,,SPEC-01889
+ITM-01890,Cobalt hydroxide CH-10517,raw material,kg,,SPEC-01890
+ITM-01891,Iron ore pellets IO-10522,raw material,kg,,SPEC-01891
+ITM-01892,Copper cathode CC-10524,raw material,kg,,SPEC-01892
+ITM-01893,Zinc ingot ZI-10532,raw material,kg,,SPEC-01893
+ITM-01894,Polymer feedstock PF-10538,raw material,kg,,SPEC-01894
+ITM-01895,Alumina A-10542,raw material,kg,,SPEC-01895
+ITM-01896,Zinc ingot ZI-10548,raw material,kg,,SPEC-01896
+ITM-01897,Tin concentrate TC-10552,raw material,kg,,SPEC-01897
+ITM-01898,Tin concentrate TC-10560,raw material,kg,,SPEC-01898
+ITM-01899,Rare-earth oxide RE-10565,raw material,kg,,SPEC-01899
+ITM-01900,Rare-earth oxide RE-10569,raw material,kg,,SPEC-01900
+ITM-01901,Graphite G-10573,raw material,kg,,SPEC-01901
+ITM-01902,Copper cathode CC-10581,raw material,kg,,SPEC-01902
+ITM-01903,Tin concentrate TC-10588,raw material,kg,,SPEC-01903
+ITM-01904,Graphite G-10596,raw material,kg,,SPEC-01904
+ITM-01905,Polymer feedstock PF-10604,raw material,kg,,SPEC-01905
+ITM-01906,Graphite G-10612,raw material,kg,,SPEC-01906
+ITM-01907,Cobalt hydroxide CH-10615,raw material,kg,,SPEC-01907
+ITM-01908,Tin concentrate TC-10623,raw material,kg,,SPEC-01908
+ITM-01909,Graphite G-10624,raw material,kg,,SPEC-01909
+ITM-01910,Silica sand SS-10628,raw material,kg,,SPEC-01910
+ITM-01911,Iron ore pellets IO-10632,raw material,kg,,SPEC-01911
+ITM-01912,Cobalt hydroxide CH-10633,raw material,kg,,SPEC-01912
+ITM-01913,Alumina A-10635,raw material,kg,,SPEC-01913
+ITM-01914,Iron ore pellets IO-10643,raw material,kg,,SPEC-01914
+ITM-01915,Lithium carbonate LC-10652,raw material,kg,,SPEC-01915
+ITM-01916,Alumina A-10655,raw material,kg,,SPEC-01916
+ITM-01917,Tin concentrate TC-10662,raw material,kg,,SPEC-01917
+ITM-01918,Zinc ingot ZI-10664,raw material,kg,,SPEC-01918
+ITM-01919,Zinc ingot ZI-10667,raw material,kg,,SPEC-01919
+ITM-01920,Lithium carbonate LC-10669,raw material,kg,,SPEC-01920
+ITM-01921,Copper cathode CC-10676,raw material,kg,,SPEC-01921
+ITM-01922,Silica sand SS-10681,raw material,kg,,SPEC-01922
+ITM-01923,Polymer feedstock PF-10683,raw material,kg,,SPEC-01923
+ITM-01924,Iron ore pellets IO-10686,raw material,kg,,SPEC-01924
+ITM-01925,Naphtha N-10691,raw material,kg,,SPEC-01925
+ITM-01926,Polymer feedstock PF-10697,raw material,kg,,SPEC-01926
+ITM-01927,Polymer feedstock PF-10698,raw material,kg,,SPEC-01927
+ITM-01928,Rare-earth oxide RE-10699,raw material,kg,,SPEC-01928
+ITM-01929,Alumina A-10703,raw material,kg,,SPEC-01929
+ITM-01930,Cobalt hydroxide CH-10708,raw material,kg,,SPEC-01930
+ITM-01931,Silica sand SS-10716,raw material,kg,,SPEC-01931
+ITM-01932,Alumina A-10723,raw material,kg,,SPEC-01932
+ITM-01933,Silica sand SS-10725,raw material,kg,,SPEC-01933
+ITM-01934,Rare-earth oxide RE-10726,raw material,kg,,SPEC-01934
+ITM-01935,Nickel sulphate NS-10731,raw material,kg,,SPEC-01935
+ITM-01936,Alumina A-10739,raw material,kg,,SPEC-01936
+ITM-01937,Lithium carbonate LC-10747,raw material,kg,,SPEC-01937
+ITM-01938,Polymer feedstock PF-10756,raw material,kg,,SPEC-01938
+ITM-01939,Nickel sulphate NS-10761,raw material,kg,,SPEC-01939
+ITM-01940,Natural rubber NR-10765,raw material,kg,,SPEC-01940
+ITM-01941,Cobalt hydroxide CH-10769,raw material,kg,,SPEC-01941
+ITM-01942,Tin concentrate TC-10772,raw material,kg,,SPEC-01942
+ITM-01943,Polymer feedstock PF-10776,raw material,kg,,SPEC-01943
+ITM-01944,Cobalt hydroxide CH-10785,raw material,kg,,SPEC-01944
+ITM-01945,Nickel sulphate NS-10793,raw material,kg,,SPEC-01945
+ITM-01946,Lithium carbonate LC-10800,raw material,kg,,SPEC-01946
+ITM-01947,Graphite G-10801,raw material,kg,,SPEC-01947
+ITM-01948,Natural rubber NR-10804,raw material,kg,,SPEC-01948
+ITM-01949,Tin concentrate TC-10811,raw material,kg,,SPEC-01949
+ITM-01950,Rare-earth oxide RE-10814,raw material,kg,,SPEC-01950
+ITM-01951,Graphite G-10819,raw material,kg,,SPEC-01951
+ITM-01952,Tin concentrate TC-10822,raw material,kg,,SPEC-01952
+ITM-01953,Alumina A-10828,raw material,kg,,SPEC-01953
+ITM-01954,Graphite G-10837,raw material,kg,,SPEC-01954
+ITM-01955,Cobalt hydroxide CH-10839,raw material,kg,,SPEC-01955
+ITM-01956,Rare-earth oxide RE-10843,raw material,kg,,SPEC-01956
+ITM-01957,Silica sand SS-10847,raw material,kg,,SPEC-01957
+ITM-01958,Tin concentrate TC-10849,raw material,kg,,SPEC-01958
+ITM-01959,Tin concentrate TC-10857,raw material,kg,,SPEC-01959
+ITM-01960,Iron ore pellets IO-10863,raw material,kg,,SPEC-01960
+ITM-01961,Graphite G-10871,raw material,kg,,SPEC-01961
+ITM-01962,Silica sand SS-10873,raw material,kg,,SPEC-01962
+ITM-01963,Iron ore pellets IO-10881,raw material,kg,,SPEC-01963
+ITM-01964,Zinc ingot ZI-10889,raw material,kg,,SPEC-01964
+ITM-01965,Rare-earth oxide RE-10892,raw material,kg,,SPEC-01965
+ITM-01966,Naphtha N-10900,raw material,kg,,SPEC-01966
+ITM-01967,Natural rubber NR-10905,raw material,kg,,SPEC-01967
+ITM-01968,Graphite G-10913,raw material,kg,,SPEC-01968
+ITM-01969,Cobalt hydroxide CH-10914,raw material,kg,,SPEC-01969
+ITM-01970,Zinc ingot ZI-10915,raw material,kg,,SPEC-01970
+ITM-01971,Alumina A-10924,raw material,kg,,SPEC-01971
+ITM-01972,Tin concentrate TC-10929,raw material,kg,,SPEC-01972
+ITM-01973,Cobalt hydroxide CH-10935,raw material,kg,,SPEC-01973
+ITM-01974,Naphtha N-10936,raw material,kg,,SPEC-01974
+ITM-01975,Cobalt hydroxide CH-10944,raw material,kg,,SPEC-01975
+ITM-01976,Naphtha N-10950,raw material,kg,,SPEC-01976
+ITM-01977,Alumina A-10955,raw material,kg,,SPEC-01977
+ITM-01978,Alumina A-10959,raw material,kg,,SPEC-01978
+ITM-01979,Silica sand SS-10966,raw material,kg,,SPEC-01979
+ITM-01980,Silica sand SS-10968,raw material,kg,,SPEC-01980
+ITM-01981,Natural rubber NR-10970,raw material,kg,,SPEC-01981
+ITM-01982,Alumina A-10978,raw material,kg,,SPEC-01982
+ITM-01983,Silica sand SS-10982,raw material,kg,,SPEC-01983
+ITM-01984,Zinc ingot ZI-10988,raw material,kg,,SPEC-01984
+ITM-01985,Polymer feedstock PF-10989,raw material,kg,,SPEC-01985
+ITM-01986,Polymer feedstock PF-10998,raw material,kg,,SPEC-01986
+ITM-01987,Graphite G-11005,raw material,kg,,SPEC-01987
+ITM-01988,Polymer feedstock PF-11014,raw material,kg,,SPEC-01988
+ITM-01989,Rare-earth oxide RE-11019,raw material,kg,,SPEC-01989
+ITM-01990,Zinc ingot ZI-11025,raw material,kg,,SPEC-01990
+ITM-01991,Polymer feedstock PF-11033,raw material,kg,,SPEC-01991
+ITM-01992,Copper cathode CC-11034,raw material,kg,,SPEC-01992
+ITM-01993,Alumina A-11037,raw material,kg,,SPEC-01993
+ITM-01994,Graphite G-11044,raw material,kg,,SPEC-01994
+ITM-01995,Rare-earth oxide RE-11051,raw material,kg,,SPEC-01995
+ITM-01996,Rare-earth oxide RE-11058,raw material,kg,,SPEC-01996
+ITM-01997,Tin concentrate TC-11067,raw material,kg,,SPEC-01997
+ITM-01998,Tin concentrate TC-11073,raw material,kg,,SPEC-01998
+ITM-01999,Graphite G-11079,raw material,kg,,SPEC-01999
+ITM-02000,Copper cathode CC-11083,raw material,kg,,SPEC-02000
+ITM-02001,Cobalt hydroxide CH-11084,raw material,kg,,SPEC-02001
+ITM-02002,Zinc ingot ZI-11086,raw material,kg,,SPEC-02002
+ITM-02003,Natural rubber NR-11094,raw material,kg,,SPEC-02003
+ITM-02004,Cobalt hydroxide CH-11100,raw material,kg,,SPEC-02004
+ITM-02005,Naphtha N-11108,raw material,kg,,SPEC-02005
+ITM-02006,Natural rubber NR-11114,raw material,kg,,SPEC-02006
+ITM-02007,Graphite G-11122,raw material,kg,,SPEC-02007
+ITM-02008,Lithium carbonate LC-11128,raw material,kg,,SPEC-02008
+ITM-02009,Nickel sulphate NS-11132,raw material,kg,,SPEC-02009
+ITM-02010,Graphite G-11139,raw material,kg,,SPEC-02010
+ITM-02011,Natural rubber NR-11142,raw material,kg,,SPEC-02011
+ITM-02012,Tin concentrate TC-11148,raw material,kg,,SPEC-02012
+ITM-02013,Naphtha N-11152,raw material,kg,,SPEC-02013
+ITM-02014,Iron ore pellets IO-11155,raw material,kg,,SPEC-02014
+ITM-02015,Cobalt hydroxide CH-11160,raw material,kg,,SPEC-02015
+ITM-02016,Nickel sulphate NS-11168,raw material,kg,,SPEC-02016
+ITM-02017,Rare-earth oxide RE-11177,raw material,kg,,SPEC-02017
+ITM-02018,Alumina A-11178,raw material,kg,,SPEC-02018
+ITM-02019,Lithium carbonate LC-11185,raw material,kg,,SPEC-02019
+ITM-02020,Tin concentrate TC-11187,raw material,kg,,SPEC-02020
+ITM-02021,Graphite G-11193,raw material,kg,,SPEC-02021
+ITM-02022,Zinc ingot ZI-11197,raw material,kg,,SPEC-02022
+ITM-02023,Copper cathode CC-11203,raw material,kg,,SPEC-02023
+ITM-02024,Nickel sulphate NS-11209,raw material,kg,,SPEC-02024
+ITM-02025,Graphite G-11218,raw material,kg,,SPEC-02025
+ITM-02026,Copper cathode CC-11219,raw material,kg,,SPEC-02026
+ITM-02027,Alumina A-11228,raw material,kg,,SPEC-02027
+ITM-02028,Lithium carbonate LC-11233,raw material,kg,,SPEC-02028
+ITM-02029,Copper cathode CC-11241,raw material,kg,,SPEC-02029
+ITM-02030,Rare-earth oxide RE-11242,raw material,kg,,SPEC-02030
+ITM-02031,Natural rubber NR-11243,raw material,kg,,SPEC-02031
+ITM-02032,Graphite G-11245,raw material,kg,,SPEC-02032
+ITM-02033,Natural rubber NR-11251,raw material,kg,,SPEC-02033
+ITM-02034,Rare-earth oxide RE-11257,raw material,kg,,SPEC-02034
+ITM-02035,Copper cathode CC-11258,raw material,kg,,SPEC-02035
+ITM-02036,Alumina A-11259,raw material,kg,,SPEC-02036
+ITM-02037,Naphtha N-11268,raw material,kg,,SPEC-02037
+ITM-02038,Zinc ingot ZI-11277,raw material,kg,,SPEC-02038
+ITM-02039,Natural rubber NR-11283,raw material,kg,,SPEC-02039
+ITM-02040,Iron ore pellets IO-11290,raw material,kg,,SPEC-02040
+ITM-02041,Cobalt hydroxide CH-11294,raw material,kg,,SPEC-02041
+ITM-02042,Iron ore pellets IO-11302,raw material,kg,,SPEC-02042
+ITM-02043,Zinc ingot ZI-11310,raw material,kg,,SPEC-02043
+ITM-02044,Naphtha N-11318,raw material,kg,,SPEC-02044
+ITM-02045,Zinc ingot ZI-11324,raw material,kg,,SPEC-02045
+ITM-02046,Alumina A-11328,raw material,kg,,SPEC-02046
+ITM-02047,Natural rubber NR-11329,raw material,kg,,SPEC-02047
+ITM-02048,Graphite G-11333,raw material,kg,,SPEC-02048
+ITM-02049,Zinc ingot ZI-11342,raw material,kg,,SPEC-02049
+ITM-02050,Rare-earth oxide RE-11349,raw material,kg,,SPEC-02050
+ITM-02051,Iron ore pellets IO-11350,raw material,kg,,SPEC-02051
+ITM-02052,Nickel sulphate NS-11352,raw material,kg,,SPEC-02052
+ITM-02053,Graphite G-11360,raw material,kg,,SPEC-02053
+ITM-02054,Cobalt hydroxide CH-11366,raw material,kg,,SPEC-02054
+ITM-02055,Cobalt hydroxide CH-11367,raw material,kg,,SPEC-02055
+ITM-02056,Graphite G-11370,raw material,kg,,SPEC-02056
+ITM-02057,Silica sand SS-11372,raw material,kg,,SPEC-02057
+ITM-02058,Nickel sulphate NS-11377,raw material,kg,,SPEC-02058
+ITM-02059,Copper cathode CC-11383,raw material,kg,,SPEC-02059
+ITM-02060,Iron ore pellets IO-11388,raw material,kg,,SPEC-02060
+ITM-02061,Nickel sulphate NS-11397,raw material,kg,,SPEC-02061
+ITM-02062,Silica sand SS-11400,raw material,kg,,SPEC-02062
+ITM-02063,Copper cathode CC-11401,raw material,kg,,SPEC-02063
+ITM-02064,Zinc ingot ZI-11405,raw material,kg,,SPEC-02064
+ITM-02065,Lithium carbonate LC-11412,raw material,kg,,SPEC-02065
+ITM-02066,Zinc ingot ZI-11418,raw material,kg,,SPEC-02066
+ITM-02067,Silica sand SS-11421,raw material,kg,,SPEC-02067
+ITM-02068,Naphtha N-11428,raw material,kg,,SPEC-02068
+ITM-02069,Tin concentrate TC-11437,raw material,kg,,SPEC-02069
+ITM-02070,Graphite G-11440,raw material,kg,,SPEC-02070
+ITM-02071,Nickel sulphate NS-11442,raw material,kg,,SPEC-02071
+ITM-02072,Natural rubber NR-11451,raw material,kg,,SPEC-02072
+ITM-02073,Alumina A-11455,raw material,kg,,SPEC-02073
+ITM-02074,Alumina A-11462,raw material,kg,,SPEC-02074
+ITM-02075,Copper cathode CC-11463,raw material,kg,,SPEC-02075
+ITM-02076,Naphtha N-11469,raw material,kg,,SPEC-02076
+ITM-02077,Natural rubber NR-11472,raw material,kg,,SPEC-02077
+ITM-02078,Natural rubber NR-11473,raw material,kg,,SPEC-02078
+ITM-02079,Silica sand SS-11478,raw material,kg,,SPEC-02079
+ITM-02080,Lithium carbonate LC-11481,raw material,kg,,SPEC-02080
+ITM-02081,Nickel sulphate NS-11490,raw material,kg,,SPEC-02081
+ITM-02082,Alumina A-11497,raw material,kg,,SPEC-02082
+ITM-02083,Iron ore pellets IO-11499,raw material,kg,,SPEC-02083
+ITM-02084,Graphite G-11507,raw material,kg,,SPEC-02084
+ITM-02085,Naphtha N-11509,raw material,kg,,SPEC-02085
+ITM-02086,Zinc ingot ZI-11517,raw material,kg,,SPEC-02086
+ITM-02087,Rare-earth oxide RE-11523,raw material,kg,,SPEC-02087
+ITM-02088,Silica sand SS-11528,raw material,kg,,SPEC-02088
+ITM-02089,Rare-earth oxide RE-11536,raw material,kg,,SPEC-02089
+ITM-02090,Cobalt hydroxide CH-11543,raw material,kg,,SPEC-02090
+ITM-02091,Rare-earth oxide RE-11544,raw material,kg,,SPEC-02091
+ITM-02092,Rare-earth oxide RE-11550,raw material,kg,,SPEC-02092
+ITM-02093,Natural rubber NR-11557,raw material,kg,,SPEC-02093
+ITM-02094,Rare-earth oxide RE-11562,raw material,kg,,SPEC-02094
+ITM-02095,Zinc ingot ZI-11569,raw material,kg,,SPEC-02095
+ITM-02096,Silica sand SS-11578,raw material,kg,,SPEC-02096
+ITM-02097,Zinc ingot ZI-11579,raw material,kg,,SPEC-02097
+ITM-02098,Natural rubber NR-11582,raw material,kg,,SPEC-02098
+ITM-02099,Silica sand SS-11584,raw material,kg,,SPEC-02099
+ITM-02100,Cobalt hydroxide CH-11589,raw material,kg,,SPEC-02100
+ITM-02101,Graphite G-11594,raw material,kg,,SPEC-02101
+ITM-02102,Tin concentrate TC-11599,raw material,kg,,SPEC-02102
+ITM-02103,Tin concentrate TC-11607,raw material,kg,,SPEC-02103
+ITM-02104,Copper cathode CC-11615,raw material,kg,,SPEC-02104
+ITM-02105,Zinc ingot ZI-11622,raw material,kg,,SPEC-02105
+ITM-02106,Copper cathode CC-11624,raw material,kg,,SPEC-02106
+ITM-02107,Alumina A-11630,raw material,kg,,SPEC-02107
+ITM-02108,Alumina A-11638,raw material,kg,,SPEC-02108
+ITM-02109,Zinc ingot ZI-11644,raw material,kg,,SPEC-02109
+ITM-02110,Polymer feedstock PF-11645,raw material,kg,,SPEC-02110
+ITM-02111,Zinc ingot ZI-11651,raw material,kg,,SPEC-02111
+ITM-02112,Graphite G-11655,raw material,kg,,SPEC-02112
+ITM-02113,Polymer feedstock PF-11658,raw material,kg,,SPEC-02113
+ITM-02114,Natural rubber NR-11663,raw material,kg,,SPEC-02114
+ITM-02115,Copper cathode CC-11665,raw material,kg,,SPEC-02115
+ITM-02116,Iron ore pellets IO-11666,raw material,kg,,SPEC-02116
+ITM-02117,Nickel sulphate NS-11672,raw material,kg,,SPEC-02117
+ITM-02118,Silica sand SS-11679,raw material,kg,,SPEC-02118
+ITM-02119,Copper cathode CC-11687,raw material,kg,,SPEC-02119
+ITM-02120,Zinc ingot ZI-11693,raw material,kg,,SPEC-02120
+ITM-02121,Alumina A-11696,raw material,kg,,SPEC-02121
+ITM-02122,Natural rubber NR-11698,raw material,kg,,SPEC-02122
+ITM-02123,Rare-earth oxide RE-11707,raw material,kg,,SPEC-02123
+ITM-02124,Natural rubber NR-11708,raw material,kg,,SPEC-02124
+ITM-02125,Polymer feedstock PF-11709,raw material,kg,,SPEC-02125
+ITM-02126,Tin concentrate TC-11712,raw material,kg,,SPEC-02126
+ITM-02127,Naphtha N-11714,raw material,kg,,SPEC-02127
+ITM-02128,Nickel sulphate NS-11723,raw material,kg,,SPEC-02128
+ITM-02129,Naphtha N-11728,raw material,kg,,SPEC-02129
+ITM-02130,Naphtha N-11737,raw material,kg,,SPEC-02130
+ITM-02131,Silica sand SS-11746,raw material,kg,,SPEC-02131
+ITM-02132,Copper cathode CC-11747,raw material,kg,,SPEC-02132
+ITM-02133,Silica sand SS-11753,raw material,kg,,SPEC-02133
+ITM-02134,Cobalt hydroxide CH-11757,raw material,kg,,SPEC-02134
+ITM-02135,Silica sand SS-11759,raw material,kg,,SPEC-02135
+ITM-02136,Nickel sulphate NS-11760,raw material,kg,,SPEC-02136
+ITM-02137,Polymer feedstock PF-11763,raw material,kg,,SPEC-02137
+ITM-02138,Copper cathode CC-11770,raw material,kg,,SPEC-02138
+ITM-02139,Graphite G-11774,raw material,kg,,SPEC-02139
+ITM-02140,Lithium carbonate LC-11779,raw material,kg,,SPEC-02140
+ITM-02141,Iron ore pellets IO-11784,raw material,kg,,SPEC-02141
+ITM-02142,Silica sand SS-11790,raw material,kg,,SPEC-02142
+ITM-02143,Naphtha N-11797,raw material,kg,,SPEC-02143
+ITM-02144,Tin concentrate TC-11804,raw material,kg,,SPEC-02144
+ITM-02145,Natural rubber NR-11813,raw material,kg,,SPEC-02145
+ITM-02146,Tin concentrate TC-11818,raw material,kg,,SPEC-02146
+ITM-02147,Rare-earth oxide RE-11825,raw material,kg,,SPEC-02147
+ITM-02148,Silica sand SS-11833,raw material,kg,,SPEC-02148
+ITM-02149,Cobalt hydroxide CH-11837,raw material,kg,,SPEC-02149
+ITM-02150,Polymer feedstock PF-11840,raw material,kg,,SPEC-02150
+ITM-02151,Cobalt hydroxide CH-11842,raw material,kg,,SPEC-02151
+ITM-02152,Polymer feedstock PF-11845,raw material,kg,,SPEC-02152
+ITM-02153,Tin concentrate TC-11852,raw material,kg,,SPEC-02153
+ITM-02154,Polymer feedstock PF-11857,raw material,kg,,SPEC-02154
+ITM-02155,Cobalt hydroxide CH-11862,raw material,kg,,SPEC-02155
+ITM-02156,Tin concentrate TC-11865,raw material,kg,,SPEC-02156
+ITM-02157,Rare-earth oxide RE-11870,raw material,kg,,SPEC-02157
+ITM-02158,Nickel sulphate NS-11874,raw material,kg,,SPEC-02158
+ITM-02159,Naphtha N-11877,raw material,kg,,SPEC-02159
+ITM-02160,Zinc ingot ZI-11881,raw material,kg,,SPEC-02160
+ITM-02161,Rare-earth oxide RE-11885,raw material,kg,,SPEC-02161
+ITM-02162,Cobalt hydroxide CH-11888,raw material,kg,,SPEC-02162
+ITM-02163,Cobalt hydroxide CH-11889,raw material,kg,,SPEC-02163
+ITM-02164,Iron ore pellets IO-11894,raw material,kg,,SPEC-02164
+ITM-02165,Lithium carbonate LC-11903,raw material,kg,,SPEC-02165
+ITM-02166,Lithium carbonate LC-11906,raw material,kg,,SPEC-02166
+ITM-02167,Alumina A-11908,raw material,kg,,SPEC-02167
+ITM-02168,Iron ore pellets IO-11916,raw material,kg,,SPEC-02168
+ITM-02169,Rare-earth oxide RE-11923,raw material,kg,,SPEC-02169
+ITM-02170,Lithium carbonate LC-11928,raw material,kg,,SPEC-02170
+ITM-02171,Nickel sulphate NS-11933,raw material,kg,,SPEC-02171
+ITM-02172,Iron ore pellets IO-11941,raw material,kg,,SPEC-02172
+ITM-02173,Rare-earth oxide RE-11943,raw material,kg,,SPEC-02173
+ITM-02174,Iron ore pellets IO-11950,raw material,kg,,SPEC-02174
+ITM-02175,Graphite G-11957,raw material,kg,,SPEC-02175
+ITM-02176,Zinc ingot ZI-11961,raw material,kg,,SPEC-02176
+ITM-02177,Polymer feedstock PF-11964,raw material,kg,,SPEC-02177
+ITM-02178,Nickel sulphate NS-11970,raw material,kg,,SPEC-02178
+ITM-02179,Iron ore pellets IO-11973,raw material,kg,,SPEC-02179
+ITM-02180,Natural rubber NR-11975,raw material,kg,,SPEC-02180
+ITM-02181,Naphtha N-11978,raw material,kg,,SPEC-02181
+ITM-02182,Cobalt hydroxide CH-11986,raw material,kg,,SPEC-02182
+ITM-02183,Naphtha N-11990,raw material,kg,,SPEC-02183
+ITM-02184,Lithium carbonate LC-11994,raw material,kg,,SPEC-02184
+ITM-02185,Polymer feedstock PF-11998,raw material,kg,,SPEC-02185
+ITM-02186,Iron ore pellets IO-12002,raw material,kg,,SPEC-02186
+ITM-02187,Tin concentrate TC-12008,raw material,kg,,SPEC-02187
+ITM-02188,Zinc ingot ZI-12016,raw material,kg,,SPEC-02188
+ITM-02189,Polymer feedstock PF-12023,raw material,kg,,SPEC-02189
+ITM-02190,Nickel sulphate NS-12030,raw material,kg,,SPEC-02190
+ITM-02191,Alumina A-12038,raw material,kg,,SPEC-02191
+ITM-02192,Silica sand SS-12040,raw material,kg,,SPEC-02192
+ITM-02193,Silica sand SS-12043,raw material,kg,,SPEC-02193
+ITM-02194,Rare-earth oxide RE-12049,raw material,kg,,SPEC-02194
+ITM-02195,Silica sand SS-12056,raw material,kg,,SPEC-02195
+ITM-02196,Copper cathode CC-12064,raw material,kg,,SPEC-02196
+ITM-02197,Silica sand SS-12068,raw material,kg,,SPEC-02197
+ITM-02198,Silica sand SS-12070,raw material,kg,,SPEC-02198
+ITM-02199,Nickel sulphate NS-12078,raw material,kg,,SPEC-02199
+ITM-02200,Graphite G-12084,raw material,kg,,SPEC-02200
+ITM-02201,Alumina A-12090,raw material,kg,,SPEC-02201
+ITM-02202,Natural rubber NR-12092,raw material,kg,,SPEC-02202
+ITM-02203,Graphite G-12098,raw material,kg,,SPEC-02203
+ITM-02204,Cobalt hydroxide CH-12104,raw material,kg,,SPEC-02204
+ITM-02205,Rare-earth oxide RE-12106,raw material,kg,,SPEC-02205
+ITM-02206,Silica sand SS-12107,raw material,kg,,SPEC-02206
+ITM-02207,Graphite G-12110,raw material,kg,,SPEC-02207
+ITM-02208,Zinc ingot ZI-12118,raw material,kg,,SPEC-02208
+ITM-02209,Natural rubber NR-12120,raw material,kg,,SPEC-02209
+ITM-02210,Natural rubber NR-12121,raw material,kg,,SPEC-02210
+ITM-02211,Alumina A-12128,raw material,kg,,SPEC-02211
+ITM-02212,Rare-earth oxide RE-12131,raw material,kg,,SPEC-02212
+ITM-02213,Tin concentrate TC-12132,raw material,kg,,SPEC-02213
+ITM-02214,Natural rubber NR-12138,raw material,kg,,SPEC-02214
+ITM-02215,Silica sand SS-12147,raw material,kg,,SPEC-02215
+ITM-02216,Tin concentrate TC-12153,raw material,kg,,SPEC-02216
+ITM-02217,Lithium carbonate LC-12159,raw material,kg,,SPEC-02217
+ITM-02218,Lithium carbonate LC-12164,raw material,kg,,SPEC-02218
+ITM-02219,Nickel sulphate NS-12166,raw material,kg,,SPEC-02219
+ITM-02220,Silica sand SS-12167,raw material,kg,,SPEC-02220
+ITM-02221,Polymer feedstock PF-12168,raw material,kg,,SPEC-02221
+ITM-02222,Graphite G-12171,raw material,kg,,SPEC-02222
+ITM-02223,Lithium carbonate LC-12172,raw material,kg,,SPEC-02223
+ITM-02224,Zinc ingot ZI-12177,raw material,kg,,SPEC-02224
+ITM-02225,Graphite G-12179,raw material,kg,,SPEC-02225
+ITM-02226,Silica sand SS-12185,raw material,kg,,SPEC-02226
+ITM-02227,Zinc ingot ZI-12192,raw material,kg,,SPEC-02227
+ITM-02228,Lithium carbonate LC-12198,raw material,kg,,SPEC-02228
+ITM-02229,Nickel sulphate NS-12200,raw material,kg,,SPEC-02229
+ITM-02230,Alumina A-12202,raw material,kg,,SPEC-02230
+ITM-02231,Naphtha N-12205,raw material,kg,,SPEC-02231
+ITM-02232,Natural rubber NR-12210,raw material,kg,,SPEC-02232
+ITM-02233,Graphite G-12216,raw material,kg,,SPEC-02233
+ITM-02234,Zinc ingot ZI-12221,raw material,kg,,SPEC-02234
+ITM-02235,Zinc ingot ZI-12224,raw material,kg,,SPEC-02235
+ITM-02236,Tin concentrate TC-12226,raw material,kg,,SPEC-02236
+ITM-02237,Alumina A-12232,raw material,kg,,SPEC-02237
+ITM-02238,Copper cathode CC-12240,raw material,kg,,SPEC-02238
+ITM-02239,Tin concentrate TC-12249,raw material,kg,,SPEC-02239
+ITM-02240,Natural rubber NR-12253,raw material,kg,,SPEC-02240
+ITM-02241,Naphtha N-12256,raw material,kg,,SPEC-02241
+ITM-02242,Polymer feedstock PF-12261,raw material,kg,,SPEC-02242
+ITM-02243,Rare-earth oxide RE-12270,raw material,kg,,SPEC-02243
+ITM-02244,Silica sand SS-12275,raw material,kg,,SPEC-02244
+ITM-02245,Graphite G-12280,raw material,kg,,SPEC-02245
+ITM-02246,Silica sand SS-12286,raw material,kg,,SPEC-02246
+ITM-02247,Naphtha N-12289,raw material,kg,,SPEC-02247
+ITM-02248,Alumina A-12290,raw material,kg,,SPEC-02248
+ITM-02249,Tin concentrate TC-12292,raw material,kg,,SPEC-02249
+ITM-02250,Silica sand SS-12300,raw material,kg,,SPEC-02250
+ITM-02251,Tin concentrate TC-12308,raw material,kg,,SPEC-02251
+ITM-02252,Tin concentrate TC-12314,raw material,kg,,SPEC-02252
+ITM-02253,Silica sand SS-12316,raw material,kg,,SPEC-02253
+ITM-02254,Rare-earth oxide RE-12325,raw material,kg,,SPEC-02254
+ITM-02255,Alumina A-12328,raw material,kg,,SPEC-02255
+ITM-02256,Lithium carbonate LC-12333,raw material,kg,,SPEC-02256
+ITM-02257,Cobalt hydroxide CH-12339,raw material,kg,,SPEC-02257
+ITM-02258,Nickel sulphate NS-12345,raw material,kg,,SPEC-02258
+ITM-02259,Naphtha N-12349,raw material,kg,,SPEC-02259
+ITM-02260,Naphtha N-12357,raw material,kg,,SPEC-02260
+ITM-02261,Iron ore pellets IO-12363,raw material,kg,,SPEC-02261
+ITM-02262,Nickel sulphate NS-12370,raw material,kg,,SPEC-02262
+ITM-02263,Iron ore pellets IO-12379,raw material,kg,,SPEC-02263
+ITM-02264,Zinc ingot ZI-12380,raw material,kg,,SPEC-02264
+ITM-02265,Natural rubber NR-12387,raw material,kg,,SPEC-02265
+ITM-02266,Copper cathode CC-12388,raw material,kg,,SPEC-02266
+ITM-02267,Nickel sulphate NS-12393,raw material,kg,,SPEC-02267
+ITM-02268,Cobalt hydroxide CH-12397,raw material,kg,,SPEC-02268
+ITM-02269,Tin concentrate TC-12404,raw material,kg,,SPEC-02269
+ITM-02270,Silica sand SS-12407,raw material,kg,,SPEC-02270
+ITM-02271,Nickel sulphate NS-12415,raw material,kg,,SPEC-02271
+ITM-02272,Naphtha N-12422,raw material,kg,,SPEC-02272
+ITM-02273,Polymer feedstock PF-12428,raw material,kg,,SPEC-02273
+ITM-02274,Polymer feedstock PF-12436,raw material,kg,,SPEC-02274
+ITM-02275,Naphtha N-12441,raw material,kg,,SPEC-02275
+ITM-02276,Zinc ingot ZI-12450,raw material,kg,,SPEC-02276
+ITM-02277,Natural rubber NR-12451,raw material,kg,,SPEC-02277
+ITM-02278,Zinc ingot ZI-12460,raw material,kg,,SPEC-02278
+ITM-02279,Silica sand SS-12463,raw material,kg,,SPEC-02279
+ITM-02280,Polymer feedstock PF-12472,raw material,kg,,SPEC-02280
+ITM-02281,Nickel sulphate NS-12478,raw material,kg,,SPEC-02281
+ITM-02282,Silica sand SS-12481,raw material,kg,,SPEC-02282
+ITM-02283,Copper cathode CC-12485,raw material,kg,,SPEC-02283
+ITM-02284,Nickel sulphate NS-12491,raw material,kg,,SPEC-02284
+ITM-02285,Graphite G-12495,raw material,kg,,SPEC-02285
+ITM-02286,Polymer feedstock PF-12496,raw material,kg,,SPEC-02286
+ITM-02287,Tin concentrate TC-12499,raw material,kg,,SPEC-02287
+ITM-02288,Tin concentrate TC-12502,raw material,kg,,SPEC-02288
+ITM-02289,Polymer feedstock PF-12505,raw material,kg,,SPEC-02289
+ITM-02290,Tin concentrate TC-12507,raw material,kg,,SPEC-02290
+ITM-02291,Naphtha N-12515,raw material,kg,,SPEC-02291
+ITM-02292,Silica sand SS-12517,raw material,kg,,SPEC-02292
+ITM-02293,Cobalt hydroxide CH-12522,raw material,kg,,SPEC-02293
+ITM-02294,Iron ore pellets IO-12527,raw material,kg,,SPEC-02294
+ITM-02295,Polymer feedstock PF-12530,raw material,kg,,SPEC-02295
+ITM-02296,Cobalt hydroxide CH-12536,raw material,kg,,SPEC-02296
+ITM-02297,Natural rubber NR-12543,raw material,kg,,SPEC-02297
+ITM-02298,Rare-earth oxide RE-12550,raw material,kg,,SPEC-02298
+ITM-02299,Cobalt hydroxide CH-12551,raw material,kg,,SPEC-02299
+ITM-02300,Naphtha N-12558,raw material,kg,,SPEC-02300
+ITM-02301,Copper cathode CC-12559,raw material,kg,,SPEC-02301
+ITM-02302,Tin concentrate TC-12560,raw material,kg,,SPEC-02302
+ITM-02303,Iron ore pellets IO-12567,raw material,kg,,SPEC-02303
+ITM-02304,Zinc ingot ZI-12569,raw material,kg,,SPEC-02304
+ITM-02305,Tin concentrate TC-12571,raw material,kg,,SPEC-02305
+ITM-02306,Alumina A-12576,raw material,kg,,SPEC-02306
+ITM-02307,Polymer feedstock PF-12585,raw material,kg,,SPEC-02307
+ITM-02308,Nickel sulphate NS-12589,raw material,kg,,SPEC-02308
+ITM-02309,Graphite G-12592,raw material,kg,,SPEC-02309
+ITM-02310,Polymer feedstock PF-12600,raw material,kg,,SPEC-02310
+ITM-02311,Polymer feedstock PF-12607,raw material,kg,,SPEC-02311
+ITM-02312,Iron ore pellets IO-12611,raw material,kg,,SPEC-02312
+ITM-02313,Naphtha N-12613,raw material,kg,,SPEC-02313
+ITM-02314,Rare-earth oxide RE-12620,raw material,kg,,SPEC-02314
+ITM-02315,Tin concentrate TC-12621,raw material,kg,,SPEC-02315
+ITM-02316,Rare-earth oxide RE-12628,raw material,kg,,SPEC-02316
+ITM-02317,Zinc ingot ZI-12637,raw material,kg,,SPEC-02317
+ITM-02318,Alumina A-12646,raw material,kg,,SPEC-02318
+ITM-02319,Graphite G-12654,raw material,kg,,SPEC-02319
+ITM-02320,Natural rubber NR-12655,raw material,kg,,SPEC-02320
+ITM-02321,Iron ore pellets IO-12662,raw material,kg,,SPEC-02321
+ITM-02322,Natural rubber NR-12665,raw material,kg,,SPEC-02322
+ITM-02323,Tin concentrate TC-12672,raw material,kg,,SPEC-02323
+ITM-02324,Naphtha N-12675,raw material,kg,,SPEC-02324
+ITM-02325,Iron ore pellets IO-12678,raw material,kg,,SPEC-02325
+ITM-02326,Tin concentrate TC-12679,raw material,kg,,SPEC-02326
+ITM-02327,Silica sand SS-12681,raw material,kg,,SPEC-02327
+ITM-02328,Polymer feedstock PF-12682,raw material,kg,,SPEC-02328
+ITM-02329,Lithium carbonate LC-12691,raw material,kg,,SPEC-02329
+ITM-02330,Rare-earth oxide RE-12699,raw material,kg,,SPEC-02330
+ITM-02331,Graphite G-12703,raw material,kg,,SPEC-02331
+ITM-02332,Natural rubber NR-12706,raw material,kg,,SPEC-02332
+ITM-02333,Silica sand SS-12713,raw material,kg,,SPEC-02333
+ITM-02334,Alumina A-12720,raw material,kg,,SPEC-02334
+ITM-02335,Tin concentrate TC-12728,raw material,kg,,SPEC-02335
+ITM-02336,Lithium carbonate LC-12735,raw material,kg,,SPEC-02336
+ITM-02337,Nickel sulphate NS-12743,raw material,kg,,SPEC-02337
+ITM-02338,Silica sand SS-12747,raw material,kg,,SPEC-02338
+ITM-02339,Tin concentrate TC-12751,raw material,kg,,SPEC-02339
+ITM-02340,Natural rubber NR-12759,raw material,kg,,SPEC-02340
+ITM-02341,Nickel sulphate NS-12760,raw material,kg,,SPEC-02341
+ITM-02342,Iron ore pellets IO-12766,raw material,kg,,SPEC-02342
+ITM-02343,Rare-earth oxide RE-12767,raw material,kg,,SPEC-02343
+ITM-02344,Natural rubber NR-12770,raw material,kg,,SPEC-02344
+ITM-02345,Graphite G-12773,raw material,kg,,SPEC-02345
+ITM-02346,Copper cathode CC-12774,raw material,kg,,SPEC-02346
+ITM-02347,Tin concentrate TC-12778,raw material,kg,,SPEC-02347
+ITM-02348,Lithium carbonate LC-12785,raw material,kg,,SPEC-02348
+ITM-02349,Cobalt hydroxide CH-12786,raw material,kg,,SPEC-02349
+ITM-02350,Nickel sulphate NS-12791,raw material,kg,,SPEC-02350
+ITM-02351,Naphtha N-12794,raw material,kg,,SPEC-02351
+ITM-02352,Natural rubber NR-12799,raw material,kg,,SPEC-02352
+ITM-02353,Tin concentrate TC-12803,raw material,kg,,SPEC-02353
+ITM-02354,Lithium carbonate LC-12812,raw material,kg,,SPEC-02354
+ITM-02355,Natural rubber NR-12821,raw material,kg,,SPEC-02355
+ITM-02356,Rare-earth oxide RE-12825,raw material,kg,,SPEC-02356
+ITM-02357,Silica sand SS-12833,raw material,kg,,SPEC-02357
+ITM-02358,Alumina A-12839,raw material,kg,,SPEC-02358
+ITM-02359,Nickel sulphate NS-12843,raw material,kg,,SPEC-02359
+ITM-02360,Zinc ingot ZI-12852,raw material,kg,,SPEC-02360
+ITM-02361,Silica sand SS-12857,raw material,kg,,SPEC-02361
+ITM-02362,Silica sand SS-12864,raw material,kg,,SPEC-02362
+ITM-02363,Naphtha N-12871,raw material,kg,,SPEC-02363
+ITM-02364,Alumina A-12875,raw material,kg,,SPEC-02364
+ITM-02365,Tin concentrate TC-12881,raw material,kg,,SPEC-02365
+ITM-02366,Cobalt hydroxide CH-12886,raw material,kg,,SPEC-02366
+ITM-02367,Iron ore pellets IO-12894,raw material,kg,,SPEC-02367
+ITM-02368,Zinc ingot ZI-12897,raw material,kg,,SPEC-02368
+ITM-02369,Tin concentrate TC-12904,raw material,kg,,SPEC-02369
+ITM-02370,Tin concentrate TC-12912,raw material,kg,,SPEC-02370
+ITM-02371,Natural rubber NR-12913,raw material,kg,,SPEC-02371
+ITM-02372,Copper cathode CC-12918,raw material,kg,,SPEC-02372
+ITM-02373,Lithium carbonate LC-12927,raw material,kg,,SPEC-02373
+ITM-02374,Lithium carbonate LC-12931,raw material,kg,,SPEC-02374
+ITM-02375,Rare-earth oxide RE-12940,raw material,kg,,SPEC-02375
+ITM-02376,Silica sand SS-12949,raw material,kg,,SPEC-02376
+ITM-02377,Cobalt hydroxide CH-12950,raw material,kg,,SPEC-02377
+ITM-02378,Zinc ingot ZI-12951,raw material,kg,,SPEC-02378
+ITM-02379,Graphite G-12952,raw material,kg,,SPEC-02379
+ITM-02380,Alumina A-12953,raw material,kg,,SPEC-02380
+ITM-02381,Naphtha N-12957,raw material,kg,,SPEC-02381
+ITM-02382,Rare-earth oxide RE-12958,raw material,kg,,SPEC-02382
+ITM-02383,Lithium carbonate LC-12963,raw material,kg,,SPEC-02383
+ITM-02384,Alumina A-12968,raw material,kg,,SPEC-02384
+ITM-02385,Rare-earth oxide RE-12970,raw material,kg,,SPEC-02385
+ITM-02386,Polymer feedstock PF-12978,raw material,kg,,SPEC-02386
+ITM-02387,Naphtha N-12982,raw material,kg,,SPEC-02387
+ITM-02388,Naphtha N-12983,raw material,kg,,SPEC-02388
+ITM-02389,Copper cathode CC-12985,raw material,kg,,SPEC-02389
+ITM-02390,Tin concentrate TC-12989,raw material,kg,,SPEC-02390
+ITM-02391,Polymer feedstock PF-12995,raw material,kg,,SPEC-02391
+ITM-02392,Zinc ingot ZI-12997,raw material,kg,,SPEC-02392
+ITM-02393,Iron ore pellets IO-13004,raw material,kg,,SPEC-02393
+ITM-02394,Polymer feedstock PF-13011,raw material,kg,,SPEC-02394
+ITM-02395,Iron ore pellets IO-13019,raw material,kg,,SPEC-02395
+ITM-02396,Rare-earth oxide RE-13021,raw material,kg,,SPEC-02396
+ITM-02397,Iron ore pellets IO-13026,raw material,kg,,SPEC-02397
+ITM-02398,Copper cathode CC-13027,raw material,kg,,SPEC-02398
+ITM-02399,Nickel sulphate NS-13029,raw material,kg,,SPEC-02399
+ITM-02400,Nickel sulphate NS-13038,raw material,kg,,SPEC-02400
+ITM-02401,Tin concentrate TC-13044,raw material,kg,,SPEC-02401
+ITM-02402,Cobalt hydroxide CH-13052,raw material,kg,,SPEC-02402
+ITM-02403,Alumina A-13060,raw material,kg,,SPEC-02403
+ITM-02404,Cobalt hydroxide CH-13062,raw material,kg,,SPEC-02404
+ITM-02405,Graphite G-13066,raw material,kg,,SPEC-02405
+ITM-02406,Graphite G-13070,raw material,kg,,SPEC-02406
+ITM-02407,Tin concentrate TC-13072,raw material,kg,,SPEC-02407
+ITM-02408,Rare-earth oxide RE-13074,raw material,kg,,SPEC-02408
+ITM-02409,Lithium carbonate LC-13083,raw material,kg,,SPEC-02409
+ITM-02410,Nickel sulphate NS-13088,raw material,kg,,SPEC-02410
+ITM-02411,Lithium carbonate LC-13096,raw material,kg,,SPEC-02411
+ITM-02412,Zinc ingot ZI-13104,raw material,kg,,SPEC-02412
+ITM-02413,Tin concentrate TC-13105,raw material,kg,,SPEC-02413
+ITM-02414,Zinc ingot ZI-13110,raw material,kg,,SPEC-02414
+ITM-02415,Tin concentrate TC-13112,raw material,kg,,SPEC-02415
+ITM-02416,Rare-earth oxide RE-13121,raw material,kg,,SPEC-02416
+ITM-02417,Copper cathode CC-13129,raw material,kg,,SPEC-02417
+ITM-02418,Alumina A-13138,raw material,kg,,SPEC-02418
+ITM-02419,Polymer feedstock PF-13145,raw material,kg,,SPEC-02419
+ITM-02420,Rare-earth oxide RE-13151,raw material,kg,,SPEC-02420
+ITM-02421,Cobalt hydroxide CH-13152,raw material,kg,,SPEC-02421
+ITM-02422,Polymer feedstock PF-13156,raw material,kg,,SPEC-02422
+ITM-02423,Cobalt hydroxide CH-13164,raw material,kg,,SPEC-02423
+ITM-02424,Nickel sulphate NS-13173,raw material,kg,,SPEC-02424
+ITM-02425,Rare-earth oxide RE-13176,raw material,kg,,SPEC-02425
+ITM-02426,Tin concentrate TC-13179,raw material,kg,,SPEC-02426
+ITM-02427,Naphtha N-13186,raw material,kg,,SPEC-02427
+ITM-02428,Graphite G-13188,raw material,kg,,SPEC-02428
+ITM-02429,Tin concentrate TC-13191,raw material,kg,,SPEC-02429
+ITM-02430,Rare-earth oxide RE-13200,raw material,kg,,SPEC-02430
+ITM-02431,Zinc ingot ZI-13203,raw material,kg,,SPEC-02431
+ITM-02432,Silica sand SS-13206,raw material,kg,,SPEC-02432
+ITM-02433,Tin concentrate TC-13214,raw material,kg,,SPEC-02433
+ITM-02434,Rare-earth oxide RE-13215,raw material,kg,,SPEC-02434
+ITM-02435,Zinc ingot ZI-13218,raw material,kg,,SPEC-02435
+ITM-02436,Tin concentrate TC-13224,raw material,kg,,SPEC-02436
+ITM-02437,Lithium carbonate LC-13233,raw material,kg,,SPEC-02437
+ITM-02438,Copper cathode CC-13237,raw material,kg,,SPEC-02438
+ITM-02439,Nickel sulphate NS-13239,raw material,kg,,SPEC-02439
+ITM-02440,Naphtha N-13246,raw material,kg,,SPEC-02440
+ITM-02441,Copper cathode CC-13253,raw material,kg,,SPEC-02441
+ITM-02442,Copper cathode CC-13261,raw material,kg,,SPEC-02442
+ITM-02443,Natural rubber NR-13266,raw material,kg,,SPEC-02443
+ITM-02444,Alumina A-13269,raw material,kg,,SPEC-02444
+ITM-02445,Lithium carbonate LC-13273,raw material,kg,,SPEC-02445
+ITM-02446,Polymer feedstock PF-13274,raw material,kg,,SPEC-02446
+ITM-02447,Rare-earth oxide RE-13282,raw material,kg,,SPEC-02447
+ITM-02448,Nickel sulphate NS-13283,raw material,kg,,SPEC-02448
+ITM-02449,Lithium carbonate LC-13291,raw material,kg,,SPEC-02449
+ITM-02450,Glass-filled polyamide resin GF-13295,raw material,kg,,SPEC-02450
+ITM-02451,Molded housing MH-13301,material component,each,,SPEC-02451
+ITM-02452,Molded housing MH-13304,material component,each,,SPEC-02452
+ITM-02453,PBT resin PR-13310,raw material,kg,,SPEC-02453
+ITM-02454,Fan impeller FI-13319,material component,each,,SPEC-02454
+ITM-02455,Inverter control board IC-13323,assembly,each,,SPEC-02455
+ITM-02456,Brake caliper casting BC-13324,material component,each,,SPEC-02456
+ITM-02457,Motor driver board MD-13327,assembly,each,,SPEC-02457
+ITM-02458,Sensor board SB-13328,assembly,each,,SPEC-02458
+PRD-0101,Cordless drill CD-110 Compact,material product,each,Cordless drill,
+PRD-0102,Cordless drill CD-120 Standard,material product,each,Cordless drill,
+PRD-0103,Cordless drill CD-130 Plus,material product,each,Cordless drill,
+PRD-0104,Cordless drill CD-140 Pro,material product,each,Cordless drill,
+PRD-0105,Cordless drill CD-150 Max,material product,each,Cordless drill,
+PRD-0201,Heat pump HP-210 Compact,material product,each,Heat pump,
+PRD-0202,Heat pump HP-220 Standard,material product,each,Heat pump,
+PRD-0203,Heat pump HP-230 Plus,material product,each,Heat pump,
+PRD-0204,Heat pump HP-240 Pro,material product,each,Heat pump,
+PRD-0205,Heat pump HP-250 Max,material product,each,Heat pump,
+PRD-0301,Washing machine WM-310 Compact,material product,each,Washing machine,
+PRD-0302,Washing machine WM-320 Standard,material product,each,Washing machine,
+PRD-0303,Washing machine WM-330 Plus,material product,each,Washing machine,
+PRD-0304,Washing machine WM-340 Pro,material product,each,Washing machine,
+PRD-0305,Washing machine WM-350 Max,material product,each,Washing machine,
+PRD-0401,Electric bicycle EB-410 Compact,material product,each,Electric bicycle,
+PRD-0402,Electric bicycle EB-420 Standard,material product,each,Electric bicycle,
+PRD-0403,Electric bicycle EB-430 Plus,material product,each,Electric bicycle,
+PRD-0404,Electric bicycle EB-440 Pro,material product,each,Electric bicycle,
+PRD-0405,Electric bicycle EB-450 Max,material product,each,Electric bicycle,
+PRD-0501,Air purifier AP-510 Compact,material product,each,Air purifier,
+PRD-0502,Air purifier AP-520 Standard,material product,each,Air purifier,
+PRD-0503,Air purifier AP-530 Plus,material product,each,Air purifier,
+PRD-0504,Air purifier AP-540 Pro,material product,each,Air purifier,
+PRD-0505,Air purifier AP-550 Max,material product,each,Air purifier,
+PRD-0601,Robot vacuum RV-610 Compact,material product,each,Robot vacuum,
+PRD-0602,Robot vacuum RV-620 Standard,material product,each,Robot vacuum,
+PRD-0603,Robot vacuum RV-630 Plus,material product,each,Robot vacuum,
+PRD-0604,Robot vacuum RV-640 Pro,material product,each,Robot vacuum,
+PRD-0605,Robot vacuum RV-650 Max,material product,each,Robot vacuum,
+PRD-0701,Water heater WH-710 Compact,material product,each,Water heater,
+PRD-0702,Water heater WH-720 Standard,material product,each,Water heater,
+PRD-0703,Water heater WH-730 Plus,material product,each,Water heater,
+PRD-0704,Water heater WH-740 Pro,material product,each,Water heater,
+PRD-0705,Water heater WH-750 Max,material product,each,Water heater,
+PRD-0801,Lawn mower LM-810 Compact,material product,each,Lawn mower,
+PRD-0802,Lawn mower LM-820 Standard,material product,each,Lawn mower,
+PRD-0803,Lawn mower LM-830 Plus,material product,each,Lawn mower,
+PRD-0804,Lawn mower LM-840 Pro,material product,each,Lawn mower,
+PRD-0805,Lawn mower LM-850 Max,material product,each,Lawn mower,
