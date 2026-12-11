@@ -1,0 +1,81 @@
+componentId,name,type,criticality,source,ownerTeamId
+component:default/storefront-web,storefront-web,website,critical,catalog,group:default/storefront-team
+component:default/mobile-bff,mobile-bff,service,critical,catalog,group:default/storefront-team
+component:default/admin-portal,admin-portal,website,medium,catalog,group:default/platform-team
+component:default/partner-portal,partner-portal,website,medium,catalog,group:default/payments-team
+component:default/checkout-api,checkout-api,service,critical,catalog,group:default/storefront-team
+component:default/loyalty-service,loyalty-service,service,medium,catalog,group:default/storefront-team
+component:default/account-api,account-api,service,high,catalog,group:default/storefront-team
+component:default/search-api,search-api,service,high,catalog,group:default/search-team
+component:default/catalog-api,catalog-api,service,high,catalog,group:default/search-team
+component:default/autocomplete-service,autocomplete-service,service,low,catalog,group:default/search-team
+component:default/research-api,research-api,service,low,catalog,group:default/data-team
+component:default/reporting-service,reporting-service,service,low,catalog,group:default/data-team
+component:default/payouts-api,payouts-api,service,high,catalog,group:default/payments-team
+component:default/returns-service,returns-service,service,medium,catalog,group:default/fulfilment-team
+component:default/order-service,order-service,service,critical,catalog,group:default/fulfilment-team
+component:default/cart-service,cart-service,service,high,catalog,group:default/storefront-team
+component:default/loyalty-engine,loyalty-engine,service,medium,catalog,group:default/storefront-team
+component:default/pricing-service,pricing-service,service,high,catalog,group:default/storefront-team
+component:default/product-page-service,product-page-service,service,high,catalog,group:default/storefront-team
+component:default/payments-api,payments-api,service,critical,catalog,group:default/payments-team
+component:default/refund-service,refund-service,service,high,catalog,group:default/payments-team
+component:default/billing-service,billing-service,service,medium,catalog,group:default/payments-team
+component:default/shipping-service,shipping-service,service,high,catalog,group:default/fulfilment-team
+component:default/recommendations-service,recommendations-service,service,medium,catalog,group:default/search-team
+component:default/customer-profile-service,customer-profile-service,service,high,catalog,group:default/data-team
+component:default/experiment-service,experiment-service,service,low,catalog,group:default/data-team
+component:default/order-state-service,order-state-service,service,high,catalog,group:default/fulfilment-team
+component:default/inventory-service,inventory-service,service,critical,catalog,group:default/fulfilment-team
+component:default/warehouse-service,warehouse-service,service,high,catalog,group:default/fulfilment-team
+component:default/carrier-gateway,carrier-gateway,service,medium,catalog,group:default/fulfilment-team
+component:default/stock-sync-worker,stock-sync-worker,worker,high,catalog,group:default/fulfilment-team
+component:default/payment-processor,payment-processor,service,critical,catalog,group:default/payments-team
+component:default/fraud-scorer,fraud-scorer,service,high,catalog,group:default/payments-team
+component:default/ledger-service,ledger-service,service,critical,catalog,group:default/payments-team
+component:default/payout-worker,payout-worker,worker,high,catalog,group:default/payments-team
+component:default/promotions-service,promotions-service,service,medium,catalog,group:default/storefront-team
+component:default/ranking-service,ranking-service,service,medium,catalog,group:default/search-team
+component:default/search-indexer,search-indexer,worker,medium,catalog,group:default/search-team
+component:default/notification-service,notification-service,service,medium,catalog,group:default/platform-team
+component:default/event-collector,event-collector,service,medium,catalog,group:default/data-team
+component:default/etl-worker,etl-worker,worker,medium,catalog,group:default/data-team
+component:default/session-store-service,session-store-service,service,high,catalog,group:default/platform-team
+component:default/auth-service,auth-service,service,critical,catalog,group:default/platform-team
+component:default/config-service,config-service,service,high,catalog,group:default/platform-team
+component:default/feature-flag-service,feature-flag-service,service,medium,catalog,group:default/platform-team
+component:default/secrets-service,secrets-service,service,high,catalog,group:default/platform-team
+component:default/rate-limiter-service,rate-limiter-service,service,high,catalog,group:default/platform-team
+component:default/session-cache,session-cache,cache,critical,catalog,group:default/platform-team
+component:default/session-cache-replica,session-cache-replica,cache,high,catalog,group:default/platform-team
+component:default/rate-limit-cache,rate-limit-cache,cache,high,catalog,group:default/platform-team
+component:default/identity-db,identity-db,database,critical,catalog,group:default/platform-team
+component:default/email-queue,email-queue,queue,medium,catalog,group:default/platform-team
+component:default/payments-db,payments-db,database,critical,catalog,group:default/payments-team
+component:default/payments-db-replica,payments-db-replica,database,high,catalog,group:default/payments-team
+component:default/ledger-db,ledger-db,database,critical,catalog,group:default/payments-team
+component:default/payments-queue,payments-queue,queue,high,catalog,group:default/payments-team
+component:default/fraud-feature-store,fraud-feature-store,database,medium,catalog,group:default/payments-team
+component:default/inventory-db,inventory-db,database,critical,catalog,group:default/fulfilment-team
+component:default/orders-db,orders-db,database,critical,catalog,group:default/fulfilment-team
+component:default/orders-db-replica,orders-db-replica,database,high,catalog,group:default/fulfilment-team
+component:default/fulfilment-queue,fulfilment-queue,queue,high,catalog,group:default/fulfilment-team
+component:default/shipping-rates-cache,shipping-rates-cache,cache,medium,catalog,group:default/fulfilment-team
+component:default/search-index,search-index,search-index,high,catalog,group:default/search-team
+component:default/catalog-db,catalog-db,database,high,catalog,group:default/search-team
+component:default/query-cache,query-cache,cache,medium,catalog,group:default/search-team
+component:default/catalog-events-queue,catalog-events-queue,queue,medium,catalog,group:default/search-team
+component:default/analytics-warehouse,analytics-warehouse,database,medium,catalog,group:default/data-team
+component:default/clickstream-queue,clickstream-queue,queue,medium,catalog,group:default/data-team
+component:default/customer-db,customer-db,database,high,catalog,group:default/data-team
+component:default/metrics-store,metrics-store,database,medium,catalog,group:default/data-team
+component:default/promotions-db,promotions-db,database,medium,catalog,group:default/storefront-team
+component:default/cart-events-queue,cart-events-queue,queue,medium,catalog,group:default/storefront-team
+component:extracted/payments-service,payments service,,,extracted,
+component:extracted/payment-api,payment-api,,,extracted,
+component:extracted/paymnts-api,paymnts api,,,extracted,
+component:extracted/checkout-svc,checkout svc,,,extracted,
+component:extracted/order-api,order api,,,extracted,
+component:extracted/inv-service,inv service,,,extracted,
+component:extracted/sesh-cache,sesh cache,,,extracted,
+component:extracted/search-svc,search svc,,,extracted,

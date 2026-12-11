@@ -1,0 +1,321 @@
+id,user_identifier,title,agent,created_at
+conv-0001,u-amara-osei,promotions-service 7.3.3 release,release-assistant,2026-09-07T11:12:00Z
+conv-0002,u-yuki-tanaka,stock-sync-worker 2.28.8 release,release-assistant,2026-09-07T11:30:00Z
+conv-0003,u-oskar-nieminen,autocomplete-service 9.3.8 release,release-assistant,2026-09-07T12:01:00Z
+conv-0004,u-sofia-rossi,billing-service 1.29.6 release,release-assistant,2026-09-07T15:46:00Z
+conv-0005,u-rosa-delgado,shipping-service 8.20.5 release,release-assistant,2026-09-07T18:57:00Z
+conv-0006,u-femi-adeyemi,orders-db-replica errors,ops-assistant,2026-09-08T07:33:00Z
+conv-0007,u-rosa-delgado,secrets-service 8.27.0 release,release-assistant,2026-09-08T07:41:00Z
+conv-0008,u-priya-raman,checkout-api question,release-assistant,2026-09-08T10:15:00Z
+conv-0009,u-sofia-rossi,inventory-db latency,ops-assistant,2026-09-08T19:04:00Z
+conv-0010,u-yuki-tanaka,inventory-db errors,ops-assistant,2026-09-08T19:12:00Z
+conv-0011,u-ben-okafor,warehouse-service errors,ops-assistant,2026-09-08T19:27:00Z
+conv-0012,u-yuki-tanaka,warehouse-service alerts,ops-assistant,2026-09-08T19:46:00Z
+conv-0013,u-nadia-petrova,ranking-service latency,ops-assistant,2026-09-09T08:02:00Z
+conv-0014,u-callum-reid,product-page-service latency,ops-assistant,2026-09-09T10:02:00Z
+conv-0015,u-jonah-feld,session-cache question,ops-assistant,2026-09-09T10:30:00Z
+conv-0016,u-tomas-lindqvist,product-page-service degradation,ops-assistant,2026-09-09T10:33:00Z
+conv-0017,u-arjun-mehta,product-page-service alerts,ops-assistant,2026-09-09T10:47:00Z
+conv-0018,u-amara-osei,product-page-service alerts,ops-assistant,2026-09-09T10:55:00Z
+conv-0019,u-tomas-lindqvist,pricing-service 9.28.2 release,release-assistant,2026-09-09T11:09:00Z
+conv-0020,u-marco-bianchi,payout-worker alerts,ops-assistant,2026-09-09T13:27:00Z
+conv-0021,u-priya-raman,loyalty-service health check,ops-assistant,2026-09-09T16:06:00Z
+conv-0022,u-callum-reid,warehouse-service 8.26.5 release,release-assistant,2026-09-09T18:36:00Z
+conv-0023,u-ingrid-solberg,promotions-service errors,ops-assistant,2026-09-10T07:24:00Z
+conv-0024,u-dmitri-volkov,fraud-feature-store health check,ops-assistant,2026-09-10T08:03:00Z
+conv-0025,u-leila-haddad,payments-db topology,ops-assistant,2026-09-10T10:05:00Z
+conv-0026,u-chloe-martin,returns-service 5.14.5 release,release-assistant,2026-09-10T11:12:00Z
+conv-0027,u-tomas-lindqvist,mobile-bff 5.15.4 release,release-assistant,2026-09-10T15:00:00Z
+conv-0028,u-luis-ortega,email-queue health check,ops-assistant,2026-09-10T17:58:00Z
+conv-0029,u-marco-bianchi,refund-service 1.3.1 release,release-assistant,2026-09-10T18:37:00Z
+conv-0030,u-elif-yilmaz,feature-flag-service health check,ops-assistant,2026-09-11T08:46:00Z
+conv-0031,u-callum-reid,customer-profile-service errors,ops-assistant,2026-09-11T09:20:00Z
+conv-0032,u-callum-reid,customer-profile-service errors,ops-assistant,2026-09-11T09:25:00Z
+conv-0033,u-marco-bianchi,session-cache question,ops-assistant,2026-09-11T09:55:00Z
+conv-0034,u-arjun-mehta,customer-db errors,ops-assistant,2026-09-11T10:07:00Z
+conv-0035,u-yuki-tanaka,customer-profile-service errors,ops-assistant,2026-09-11T10:17:00Z
+conv-0036,u-sofia-rossi,customer-profile-service latency,ops-assistant,2026-09-11T10:25:00Z
+conv-0037,u-luis-ortega,catalog-api 5.6.8 release,release-assistant,2026-09-11T13:19:00Z
+conv-0038,u-sun-hee-park,ledger-db errors,ops-assistant,2026-09-11T15:58:00Z
+conv-0039,u-amara-osei,orders-db alerts,ops-assistant,2026-09-14T07:54:00Z
+conv-0040,u-tomas-lindqvist,search-api errors,ops-assistant,2026-09-14T10:17:00Z
+conv-0041,u-yuki-tanaka,shipping-service 9.13.1 release,release-assistant,2026-09-14T13:28:00Z
+conv-0042,u-ben-okafor,shipping-service labels,ops-assistant,2026-09-14T15:30:00Z
+conv-0043,u-amara-osei,autocomplete-service 5.6.5 release,release-assistant,2026-09-14T15:56:00Z
+conv-0044,u-dmitri-volkov,payouts-api 5.11.6 release,release-assistant,2026-09-14T16:35:00Z
+conv-0045,u-jonah-feld,loyalty-service errors,ops-assistant,2026-09-15T10:01:00Z
+conv-0046,u-grace-liu,catalog-api degradation,ops-assistant,2026-09-15T10:22:00Z
+conv-0047,u-sofia-rossi,etl-worker 7.10.8 release,release-assistant,2026-09-15T10:57:00Z
+conv-0048,u-marco-bianchi,loyalty-service errors,ops-assistant,2026-09-15T11:19:00Z
+conv-0049,u-amara-osei,session-cache question,release-assistant,2026-09-15T13:25:00Z
+conv-0050,u-grace-liu,account-api 3.23.2 release,release-assistant,2026-09-15T13:55:00Z
+conv-0051,u-jonah-feld,checkout-api health check,ops-assistant,2026-09-15T17:08:00Z
+conv-0052,u-sun-hee-park,payments-queue health check,ops-assistant,2026-09-16T09:29:00Z
+conv-0053,u-jonah-feld,cart-service hosting,ops-assistant,2026-09-16T10:25:00Z
+conv-0054,u-chloe-martin,order-service question,ops-assistant,2026-09-16T14:20:00Z
+conv-0055,u-femi-adeyemi,inventory-service errors,ops-assistant,2026-09-16T16:08:00Z
+conv-0056,u-elif-yilmaz,partner-portal health check,ops-assistant,2026-09-16T18:27:00Z
+conv-0057,u-femi-adeyemi,returns-service alerts,ops-assistant,2026-09-17T07:15:00Z
+conv-0058,u-arjun-mehta,fraud-feature-store errors,ops-assistant,2026-09-17T09:00:00Z
+conv-0059,u-femi-adeyemi,order-service 6.15.4 release,release-assistant,2026-09-17T09:57:00Z
+conv-0060,u-sun-hee-park,feature-flag-service degradation,ops-assistant,2026-09-17T13:17:00Z
+conv-0061,u-jonah-feld,session-cache question,ops-assistant,2026-09-17T14:15:00Z
+conv-0062,u-priya-raman,session-cache-replica latency,ops-assistant,2026-09-17T15:01:00Z
+conv-0063,u-priya-raman,account-api degradation,ops-assistant,2026-09-17T15:31:00Z
+conv-0064,u-kwame-mensah,payments-api 2.20.8 release,release-assistant,2026-09-17T15:56:00Z
+conv-0065,u-tomas-lindqvist,product-page-service 8.12.8 release,release-assistant,2026-09-17T17:06:00Z
+conv-0066,u-jonah-feld,cart-service 6.5.4 release,release-assistant,2026-09-17T17:14:00Z
+conv-0067,u-kwame-mensah,session-cache-replica health check,ops-assistant,2026-09-17T17:26:00Z
+conv-0068,u-leila-haddad,payments-api alerts,ops-assistant,2026-09-17T17:28:00Z
+conv-0069,u-leila-haddad,payments-api degradation,ops-assistant,2026-09-17T17:43:00Z
+conv-0070,u-hamid-karimi,storefront-web errors,ops-assistant,2026-09-17T18:00:00Z
+conv-0071,u-nadia-petrova,search-index latency,ops-assistant,2026-09-17T18:49:00Z
+conv-0072,u-kwame-mensah,product-page-service latency,ops-assistant,2026-09-17T18:54:00Z
+conv-0073,u-amara-osei,account-api latency,ops-assistant,2026-09-17T18:56:00Z
+conv-0074,u-kwame-mensah,account-api errors,ops-assistant,2026-09-17T19:16:00Z
+conv-0075,u-nadia-petrova,search-indexer degradation,ops-assistant,2026-09-17T19:46:00Z
+conv-0076,u-leila-haddad,search-indexer alerts,ops-assistant,2026-09-17T19:48:00Z
+conv-0077,u-oskar-nieminen,query-cache degradation,ops-assistant,2026-09-17T20:01:00Z
+conv-0078,u-hamid-karimi,config-service alerts,ops-assistant,2026-09-18T07:37:00Z
+conv-0079,u-marco-bianchi,Deploy payment-processor 3.8.1,release-assistant,2026-09-18T11:20:00Z
+conv-0080,u-chloe-martin,session-store-service errors,ops-assistant,2026-09-18T14:06:00Z
+conv-0081,u-dmitri-volkov,partner-portal alerts,ops-assistant,2026-09-18T15:10:00Z
+conv-0082,u-leila-haddad,orders-db-replica degradation,ops-assistant,2026-09-18T15:38:00Z
+conv-0083,u-sun-hee-park,partner-portal errors,ops-assistant,2026-09-18T15:40:00Z
+conv-0084,u-leila-haddad,partner-portal alerts,ops-assistant,2026-09-18T16:08:00Z
+conv-0085,u-hamid-karimi,feature-flag-service latency,ops-assistant,2026-09-18T16:19:00Z
+conv-0086,u-rosa-delgado,feature-flag-service latency,ops-assistant,2026-09-18T16:23:00Z
+conv-0087,u-hamid-karimi,payout-worker latency,ops-assistant,2026-09-18T16:34:00Z
+conv-0088,u-femi-adeyemi,feature-flag-service latency,ops-assistant,2026-09-18T16:38:00Z
+conv-0089,u-ben-okafor,orders-db-replica errors,ops-assistant,2026-09-18T16:51:00Z
+conv-0090,u-femi-adeyemi,orders-db-replica latency,ops-assistant,2026-09-18T16:54:00Z
+conv-0091,u-arjun-mehta,experiment-service 4.6.0 release,release-assistant,2026-09-18T18:43:00Z
+conv-0092,u-marco-bianchi,session-cache question,ops-assistant,2026-09-19T15:40:00Z
+conv-0093,u-ben-okafor,stock-sync-worker latency,ops-assistant,2026-09-21T07:36:00Z
+conv-0094,u-tomas-lindqvist,loyalty-service 5.1.5 release,release-assistant,2026-09-21T08:12:00Z
+conv-0095,u-arjun-mehta,stock-sync-worker degradation,ops-assistant,2026-09-21T08:17:00Z
+conv-0096,u-chloe-martin,stock-sync-worker degradation,ops-assistant,2026-09-21T08:43:00Z
+conv-0097,u-chloe-martin,shipping-rates-cache errors,ops-assistant,2026-09-21T12:16:00Z
+conv-0098,u-nadia-petrova,search-index scaling,ops-assistant,2026-09-21T13:10:00Z
+conv-0099,u-callum-reid,analytics-warehouse alerts,ops-assistant,2026-09-21T13:51:00Z
+conv-0100,u-yuki-tanaka,config-service 8.14.3 release,release-assistant,2026-09-21T16:17:00Z
+conv-0101,u-tomas-lindqvist,payments-db latency,ops-assistant,2026-09-21T18:05:00Z
+conv-0102,u-ingrid-solberg,session-cache question,ops-assistant,2026-09-22T09:30:00Z
+conv-0103,u-dmitri-volkov,ledger-service 4.26.2 release,release-assistant,2026-09-22T09:33:00Z
+conv-0104,u-priya-raman,cart-service 7.25.3 release,release-assistant,2026-09-22T11:05:00Z
+conv-0105,u-arjun-mehta,inventory-db alerts,ops-assistant,2026-09-22T12:24:00Z
+conv-0106,u-grace-liu,catalog-api 6.7.0 release,release-assistant,2026-09-22T13:13:00Z
+conv-0107,u-kwame-mensah,fraud-scorer alerts,ops-assistant,2026-09-22T15:50:00Z
+conv-0108,u-yuki-tanaka,config-service alerts,ops-assistant,2026-09-22T15:56:00Z
+conv-0109,u-priya-raman,refund-service 8.22.9 release,release-assistant,2026-09-22T16:17:00Z
+conv-0110,u-ben-okafor,account-api health check,ops-assistant,2026-09-22T17:31:00Z
+conv-0111,u-grace-liu,search-indexer alerts,ops-assistant,2026-09-22T19:01:00Z
+conv-0112,u-oskar-nieminen,search-indexer latency,ops-assistant,2026-09-22T19:43:00Z
+conv-0113,u-grace-liu,search-indexer degradation,ops-assistant,2026-09-22T20:00:00Z
+conv-0114,u-nadia-petrova,search-index degradation,ops-assistant,2026-09-22T20:14:00Z
+conv-0115,u-callum-reid,customer-db errors,ops-assistant,2026-09-23T07:14:00Z
+conv-0116,u-elif-yilmaz,Notes on payments-db,ops-assistant,2026-09-23T13:55:00Z
+conv-0117,u-luis-ortega,partner-portal 7.20.4 release,release-assistant,2026-09-23T16:05:00Z
+conv-0118,u-oskar-nieminen,research-api 6.25.5 release,release-assistant,2026-09-23T17:42:00Z
+conv-0119,u-luis-ortega,search-api alerts,ops-assistant,2026-09-24T07:14:00Z
+conv-0120,u-dmitri-volkov,search-indexer degradation,ops-assistant,2026-09-24T07:43:00Z
+conv-0121,u-grace-liu,search-indexer degradation,ops-assistant,2026-09-24T07:49:00Z
+conv-0122,u-dmitri-volkov,payments-api errors,ops-assistant,2026-09-24T10:45:00Z
+conv-0123,u-nadia-petrova,search-indexer errors,ops-assistant,2026-09-24T10:49:00Z
+conv-0124,u-jonah-feld,session-cache question,release-assistant,2026-09-24T11:05:00Z
+conv-0125,u-luis-ortega,search-index errors,ops-assistant,2026-09-24T11:18:00Z
+conv-0126,u-tomas-lindqvist,product-page-service 6.11.7 release,release-assistant,2026-09-24T11:51:00Z
+conv-0127,u-dmitri-volkov,search-api errors,ops-assistant,2026-09-24T11:56:00Z
+conv-0128,u-arjun-mehta,search-api alerts,ops-assistant,2026-09-24T12:01:00Z
+conv-0129,u-oskar-nieminen,search-api degradation,ops-assistant,2026-09-24T12:50:00Z
+conv-0130,u-oskar-nieminen,search-api degradation,ops-assistant,2026-09-24T12:59:00Z
+conv-0131,u-nadia-petrova,search-indexer 9.19.0 release,release-assistant,2026-09-24T13:01:00Z
+conv-0132,u-ingrid-solberg,fraud-feature-store errors,ops-assistant,2026-09-24T13:51:00Z
+conv-0133,u-amara-osei,cart-service rollout,release-assistant,2026-09-24T16:05:00Z
+conv-0134,u-oskar-nieminen,search-indexer 3.28.1 release,release-assistant,2026-09-25T08:18:00Z
+conv-0135,u-leila-haddad,ledger-db notes,ops-assistant,2026-09-25T09:15:00Z
+conv-0136,u-dmitri-volkov,billing-service health check,ops-assistant,2026-09-25T10:08:00Z
+conv-0137,u-rosa-delgado,config-service 9.3.4 release,release-assistant,2026-09-25T11:34:00Z
+conv-0138,u-hamid-karimi,rate-limiter-service 9.12.5 release,release-assistant,2026-09-25T13:18:00Z
+conv-0139,u-rosa-delgado,customer-profile-service 4.13.1 release,release-assistant,2026-09-25T13:40:00Z
+conv-0140,u-tomas-lindqvist,cart-service 3.23.8 release,release-assistant,2026-09-25T13:46:00Z
+conv-0141,u-femi-adeyemi,order-state-service 2.7.4 release,release-assistant,2026-09-25T14:20:00Z
+conv-0142,u-callum-reid,customer-db errors,ops-assistant,2026-09-25T14:57:00Z
+conv-0143,u-kwame-mensah,stock-sync-worker 5.25.8 release,release-assistant,2026-09-25T15:54:00Z
+conv-0144,u-hamid-karimi,config-service degradation,ops-assistant,2026-09-25T16:23:00Z
+conv-0145,u-dmitri-volkov,search-index latency,ops-assistant,2026-09-25T16:45:00Z
+conv-0146,u-kwame-mensah,config-service degradation,ops-assistant,2026-09-25T17:28:00Z
+conv-0147,u-kwame-mensah,config-service errors,ops-assistant,2026-09-25T17:31:00Z
+conv-0148,u-luis-ortega,search-index errors,ops-assistant,2026-09-25T17:43:00Z
+conv-0149,u-dmitri-volkov,pricing-service 1.23.0 release,release-assistant,2026-09-28T08:19:00Z
+conv-0150,u-femi-adeyemi,shipping-service cleanup,ops-assistant,2026-09-28T10:50:00Z
+conv-0151,u-yuki-tanaka,stock-sync-worker latency,ops-assistant,2026-09-28T16:09:00Z
+conv-0152,u-hamid-karimi,secrets-service 7.18.3 release,release-assistant,2026-09-28T17:21:00Z
+conv-0153,u-femi-adeyemi,shipping-service alerts,ops-assistant,2026-09-29T07:17:00Z
+conv-0154,u-grace-liu,payout-worker latency,ops-assistant,2026-09-29T10:22:00Z
+conv-0155,u-marco-bianchi,autocomplete-service 5.23.4 release,release-assistant,2026-09-29T10:57:00Z
+conv-0156,u-dmitri-volkov,payments-queue alerts,ops-assistant,2026-09-29T11:02:00Z
+conv-0157,u-oskar-nieminen,payments-queue degradation,ops-assistant,2026-09-29T11:27:00Z
+conv-0158,u-yuki-tanaka,inventory-service question,ops-assistant,2026-09-29T11:35:00Z
+conv-0159,u-nadia-petrova,ranking-service 7.20.7 release,release-assistant,2026-09-29T13:12:00Z
+conv-0160,u-rosa-delgado,Failover drill follow-up,ops-assistant,2026-09-29T14:40:00Z
+conv-0161,u-ben-okafor,order-service errors,ops-assistant,2026-09-29T15:44:00Z
+conv-0162,u-leila-haddad,inventory-service 4.19.3 release,release-assistant,2026-09-30T09:13:00Z
+conv-0163,u-marco-bianchi,session-cache question,release-assistant,2026-09-30T10:20:00Z
+conv-0164,u-grace-liu,Notes on search-api,ops-assistant,2026-09-30T11:45:00Z
+conv-0165,u-sun-hee-park,feature-flag-service 4.23.6 release,release-assistant,2026-09-30T15:06:00Z
+conv-0166,u-jonah-feld,loyalty-service latency,ops-assistant,2026-09-30T15:32:00Z
+conv-0167,u-amara-osei,loyalty-service degradation,ops-assistant,2026-09-30T15:33:00Z
+conv-0168,u-amara-osei,mobile-bff errors,ops-assistant,2026-09-30T15:36:00Z
+conv-0169,u-leila-haddad,ledger-db errors,ops-assistant,2026-09-30T17:32:00Z
+conv-0170,u-marco-bianchi,ledger-db degradation,ops-assistant,2026-09-30T18:23:00Z
+conv-0171,u-leila-haddad,cart-events-queue health check,ops-assistant,2026-10-01T07:50:00Z
+conv-0172,u-priya-raman,account-api 8.25.0 release,release-assistant,2026-10-01T08:18:00Z
+conv-0173,u-grace-liu,autocomplete-service 9.22.7 release,release-assistant,2026-10-01T09:34:00Z
+conv-0174,u-tomas-lindqvist,pricing-service 3.2.7 release,release-assistant,2026-10-01T10:27:00Z
+conv-0175,u-jonah-feld,warehouse-service degradation,ops-assistant,2026-10-01T14:13:00Z
+conv-0176,u-jonah-feld,Notes on session-cache,ops-assistant,2026-10-01T16:20:00Z
+conv-0177,u-oskar-nieminen,event-collector 7.20.2 release,release-assistant,2026-10-01T17:26:00Z
+conv-0178,u-femi-adeyemi,Overnight cache flush,ops-assistant,2026-10-02T08:50:00Z
+conv-0179,u-sun-hee-park,Deploy payment-processor 3.8.4,release-assistant,2026-10-02T10:40:00Z
+conv-0180,u-priya-raman,checkout-api cluster,ops-assistant,2026-10-02T11:00:00Z
+conv-0181,u-amara-osei,session-cache question,ops-assistant,2026-10-03T10:45:00Z
+conv-0182,u-amara-osei,catalog-api 9.17.3 release,release-assistant,2026-10-05T07:35:00Z
+conv-0183,u-amara-osei,promotions-service health check,ops-assistant,2026-10-05T09:10:00Z
+conv-0184,u-luis-ortega,Reindex capacity,release-assistant,2026-10-05T09:45:00Z
+conv-0185,u-arjun-mehta,payments-db-replica alerts,ops-assistant,2026-10-05T09:55:00Z
+conv-0186,u-jonah-feld,loyalty-engine degradation,ops-assistant,2026-10-05T13:12:00Z
+conv-0187,u-dmitri-volkov,payout-worker health check,ops-assistant,2026-10-05T13:30:00Z
+conv-0188,u-amara-osei,checkout-api release,release-assistant,2026-10-05T14:10:00Z
+conv-0189,u-rosa-delgado,rate-limit-cache alerts,ops-assistant,2026-10-06T08:10:00Z
+conv-0190,u-leila-haddad,payments-db-replica errors,ops-assistant,2026-10-06T08:15:00Z
+conv-0191,u-kwame-mensah,secrets-service errors,ops-assistant,2026-10-06T08:45:00Z
+conv-0192,u-elif-yilmaz,experiment-service 5.8.7 release,release-assistant,2026-10-06T13:05:00Z
+conv-0193,u-priya-raman,ledger-service 2.10.3 release,release-assistant,2026-10-06T14:41:00Z
+conv-0194,u-marco-bianchi,Point payments-api reads at the payments-db primary,ops-assistant,2026-10-06T15:05:00Z
+conv-0195,u-arjun-mehta,order-service health check,ops-assistant,2026-10-06T15:26:00Z
+conv-0196,u-femi-adeyemi,order-service 1.14.6 release,release-assistant,2026-10-06T16:36:00Z
+conv-0197,u-sun-hee-park,partner-portal health check,ops-assistant,2026-10-06T18:52:00Z
+conv-0198,u-grace-liu,search-indexer 2.16.4 release,release-assistant,2026-10-06T18:57:00Z
+conv-0199,u-priya-raman,account-api health check,ops-assistant,2026-10-07T07:39:00Z
+conv-0200,u-tomas-lindqvist,Notes on checkout-api,ops-assistant,2026-10-07T10:10:00Z
+conv-0201,u-marco-bianchi,session-cache question,ops-assistant,2026-10-07T13:35:00Z
+conv-0202,u-arjun-mehta,research-api 3.21.2 release,release-assistant,2026-10-07T14:01:00Z
+conv-0203,u-hamid-karimi,etl-worker 7.15.5 release,release-assistant,2026-10-07T14:07:00Z
+conv-0204,u-nadia-petrova,catalog-api 3.16.3 release,release-assistant,2026-10-08T08:27:00Z
+conv-0205,u-marco-bianchi,payments-queue health check,ops-assistant,2026-10-08T11:00:00Z
+conv-0206,u-nadia-petrova,search-indexer 2.22.3 release,release-assistant,2026-10-08T13:08:00Z
+conv-0207,u-sofia-rossi,Payments questions,ops-assistant,2026-10-08T13:20:00Z
+conv-0208,u-femi-adeyemi,order-service 3.23.7 release,release-assistant,2026-10-08T13:49:00Z
+conv-0209,u-amara-osei,product-page-service latency,ops-assistant,2026-10-08T14:54:00Z
+conv-0210,u-jonah-feld,product-page-service alerts,ops-assistant,2026-10-08T15:22:00Z
+conv-0211,u-amara-osei,product-page-service latency,ops-assistant,2026-10-08T15:47:00Z
+conv-0212,u-grace-liu,order-service 7.17.5 release,release-assistant,2026-10-08T16:57:00Z
+conv-0213,u-oskar-nieminen,search-index errors,ops-assistant,2026-10-08T17:27:00Z
+conv-0214,u-jonah-feld,cart-service 3.12.5 release,release-assistant,2026-10-08T17:49:00Z
+conv-0215,u-grace-liu,shipping-rates-cache health check,ops-assistant,2026-10-08T18:31:00Z
+conv-0216,u-callum-reid,customer-profile-service 2.18.9 release,release-assistant,2026-10-09T08:39:00Z
+conv-0217,u-leila-haddad,Deploy payout-worker 2.1.0,release-assistant,2026-10-09T09:50:00Z
+conv-0218,u-ben-okafor,stock-sync-worker 1.17.4 release,release-assistant,2026-10-09T13:22:00Z
+conv-0219,u-tomas-lindqvist,checkout-api deploy target,release-assistant,2026-10-09T15:20:00Z
+conv-0220,u-elif-yilmaz,customer-profile-service alerts,ops-assistant,2026-10-09T15:24:00Z
+conv-0221,u-priya-raman,cart-service 8.30.7 release,release-assistant,2026-10-09T16:09:00Z
+conv-0222,u-rosa-delgado,session-cache question,ops-assistant,2026-10-09T16:10:00Z
+conv-0223,u-jonah-feld,pricing-service latency,ops-assistant,2026-10-12T07:26:00Z
+conv-0224,u-luis-ortega,autocomplete-service 1.10.2 release,release-assistant,2026-10-12T08:11:00Z
+conv-0225,u-kwame-mensah,inventory-service 6.5.3 release,release-assistant,2026-10-12T08:28:00Z
+conv-0226,u-priya-raman,checkout-api release,release-assistant,2026-10-12T10:30:00Z
+conv-0227,u-yuki-tanaka,Notes on inventory-service,release-assistant,2026-10-12T14:30:00Z
+conv-0228,u-marco-bianchi,Payments questions,release-assistant,2026-10-13T09:10:00Z
+conv-0229,u-jonah-feld,mobile-bff health check,ops-assistant,2026-10-13T09:47:00Z
+conv-0230,u-yuki-tanaka,promotions-db health check,ops-assistant,2026-10-13T12:56:00Z
+conv-0231,u-yuki-tanaka,search-index errors,ops-assistant,2026-10-13T16:48:00Z
+conv-0232,u-ingrid-solberg,shipping-rates-cache health check,ops-assistant,2026-10-13T17:39:00Z
+conv-0233,u-kwame-mensah,payments-db alerts,ops-assistant,2026-10-13T18:09:00Z
+conv-0234,u-yuki-tanaka,stock-sync-worker 5.8.2 release,release-assistant,2026-10-14T07:28:00Z
+conv-0235,u-dmitri-volkov,payouts-api 8.25.7 release,release-assistant,2026-10-14T07:59:00Z
+conv-0236,u-amara-osei,checkout-api errors during the morning peak,ops-assistant,2026-10-14T09:14:00Z
+conv-0237,u-jonah-feld,cart-service errors during the morning peak,ops-assistant,2026-10-14T09:22:00Z
+conv-0238,u-chloe-martin,order-service errors during the morning peak,ops-assistant,2026-10-14T09:33:00Z
+conv-0239,u-marco-bianchi,session-cache question,ops-assistant,2026-10-14T09:40:00Z
+conv-0240,u-kwame-mensah,session-cache memory pressure,ops-assistant,2026-10-14T10:02:00Z
+conv-0241,u-leila-haddad,payment-processor 1.6.1 release,release-assistant,2026-10-14T18:59:00Z
+conv-0242,u-ben-okafor,inventory-service release,release-assistant,2026-10-15T10:40:00Z
+conv-0243,u-dmitri-volkov,ledger-service 3.15.8 release,release-assistant,2026-10-15T13:39:00Z
+conv-0244,u-grace-liu,reporting-service 8.15.4 release,release-assistant,2026-10-15T14:28:00Z
+conv-0245,u-ben-okafor,shipping-service 4.27.8 release,release-assistant,2026-10-16T08:19:00Z
+conv-0246,u-dmitri-volkov,payments-db region move,release-assistant,2026-10-16T08:30:00Z
+conv-0247,u-ben-okafor,carrier-gateway 9.1.5 release,release-assistant,2026-10-16T08:37:00Z
+conv-0248,u-ingrid-solberg,session-store-service 1.2.3 release,release-assistant,2026-10-16T08:52:00Z
+conv-0249,u-marco-bianchi,payments-db latency,ops-assistant,2026-10-16T13:59:00Z
+conv-0250,u-dmitri-volkov,payments-db errors,ops-assistant,2026-10-16T14:22:00Z
+conv-0251,u-sun-hee-park,Notes on refund-service,release-assistant,2026-10-19T09:05:00Z
+conv-0252,u-ben-okafor,payout-worker latency,ops-assistant,2026-10-19T10:01:00Z
+conv-0253,u-ingrid-solberg,identity-db health check,ops-assistant,2026-10-19T10:26:00Z
+conv-0254,u-oskar-nieminen,search-api 5.28.6 release,release-assistant,2026-10-19T10:39:00Z
+conv-0255,u-leila-haddad,ledger-db alerts,ops-assistant,2026-10-19T14:49:00Z
+conv-0256,u-sun-hee-park,ledger-db alerts,ops-assistant,2026-10-19T15:35:00Z
+conv-0257,u-leila-haddad,ledger-db degradation,ops-assistant,2026-10-19T15:51:00Z
+conv-0258,u-ingrid-solberg,secrets-service 5.19.8 release,release-assistant,2026-10-19T16:32:00Z
+conv-0259,u-amara-osei,product-page-service errors,ops-assistant,2026-10-20T07:09:00Z
+conv-0260,u-yuki-tanaka,order-service 4.20.0 release,release-assistant,2026-10-20T09:01:00Z
+conv-0261,u-sun-hee-park,payments-db degradation,ops-assistant,2026-10-20T09:18:00Z
+conv-0262,u-yuki-tanaka,warehouse-service 2.6.9 release,release-assistant,2026-10-20T09:27:00Z
+conv-0263,u-dmitri-volkov,payments-db latency,ops-assistant,2026-10-20T10:24:00Z
+conv-0264,u-kwame-mensah,order-state-service 1.6.5 release,release-assistant,2026-10-20T13:41:00Z
+conv-0265,u-leila-haddad,admin-portal alerts,ops-assistant,2026-10-20T14:02:00Z
+conv-0266,u-yuki-tanaka,inventory-service migration,ops-assistant,2026-10-20T14:05:00Z
+conv-0267,u-hamid-karimi,admin-portal latency,ops-assistant,2026-10-20T14:47:00Z
+conv-0268,u-priya-raman,admin-portal degradation,ops-assistant,2026-10-20T15:01:00Z
+conv-0269,u-yuki-tanaka,order-state-service 8.4.0 release,release-assistant,2026-10-20T15:18:00Z
+conv-0270,u-rosa-delgado,analytics-warehouse alerts,ops-assistant,2026-10-21T09:07:00Z
+conv-0271,u-jonah-feld,session-cache question,ops-assistant,2026-10-21T09:40:00Z
+conv-0272,u-chloe-martin,stock-sync-worker 8.24.4 release,release-assistant,2026-10-21T10:17:00Z
+conv-0273,u-marco-bianchi,etl-worker 5.14.5 release,release-assistant,2026-10-21T12:30:00Z
+conv-0274,u-dmitri-volkov,ledger-db maintenance,release-assistant,2026-10-21T13:40:00Z
+conv-0275,u-elif-yilmaz,reporting-service 7.18.3 release,release-assistant,2026-10-21T14:02:00Z
+conv-0276,u-elif-yilmaz,etl-worker 2.26.8 release,release-assistant,2026-10-21T14:54:00Z
+conv-0277,u-callum-reid,Payments questions,ops-assistant,2026-10-21T15:45:00Z
+conv-0278,u-sofia-rossi,etl-worker health check,ops-assistant,2026-10-21T16:07:00Z
+conv-0279,u-ben-okafor,auth-service 8.5.5 release,release-assistant,2026-10-21T17:10:00Z
+conv-0280,u-luis-ortega,search-indexer 6.25.5 release,release-assistant,2026-10-22T09:15:00Z
+conv-0281,u-chloe-martin,inventory-service health check,ops-assistant,2026-10-22T14:01:00Z
+conv-0282,u-chloe-martin,auth-service 9.8.4 release,release-assistant,2026-10-22T17:51:00Z
+conv-0283,u-ingrid-solberg,rate-limiter-service errors,ops-assistant,2026-10-22T18:27:00Z
+conv-0284,u-ben-okafor,inventory-service release,release-assistant,2026-10-23T10:12:00Z
+conv-0285,u-callum-reid,catalog-api health check,ops-assistant,2026-10-23T15:39:00Z
+conv-0286,u-priya-raman,loyalty-service 2.29.4 release,release-assistant,2026-10-23T17:56:00Z
+conv-0287,u-marco-bianchi,session-cache question,ops-assistant,2026-10-26T11:10:00Z
+conv-0288,u-jonah-feld,promotions-db health check,ops-assistant,2026-10-26T12:38:00Z
+conv-0289,u-femi-adeyemi,order-state-service health check,ops-assistant,2026-10-26T13:44:00Z
+conv-0290,u-arjun-mehta,event-collector 7.7.4 release,release-assistant,2026-10-26T15:22:00Z
+conv-0291,u-chloe-martin,shipping-service 7.18.3 release,release-assistant,2026-10-26T18:08:00Z
+conv-0292,u-dmitri-volkov,billing-service 7.18.6 release,release-assistant,2026-10-27T07:03:00Z
+conv-0293,u-priya-raman,pricing-service errors,ops-assistant,2026-10-27T09:36:00Z
+conv-0294,u-dmitri-volkov,refund-service 6.10.3 release,release-assistant,2026-10-27T11:01:00Z
+conv-0295,u-amara-osei,warehouse-service alerts,ops-assistant,2026-10-27T13:24:00Z
+conv-0296,u-oskar-nieminen,search-api question,ops-assistant,2026-10-27T13:50:00Z
+conv-0297,u-priya-raman,promotions-db alerts,ops-assistant,2026-10-27T14:02:00Z
+conv-0298,u-hamid-karimi,rate-limit-cache alerts,ops-assistant,2026-10-27T15:57:00Z
+conv-0299,u-amara-osei,order-service 7.30.2 release,release-assistant,2026-10-28T08:12:00Z
+conv-0300,u-marco-bianchi,payments-api 1.18.5 release,release-assistant,2026-10-28T11:23:00Z
+conv-0301,u-priya-raman,storefront-web errors,ops-assistant,2026-10-28T11:38:00Z
+conv-0302,u-amara-osei,storefront-web latency,ops-assistant,2026-10-28T12:14:00Z
+conv-0303,u-sofia-rossi,reporting-service 9.10.5 release,release-assistant,2026-10-28T15:46:00Z
+conv-0304,u-jonah-feld,session-cache question,ops-assistant,2026-10-28T16:30:00Z
+conv-0305,u-sofia-rossi,etl-worker 7.2.2 release,release-assistant,2026-10-28T17:46:00Z
+conv-0306,u-rosa-delgado,config-service health check,ops-assistant,2026-10-28T17:53:00Z
+conv-0307,u-elif-yilmaz,cart-service 3.22.9 release,release-assistant,2026-10-29T08:31:00Z
+conv-0308,u-jonah-feld,loyalty-service errors,ops-assistant,2026-10-29T09:41:00Z
+conv-0309,u-priya-raman,pricing-service 3.10.6 release,release-assistant,2026-10-29T09:49:00Z
+conv-0310,u-leila-haddad,fraud-feature-store degradation,ops-assistant,2026-10-29T13:45:00Z
+conv-0311,u-nadia-petrova,search-index health check,ops-assistant,2026-10-30T07:45:00Z
+conv-0312,u-jonah-feld,checkout-api health check,ops-assistant,2026-10-30T07:49:00Z
+conv-0313,u-kwame-mensah,metrics-store degradation,ops-assistant,2026-10-30T09:10:00Z
+conv-0314,u-hamid-karimi,session-cache question,ops-assistant,2026-10-30T10:15:00Z
+conv-0315,u-chloe-martin,stock-sync-worker degradation,ops-assistant,2026-10-30T10:58:00Z
+conv-0316,u-hamid-karimi,auth-service 6.20.4 release,release-assistant,2026-10-30T13:37:00Z
+conv-0317,u-leila-haddad,inventory-service alerts,ops-assistant,2026-10-30T15:36:00Z
+conv-0318,u-oskar-nieminen,inventory-service alerts,ops-assistant,2026-10-30T16:17:00Z
+conv-0319,u-jonah-feld,pricing-service 5.4.4 release,release-assistant,2026-10-30T16:23:00Z
+conv-0320,u-grace-liu,partner-portal 2.25.3 release,release-assistant,2026-10-30T18:41:00Z

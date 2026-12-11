@@ -416,6 +416,38 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "agent-memory",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/component_dependencies.csv",
+          "sample-data/components.csv",
+          "sample-data/conversations.csv",
+          "sample-data/fact_contradictions.csv",
+          "sample-data/facts.csv",
+          "sample-data/incident_components.csv",
+          "sample-data/incidents.csv",
+          "sample-data/message_mentions.csv",
+          "sample-data/messages.csv",
+          "sample-data/preferences.csv",
+          "sample-data/reasoning_steps.csv",
+          "sample-data/reasoning_traces.csv",
+          "sample-data/same_as.csv",
+          "sample-data/step_components.csv",
+          "sample-data/step_incidents.csv",
+          "sample-data/step_recalls.csv",
+          "sample-data/teams.csv",
+          "sample-data/users.csv",
+          "human_description.md",
+          "LIBRARY_MAPPING.md",
+          "QUERIES.cypher",
+          "SETUP.md",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }
