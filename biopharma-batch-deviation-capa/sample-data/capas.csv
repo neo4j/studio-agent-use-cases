@@ -1,0 +1,26 @@
+capaId,title,status,openedAt,closedAt,effective
+CAPA-25-001,Repair equipment fault and update the preventive maintenance plan,closed,2025-02-20T10:00:00Z,2025-03-29T13:00:00Z,true
+CAPA-25-002,Rebalance centrifuge CF-02 bowl and replace vibration sensor,closed,2025-04-13T11:00:00Z,2025-06-07T14:00:00Z,true
+CAPA-25-003,Reject polysorbate 80 lot and assess batches that used it,closed,2025-05-30T04:00:00Z,2025-07-22T07:00:00Z,true
+CAPA-25-004,Quarantine and test remaining media filtration capsules of the lot,closed,2025-06-11T12:00:00Z,2025-07-19T15:00:00Z,true
+CAPA-25-005,Repair equipment fault and update the preventive maintenance plan,effectiveness check,2025-06-15T04:00:00Z,,
+CAPA-25-006,Replace pH probe and add base-addition interlock on BR-106,closed,2025-07-02T05:00:00Z,2025-09-06T08:00:00Z,true
+CAPA-25-007,Review Protein A loading and elution practice,closed,2025-07-22T05:00:00Z,2025-09-25T08:00:00Z,false
+CAPA-25-008,Replace centrifuge CF-02 spindle bearing and add vibration trending,closed,2025-09-08T01:00:00Z,2025-11-26T04:00:00Z,true
+CAPA-25-009,Retrain operators on the batch record instruction,closed,2025-09-11T11:00:00Z,2025-10-19T14:00:00Z,true
+CAPA-25-010,Repair equipment fault and update the preventive maintenance plan,closed,2025-10-09T10:00:00Z,2025-11-15T13:00:00Z,true
+CAPA-25-011,Recalibrate temperature probes and tighten alarm limits on production bioreactors,closed,2025-11-18T01:00:00Z,2026-02-03T04:00:00Z,true
+CAPA-26-001,Revise viral filtration pressure alarm and retrain operators,effectiveness check,2026-01-07T22:00:00Z,,
+CAPA-26-002,Retrain operators on the batch record instruction,closed,2026-01-16T05:00:00Z,2026-02-23T08:00:00Z,true
+CAPA-26-003,Replace feed pump on UF-02 and add preventive maintenance task,closed,2026-02-02T05:00:00Z,2026-04-09T08:00:00Z,true
+CAPA-26-004,Retrain operators on the batch record instruction,closed,2026-02-04T05:00:00Z,2026-03-14T08:00:00Z,true
+CAPA-26-005,Repair equipment fault and update the preventive maintenance plan,closed,2026-02-12T04:00:00Z,2026-03-21T07:00:00Z,true
+CAPA-26-006,Revise media preparation vessel cleaning cycle,closed,2026-02-25T18:00:00Z,2026-04-17T21:00:00Z,true
+CAPA-26-007,Add expiry-date check to bulk container labelling,closed,2026-03-07T09:00:00Z,2026-04-03T12:00:00Z,true
+CAPA-26-008,Requalify biosafety cabinet airflow and increase monitoring,closed,2026-03-22T06:00:00Z,2026-05-08T09:00:00Z,true
+CAPA-26-009,Revise formulation vessel cleaning cycle,closed,2026-04-07T21:00:00Z,2026-06-03T00:00:00Z,true
+CAPA-26-010,Replace Protein A resin in column PA-03 and requalify the column,in progress,2026-05-04T00:00:00Z,,
+CAPA-26-011,Retrain operators on the batch record instruction,effectiveness check,2026-06-13T11:00:00Z,,
+CAPA-26-012,Reject secondary depth filter lot and assess batches that used it,closed,2026-07-19T10:00:00Z,2026-09-03T13:00:00Z,true
+CAPA-26-013,Return feed concentrate lot to supplier,cancelled,2026-07-20T04:00:00Z,,
+CAPA-26-014,Assess batches made with the suspect feed concentrate lot,open,2026-07-24T04:00:00Z,,

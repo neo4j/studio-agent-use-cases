@@ -443,6 +443,40 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "biopharma-batch-deviation-capa",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/attribute_impacts.csv",
+          "sample-data/attributes.csv",
+          "sample-data/batches.csv",
+          "sample-data/capa_deviations.csv",
+          "sample-data/capa_equipment.csv",
+          "sample-data/capa_steps.csv",
+          "sample-data/capas.csv",
+          "sample-data/deviation_batches.csv",
+          "sample-data/deviation_steps.csv",
+          "sample-data/deviations.csv",
+          "sample-data/equipment.csv",
+          "sample-data/materials.csv",
+          "sample-data/process_steps.csv",
+          "sample-data/recipes.csv",
+          "sample-data/root_cause_attributes.csv",
+          "sample-data/root_cause_equipment.csv",
+          "sample-data/root_cause_materials.csv",
+          "sample-data/step_equipment.csv",
+          "sample-data/step_inputs.csv",
+          "sample-data/step_outputs.csv",
+          "sample-data/step_parameters.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

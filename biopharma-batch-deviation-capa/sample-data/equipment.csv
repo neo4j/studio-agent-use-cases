@@ -1,0 +1,83 @@
+equipmentId,name,kind
+TH-01,Vial thawing system,thawing system
+TH-02,Vial thawing system,thawing system
+BSC-01,Class II biosafety cabinet,biosafety cabinet
+BSC-02,Class II biosafety cabinet,biosafety cabinet
+INC-01,Shaking CO2 incubator,incubator
+INC-02,Shaking CO2 incubator,incubator
+INC-03,Shaking CO2 incubator,incubator
+INC-04,Shaking CO2 incubator,incubator
+INC-05,Shaking CO2 incubator,incubator
+INC-06,Shaking CO2 incubator,incubator
+RK-01,50 L rocker bioreactor,bioreactor
+RK-02,50 L rocker bioreactor,bioreactor
+RK-03,50 L rocker bioreactor,bioreactor
+RK-04,50 L rocker bioreactor,bioreactor
+SBR-201,500 L seed bioreactor,seed bioreactor
+SBR-202,500 L seed bioreactor,seed bioreactor
+SBR-203,500 L seed bioreactor,seed bioreactor
+SBR-204,500 L seed bioreactor,seed bioreactor
+BR-101,2000 L production bioreactor,production bioreactor
+BR-102,2000 L production bioreactor,production bioreactor
+BR-103,2000 L production bioreactor,production bioreactor
+BR-104,2000 L production bioreactor,production bioreactor
+BR-105,2000 L production bioreactor,production bioreactor
+BR-106,2000 L production bioreactor,production bioreactor
+BR-107,2000 L production bioreactor,production bioreactor
+BR-108,2000 L production bioreactor,production bioreactor
+CF-01,Disc-stack harvest centrifuge,centrifuge
+CF-02,Disc-stack harvest centrifuge,centrifuge
+CF-03,Disc-stack harvest centrifuge,centrifuge
+DF-01,Depth filtration skid,filtration skid
+DF-02,Depth filtration skid,filtration skid
+DF-03,Depth filtration skid,filtration skid
+CS-01,Process chromatography system,preparative chromatography system
+CS-02,Process chromatography system,preparative chromatography system
+CS-03,Process chromatography system,preparative chromatography system
+CS-04,Process chromatography system,preparative chromatography system
+PA-01,Protein A chromatography column,chromatography column
+PA-02,Protein A chromatography column,chromatography column
+PA-03,Protein A chromatography column,chromatography column
+PA-04,Protein A chromatography column,chromatography column
+PA-05,Protein A chromatography column,chromatography column
+CX-01,Cation exchange chromatography column,chromatography column
+CX-02,Cation exchange chromatography column,chromatography column
+CX-03,Cation exchange chromatography column,chromatography column
+CX-04,Cation exchange chromatography column,chromatography column
+AX-01,Anion exchange chromatography column,chromatography column
+AX-02,Anion exchange chromatography column,chromatography column
+AX-03,Anion exchange chromatography column,chromatography column
+AX-04,Anion exchange chromatography column,chromatography column
+VI-01,Viral inactivation vessel,mixing vessel
+VI-02,Viral inactivation vessel,mixing vessel
+VI-03,Viral inactivation vessel,mixing vessel
+VF-01,Viral filtration skid,filtration skid
+VF-02,Viral filtration skid,filtration skid
+VF-03,Viral filtration skid,filtration skid
+UF-01,Tangential flow filtration system,tangential flow filtration system
+UF-02,Tangential flow filtration system,tangential flow filtration system
+UF-03,Tangential flow filtration system,tangential flow filtration system
+FV-01,Formulation vessel,mixing vessel
+FV-02,Formulation vessel,mixing vessel
+FV-03,Formulation vessel,mixing vessel
+BF-01,Bulk drug substance filling station,filling station
+BF-02,Bulk drug substance filling station,filling station
+HPLC-01,Analytical HPLC system,analytical chromatography system
+HPLC-02,Analytical HPLC system,analytical chromatography system
+HPLC-03,Analytical HPLC system,analytical chromatography system
+HPLC-04,Analytical HPLC system,analytical chromatography system
+MP-01,Media preparation vessel,mixing vessel
+MP-02,Media preparation vessel,mixing vessel
+MP-03,Media preparation vessel,mixing vessel
+MP-04,Media preparation vessel,mixing vessel
+BP-01,Buffer preparation vessel,mixing vessel
+BP-02,Buffer preparation vessel,mixing vessel
+BP-03,Buffer preparation vessel,mixing vessel
+BP-04,Buffer preparation vessel,mixing vessel
+SF-01,Sterile filtration skid,filtration skid
+SF-02,Sterile filtration skid,filtration skid
+SF-03,Sterile filtration skid,filtration skid
+SF-04,Sterile filtration skid,filtration skid
+CC-01,Automated cell counter,cell counter
+CC-02,Automated cell counter,cell counter
+CC-03,Automated cell counter,cell counter

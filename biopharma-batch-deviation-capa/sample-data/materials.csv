@@ -1,0 +1,500 @@
+materialId,name,materialCode,kind
+AAC-L001,Acetic acid,RM-1203,raw material
+AAC-L002,Acetic acid,RM-1203,raw material
+AAC-L003,Acetic acid,RM-1203,raw material
+AAC-L004,Acetic acid,RM-1203,raw material
+BUF25-01,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF25-02,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF25-03,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF25-04,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF25-05,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF25-06,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF25-07,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF25-08,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF26-01,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF26-02,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF26-03,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF26-04,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+BUF26-05,Protein A elution buffer,IM-BUF-PAE,process intermediate material
+CDM-L001,Chemically defined medium powder,RM-1002,raw material
+CDM-L002,Chemically defined medium powder,RM-1002,raw material
+CDM-L003,Chemically defined medium powder,RM-1002,raw material
+CDM-L004,Chemically defined medium powder,RM-1002,raw material
+CDM-L005,Chemically defined medium powder,RM-1002,raw material
+CDM-L006,Chemically defined medium powder,RM-1002,raw material
+DSL25-001,XB-217 drug substance,FG-217-DS,material product
+DSL25-002,XB-305 drug substance,FG-305-DS,material product
+DSL25-003,XB-217 drug substance,FG-217-DS,material product
+DSL25-004,XB-305 drug substance,FG-305-DS,material product
+DSL25-005,XB-217 drug substance,FG-217-DS,material product
+DSL25-006,XB-217 drug substance,FG-217-DS,material product
+DSL25-007,XB-217 drug substance,FG-217-DS,material product
+DSL25-008,XB-305 drug substance,FG-305-DS,material product
+DSL25-009,XB-305 drug substance,FG-305-DS,material product
+DSL25-010,XB-217 drug substance,FG-217-DS,material product
+DSL25-011,XB-217 drug substance,FG-217-DS,material product
+DSL25-012,XB-217 drug substance,FG-217-DS,material product
+DSL25-013,XB-217 drug substance,FG-217-DS,material product
+DSL25-014,XB-217 drug substance,FG-217-DS,material product
+DSL25-015,XB-217 drug substance,FG-217-DS,material product
+DSL25-016,XB-217 drug substance,FG-217-DS,material product
+DSL25-017,XB-217 drug substance,FG-217-DS,material product
+DSL25-018,XB-305 drug substance,FG-305-DS,material product
+DSL25-019,XB-217 drug substance,FG-217-DS,material product
+DSL25-020,XB-217 drug substance,FG-217-DS,material product
+DSL25-021,XB-305 drug substance,FG-305-DS,material product
+DSL25-022,XB-217 drug substance,FG-217-DS,material product
+DSL25-023,XB-217 drug substance,FG-217-DS,material product
+DSL25-024,XB-217 drug substance,FG-217-DS,material product
+DSL25-025,XB-217 drug substance,FG-217-DS,material product
+DSL25-026,XB-305 drug substance,FG-305-DS,material product
+DSL25-027,XB-217 drug substance,FG-217-DS,material product
+DSL25-028,XB-305 drug substance,FG-305-DS,material product
+DSL25-029,XB-305 drug substance,FG-305-DS,material product
+DSL25-030,XB-217 drug substance,FG-217-DS,material product
+DSL25-031,XB-217 drug substance,FG-217-DS,material product
+DSL25-032,XB-305 drug substance,FG-305-DS,material product
+DSL25-033,XB-217 drug substance,FG-217-DS,material product
+DSL25-034,XB-217 drug substance,FG-217-DS,material product
+DSL25-035,XB-305 drug substance,FG-305-DS,material product
+DSL25-036,XB-217 drug substance,FG-217-DS,material product
+DSL25-037,XB-305 drug substance,FG-305-DS,material product
+DSL25-038,XB-305 drug substance,FG-305-DS,material product
+DSL25-039,XB-217 drug substance,FG-217-DS,material product
+DSL25-040,XB-217 drug substance,FG-217-DS,material product
+DSL25-041,XB-217 drug substance,FG-217-DS,material product
+DSL25-042,XB-217 drug substance,FG-217-DS,material product
+DSL25-043,XB-217 drug substance,FG-217-DS,material product
+DSL25-044,XB-305 drug substance,FG-305-DS,material product
+DSL25-045,XB-305 drug substance,FG-305-DS,material product
+DSL25-046,XB-217 drug substance,FG-217-DS,material product
+DSL25-047,XB-305 drug substance,FG-305-DS,material product
+DSL25-048,XB-217 drug substance,FG-217-DS,material product
+DSL25-049,XB-305 drug substance,FG-305-DS,material product
+DSL25-050,XB-217 drug substance,FG-217-DS,material product
+DSL25-051,XB-305 drug substance,FG-305-DS,material product
+DSL25-052,XB-217 drug substance,FG-217-DS,material product
+DSL25-053,XB-217 drug substance,FG-217-DS,material product
+DSL25-054,XB-217 drug substance,FG-217-DS,material product
+DSL25-055,XB-305 drug substance,FG-305-DS,material product
+DSL25-056,XB-217 drug substance,FG-217-DS,material product
+DSL25-057,XB-217 drug substance,FG-217-DS,material product
+DSL25-058,XB-305 drug substance,FG-305-DS,material product
+DSL25-059,XB-305 drug substance,FG-305-DS,material product
+DSL25-060,XB-217 drug substance,FG-217-DS,material product
+DSL25-061,XB-217 drug substance,FG-217-DS,material product
+DSL25-062,XB-217 drug substance,FG-217-DS,material product
+DSL25-063,XB-217 drug substance,FG-217-DS,material product
+DSL25-064,XB-217 drug substance,FG-217-DS,material product
+DSL25-065,XB-217 drug substance,FG-217-DS,material product
+DSL25-066,XB-217 drug substance,FG-217-DS,material product
+DSL25-067,XB-217 drug substance,FG-217-DS,material product
+DSL25-068,XB-217 drug substance,FG-217-DS,material product
+DSL25-069,XB-305 drug substance,FG-305-DS,material product
+DSL25-070,XB-217 drug substance,FG-217-DS,material product
+DSL25-071,XB-305 drug substance,FG-305-DS,material product
+DSL25-072,XB-217 drug substance,FG-217-DS,material product
+DSL25-073,XB-217 drug substance,FG-217-DS,material product
+DSL25-074,XB-217 drug substance,FG-217-DS,material product
+DSL25-075,XB-305 drug substance,FG-305-DS,material product
+DSL25-076,XB-305 drug substance,FG-305-DS,material product
+DSL25-077,XB-217 drug substance,FG-217-DS,material product
+DSL25-078,XB-217 drug substance,FG-217-DS,material product
+DSL25-079,XB-217 drug substance,FG-217-DS,material product
+DSL25-080,XB-217 drug substance,FG-217-DS,material product
+DSL25-081,XB-217 drug substance,FG-217-DS,material product
+DSL25-082,XB-217 drug substance,FG-217-DS,material product
+DSL25-083,XB-305 drug substance,FG-305-DS,material product
+DSL25-084,XB-305 drug substance,FG-305-DS,material product
+DSL25-085,XB-217 drug substance,FG-217-DS,material product
+DSL25-086,XB-217 drug substance,FG-217-DS,material product
+DSL25-087,XB-217 drug substance,FG-217-DS,material product
+DSL25-088,XB-217 drug substance,FG-217-DS,material product
+DSL25-089,XB-305 drug substance,FG-305-DS,material product
+DSL25-090,XB-217 drug substance,FG-217-DS,material product
+DSL25-091,XB-217 drug substance,FG-217-DS,material product
+DSL25-092,XB-217 drug substance,FG-217-DS,material product
+DSL25-093,XB-305 drug substance,FG-305-DS,material product
+DSL25-094,XB-217 drug substance,FG-217-DS,material product
+DSL26-001,XB-305 drug substance,FG-305-DS,material product
+DSL26-002,XB-217 drug substance,FG-217-DS,material product
+DSL26-003,XB-305 drug substance,FG-305-DS,material product
+DSL26-004,XB-217 drug substance,FG-217-DS,material product
+DSL26-005,XB-305 drug substance,FG-305-DS,material product
+DSL26-006,XB-305 drug substance,FG-305-DS,material product
+DSL26-007,XB-217 drug substance,FG-217-DS,material product
+DSL26-008,XB-305 drug substance,FG-305-DS,material product
+DSL26-009,XB-217 drug substance,FG-217-DS,material product
+DSL26-010,XB-217 drug substance,FG-217-DS,material product
+DSL26-011,XB-217 drug substance,FG-217-DS,material product
+DSL26-012,XB-217 drug substance,FG-217-DS,material product
+DSL26-013,XB-217 drug substance,FG-217-DS,material product
+DSL26-014,XB-217 drug substance,FG-217-DS,material product
+DSL26-015,XB-217 drug substance,FG-217-DS,material product
+DSL26-016,XB-305 drug substance,FG-305-DS,material product
+DSL26-017,XB-217 drug substance,FG-217-DS,material product
+DSL26-018,XB-217 drug substance,FG-217-DS,material product
+DSL26-019,XB-217 drug substance,FG-217-DS,material product
+DSL26-020,XB-305 drug substance,FG-305-DS,material product
+DSL26-021,XB-305 drug substance,FG-305-DS,material product
+DSL26-022,XB-217 drug substance,FG-217-DS,material product
+DSL26-023,XB-217 drug substance,FG-217-DS,material product
+DSL26-024,XB-217 drug substance,FG-217-DS,material product
+DSL26-025,XB-217 drug substance,FG-217-DS,material product
+DSL26-026,XB-217 drug substance,FG-217-DS,material product
+DSL26-027,XB-217 drug substance,FG-217-DS,material product
+DSL26-028,XB-217 drug substance,FG-217-DS,material product
+DSL26-029,XB-217 drug substance,FG-217-DS,material product
+DSL26-030,XB-305 drug substance,FG-305-DS,material product
+DSL26-031,XB-305 drug substance,FG-305-DS,material product
+DSL26-032,XB-305 drug substance,FG-305-DS,material product
+DSL26-033,XB-217 drug substance,FG-217-DS,material product
+DSL26-034,XB-305 drug substance,FG-305-DS,material product
+DSL26-035,XB-305 drug substance,FG-305-DS,material product
+DSL26-036,XB-305 drug substance,FG-305-DS,material product
+DSL26-037,XB-217 drug substance,FG-217-DS,material product
+DSL26-038,XB-217 drug substance,FG-217-DS,material product
+DSL26-039,XB-217 drug substance,FG-217-DS,material product
+DSL26-040,XB-217 drug substance,FG-217-DS,material product
+DSL26-041,XB-217 drug substance,FG-217-DS,material product
+DSL26-042,XB-305 drug substance,FG-305-DS,material product
+DSL26-043,XB-217 drug substance,FG-217-DS,material product
+DSL26-044,XB-217 drug substance,FG-217-DS,material product
+DSL26-045,XB-217 drug substance,FG-217-DS,material product
+DSL26-046,XB-217 drug substance,FG-217-DS,material product
+DSL26-047,XB-217 drug substance,FG-217-DS,material product
+DSL26-048,XB-217 drug substance,FG-217-DS,material product
+DSL26-049,XB-217 drug substance,FG-217-DS,material product
+DSL26-050,XB-217 drug substance,FG-217-DS,material product
+DSL26-051,XB-217 drug substance,FG-217-DS,material product
+DSL26-052,XB-305 drug substance,FG-305-DS,material product
+DSL26-053,XB-217 drug substance,FG-217-DS,material product
+DSL26-054,XB-305 drug substance,FG-305-DS,material product
+DSL26-055,XB-217 drug substance,FG-217-DS,material product
+DSL26-056,XB-305 drug substance,FG-305-DS,material product
+DSL26-057,XB-217 drug substance,FG-217-DS,material product
+DSL26-058,XB-217 drug substance,FG-217-DS,material product
+DSL26-059,XB-217 drug substance,FG-217-DS,material product
+DSL26-060,XB-217 drug substance,FG-217-DS,material product
+DSL26-061,XB-217 drug substance,FG-217-DS,material product
+DSL26-062,XB-305 drug substance,FG-305-DS,material product
+DSL26-063,XB-217 drug substance,FG-217-DS,material product
+DSL26-064,XB-217 drug substance,FG-217-DS,material product
+DSL26-065,XB-217 drug substance,FG-217-DS,material product
+DSL26-066,XB-217 drug substance,FG-217-DS,material product
+DSL26-067,XB-217 drug substance,FG-217-DS,material product
+DSL26-068,XB-305 drug substance,FG-305-DS,material product
+DSL26-069,XB-217 drug substance,FG-217-DS,material product
+DSL26-070,XB-217 drug substance,FG-217-DS,material product
+DSL26-071,XB-217 drug substance,FG-217-DS,material product
+DSL26-072,XB-305 drug substance,FG-305-DS,material product
+DSL26-073,XB-217 drug substance,FG-217-DS,material product
+DSL26-074,XB-305 drug substance,FG-305-DS,material product
+DSL26-075,XB-305 drug substance,FG-305-DS,material product
+DSL26-076,XB-305 drug substance,FG-305-DS,material product
+FDC-L001,Feed concentrate,RM-1034,raw material
+FDC-L002,Feed concentrate,RM-1034,raw material
+FDC-L003,Feed concentrate,RM-1034,raw material
+FDC-L004,Feed concentrate,RM-1034,raw material
+FDC-L005,Feed concentrate,RM-1034,raw material
+FDC-L006,Feed concentrate,RM-1034,raw material
+FDC-L007,Feed concentrate,RM-1034,raw material
+FDC-L008,Feed concentrate,RM-1034,raw material
+FDC-L009,Feed concentrate,RM-1034,raw material
+FDC-L010,Feed concentrate,RM-1034,raw material
+FDC-L011,Feed concentrate,RM-1034,raw material
+FDC-L012,Feed concentrate,RM-1034,raw material
+FDC-L013,Feed concentrate,RM-1034,raw material
+FDC-L014,Feed concentrate,RM-1034,raw material
+FDC-L015,Feed concentrate,RM-1034,raw material
+FDC-L016,Feed concentrate,RM-1034,raw material
+FDC-L017,Feed concentrate,RM-1034,raw material
+FDC-L018,Feed concentrate,RM-1034,raw material
+FDC-L019,Feed concentrate,RM-1034,raw material
+MFC-L001,Media filtration capsule,CN-2106,production consumable
+MFC-L002,Media filtration capsule,CN-2106,production consumable
+MFC-L003,Media filtration capsule,CN-2106,production consumable
+MFC-L004,Media filtration capsule,CN-2106,production consumable
+MFC-L005,Media filtration capsule,CN-2106,production consumable
+MFC-L007,Media filtration capsule,CN-2106,production consumable
+MFC-L008,Media filtration capsule,CN-2106,production consumable
+MFC-L009,Media filtration capsule,CN-2106,production consumable
+MFC-L010,Media filtration capsule,CN-2106,production consumable
+PDF-L001,Primary depth filter capsule,CN-2210,production consumable
+PDF-L002,Primary depth filter capsule,CN-2210,production consumable
+PDF-L003,Primary depth filter capsule,CN-2210,production consumable
+PDF-L004,Primary depth filter capsule,CN-2210,production consumable
+PDF-L005,Primary depth filter capsule,CN-2210,production consumable
+PDF-L006,Primary depth filter capsule,CN-2210,production consumable
+PDF-L007,Primary depth filter capsule,CN-2210,production consumable
+PDF-L008,Primary depth filter capsule,CN-2210,production consumable
+PDF-L009,Primary depth filter capsule,CN-2210,production consumable
+PDF-L010,Primary depth filter capsule,CN-2210,production consumable
+PDF-L011,Primary depth filter capsule,CN-2210,production consumable
+PDF-L012,Primary depth filter capsule,CN-2210,production consumable
+PDF-L013,Primary depth filter capsule,CN-2210,production consumable
+PM25-01,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-02,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-03,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-04,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-05,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-06,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-07,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-08,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-09,Prepared production medium,IM-MED-PM,process intermediate material
+PM25-10,Prepared production medium,IM-MED-PM,process intermediate material
+PM26-01,Prepared production medium,IM-MED-PM,process intermediate material
+PM26-02,Prepared production medium,IM-MED-PM,process intermediate material
+PM26-03,Prepared production medium,IM-MED-PM,process intermediate material
+PM26-04,Prepared production medium,IM-MED-PM,process intermediate material
+PM26-05,Prepared production medium,IM-MED-PM,process intermediate material
+PM26-06,Prepared production medium,IM-MED-PM,process intermediate material
+PM26-07,Prepared production medium,IM-MED-PM,process intermediate material
+PM26-08,Prepared production medium,IM-MED-PM,process intermediate material
+PS80-L001,Polysorbate 80,RM-1107,raw material
+PS80-L002,Polysorbate 80,RM-1107,raw material
+PS80-L003,Polysorbate 80,RM-1107,raw material
+PS80-L004,Polysorbate 80,RM-1107,raw material
+PS80-L005,Polysorbate 80,RM-1107,raw material
+PS80-L006,Polysorbate 80,RM-1107,raw material
+PS80-L007,Polysorbate 80,RM-1107,raw material
+PS80-L008,Polysorbate 80,RM-1107,raw material
+PS80-L010,Polysorbate 80,RM-1107,raw material
+SAC-L001,Sodium acetate,RM-1201,raw material
+SAC-L002,Sodium acetate,RM-1201,raw material
+SAC-L003,Sodium acetate,RM-1201,raw material
+SAC-L004,Sodium acetate,RM-1201,raw material
+SBC-L001,Sodium bicarbonate,RM-1005,raw material
+SBC-L002,Sodium bicarbonate,RM-1005,raw material
+SBC-L003,Sodium bicarbonate,RM-1005,raw material
+SBC-L004,Sodium bicarbonate,RM-1005,raw material
+SC25-001,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-002,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-003,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-004,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-005,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-006,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-007,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-008,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-009,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-010,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-011,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-012,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-013,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-014,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-015,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-016,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-017,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-018,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-019,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-020,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-021,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-022,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-023,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-024,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-025,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-026,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-027,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-028,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-029,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-030,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-031,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-032,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-033,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-034,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-035,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-036,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-037,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-038,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-039,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-040,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-041,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-042,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-043,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-044,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-045,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-046,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-047,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-048,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-049,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-050,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-051,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-052,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-053,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-054,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-055,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-056,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-057,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-058,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-059,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-060,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-061,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-062,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-063,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-064,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-065,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-066,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-067,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-068,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-069,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-070,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-071,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-072,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-073,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-074,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-075,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-076,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-077,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-078,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-079,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-080,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-081,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-082,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-083,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-084,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-085,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-086,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-087,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-088,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-089,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-090,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-091,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-092,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC25-093,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC25-094,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-001,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-002,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-003,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-004,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-005,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-006,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-007,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-008,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-009,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-010,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-011,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-012,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-013,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-014,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-015,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-016,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-017,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-018,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-019,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-020,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-021,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-022,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-023,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-024,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-025,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-026,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-027,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-028,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-029,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-030,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-031,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-032,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-033,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-034,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-035,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-036,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-037,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-038,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-039,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-040,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-041,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-042,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-043,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-044,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-045,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-046,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-047,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-048,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-049,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-050,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-051,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-052,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-053,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-054,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-055,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-056,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-057,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-058,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-059,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-060,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-061,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-062,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-063,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-064,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-065,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-066,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-067,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-068,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-069,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-070,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-071,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-072,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-073,XB-217 N-1 seed culture,IM-217-SC,process intermediate material
+SC26-074,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-075,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SC26-076,XB-305 N-1 seed culture,IM-305-SC,process intermediate material
+SDF-L001,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L002,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L003,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L004,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L005,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L006,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L007,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L008,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L009,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L010,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L011,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L012,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L013,Secondary depth filter capsule,CN-2214,production consumable
+SDF-L014,Secondary depth filter capsule,CN-2214,production consumable
+SEM-L001,Seed expansion medium,RM-1021,raw material
+SEM-L002,Seed expansion medium,RM-1021,raw material
+SEM-L003,Seed expansion medium,RM-1021,raw material
+SEM-L004,Seed expansion medium,RM-1021,raw material
+SEM-L005,Seed expansion medium,RM-1021,raw material
+SEM-L006,Seed expansion medium,RM-1021,raw material
+SEM-L007,Seed expansion medium,RM-1021,raw material
+SEM-L008,Seed expansion medium,RM-1021,raw material
+SEM-L009,Seed expansion medium,RM-1021,raw material
+SEM-L010,Seed expansion medium,RM-1021,raw material
+SEM-L011,Seed expansion medium,RM-1021,raw material
+SEM-L012,Seed expansion medium,RM-1021,raw material
+SEM-L013,Seed expansion medium,RM-1021,raw material
+SEM-L014,Seed expansion medium,RM-1021,raw material
+SEM-L015,Seed expansion medium,RM-1021,raw material
+SEM-L016,Seed expansion medium,RM-1021,raw material
+SEM-L017,Seed expansion medium,RM-1021,raw material
+SEM-L018,Seed expansion medium,RM-1021,raw material
+SGF-L001,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L002,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L003,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L004,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L005,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L006,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L007,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L008,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L009,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L010,Sterilising-grade filter capsule,CN-2105,production consumable
+SGF-L011,Sterilising-grade filter capsule,CN-2105,production consumable
+VRF-L001,Virus retentive filter,CN-2302,production consumable
+VRF-L002,Virus retentive filter,CN-2302,production consumable
+VRF-L003,Virus retentive filter,CN-2302,production consumable
+VRF-L004,Virus retentive filter,CN-2302,production consumable
+VRF-L005,Virus retentive filter,CN-2302,production consumable
+VRF-L006,Virus retentive filter,CN-2302,production consumable
+VRF-L007,Virus retentive filter,CN-2302,production consumable
+VRF-L008,Virus retentive filter,CN-2302,production consumable
+VRF-L009,Virus retentive filter,CN-2302,production consumable
+VRF-L010,Virus retentive filter,CN-2302,production consumable
+VRF-L011,Virus retentive filter,CN-2302,production consumable
+VRF-L012,Virus retentive filter,CN-2302,production consumable
+VRF-L013,Virus retentive filter,CN-2302,production consumable
+VRF-L014,Virus retentive filter,CN-2302,production consumable
+WCB217-L01,XB-217 working cell bank vial,CB-0217,raw material
+WCB217-L02,XB-217 working cell bank vial,CB-0217,raw material
+WCB305-L01,XB-305 working cell bank vial,CB-0305,raw material

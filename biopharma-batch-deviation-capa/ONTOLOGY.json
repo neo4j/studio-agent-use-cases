@@ -1,0 +1,842 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "biopharma-batch-deviation-capa",
+  "version": "1",
+  "name": "Biopharma Manufacturing: Deviation Root Cause and CAPA",
+  "description": "Biologics batches at one manufacturing site, traced through their process steps, the equipment and material lots each step used or made, and the parameters and quality attributes measured on them, with the deviations raised against them, their root causes and the corrective and preventive actions (CAPAs) that address them. Built on the IOF Biopharma ontologies (release 202603). Answers what the batches with one kind of deviation share upstream, which critical quality attributes a parameter can affect, whether a CAPA covered every step and piece of equipment its root cause touched, which later batches a batch's output lots went into, which root causes came back after a CAPA closed, and which critical process parameter excursions have no deviation.",
+  "nodes": {
+    "Batch": {
+      "label": "Batch",
+      "description": "One execution of a master recipe at the site that makes a finite quantity of material: a drug-substance batch, or a preparation batch that makes a medium or buffer lot for later batches. Follows exactly one recipe, is carried out as one or more process steps, and may have deviations raised against it as a whole. Corresponds to the IOF Biopharma batch run.",
+      "aliases": ["Batch run", "Production batch"],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/BatchRun",
+      "properties": {
+        "batchId": {"type": "STRING", "description": "Identifier of the batch as written in its batch record and carried by its output lots; unique at the site. e.g. `DS25-006`.", "key": true, "reference": "https://spec.industrialontologies.org/ontology/construct/BatchRunIdentification"},
+        "startedAt": {"type": "ZONED DATETIME", "description": "When the batch started, that is when its first process step began, as a UTC timestamp. e.g. `2025-01-29T07:00:00Z`.", "must_exist": true},
+        "status": {
+          "type": "STRING",
+          "description": "Quality disposition of the batch: in process while its steps are still running, quarantined while quality assurance holds it (for example pending a deviation investigation), released once quality assurance has approved it for use, rejected when it may not be used. e.g. `released`.",
+          "must_exist": true,
+          "one_of": ["in process", "quarantined", "released", "rejected"]
+        }
+      },
+      "extensions": {
+        "display": {"x": 0, "y": -130}
+      }
+    },
+    "Recipe": {
+      "label": "Recipe",
+      "description": "Approved instructions for making one product or intermediate: the ordered recipe operations, the equipment they need and the parameter ranges to hold. Batches are executed against one version of a master recipe; the other levels of the ISA-88 recipe hierarchy that IOF Biopharma adopts (general, site and control recipes) can be held with a different kind.",
+      "aliases": ["Master recipe", "Master batch record"],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/Recipe",
+      "properties": {
+        "recipeId": {"type": "STRING", "description": "Identifier of the recipe version in the site's recipe management system. e.g. `RCP-305-01`.", "key": true},
+        "name": {"type": "STRING", "description": "Name of the recipe. e.g. `XB-305 drug substance master recipe`.", "must_exist": true},
+        "product": {"type": "STRING", "description": "Product or intermediate the recipe makes, as the site's product code or material name. e.g. `XB-305`.", "must_exist": true},
+        "version": {"type": "INTEGER", "description": "Approved version number of the recipe, raised each time the process or its ranges change. e.g. `1`."},
+        "kind": {
+          "type": "STRING",
+          "description": "Level of the recipe in the recipe hierarchy IOF Biopharma uses: general recipe (process independent of site), site recipe (adapted to one site), master recipe (for one set of equipment, the level batches follow) or control recipe (the copy for one batch). e.g. `master recipe`.",
+          "must_exist": true,
+          "one_of": ["general recipe", "site recipe", "master recipe", "control recipe"]
+        }
+      },
+      "extensions": {
+        "display": {"x": -130, "y": -130}
+      }
+    },
+    "ProcessStep": {
+      "label": "ProcessStep",
+      "description": "One recipe operation as carried out within one batch, such as production culture or Protein A capture: a unit operation occurrence. Belongs to exactly one batch, runs on one or more pieces of equipment, consumes and produces material lots, and carries the measurements taken during it. Corresponds to the IOF Biopharma recipe operation occurrence.",
+      "aliases": ["Unit operation", "Recipe operation occurrence"],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/RecipeOperationOccurrence",
+      "properties": {
+        "stepId": {"type": "STRING", "description": "Identifier of the step occurrence, unique across batches; usually the batch identifier with the step's code. e.g. `DS25-001-S09`.", "key": true},
+        "name": {"type": "STRING", "description": "Name of the recipe operation the step carries out, as the recipe names it. e.g. `Low pH viral inactivation`.", "must_exist": true},
+        "kind": {"type": "STRING", "description": "Type of manufacturing process the step is, as an IOF Biopharma manufacturing-execution class label such as thawing process, production culture process, capture step, viral inactivation or polishing process. An open list: use the closest IOF label, or a plain lower-case name where none fits. e.g. `viral inactivation`.", "reference": "https://spec.industrialontologies.org/ontology/biopharma/BiopharmaManufacturingExecution/"},
+        "sequence": {"type": "INTEGER", "description": "Position of the step's operation in the recipe's procedure, counting from 1. Steps a batch skips (for example the expansion steps of a batch seeded from an earlier batch's seed culture) leave gaps, so compare positions only within one batch. e.g. `9`.", "must_exist": true}
+      },
+      "extensions": {
+        "display": {"x": 0, "y": 0}
+      }
+    },
+    "Equipment": {
+      "label": "Equipment",
+      "description": "A piece of equipment, identified by its asset tag, that process steps run on: a bioreactor, centrifuge, chromatography system or column, filtration skid, vessel or analytical instrument. A chromatography column counts as equipment because its packed resin is reused batch after batch. Corresponds to the IOF piece of equipment.",
+      "aliases": ["Piece of equipment", "Asset"],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/PieceOfEquipment",
+      "properties": {
+        "equipmentId": {"type": "STRING", "description": "Asset tag of the equipment, unique at the site. e.g. `INC-04`.", "key": true},
+        "name": {"type": "STRING", "description": "Descriptive name of the equipment, its type and where useful its size. e.g. `Shaking CO2 incubator`."},
+        "kind": {"type": "STRING", "description": "Equipment class, as an IOF Biopharma equipment class label where one fits (production bioreactor, seed bioreactor, centrifuge, chromatography column, preparative chromatography system, incubator, thawing system) and otherwise a plain lower-case type. An open list. e.g. `incubator`.", "must_exist": true, "reference": "https://spec.industrialontologies.org/ontology/biopharma/BiopharmaEquipment/"}
+      },
+      "extensions": {
+        "display": {"x": 0, "y": 130}
+      }
+    },
+    "Material": {
+      "label": "Material",
+      "description": "One lot of material at the site: a raw material or consumable lot received from a supplier, a working cell bank lot, or an intermediate or product lot made by a process step (seed culture, prepared medium, buffer, drug substance). Steps consume and produce lots, which is what carries one batch's output into later batches.",
+      "aliases": ["Material lot", "Lot"],
+      "reference": "https://spec.industrialontologies.org/ontology/biopharma/BiopharmaMaterial/",
+      "properties": {
+        "materialId": {"type": "STRING", "description": "Lot number of the material, unique at the site. e.g. `BUF25-04`.", "key": true},
+        "name": {"type": "STRING", "description": "Name of the material the lot is of; every lot of one material shares it. e.g. `Protein A elution buffer`.", "must_exist": true},
+        "materialCode": {"type": "STRING", "description": "Item code of the material in the site's enterprise resource planning system, shared by every lot of that material. e.g. `IM-BUF-PAE`.", "reference": "https://spec.industrialontologies.org/ontology/construct/EnterpriseResourcePlanningCode"},
+        "kind": {
+          "type": "STRING",
+          "description": "Role of the material in manufacturing, as an IOF class label: raw material (an input bought in), production consumable (used up by the process without becoming part of the product, such as a filter), process intermediate material (made by one step for use by a later one) or material product (what the site releases). e.g. `process intermediate material`.",
+          "must_exist": true,
+          "one_of": ["raw material", "production consumable", "process intermediate material", "material product"]
+        }
+      },
+      "extensions": {
+        "display": {"x": -130, "y": 0}
+      }
+    },
+    "Attribute": {
+      "label": "Attribute",
+      "description": "A variable monitored or controlled during process steps, or a property of the material they make, with its acceptable range: process parameters, quality attributes, material attributes and performance indicators, as a site's control strategy lists them. Its kind records whether it is critical in the ICH Q8 and Q10 sense. Attributes are linked to steps by measurements and to each other by known impacts.",
+      "aliases": ["Process parameter", "Quality attribute", "Parameter"],
+      "reference": "https://spec.industrialontologies.org/ontology/biopharma/BiopharmaParameter/",
+      "properties": {
+        "attributeId": {"type": "STRING", "description": "Identifier of the attribute in the site's control strategy. e.g. `ATT-008`.", "key": true},
+        "name": {"type": "STRING", "description": "Name of the attribute, naming the step or material it is measured on where that matters. e.g. `N-1 culture pH`.", "must_exist": true},
+        "kind": {
+          "type": "STRING",
+          "description": "Classification of the attribute, as an IOF Biopharma parameter label: process parameter; critical process parameter (variation affects a critical quality attribute, so it must be held in range); key process parameter (affects process performance or consistency rather than quality); quality attribute or critical quality attribute (a property of the material made, the critical ones held within limits to assure product quality); input material attribute or critical material attribute (a property of a material going in); performance indicator or key performance indicator (a measure of how the process performed, such as yield or titre). e.g. `key process parameter`.",
+          "must_exist": true,
+          "one_of": ["process parameter", "critical process parameter", "key process parameter", "quality attribute", "critical quality attribute", "input material attribute", "critical material attribute", "performance indicator", "key performance indicator"]
+        },
+        "unit": {"type": "STRING", "description": "Unit the attribute's measured values and limits are expressed in, as a UCUM code: `Cel` for degrees Celsius, `[pH]` for pH, `10*6/mL` for million cells per millilitre, `%` for percent. e.g. `[pH]`.", "must_exist": true},
+        "lowerLimit": {"type": "FLOAT", "description": "Lower limit of the attribute's acceptable range, in the attribute's unit; a measured value below it is outside limits. Empty when only an upper limit applies. e.g. `6.9`.", "reference": "https://spec.industrialontologies.org/ontology/construct/isLowerSideLimitValueExpressionOfAtSomeTime"},
+        "upperLimit": {"type": "FLOAT", "description": "Upper limit of the attribute's acceptable range, in the attribute's unit; a measured value above it is outside limits. Empty when only a lower limit applies. e.g. `7.2`.", "reference": "https://spec.industrialontologies.org/ontology/construct/isUpperSideLimitValueExpressionOfAtSomeTime"}
+      },
+      "extensions": {
+        "display": {"x": -130, "y": 130}
+      }
+    },
+    "Deviation": {
+      "label": "Deviation",
+      "description": "A recorded departure from an approved instruction, specification or parameter range, which the pharmaceutical quality system (ICH Q10) requires to be investigated. Raised on a whole batch or on the process step where it was seen; linked to its root causes once the investigation concludes; addressed by one or more CAPAs. Corresponds to the IOF Biopharma deviation event.",
+      "aliases": ["Deviation event", "Nonconformance"],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/DeviationEvent",
+      "properties": {
+        "deviationId": {"type": "STRING", "description": "Identifier of the deviation record in the quality management system. e.g. `DEV-25-0007`.", "key": true},
+        "title": {"type": "STRING", "description": "Short statement of what happened, as recorded when the deviation was raised. e.g. `Operator did not follow the batch record instruction`."},
+        "type": {"type": "STRING", "description": "Category of the deviation from the site's deviation classification, as a lower-case label such as high aggregate level, equipment malfunction, process parameter excursion or procedure not followed. An open list that differs between sites. e.g. `procedure not followed`.", "must_exist": true, "reference": "https://spec.industrialontologies.org/ontology/construct/DeviationEventClassifier"},
+        "severity": {
+          "type": "STRING",
+          "description": "Risk-based classification of the deviation's potential effect on product quality and patient safety, which sets how deeply it is investigated: critical, major or minor. e.g. `minor`.",
+          "must_exist": true,
+          "one_of": ["critical", "major", "minor"]
+        },
+        "occurredAt": {"type": "ZONED DATETIME", "description": "When the deviation occurred, or was detected if that is all that is known, as a UTC timestamp. e.g. `2025-06-17T15:00:00Z`.", "must_exist": true}
+      },
+      "extensions": {
+        "display": {"x": 130, "y": 0}
+      }
+    },
+    "CAPA": {
+      "label": "CAPA",
+      "description": "A corrective and preventive action plan in the ICH Q10 sense: the actions decided after investigating one or more deviations, to remove their cause and stop them recurring, with the process steps and equipment those actions cover and a check of whether they worked. Corresponds to the IOF Biopharma CAPA plan specification.",
+      "aliases": ["Corrective and preventive action", "CAPA plan"],
+      "reference": "https://spec.industrialontologies.org/ontology/construct/CorrectiveActionPreventiveActionPlanSpecification",
+      "properties": {
+        "capaId": {"type": "STRING", "description": "Identifier of the CAPA record in the quality management system. e.g. `CAPA-25-009`.", "key": true},
+        "title": {"type": "STRING", "description": "Short statement of the action the CAPA takes. e.g. `Retrain operators on the batch record instruction`."},
+        "status": {
+          "type": "STRING",
+          "description": "Lifecycle state of the CAPA: open when raised, in progress while its actions are carried out, effectiveness check once they are done and their effect is being verified, closed when complete, cancelled when withdrawn or superseded. e.g. `closed`.",
+          "must_exist": true,
+          "one_of": ["open", "in progress", "effectiveness check", "closed", "cancelled"]
+        },
+        "openedAt": {"type": "ZONED DATETIME", "description": "When the CAPA was opened, as a UTC timestamp. e.g. `2025-09-11T11:00:00Z`.", "must_exist": true},
+        "closedAt": {"type": "ZONED DATETIME", "description": "When the CAPA was closed, as a UTC timestamp; empty until it is closed. e.g. `2025-10-19T14:00:00Z`."},
+        "effective": {"type": "BOOLEAN", "description": "Outcome of the CAPA's effectiveness check: true when the check found the actions worked, false when it found they did not, empty until the check is done. A CAPA closed as effective can still be followed by a deviation with the same root cause. e.g. `true`.", "reference": "https://spec.industrialontologies.org/ontology/construct/CorrectiveActionPreventiveActionEffectivenessCheck"}
+      },
+      "extensions": {
+        "display": {"x": 130, "y": 130}
+      }
+    }
+  },
+  "relationships": {
+    "prescribedBy": {
+      "type": "PRESCRIBED_BY",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/prescribedBy",
+      "description": "Links a batch to the recipe version it was executed against. Every batch follows exactly one recipe; a recipe prescribes many batches, or none yet.",
+      "from": {"node": "Batch", "count": 1},
+      "to": {"node": "Recipe"}
+    },
+    "hasStep": {
+      "type": "HAS_STEP",
+      "description": "Links a batch to each process step carried out as part of it. A batch has one or more steps, ordered by their sequence; every step belongs to exactly one batch.",
+      "from": {"node": "Batch", "min_count": 1},
+      "to": {"node": "ProcessStep", "count": 1}
+    },
+    "usesEquipment": {
+      "type": "USES_EQUIPMENT",
+      "description": "Links a process step to a piece of equipment it ran on. Every step uses one or more pieces of equipment (a chromatography step uses a system and a column); a piece of equipment is used by many steps across batches.",
+      "from": {"node": "ProcessStep", "min_count": 1},
+      "to": {"node": "Equipment"}
+    },
+    "consumes": {
+      "type": "CONSUMES",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/hasInput",
+      "description": "Links a process step to a material lot it took in: a raw material or consumable lot, a cell bank vial, or an intermediate lot made by an earlier step of the same or another batch. A step consumes any number of lots, or none; a lot is consumed by any number of steps.",
+      "from": {"node": "ProcessStep"},
+      "to": {"node": "Material"}
+    },
+    "produces": {
+      "type": "PRODUCES",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/hasSpecifiedOutput",
+      "description": "Links a process step to a material lot it made, such as a seed culture, a prepared medium or buffer, or the drug substance. A step produces any number of lots, or none; each lot made at the site is produced by exactly one step, and a bought-in lot by none.",
+      "from": {"node": "ProcessStep"},
+      "to": {"node": "Material", "max_count": 1}
+    },
+    "hasParameter": {
+      "type": "HAS_PARAMETER",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/hasProcessParameter",
+      "description": "Records one measurement of an attribute taken during a process step: the value observed and whether it lay within the attribute's acceptable range. A step carries one for each attribute measured on it; an attribute is measured on many steps.",
+      "from": {"node": "ProcessStep"},
+      "to": {"node": "Attribute"},
+      "properties": {
+        "measuredValue": {"type": "FLOAT", "description": "Value measured or recorded during the step, in the attribute's unit; for a quality attribute, the result for the material the step made. e.g. `7.08`.", "must_exist": true},
+        "inLimit": {"type": "BOOLEAN", "description": "Whether the measured value lay within the attribute's lower and upper limits. False marks a process excursion for a parameter, or an out-of-specification result for a quality attribute. e.g. `true`.", "must_exist": true}
+      }
+    },
+    "impacts": {
+      "type": "IMPACTS",
+      "description": "States that a change in the from-attribute is known to change the to-attribute, from process characterisation, risk assessment or prior knowledge; for example a process parameter affecting a quality attribute. An attribute may impact many attributes and be impacted by many; impacts can form loops, as when two culture conditions affect each other. Says that an effect exists, not its size or direction.",
+      "from": {"node": "Attribute"},
+      "to": {"node": "Attribute"}
+    },
+    "raisedOnBatch": {
+      "type": "RAISED_ON",
+      "description": "Links a deviation to the batch it was raised against, when it concerns the batch as a whole rather than one step, such as a release result. Every deviation is raised on exactly one batch or one process step; a batch may have many deviations raised on it, or none.",
+      "from": {"node": "Deviation"},
+      "to": {"node": "Batch"}
+    },
+    "raisedOnStep": {
+      "type": "RAISED_ON",
+      "description": "Links a deviation to the process step where it occurred or was detected. Every deviation is raised on exactly one process step or one batch; a step may have several deviations raised on it, or none.",
+      "from": {"node": "Deviation"},
+      "to": {"node": "ProcessStep"}
+    },
+    "rootCauseEquipment": {
+      "type": "ROOT_CAUSE",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/DeviationRootCauseDescription",
+      "description": "Links a deviation to a piece of equipment its investigation concluded was a root cause, or the most probable one. A deviation has no root cause until its investigation concludes and may then have several, across equipment, material lots and attributes; a piece of equipment may be the root cause of many deviations.",
+      "from": {"node": "Deviation"},
+      "to": {"node": "Equipment"}
+    },
+    "rootCauseMaterial": {
+      "type": "ROOT_CAUSE",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/DeviationRootCauseDescription",
+      "description": "Links a deviation to a material lot its investigation concluded was a root cause, or the most probable one, such as a raw material or consumable lot that was out of specification. A deviation may have several root causes, or none while under investigation; a lot may be the root cause of many deviations.",
+      "from": {"node": "Deviation"},
+      "to": {"node": "Material"}
+    },
+    "rootCauseAttribute": {
+      "type": "ROOT_CAUSE",
+      "reference": "https://spec.industrialontologies.org/ontology/construct/DeviationRootCauseDescription",
+      "description": "Links a deviation to an attribute its investigation concluded was a root cause, typically a process parameter that went outside its limits. The steps where that attribute was outside limits are the scope the cause touched. A deviation may have several root causes, or none while under investigation; an attribute may be the root cause of many deviations.",
+      "from": {"node": "Deviation"},
+      "to": {"node": "Attribute"}
+    },
+    "addresses": {
+      "type": "ADDRESSES",
+      "description": "Links a CAPA to a deviation it was raised to correct. Every CAPA addresses at least one deviation; a deviation may be addressed by several CAPAs over time, or by none.",
+      "from": {"node": "CAPA", "min_count": 1},
+      "to": {"node": "Deviation"}
+    },
+    "appliesToStep": {
+      "type": "APPLIES_TO",
+      "description": "Links a CAPA to a process step its actions cover, for example a step of an affected batch that must be assessed. A CAPA applies to any number of steps and pieces of equipment, or none; a step may be covered by several CAPAs, or none.",
+      "from": {"node": "CAPA"},
+      "to": {"node": "ProcessStep"}
+    },
+    "appliesToEquipment": {
+      "type": "APPLIES_TO",
+      "description": "Links a CAPA to a piece of equipment its actions cover, such as a repair, recalibration or requalification. A CAPA applies to any number of pieces of equipment and steps, or none; a piece of equipment may be covered by several CAPAs, or none.",
+      "from": {"node": "CAPA"},
+      "to": {"node": "Equipment"}
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "recipes.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "recipeId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "product", "type": "string"},
+          {"name": "version", "type": "string"},
+          {"name": "kind", "type": "string"}
+        ]
+      },
+      "batches.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "batchId", "type": "string"},
+          {"name": "recipeId", "type": "string"},
+          {"name": "startedAt", "type": "string"},
+          {"name": "status", "type": "string"}
+        ]
+      },
+      "process_steps.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "stepId", "type": "string"},
+          {"name": "batchId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "sequence", "type": "string"}
+        ]
+      },
+      "equipment.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "equipmentId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "kind", "type": "string"}
+        ]
+      },
+      "materials.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "materialId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "materialCode", "type": "string"},
+          {"name": "kind", "type": "string"}
+        ]
+      },
+      "attributes.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "attributeId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "unit", "type": "string"},
+          {"name": "lowerLimit", "type": "string"},
+          {"name": "upperLimit", "type": "string"}
+        ]
+      },
+      "deviations.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "deviationId", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "type", "type": "string"},
+          {"name": "severity", "type": "string"},
+          {"name": "occurredAt", "type": "string"}
+        ]
+      },
+      "capas.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "capaId", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "openedAt", "type": "string"},
+          {"name": "closedAt", "type": "string"},
+          {"name": "effective", "type": "string"}
+        ]
+      },
+      "step_equipment.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "stepId", "type": "string"},
+          {"name": "equipmentId", "type": "string"}
+        ]
+      },
+      "step_inputs.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "stepId", "type": "string"},
+          {"name": "materialId", "type": "string"}
+        ]
+      },
+      "step_outputs.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "stepId", "type": "string"},
+          {"name": "materialId", "type": "string"}
+        ]
+      },
+      "step_parameters.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "stepId", "type": "string"},
+          {"name": "attributeId", "type": "string"},
+          {"name": "measuredValue", "type": "string"},
+          {"name": "inLimit", "type": "string"}
+        ]
+      },
+      "attribute_impacts.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "fromAttributeId", "type": "string"},
+          {"name": "toAttributeId", "type": "string"}
+        ]
+      },
+      "deviation_batches.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "deviationId", "type": "string"},
+          {"name": "batchId", "type": "string"}
+        ]
+      },
+      "deviation_steps.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "deviationId", "type": "string"},
+          {"name": "stepId", "type": "string"}
+        ]
+      },
+      "root_cause_equipment.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "deviationId", "type": "string"},
+          {"name": "equipmentId", "type": "string"}
+        ]
+      },
+      "root_cause_materials.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "deviationId", "type": "string"},
+          {"name": "materialId", "type": "string"}
+        ]
+      },
+      "root_cause_attributes.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "deviationId", "type": "string"},
+          {"name": "attributeId", "type": "string"}
+        ]
+      },
+      "capa_deviations.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "capaId", "type": "string"},
+          {"name": "deviationId", "type": "string"}
+        ]
+      },
+      "capa_steps.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "capaId", "type": "string"},
+          {"name": "stepId", "type": "string"}
+        ]
+      },
+      "capa_equipment.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "capaId", "type": "string"},
+          {"name": "equipmentId", "type": "string"}
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Recipe",
+          "table": "recipes.csv",
+          "mode": "MERGE",
+          "key": ["recipeId"],
+          "properties": {
+            "recipeId": {"column": "recipeId"},
+            "name": {"column": "name"},
+            "product": {"column": "product"},
+            "version": {"column": "version"},
+            "kind": {"column": "kind"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Batch",
+          "table": "batches.csv",
+          "mode": "MERGE",
+          "key": ["batchId"],
+          "properties": {
+            "batchId": {"column": "batchId"},
+            "startedAt": {"column": "startedAt"},
+            "status": {"column": "status"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ProcessStep",
+          "table": "process_steps.csv",
+          "mode": "MERGE",
+          "key": ["stepId"],
+          "properties": {
+            "stepId": {"column": "stepId"},
+            "name": {"column": "name"},
+            "kind": {"column": "kind"},
+            "sequence": {"column": "sequence"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Equipment",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": ["equipmentId"],
+          "properties": {
+            "equipmentId": {"column": "equipmentId"},
+            "name": {"column": "name"},
+            "kind": {"column": "kind"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Material",
+          "table": "materials.csv",
+          "mode": "MERGE",
+          "key": ["materialId"],
+          "properties": {
+            "materialId": {"column": "materialId"},
+            "name": {"column": "name"},
+            "materialCode": {"column": "materialCode"},
+            "kind": {"column": "kind"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Attribute",
+          "table": "attributes.csv",
+          "mode": "MERGE",
+          "key": ["attributeId"],
+          "properties": {
+            "attributeId": {"column": "attributeId"},
+            "name": {"column": "name"},
+            "kind": {"column": "kind"},
+            "unit": {"column": "unit"},
+            "lowerLimit": {"column": "lowerLimit"},
+            "upperLimit": {"column": "upperLimit"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Deviation",
+          "table": "deviations.csv",
+          "mode": "MERGE",
+          "key": ["deviationId"],
+          "properties": {
+            "deviationId": {"column": "deviationId"},
+            "title": {"column": "title"},
+            "type": {"column": "type"},
+            "severity": {"column": "severity"},
+            "occurredAt": {"column": "occurredAt"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "CAPA",
+          "table": "capas.csv",
+          "mode": "MERGE",
+          "key": ["capaId"],
+          "properties": {
+            "capaId": {"column": "capaId"},
+            "title": {"column": "title"},
+            "status": {"column": "status"},
+            "openedAt": {"column": "openedAt"},
+            "closedAt": {"column": "closedAt"},
+            "effective": {"column": "effective"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "prescribedBy",
+          "table": "batches.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Batch",
+            "properties": {
+              "batchId": {"column": "batchId"}
+            }
+          },
+          "to_node": {
+            "label": "Recipe",
+            "properties": {
+              "recipeId": {"column": "recipeId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasStep",
+          "table": "process_steps.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Batch",
+            "properties": {
+              "batchId": {"column": "batchId"}
+            }
+          },
+          "to_node": {
+            "label": "ProcessStep",
+            "properties": {
+              "stepId": {"column": "stepId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "usesEquipment",
+          "table": "step_equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProcessStep",
+            "properties": {
+              "stepId": {"column": "stepId"}
+            }
+          },
+          "to_node": {
+            "label": "Equipment",
+            "properties": {
+              "equipmentId": {"column": "equipmentId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "consumes",
+          "table": "step_inputs.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProcessStep",
+            "properties": {
+              "stepId": {"column": "stepId"}
+            }
+          },
+          "to_node": {
+            "label": "Material",
+            "properties": {
+              "materialId": {"column": "materialId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "produces",
+          "table": "step_outputs.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProcessStep",
+            "properties": {
+              "stepId": {"column": "stepId"}
+            }
+          },
+          "to_node": {
+            "label": "Material",
+            "properties": {
+              "materialId": {"column": "materialId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasParameter",
+          "table": "step_parameters.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProcessStep",
+            "properties": {
+              "stepId": {"column": "stepId"}
+            }
+          },
+          "to_node": {
+            "label": "Attribute",
+            "properties": {
+              "attributeId": {"column": "attributeId"}
+            }
+          },
+          "properties": {
+            "measuredValue": {"column": "measuredValue"},
+            "inLimit": {"column": "inLimit"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "impacts",
+          "table": "attribute_impacts.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Attribute",
+            "properties": {
+              "attributeId": {"column": "fromAttributeId"}
+            }
+          },
+          "to_node": {
+            "label": "Attribute",
+            "properties": {
+              "attributeId": {"column": "toAttributeId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "raisedOnBatch",
+          "table": "deviation_batches.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Deviation",
+            "properties": {
+              "deviationId": {"column": "deviationId"}
+            }
+          },
+          "to_node": {
+            "label": "Batch",
+            "properties": {
+              "batchId": {"column": "batchId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "raisedOnStep",
+          "table": "deviation_steps.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Deviation",
+            "properties": {
+              "deviationId": {"column": "deviationId"}
+            }
+          },
+          "to_node": {
+            "label": "ProcessStep",
+            "properties": {
+              "stepId": {"column": "stepId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "rootCauseEquipment",
+          "table": "root_cause_equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Deviation",
+            "properties": {
+              "deviationId": {"column": "deviationId"}
+            }
+          },
+          "to_node": {
+            "label": "Equipment",
+            "properties": {
+              "equipmentId": {"column": "equipmentId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "rootCauseMaterial",
+          "table": "root_cause_materials.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Deviation",
+            "properties": {
+              "deviationId": {"column": "deviationId"}
+            }
+          },
+          "to_node": {
+            "label": "Material",
+            "properties": {
+              "materialId": {"column": "materialId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "rootCauseAttribute",
+          "table": "root_cause_attributes.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Deviation",
+            "properties": {
+              "deviationId": {"column": "deviationId"}
+            }
+          },
+          "to_node": {
+            "label": "Attribute",
+            "properties": {
+              "attributeId": {"column": "attributeId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "addresses",
+          "table": "capa_deviations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "CAPA",
+            "properties": {
+              "capaId": {"column": "capaId"}
+            }
+          },
+          "to_node": {
+            "label": "Deviation",
+            "properties": {
+              "deviationId": {"column": "deviationId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "appliesToStep",
+          "table": "capa_steps.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "CAPA",
+            "properties": {
+              "capaId": {"column": "capaId"}
+            }
+          },
+          "to_node": {
+            "label": "ProcessStep",
+            "properties": {
+              "stepId": {"column": "stepId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "appliesToEquipment",
+          "table": "capa_equipment.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "CAPA",
+            "properties": {
+              "capaId": {"column": "capaId"}
+            }
+          },
+          "to_node": {
+            "label": "Equipment",
+            "properties": {
+              "equipmentId": {"column": "equipmentId"}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

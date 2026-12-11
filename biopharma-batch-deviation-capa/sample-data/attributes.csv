@@ -1,0 +1,63 @@
+attributeId,name,kind,unit,lowerLimit,upperLimit
+ATT-001,thaw bath temperature,process parameter,Cel,36,38
+ATT-002,post-thaw viability,performance indicator,%,85,
+ATT-003,shake flask incubation temperature,process parameter,Cel,36,37.5
+ATT-004,shake flask CO2 level,process parameter,%,4.5,5.5
+ATT-005,rocker culture temperature,process parameter,Cel,36,37.5
+ATT-006,rocker final viable cell density,performance indicator,10*6/mL,2,
+ATT-007,N-1 culture temperature,key process parameter,Cel,36,37.5
+ATT-008,N-1 culture pH,key process parameter,[pH],6.9,7.2
+ATT-009,N-1 final viable cell density,key process parameter,10*6/mL,4,
+ATT-010,seed culture age,process parameter,d,,60
+ATT-011,production culture temperature,critical process parameter,Cel,36,37.5
+ATT-012,production culture pH,critical process parameter,[pH],6.85,7.15
+ATT-013,production dissolved oxygen,key process parameter,%,30,60
+ATT-014,production agitation rate,key process parameter,/min,90,130
+ATT-015,inoculation viable cell density,key process parameter,10*6/mL,0.4,0.8
+ATT-016,culture duration,process parameter,d,13,15
+ATT-017,feed concentrate glucose,input material attribute,g/L,180,220
+ATT-018,specific growth rate,performance indicator,/d,0.3,
+ATT-019,peak viable cell density,performance indicator,10*6/mL,12,
+ATT-020,ammonium concentration,quality attribute,mmol/L,,10
+ATT-021,lactate concentration,quality attribute,g/L,,4
+ATT-022,culture osmolality,quality attribute,mosm/kg,280,450
+ATT-023,dissolved CO2 partial pressure,quality attribute,mm[Hg],,150
+ATT-024,harvest viability,performance indicator,%,70,
+ATT-025,harvest titre,key performance indicator,g/L,3,
+ATT-026,centrifuge feed flow rate,key process parameter,L/h,300,500
+ATT-027,centrifuge bowl speed,key process parameter,/min,7000,8000
+ATT-028,primary depth filter differential pressure,key process parameter,kPa,,200
+ATT-029,Protein A load density,critical process parameter,g/L,20,40
+ATT-030,Protein A elution pH,critical process parameter,[pH],3.4,3.8
+ATT-031,Protein A residence time,key process parameter,min,4,6
+ATT-032,Protein A step yield,key performance indicator,%,85,
+ATT-033,viral inactivation pH,critical process parameter,[pH],3.4,3.7
+ATT-034,viral inactivation hold time,critical process parameter,min,60,120
+ATT-035,viral inactivation temperature,critical process parameter,Cel,15,25
+ATT-036,neutralised pool pH,process parameter,[pH],5,5.6
+ATT-037,CEX load density,critical process parameter,g/L,20,50
+ATT-038,CEX elution conductivity,critical process parameter,mS/cm,12,16
+ATT-039,CEX step yield,key performance indicator,%,80,
+ATT-040,AEX load pH,critical process parameter,[pH],7.3,7.7
+ATT-041,AEX load conductivity,critical process parameter,mS/cm,4,7
+ATT-042,viral filtration pressure,critical process parameter,kPa,,210
+ATT-043,viral filter throughput,key process parameter,L/m2,,200
+ATT-044,diafiltration volumes,critical process parameter,{diavolume},8,12
+ATT-045,transmembrane pressure,key process parameter,kPa,50,150
+ATT-046,formulated protein concentration,critical quality attribute,g/L,95,105
+ATT-047,polysorbate 80 concentration,critical quality attribute,g/L,0.15,0.25
+ATT-048,high molecular weight species,critical quality attribute,%,,2
+ATT-049,galactosylated glycoforms,critical quality attribute,%,15,35
+ATT-050,acidic charge variants,critical quality attribute,%,,30
+ATT-051,host cell protein,critical quality attribute,ng/mg,,100
+ATT-052,residual DNA,critical quality attribute,pg/mg,,10
+ATT-053,relative potency,critical quality attribute,%,80,125
+ATT-054,drug substance pH,critical quality attribute,[pH],5.8,6.2
+ATT-055,media preparation water temperature,process parameter,Cel,20,30
+ATT-056,medium mixing time,process parameter,min,30,
+ATT-057,prepared medium pH,critical material attribute,[pH],7,7.4
+ATT-058,prepared medium osmolality,critical material attribute,mosm/kg,280,320
+ATT-059,medium filter integrity test pressure,critical process parameter,kPa,310,
+ATT-060,elution buffer pH,critical material attribute,[pH],3.4,3.6
+ATT-061,elution buffer conductivity,critical material attribute,mS/cm,1,2
+ATT-062,buffer filter integrity test pressure,critical process parameter,kPa,310,
