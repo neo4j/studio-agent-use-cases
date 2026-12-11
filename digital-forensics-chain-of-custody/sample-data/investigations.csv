@@ -1,0 +1,21 @@
+investigationId,name,investigationForm,investigationStatus,focus,startTime,endTime
+INV-0001,Operation Glasswing,case,closed,money laundering,2025-01-13T00:00:00Z,2025-04-08T22:07:00Z
+INV-0002,Operation Saltmarsh,case,closed,insider misuse,2025-02-08T00:00:00Z,2025-05-03T17:04:00Z
+INV-0003,Operation Copperleaf,case,closed,data theft,2025-03-06T00:00:00Z,2025-05-03T14:44:00Z
+INV-0004,Incident: unauthorised file transfer from a finance share,incident,closed,data theft,2025-04-02T00:00:00Z,2025-06-23T22:08:00Z
+INV-0005,Operation Tidewater,case,closed,extortion,2025-04-29T00:00:00Z,2025-07-18T13:04:00Z
+INV-0006,Operation Hollowpine,case,closed,harassment,2025-05-22T00:00:00Z,2025-08-04T08:05:00Z
+INV-0007,Operation Ferncastle,case,closed,stalking,2025-06-18T00:00:00Z,2025-09-09T14:07:00Z
+INV-0008,Operation Brackenford,case,closed,unauthorised access,2025-07-14T00:00:00Z,2025-09-24T23:08:00Z
+INV-0009,Operation Ironmoss,case,closed,intellectual property theft,2025-08-07T00:00:00Z,2025-10-16T16:07:00Z
+INV-0010,Incident: credentials misuse on a build server,incident,closed,unauthorised access,2025-09-03T00:00:00Z,2025-11-07T20:14:00Z
+INV-0011,Operation Wrenhollow,case,closed,money laundering,2025-09-28T00:00:00Z,2025-12-08T19:17:00Z
+INV-0012,Operation Quillmere,case,open,insider misuse,2025-10-24T00:00:00Z,
+INV-0013,Operation Larchmont,case,open,data theft,2025-11-20T00:00:00Z,
+INV-0014,Operation Embervale,case,open,drug supply,2025-12-16T00:00:00Z,
+INV-0015,Operation Duskwater,case,open,extortion,2026-01-11T00:00:00Z,
+INV-0016,Incident: suspected data exfiltration by a departing employee,incident,open,insider misuse,2026-02-02T00:00:00Z,
+INV-0017,Review: unexplained payments flagged by the finance team,suspicious-activity,open,fraud,2026-03-02T00:00:00Z,
+INV-0018,Operation Thornbury,case,open,unauthorised access,2026-03-27T00:00:00Z,
+INV-0019,Incident: tampering with an access-control log,incident,open,insider misuse,2026-04-21T00:00:00Z,
+INV-0020,Operation Gullcrest,case,open,fraud,2026-05-16T00:00:00Z,
