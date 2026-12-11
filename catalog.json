@@ -443,6 +443,33 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "production-operations-critical-path",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/equipment.csv",
+          "sample-data/equipment_class_members.csv",
+          "sample-data/equipment_requirements.csv",
+          "sample-data/material_requirements.csv",
+          "sample-data/materials.csv",
+          "sample-data/operations_requests.csv",
+          "sample-data/people.csv",
+          "sample-data/personnel_class_members.csv",
+          "sample-data/personnel_requirements.csv",
+          "sample-data/process_segment_needs.csv",
+          "sample-data/process_segments.csv",
+          "sample-data/resource_classes.csv",
+          "sample-data/segment_dependencies.csv",
+          "sample-data/segment_requirements.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

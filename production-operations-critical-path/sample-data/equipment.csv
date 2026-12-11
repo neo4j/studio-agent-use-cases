@@ -1,0 +1,151 @@
+equipmentId,description,equipmentLevel
+DS-101,"Dispensing station, unit 1",WorkUnit
+DS-102,"Dispensing station, unit 2",WorkUnit
+DS-103,"Dispensing station, unit 3",WorkUnit
+DS-104,"Dispensing station, unit 4",WorkUnit
+DS-105,"Dispensing station, unit 5",WorkUnit
+DS-106,"Dispensing station, unit 6",WorkUnit
+DB-111,"Minor-ingredient dispensing booth, unit 1",WorkUnit
+DB-112,"Minor-ingredient dispensing booth, unit 2",WorkUnit
+DB-113,"Minor-ingredient dispensing booth, unit 3",WorkUnit
+DB-114,"Minor-ingredient dispensing booth, unit 4",WorkUnit
+CB-121,"Contained dispensing booth, unit 1",WorkUnit
+CB-122,"Contained dispensing booth, unit 2",WorkUnit
+PB-131,"Powder blender, unit 1",Unit
+PB-132,"Powder blender, unit 2",Unit
+PB-133,"Powder blender, unit 3",Unit
+JV-141,"Jacketed vessel 1000 L, unit 1",Unit
+JV-142,"Jacketed vessel 1000 L, unit 2",Unit
+JV-143,"Jacketed vessel 1000 L, unit 3",Unit
+JV-144,"Jacketed vessel 1000 L, unit 4",Unit
+JV-145,"Jacketed vessel 1000 L, unit 5",Unit
+JV-146,"Jacketed vessel 1000 L, unit 6",Unit
+JV-151,"Jacketed vessel 500 L, unit 1",Unit
+JV-152,"Jacketed vessel 500 L, unit 2",Unit
+JV-153,"Jacketed vessel 500 L, unit 3",Unit
+JV-154,"Jacketed vessel 500 L, unit 4",Unit
+JV-155,"Jacketed vessel 500 L, unit 5",Unit
+JV-156,"Jacketed vessel 500 L, unit 6",Unit
+MX-201,High-shear mixer 2000 L,Unit
+MX-202,"Mixer 2000 L, unit 1",Unit
+MX-203,"Mixer 2000 L, unit 2",Unit
+MX-204,"Mixer 2000 L, unit 3",Unit
+MX-205,"Mixer 2000 L, unit 4",Unit
+MX-211,"Mixer 5000 L, unit 1",Unit
+MX-212,"Mixer 5000 L, unit 2",Unit
+MX-213,"Mixer 5000 L, unit 3",Unit
+MX-214,"Mixer 5000 L, unit 4",Unit
+MX-215,"Mixer 5000 L, unit 5",Unit
+HG-221,"Homogeniser, unit 1",Unit
+HG-222,"Homogeniser, unit 2",Unit
+HX-231,"Plate heat exchanger, unit 1",Unit
+HX-232,"Plate heat exchanger, unit 2",Unit
+HX-233,"Plate heat exchanger, unit 3",Unit
+HX-234,"Plate heat exchanger, unit 4",Unit
+HX-235,"Plate heat exchanger, unit 5",Unit
+PA-241,"Pasteuriser, unit 1",Unit
+PA-242,"Pasteuriser, unit 2",Unit
+DA-251,"De-aerator, unit 1",Unit
+DA-252,"De-aerator, unit 2",Unit
+FT-256,"Bag filter housing, unit 1",Unit
+FT-257,"Bag filter housing, unit 2",Unit
+FT-258,"Bag filter housing, unit 3",Unit
+ML-259,"Bead mill, unit 1",Unit
+ML-260,"Bead mill, unit 2",Unit
+ST-501,"Storage tank 10000 L, unit 1",StorageUnit
+ST-502,"Storage tank 10000 L, unit 2",StorageUnit
+ST-503,"Storage tank 10000 L, unit 3",StorageUnit
+ST-504,"Storage tank 10000 L, unit 4",StorageUnit
+ST-505,"Storage tank 10000 L, unit 5",StorageUnit
+ST-506,"Storage tank 10000 L, unit 6",StorageUnit
+ST-507,"Storage tank 10000 L, unit 7",StorageUnit
+ST-508,"Storage tank 10000 L, unit 8",StorageUnit
+ST-509,"Storage tank 10000 L, unit 9",StorageUnit
+ST-510,"Storage tank 10000 L, unit 10",StorageUnit
+ST-511,"Storage tank 10000 L, unit 11",StorageUnit
+ST-512,"Storage tank 10000 L, unit 12",StorageUnit
+ST-513,"Storage tank 10000 L, unit 13",StorageUnit
+ST-514,"Storage tank 10000 L, unit 14",StorageUnit
+ST-515,"Storage tank 10000 L, unit 15",StorageUnit
+ST-516,"Storage tank 10000 L, unit 16",StorageUnit
+ST-517,"Storage tank 10000 L, unit 17",StorageUnit
+ST-518,"Storage tank 10000 L, unit 18",StorageUnit
+ST-519,"Storage tank 10000 L, unit 19",StorageUnit
+ST-520,"Storage tank 10000 L, unit 20",StorageUnit
+ST-521,"Storage tank 10000 L, unit 21",StorageUnit
+ST-522,"Storage tank 10000 L, unit 22",StorageUnit
+ST-523,"Storage tank 10000 L, unit 23",StorageUnit
+ST-524,"Storage tank 10000 L, unit 24",StorageUnit
+ST-525,"Storage tank 10000 L, unit 25",StorageUnit
+ST-526,"Storage tank 10000 L, unit 26",StorageUnit
+ST-527,"Storage tank 10000 L, unit 27",StorageUnit
+ST-528,"Storage tank 10000 L, unit 28",StorageUnit
+ST-529,"Storage tank 10000 L, unit 29",StorageUnit
+ST-530,"Storage tank 10000 L, unit 30",StorageUnit
+TP-601,"Transfer pump skid, unit 1",EquipmentModule
+TP-602,"Transfer pump skid, unit 2",EquipmentModule
+TP-603,"Transfer pump skid, unit 3",EquipmentModule
+TP-604,"Transfer pump skid, unit 4",EquipmentModule
+TP-605,"Transfer pump skid, unit 5",EquipmentModule
+TP-606,"Transfer pump skid, unit 6",EquipmentModule
+TP-607,"Transfer pump skid, unit 7",EquipmentModule
+TP-608,"Transfer pump skid, unit 8",EquipmentModule
+TP-609,"Transfer pump skid, unit 9",EquipmentModule
+CIP-611,"CIP skid, unit 1",EquipmentModule
+CIP-612,"CIP skid, unit 2",EquipmentModule
+CIP-613,"CIP skid, unit 3",EquipmentModule
+CIP-614,"CIP skid, unit 4",EquipmentModule
+CIP-615,"CIP skid, unit 5",EquipmentModule
+LA-701,"Laboratory analyser, unit 1",WorkUnit
+LA-702,"Laboratory analyser, unit 2",WorkUnit
+LA-703,"Laboratory analyser, unit 3",WorkUnit
+LA-704,"Laboratory analyser, unit 4",WorkUnit
+LA-705,"Laboratory analyser, unit 5",WorkUnit
+LA-706,"Laboratory analyser, unit 6",WorkUnit
+LA-707,"Laboratory analyser, unit 7",WorkUnit
+LA-708,"Laboratory analyser, unit 8",WorkUnit
+LA-709,"Laboratory analyser, unit 9",WorkUnit
+LA-710,"Laboratory analyser, unit 10",WorkUnit
+SC-711,"Stability chamber, unit 1",WorkUnit
+SC-712,"Stability chamber, unit 2",WorkUnit
+SC-713,"Stability chamber, unit 3",WorkUnit
+SC-714,"Stability chamber, unit 4",WorkUnit
+SC-715,"Stability chamber, unit 5",WorkUnit
+SC-716,"Stability chamber, unit 6",WorkUnit
+MB-721,"Microbiology incubator, unit 1",WorkUnit
+MB-722,"Microbiology incubator, unit 2",WorkUnit
+MB-723,"Microbiology incubator, unit 3",WorkUnit
+BL-301,"Bottle filling line, unit 1",ProductionLine
+BL-302,"Bottle filling line, unit 2",ProductionLine
+BL-303,"Bottle filling line, unit 3",ProductionLine
+BL-304,"Bottle filling line, unit 4",ProductionLine
+BL-305,"Bottle filling line, unit 5",ProductionLine
+BL-306,"Bottle filling line, unit 6",ProductionLine
+TL-341,Tube filling line,ProductionLine
+JL-351,"Jar filling line, unit 1",ProductionLine
+JL-352,"Jar filling line, unit 2",ProductionLine
+PL-361,"Pouch filling line, unit 1",ProductionLine
+PL-362,"Pouch filling line, unit 2",ProductionLine
+DF-371,"Drum filling station, unit 1",WorkCell
+DF-372,"Drum filling station, unit 2",WorkCell
+CK-381,"Case packer, unit 1",WorkCell
+CK-382,"Case packer, unit 2",WorkCell
+CK-383,"Case packer, unit 3",WorkCell
+CK-384,"Case packer, unit 4",WorkCell
+CK-385,"Case packer, unit 5",WorkCell
+PZ-391,Palletiser and stretch wrapper,WorkCell
+SL-393,"Shrink sleever, unit 1",WorkCell
+SL-394,"Shrink sleever, unit 2",WorkCell
+BU-395,"Multipack bundler, unit 1",WorkCell
+BU-396,"Multipack bundler, unit 2",WorkCell
+FK-801,"Forklift truck, unit 1",WorkUnit
+FK-802,"Forklift truck, unit 2",WorkUnit
+FK-803,"Forklift truck, unit 3",WorkUnit
+FK-804,"Forklift truck, unit 4",WorkUnit
+FK-805,"Forklift truck, unit 5",WorkUnit
+FK-806,"Forklift truck, unit 6",WorkUnit
+FK-807,"Forklift truck, unit 7",WorkUnit
+FK-808,"Forklift truck, unit 8",WorkUnit
+FK-809,"Forklift truck, unit 9",WorkUnit
+FK-810,"Forklift truck, unit 10",WorkUnit
+MX-299,Pilot mixer 50 L,Unit
