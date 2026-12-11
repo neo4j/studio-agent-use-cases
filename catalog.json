@@ -443,6 +443,31 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "engineering-requirements-traceability",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/change_request_requirements.csv",
+          "sample-data/change_requests.csv",
+          "sample-data/design_element_parts.csv",
+          "sample-data/design_element_requirements.csv",
+          "sample-data/design_elements.csv",
+          "sample-data/parts.csv",
+          "sample-data/requirement_derivations.csv",
+          "sample-data/requirements.csv",
+          "sample-data/test_case_requirements.csv",
+          "sample-data/test_cases.csv",
+          "sample-data/test_result_change_requests.csv",
+          "sample-data/test_results.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }
