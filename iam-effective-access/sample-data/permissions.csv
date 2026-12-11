@@ -1,0 +1,641 @@
+permissionId,name,action,resourceId
+PERM-1001,Vendor payments (GB01): read,read,RES-1001
+PERM-1002,Vendor master (GB01): read,read,RES-1002
+PERM-1003,General ledger (GB01): read,read,RES-1003
+PERM-1004,Financial reports (GB01): read,read,RES-1004
+PERM-1005,Vendor payments (DE01): read,read,RES-1005
+PERM-1006,Vendor master (DE01): read,read,RES-1006
+PERM-1007,General ledger (DE01): read,read,RES-1007
+PERM-1008,Financial reports (DE01): read,read,RES-1008
+PERM-1009,Vendor payments (FR01): read,read,RES-1009
+PERM-1010,Vendor master (FR01): read,read,RES-1010
+PERM-1011,General ledger (FR01): read,read,RES-1011
+PERM-1012,Financial reports (FR01): read,read,RES-1012
+PERM-1013,Vendor payments (US01): read,read,RES-1013
+PERM-1014,Vendor master (US01): read,read,RES-1014
+PERM-1015,General ledger (US01): read,read,RES-1015
+PERM-1016,Financial reports (US01): read,read,RES-1016
+PERM-1017,Finance ERP configuration: read,read,RES-1017
+PERM-1018,Payroll database: read,read,RES-1018
+PERM-1019,Payroll configuration: read,read,RES-1019
+PERM-1020,Payslips: read,read,RES-1020
+PERM-1021,Salary bands: read,read,RES-1021
+PERM-1022,Payroll reports: read,read,RES-1022
+PERM-1023,Payroll runs (GB01): read,read,RES-1023
+PERM-1024,Payroll runs (DE01): read,read,RES-1024
+PERM-1025,Payroll runs (FR01): read,read,RES-1025
+PERM-1026,Payroll runs (US01): read,read,RES-1026
+PERM-1027,Bank payment files: read,read,RES-1027
+PERM-1028,Cash positions: read,read,RES-1028
+PERM-1029,FX deals: read,read,RES-1029
+PERM-1030,Bank account register: read,read,RES-1030
+PERM-1031,Employee records: read,read,RES-1031
+PERM-1032,Org chart: read,read,RES-1032
+PERM-1033,Compensation data: read,read,RES-1033
+PERM-1034,HR Core workflows: read,read,RES-1034
+PERM-1035,HR Core reports: read,read,RES-1035
+PERM-1036,HR Core templates: read,read,RES-1036
+PERM-1037,HR Core integration credentials: read,read,RES-1037
+PERM-1038,HR Core attachments: read,read,RES-1038
+PERM-1039,HR Core configuration: read,read,RES-1039
+PERM-1040,HR Core archive: read,read,RES-1040
+PERM-1041,HR Core data export: read,read,RES-1041
+PERM-1042,HR Core dashboards: read,read,RES-1042
+PERM-1043,Procurement Portal data export: read,read,RES-1043
+PERM-1044,Procurement Portal reports: read,read,RES-1044
+PERM-1045,Procurement Portal dashboards: read,read,RES-1045
+PERM-1046,Procurement Portal audit log: read,read,RES-1046
+PERM-1047,Procurement Portal workflows: read,read,RES-1047
+PERM-1048,Procurement Portal user directory: read,read,RES-1048
+PERM-1049,Procurement Portal records: read,read,RES-1049
+PERM-1050,Procurement Portal integration credentials: read,read,RES-1050
+PERM-1051,Procurement Portal templates: read,read,RES-1051
+PERM-1052,Procurement Portal help pages: read,read,RES-1052
+PERM-1053,Procurement Portal configuration: read,read,RES-1053
+PERM-1054,Procurement Portal archive: read,read,RES-1054
+PERM-1055,Procurement Portal attachments: read,read,RES-1055
+PERM-1056,Expense Management templates: read,read,RES-1056
+PERM-1057,Expense Management integration credentials: read,read,RES-1057
+PERM-1058,Expense Management configuration: read,read,RES-1058
+PERM-1059,Expense Management attachments: read,read,RES-1059
+PERM-1060,Expense Management records: read,read,RES-1060
+PERM-1061,Expense Management audit log: read,read,RES-1061
+PERM-1062,Expense Management user directory: read,read,RES-1062
+PERM-1063,Expense Management data export: read,read,RES-1063
+PERM-1064,Expense Management workflows: read,read,RES-1064
+PERM-1065,Expense Management reports: read,read,RES-1065
+PERM-1066,Customer accounts: read,read,RES-1066
+PERM-1067,Opportunities: read,read,RES-1067
+PERM-1068,Contacts: read,read,RES-1068
+PERM-1069,Customer CRM workflows: read,read,RES-1069
+PERM-1070,Customer CRM help pages: read,read,RES-1070
+PERM-1071,Customer CRM attachments: read,read,RES-1071
+PERM-1072,Customer CRM reports: read,read,RES-1072
+PERM-1073,Customer CRM configuration: read,read,RES-1073
+PERM-1074,Customer CRM audit log: read,read,RES-1074
+PERM-1075,Customer CRM dashboards: read,read,RES-1075
+PERM-1076,Customer CRM data export: read,read,RES-1076
+PERM-1077,Customer CRM records: read,read,RES-1077
+PERM-1078,Customer CRM integration credentials: read,read,RES-1078
+PERM-1079,Campaigns: read,read,RES-1079
+PERM-1080,Mailing lists: read,read,RES-1080
+PERM-1081,Marketing Automation reports: read,read,RES-1081
+PERM-1082,Marketing Automation audit log: read,read,RES-1082
+PERM-1083,Marketing Automation attachments: read,read,RES-1083
+PERM-1084,Marketing Automation data export: read,read,RES-1084
+PERM-1085,Marketing Automation archive: read,read,RES-1085
+PERM-1086,Marketing Automation configuration: read,read,RES-1086
+PERM-1087,Marketing Automation integration credentials: read,read,RES-1087
+PERM-1088,Marketing Automation user directory: read,read,RES-1088
+PERM-1089,Finance mart: read,read,RES-1089
+PERM-1090,Customer mart: read,read,RES-1090
+PERM-1091,HR mart: read,read,RES-1091
+PERM-1092,Sales mart: read,read,RES-1092
+PERM-1093,Data Warehouse dashboards: read,read,RES-1093
+PERM-1094,Data Warehouse workflows: read,read,RES-1094
+PERM-1095,Data Warehouse user directory: read,read,RES-1095
+PERM-1096,Data Warehouse audit log: read,read,RES-1096
+PERM-1097,Data Warehouse templates: read,read,RES-1097
+PERM-1098,Data Warehouse attachments: read,read,RES-1098
+PERM-1099,Board papers: read,read,RES-1099
+PERM-1100,Policies: read,read,RES-1100
+PERM-1101,Contracts archive: read,read,RES-1101
+PERM-1102,Document Management reports: read,read,RES-1102
+PERM-1103,Document Management dashboards: read,read,RES-1103
+PERM-1104,Document Management attachments: read,read,RES-1104
+PERM-1105,Document Management archive: read,read,RES-1105
+PERM-1106,Document Management data export: read,read,RES-1106
+PERM-1107,Document Management integration credentials: read,read,RES-1107
+PERM-1108,Document Management help pages: read,read,RES-1108
+PERM-1109,Document Management records: read,read,RES-1109
+PERM-1110,Document Management workflows: read,read,RES-1110
+PERM-1111,Document Management templates: read,read,RES-1111
+PERM-1112,Payments service repository: read,read,RES-1112
+PERM-1113,Web storefront repository: read,read,RES-1113
+PERM-1114,Infrastructure code repository: read,read,RES-1114
+PERM-1115,Code Repository dashboards: read,read,RES-1115
+PERM-1116,Code Repository integration credentials: read,read,RES-1116
+PERM-1117,Code Repository templates: read,read,RES-1117
+PERM-1118,Code Repository archive: read,read,RES-1118
+PERM-1119,Code Repository audit log: read,read,RES-1119
+PERM-1120,Code Repository attachments: read,read,RES-1120
+PERM-1121,Code Repository configuration: read,read,RES-1121
+PERM-1122,Production environment (payments): read,read,RES-1122
+PERM-1123,Staging environment: read,read,RES-1123
+PERM-1124,Build and Release Pipeline workflows: read,read,RES-1124
+PERM-1125,Build and Release Pipeline dashboards: read,read,RES-1125
+PERM-1126,Build and Release Pipeline templates: read,read,RES-1126
+PERM-1127,Build and Release Pipeline archive: read,read,RES-1127
+PERM-1128,Build and Release Pipeline help pages: read,read,RES-1128
+PERM-1129,Build and Release Pipeline user directory: read,read,RES-1129
+PERM-1130,Build and Release Pipeline records: read,read,RES-1130
+PERM-1131,Build and Release Pipeline integration credentials: read,read,RES-1131
+PERM-1132,Build and Release Pipeline audit log: read,read,RES-1132
+PERM-1133,Build and Release Pipeline data export: read,read,RES-1133
+PERM-1134,Production cloud account: read,read,RES-1134
+PERM-1135,Sandbox cloud account: read,read,RES-1135
+PERM-1136,Cloud Console help pages: read,read,RES-1136
+PERM-1137,Cloud Console dashboards: read,read,RES-1137
+PERM-1138,Cloud Console configuration: read,read,RES-1138
+PERM-1139,Cloud Console workflows: read,read,RES-1139
+PERM-1140,Cloud Console templates: read,read,RES-1140
+PERM-1141,Cloud Console audit log: read,read,RES-1141
+PERM-1142,Cloud Console user directory: read,read,RES-1142
+PERM-1143,Cloud Console data export: read,read,RES-1143
+PERM-1144,Cloud Console attachments: read,read,RES-1144
+PERM-1145,Cloud Console archive: read,read,RES-1145
+PERM-1146,Cloud Console records: read,read,RES-1146
+PERM-1147,Service Desk workflows: read,read,RES-1147
+PERM-1148,Service Desk templates: read,read,RES-1148
+PERM-1149,Service Desk audit log: read,read,RES-1149
+PERM-1150,Service Desk records: read,read,RES-1150
+PERM-1151,Service Desk archive: read,read,RES-1151
+PERM-1152,Service Desk configuration: read,read,RES-1152
+PERM-1153,Service Desk user directory: read,read,RES-1153
+PERM-1154,Service Desk data export: read,read,RES-1154
+PERM-1155,Service Desk help pages: read,read,RES-1155
+PERM-1156,Service Desk dashboards: read,read,RES-1156
+PERM-1157,News pages: read,read,RES-1157
+PERM-1158,Team sites: read,read,RES-1158
+PERM-1159,Intranet dashboards: read,read,RES-1159
+PERM-1160,Intranet templates: read,read,RES-1160
+PERM-1161,Intranet user directory: read,read,RES-1161
+PERM-1162,Intranet reports: read,read,RES-1162
+PERM-1163,Intranet help pages: read,read,RES-1163
+PERM-1164,Intranet workflows: read,read,RES-1164
+PERM-1165,Intranet configuration: read,read,RES-1165
+PERM-1166,Intranet integration credentials: read,read,RES-1166
+PERM-1167,Mailboxes: read,read,RES-1167
+PERM-1168,Shared calendars: read,read,RES-1168
+PERM-1169,Email and Calendar templates: read,read,RES-1169
+PERM-1170,Email and Calendar dashboards: read,read,RES-1170
+PERM-1171,Email and Calendar audit log: read,read,RES-1171
+PERM-1172,Email and Calendar attachments: read,read,RES-1172
+PERM-1173,Email and Calendar reports: read,read,RES-1173
+PERM-1174,Email and Calendar archive: read,read,RES-1174
+PERM-1175,Email and Calendar user directory: read,read,RES-1175
+PERM-1176,Email and Calendar records: read,read,RES-1176
+PERM-1177,Email and Calendar data export: read,read,RES-1177
+PERM-1178,Email and Calendar workflows: read,read,RES-1178
+PERM-1179,Email and Calendar configuration: read,read,RES-1179
+PERM-1180,Contract Management dashboards: read,read,RES-1180
+PERM-1181,Contract Management user directory: read,read,RES-1181
+PERM-1182,Contract Management templates: read,read,RES-1182
+PERM-1183,Contract Management reports: read,read,RES-1183
+PERM-1184,Contract Management records: read,read,RES-1184
+PERM-1185,Contract Management attachments: read,read,RES-1185
+PERM-1186,Contract Management workflows: read,read,RES-1186
+PERM-1187,Contract Management data export: read,read,RES-1187
+PERM-1188,Contract Management audit log: read,read,RES-1188
+PERM-1189,Contract Management help pages: read,read,RES-1189
+PERM-1190,Invoices: read,read,RES-1190
+PERM-1191,Credit notes: read,read,RES-1191
+PERM-1192,Billing reports: read,read,RES-1192
+PERM-1193,Billing templates: read,read,RES-1193
+PERM-1194,Billing integration credentials: read,read,RES-1194
+PERM-1195,Billing configuration: read,read,RES-1195
+PERM-1196,Billing user directory: read,read,RES-1196
+PERM-1197,Billing archive: read,read,RES-1197
+PERM-1198,Billing dashboards: read,read,RES-1198
+PERM-1199,Billing audit log: read,read,RES-1199
+PERM-1200,Billing attachments: read,read,RES-1200
+PERM-1201,Billing workflows: read,read,RES-1201
+PERM-1202,Inventory Management audit log: read,read,RES-1202
+PERM-1203,Inventory Management attachments: read,read,RES-1203
+PERM-1204,Inventory Management dashboards: read,read,RES-1204
+PERM-1205,Inventory Management configuration: read,read,RES-1205
+PERM-1206,Inventory Management archive: read,read,RES-1206
+PERM-1207,Inventory Management workflows: read,read,RES-1207
+PERM-1208,Inventory Management templates: read,read,RES-1208
+PERM-1209,Inventory Management help pages: read,read,RES-1209
+PERM-1210,Inventory Management records: read,read,RES-1210
+PERM-1211,Inventory Management user directory: read,read,RES-1211
+PERM-1212,Inventory Management reports: read,read,RES-1212
+PERM-1213,Warehouse Management help pages: read,read,RES-1213
+PERM-1214,Warehouse Management archive: read,read,RES-1214
+PERM-1215,Warehouse Management dashboards: read,read,RES-1215
+PERM-1216,Warehouse Management user directory: read,read,RES-1216
+PERM-1217,Warehouse Management attachments: read,read,RES-1217
+PERM-1218,Warehouse Management records: read,read,RES-1218
+PERM-1219,Warehouse Management audit log: read,read,RES-1219
+PERM-1220,Warehouse Management data export: read,read,RES-1220
+PERM-1221,Warehouse Management workflows: read,read,RES-1221
+PERM-1222,Warehouse Management integration credentials: read,read,RES-1222
+PERM-1223,Warehouse Management templates: read,read,RES-1223
+PERM-1224,Transport Management records: read,read,RES-1224
+PERM-1225,Transport Management archive: read,read,RES-1225
+PERM-1226,Transport Management audit log: read,read,RES-1226
+PERM-1227,Transport Management reports: read,read,RES-1227
+PERM-1228,Transport Management data export: read,read,RES-1228
+PERM-1229,Transport Management configuration: read,read,RES-1229
+PERM-1230,Transport Management user directory: read,read,RES-1230
+PERM-1231,Transport Management templates: read,read,RES-1231
+PERM-1232,Transport Management help pages: read,read,RES-1232
+PERM-1233,Transport Management attachments: read,read,RES-1233
+PERM-1234,Transport Management workflows: read,read,RES-1234
+PERM-1235,Transport Management integration credentials: read,read,RES-1235
+PERM-1236,Transport Management dashboards: read,read,RES-1236
+PERM-1237,Learning Management workflows: read,read,RES-1237
+PERM-1238,Learning Management reports: read,read,RES-1238
+PERM-1239,Learning Management help pages: read,read,RES-1239
+PERM-1240,Learning Management templates: read,read,RES-1240
+PERM-1241,Learning Management dashboards: read,read,RES-1241
+PERM-1242,Learning Management integration credentials: read,read,RES-1242
+PERM-1243,Learning Management attachments: read,read,RES-1243
+PERM-1244,Learning Management configuration: read,read,RES-1244
+PERM-1245,Learning Management archive: read,read,RES-1245
+PERM-1246,Learning Management records: read,read,RES-1246
+PERM-1247,Recruitment dashboards: read,read,RES-1247
+PERM-1248,Recruitment reports: read,read,RES-1248
+PERM-1249,Recruitment configuration: read,read,RES-1249
+PERM-1250,Recruitment audit log: read,read,RES-1250
+PERM-1251,Recruitment templates: read,read,RES-1251
+PERM-1252,Recruitment records: read,read,RES-1252
+PERM-1253,Recruitment help pages: read,read,RES-1253
+PERM-1254,Recruitment integration credentials: read,read,RES-1254
+PERM-1255,Recruitment user directory: read,read,RES-1255
+PERM-1256,Recruitment workflows: read,read,RES-1256
+PERM-1257,Recruitment archive: read,read,RES-1257
+PERM-1258,Recruitment attachments: read,read,RES-1258
+PERM-1259,Performance Reviews attachments: read,read,RES-1259
+PERM-1260,Performance Reviews templates: read,read,RES-1260
+PERM-1261,Performance Reviews dashboards: read,read,RES-1261
+PERM-1262,Performance Reviews reports: read,read,RES-1262
+PERM-1263,Performance Reviews audit log: read,read,RES-1263
+PERM-1264,Performance Reviews workflows: read,read,RES-1264
+PERM-1265,Performance Reviews archive: read,read,RES-1265
+PERM-1266,Performance Reviews records: read,read,RES-1266
+PERM-1267,Performance Reviews user directory: read,read,RES-1267
+PERM-1268,Performance Reviews integration credentials: read,read,RES-1268
+PERM-1269,Performance Reviews configuration: read,read,RES-1269
+PERM-1270,Customer Support Portal workflows: read,read,RES-1270
+PERM-1271,Customer Support Portal configuration: read,read,RES-1271
+PERM-1272,Customer Support Portal archive: read,read,RES-1272
+PERM-1273,Customer Support Portal templates: read,read,RES-1273
+PERM-1274,Customer Support Portal integration credentials: read,read,RES-1274
+PERM-1275,Customer Support Portal attachments: read,read,RES-1275
+PERM-1276,Customer Support Portal dashboards: read,read,RES-1276
+PERM-1277,Customer Support Portal user directory: read,read,RES-1277
+PERM-1278,Customer Support Portal records: read,read,RES-1278
+PERM-1279,Customer Support Portal audit log: read,read,RES-1279
+PERM-1280,Customer Support Portal reports: read,read,RES-1280
+PERM-1281,Customer Support Portal data export: read,read,RES-1281
+PERM-1282,Customer Support Portal help pages: read,read,RES-1282
+PERM-1283,Product Catalogue data export: read,read,RES-1283
+PERM-1284,Product Catalogue reports: read,read,RES-1284
+PERM-1285,Product Catalogue archive: read,read,RES-1285
+PERM-1286,Product Catalogue records: read,read,RES-1286
+PERM-1287,Product Catalogue attachments: read,read,RES-1287
+PERM-1288,Product Catalogue dashboards: read,read,RES-1288
+PERM-1289,Product Catalogue configuration: read,read,RES-1289
+PERM-1290,Product Catalogue integration credentials: read,read,RES-1290
+PERM-1291,Product Catalogue workflows: read,read,RES-1291
+PERM-1292,Product Catalogue audit log: read,read,RES-1292
+PERM-1293,E-commerce Back Office configuration: read,read,RES-1293
+PERM-1294,E-commerce Back Office archive: read,read,RES-1294
+PERM-1295,E-commerce Back Office audit log: read,read,RES-1295
+PERM-1296,E-commerce Back Office integration credentials: read,read,RES-1296
+PERM-1297,E-commerce Back Office records: read,read,RES-1297
+PERM-1298,E-commerce Back Office templates: read,read,RES-1298
+PERM-1299,E-commerce Back Office workflows: read,read,RES-1299
+PERM-1300,E-commerce Back Office data export: read,read,RES-1300
+PERM-1301,E-commerce Back Office user directory: read,read,RES-1301
+PERM-1302,E-commerce Back Office help pages: read,read,RES-1302
+PERM-1303,E-commerce Back Office dashboards: read,read,RES-1303
+PERM-1304,Business Intelligence data export: read,read,RES-1304
+PERM-1305,Business Intelligence records: read,read,RES-1305
+PERM-1306,Business Intelligence dashboards: read,read,RES-1306
+PERM-1307,Business Intelligence user directory: read,read,RES-1307
+PERM-1308,Business Intelligence help pages: read,read,RES-1308
+PERM-1309,Business Intelligence archive: read,read,RES-1309
+PERM-1310,Business Intelligence attachments: read,read,RES-1310
+PERM-1311,Business Intelligence audit log: read,read,RES-1311
+PERM-1312,Business Intelligence integration credentials: read,read,RES-1312
+PERM-1313,Business Intelligence templates: read,read,RES-1313
+PERM-1314,Business Intelligence reports: read,read,RES-1314
+PERM-1315,Risk Register dashboards: read,read,RES-1315
+PERM-1316,Risk Register workflows: read,read,RES-1316
+PERM-1317,Risk Register user directory: read,read,RES-1317
+PERM-1318,Risk Register records: read,read,RES-1318
+PERM-1319,Risk Register reports: read,read,RES-1319
+PERM-1320,Risk Register templates: read,read,RES-1320
+PERM-1321,Risk Register data export: read,read,RES-1321
+PERM-1322,Risk Register integration credentials: read,read,RES-1322
+PERM-1323,Risk Register archive: read,read,RES-1323
+PERM-1324,Risk Register attachments: read,read,RES-1324
+PERM-1325,Risk Register help pages: read,read,RES-1325
+PERM-1326,Risk Register audit log: read,read,RES-1326
+PERM-1327,Risk Register configuration: read,read,RES-1327
+PERM-1328,Audit Management help pages: read,read,RES-1328
+PERM-1329,Audit Management configuration: read,read,RES-1329
+PERM-1330,Audit Management records: read,read,RES-1330
+PERM-1331,Audit Management integration credentials: read,read,RES-1331
+PERM-1332,Audit Management data export: read,read,RES-1332
+PERM-1333,Audit Management workflows: read,read,RES-1333
+PERM-1334,Audit Management attachments: read,read,RES-1334
+PERM-1335,Audit Management templates: read,read,RES-1335
+PERM-1336,Audit Management dashboards: read,read,RES-1336
+PERM-1337,Audit Management archive: read,read,RES-1337
+PERM-1338,Audit Management reports: read,read,RES-1338
+PERM-1339,Audit Management user directory: read,read,RES-1339
+PERM-1340,Legal Case Management attachments: read,read,RES-1340
+PERM-1341,Legal Case Management records: read,read,RES-1341
+PERM-1342,Legal Case Management reports: read,read,RES-1342
+PERM-1343,Legal Case Management configuration: read,read,RES-1343
+PERM-1344,Legal Case Management audit log: read,read,RES-1344
+PERM-1345,Legal Case Management integration credentials: read,read,RES-1345
+PERM-1346,Legal Case Management user directory: read,read,RES-1346
+PERM-1347,Legal Case Management dashboards: read,read,RES-1347
+PERM-1348,Legal Case Management workflows: read,read,RES-1348
+PERM-1349,Legal Case Management templates: read,read,RES-1349
+PERM-1350,Facilities Booking workflows: read,read,RES-1350
+PERM-1351,Facilities Booking user directory: read,read,RES-1351
+PERM-1352,Facilities Booking templates: read,read,RES-1352
+PERM-1353,Facilities Booking dashboards: read,read,RES-1353
+PERM-1354,Facilities Booking configuration: read,read,RES-1354
+PERM-1355,Facilities Booking attachments: read,read,RES-1355
+PERM-1356,Facilities Booking integration credentials: read,read,RES-1356
+PERM-1357,Facilities Booking data export: read,read,RES-1357
+PERM-1358,Facilities Booking help pages: read,read,RES-1358
+PERM-1359,Facilities Booking reports: read,read,RES-1359
+PERM-1360,Facilities Booking records: read,read,RES-1360
+PERM-1361,Facilities Booking audit log: read,read,RES-1361
+PERM-1362,Facilities Booking archive: read,read,RES-1362
+PERM-1363,Travel Booking archive: read,read,RES-1363
+PERM-1364,Travel Booking audit log: read,read,RES-1364
+PERM-1365,Travel Booking configuration: read,read,RES-1365
+PERM-1366,Travel Booking dashboards: read,read,RES-1366
+PERM-1367,Travel Booking integration credentials: read,read,RES-1367
+PERM-1368,Travel Booking user directory: read,read,RES-1368
+PERM-1369,Travel Booking data export: read,read,RES-1369
+PERM-1370,Travel Booking help pages: read,read,RES-1370
+PERM-1371,Travel Booking workflows: read,read,RES-1371
+PERM-1372,Travel Booking records: read,read,RES-1372
+PERM-1373,Travel Booking templates: read,read,RES-1373
+PERM-1374,Travel Booking reports: read,read,RES-1374
+PERM-1375,Asset Register audit log: read,read,RES-1375
+PERM-1376,Asset Register user directory: read,read,RES-1376
+PERM-1377,Asset Register archive: read,read,RES-1377
+PERM-1378,Asset Register attachments: read,read,RES-1378
+PERM-1379,Asset Register integration credentials: read,read,RES-1379
+PERM-1380,Asset Register templates: read,read,RES-1380
+PERM-1381,Asset Register help pages: read,read,RES-1381
+PERM-1382,Asset Register dashboards: read,read,RES-1382
+PERM-1383,Asset Register records: read,read,RES-1383
+PERM-1384,Asset Register configuration: read,read,RES-1384
+PERM-1385,Access certifications: read,read,RES-1385
+PERM-1386,Identity Governance attachments: read,read,RES-1386
+PERM-1387,Identity Governance dashboards: read,read,RES-1387
+PERM-1388,Identity Governance templates: read,read,RES-1388
+PERM-1389,Identity Governance data export: read,read,RES-1389
+PERM-1390,Identity Governance archive: read,read,RES-1390
+PERM-1391,Identity Governance help pages: read,read,RES-1391
+PERM-1392,Identity Governance reports: read,read,RES-1392
+PERM-1393,Identity Governance integration credentials: read,read,RES-1393
+PERM-1394,Identity Governance configuration: read,read,RES-1394
+PERM-1395,Identity Governance records: read,read,RES-1395
+PERM-1396,Identity Governance user directory: read,read,RES-1396
+PERM-1397,Shared admin credentials: read,read,RES-1397
+PERM-1398,Privileged Access Vault workflows: read,read,RES-1398
+PERM-1399,Privileged Access Vault user directory: read,read,RES-1399
+PERM-1400,Privileged Access Vault help pages: read,read,RES-1400
+PERM-1401,Privileged Access Vault archive: read,read,RES-1401
+PERM-1402,Privileged Access Vault dashboards: read,read,RES-1402
+PERM-1403,Privileged Access Vault data export: read,read,RES-1403
+PERM-1404,Privileged Access Vault audit log: read,read,RES-1404
+PERM-1405,Privileged Access Vault attachments: read,read,RES-1405
+PERM-1406,Privileged Access Vault configuration: read,read,RES-1406
+PERM-1407,Endpoint Management integration credentials: read,read,RES-1407
+PERM-1408,Endpoint Management workflows: read,read,RES-1408
+PERM-1409,Endpoint Management help pages: read,read,RES-1409
+PERM-1410,Endpoint Management reports: read,read,RES-1410
+PERM-1411,Endpoint Management attachments: read,read,RES-1411
+PERM-1412,Endpoint Management records: read,read,RES-1412
+PERM-1413,Endpoint Management user directory: read,read,RES-1413
+PERM-1414,Endpoint Management templates: read,read,RES-1414
+PERM-1415,Endpoint Management audit log: read,read,RES-1415
+PERM-1416,Endpoint Management data export: read,read,RES-1416
+PERM-1417,Security logs: read,read,RES-1417
+PERM-1418,Log Analytics workflows: read,read,RES-1418
+PERM-1419,Log Analytics reports: read,read,RES-1419
+PERM-1420,Log Analytics records: read,read,RES-1420
+PERM-1421,Log Analytics data export: read,read,RES-1421
+PERM-1422,Log Analytics templates: read,read,RES-1422
+PERM-1423,Log Analytics dashboards: read,read,RES-1423
+PERM-1424,Log Analytics archive: read,read,RES-1424
+PERM-1425,Log Analytics configuration: read,read,RES-1425
+PERM-1426,Log Analytics help pages: read,read,RES-1426
+PERM-1427,Log Analytics integration credentials: read,read,RES-1427
+PERM-1428,Log Analytics user directory: read,read,RES-1428
+PERM-1429,Log Analytics attachments: read,read,RES-1429
+PERM-1430,Network Management archive: read,read,RES-1430
+PERM-1431,Network Management user directory: read,read,RES-1431
+PERM-1432,Network Management attachments: read,read,RES-1432
+PERM-1433,Network Management configuration: read,read,RES-1433
+PERM-1434,Network Management records: read,read,RES-1434
+PERM-1435,Network Management integration credentials: read,read,RES-1435
+PERM-1436,Network Management help pages: read,read,RES-1436
+PERM-1437,Network Management dashboards: read,read,RES-1437
+PERM-1438,Network Management workflows: read,read,RES-1438
+PERM-1439,Network Management data export: read,read,RES-1439
+PERM-1440,Network Management reports: read,read,RES-1440
+PERM-1441,Network Management templates: read,read,RES-1441
+PERM-1442,Bank statements: read,read,RES-1442
+PERM-1443,Banking Portal attachments: read,read,RES-1443
+PERM-1444,Banking Portal user directory: read,read,RES-1444
+PERM-1445,Banking Portal records: read,read,RES-1445
+PERM-1446,Banking Portal audit log: read,read,RES-1446
+PERM-1447,Banking Portal integration credentials: read,read,RES-1447
+PERM-1448,Banking Portal configuration: read,read,RES-1448
+PERM-1449,Banking Portal archive: read,read,RES-1449
+PERM-1450,Banking Portal data export: read,read,RES-1450
+PERM-1451,Banking Portal reports: read,read,RES-1451
+PERM-1452,Banking Portal dashboards: read,read,RES-1452
+PERM-1453,Finance ERP audit log: read,read,RES-1453
+PERM-1454,Finance ERP user directory: read,read,RES-1454
+PERM-1455,Finance ERP data export: read,read,RES-1455
+PERM-1456,Finance ERP reports: read,read,RES-1456
+PERM-1457,Finance ERP dashboards: read,read,RES-1457
+PERM-1458,Finance ERP records: read,read,RES-1458
+PERM-1459,Payroll audit log: read,read,RES-1459
+PERM-1460,Payroll user directory: read,read,RES-1460
+PERM-1461,Payroll data export: read,read,RES-1461
+PERM-1462,Payroll reports: read,read,RES-1462
+PERM-1463,Payroll dashboards: read,read,RES-1463
+PERM-1464,Payroll records: read,read,RES-1464
+PERM-1465,Treasury Workstation audit log: read,read,RES-1465
+PERM-1466,Treasury Workstation user directory: read,read,RES-1466
+PERM-1467,Treasury Workstation data export: read,read,RES-1467
+PERM-1468,Treasury Workstation reports: read,read,RES-1468
+PERM-1469,Treasury Workstation dashboards: read,read,RES-1469
+PERM-1470,Treasury Workstation records: read,read,RES-1470
+PERM-1471,HR Core workflows: admin,admin,RES-1034
+PERM-1472,HR Core integration credentials: admin,admin,RES-1037
+PERM-1473,HR Core configuration: admin,admin,RES-1039
+PERM-1474,Procurement Portal audit log: update,update,RES-1046
+PERM-1475,Procurement Portal workflows: admin,admin,RES-1047
+PERM-1476,Procurement Portal integration credentials: admin,admin,RES-1050
+PERM-1477,Procurement Portal configuration: admin,admin,RES-1053
+PERM-1478,Expense Management integration credentials: admin,admin,RES-1057
+PERM-1479,Expense Management configuration: admin,admin,RES-1058
+PERM-1480,Expense Management records: update,update,RES-1060
+PERM-1481,Expense Management workflows: admin,admin,RES-1064
+PERM-1482,Customer CRM workflows: admin,admin,RES-1069
+PERM-1483,Customer CRM configuration: admin,admin,RES-1073
+PERM-1484,Customer CRM integration credentials: admin,admin,RES-1078
+PERM-1485,Marketing Automation archive: update,update,RES-1085
+PERM-1486,Marketing Automation configuration: admin,admin,RES-1086
+PERM-1487,Marketing Automation integration credentials: admin,admin,RES-1087
+PERM-1488,Data Warehouse workflows: admin,admin,RES-1094
+PERM-1489,Data Warehouse audit log: update,update,RES-1096
+PERM-1490,Board papers: update,update,RES-1099
+PERM-1491,Document Management integration credentials: admin,admin,RES-1107
+PERM-1492,Document Management records: update,update,RES-1109
+PERM-1493,Document Management workflows: admin,admin,RES-1110
+PERM-1494,Payments service repository: merge,merge,RES-1112
+PERM-1495,Web storefront repository: merge,merge,RES-1113
+PERM-1496,Infrastructure code repository: merge,merge,RES-1114
+PERM-1497,Code Repository integration credentials: admin,admin,RES-1116
+PERM-1498,Code Repository archive: update,update,RES-1118
+PERM-1499,Code Repository audit log: update,update,RES-1119
+PERM-1500,Code Repository configuration: admin,admin,RES-1121
+PERM-1501,Production environment (payments): deploy,deploy,RES-1122
+PERM-1502,Staging environment: deploy,deploy,RES-1123
+PERM-1503,Build and Release Pipeline workflows: admin,admin,RES-1124
+PERM-1504,Build and Release Pipeline templates: update,update,RES-1126
+PERM-1505,Build and Release Pipeline integration credentials: admin,admin,RES-1131
+PERM-1506,Production cloud account: admin,admin,RES-1134
+PERM-1507,Sandbox cloud account: admin,admin,RES-1135
+PERM-1508,Cloud Console help pages: update,update,RES-1136
+PERM-1509,Cloud Console configuration: admin,admin,RES-1138
+PERM-1510,Cloud Console workflows: admin,admin,RES-1139
+PERM-1511,Service Desk workflows: admin,admin,RES-1147
+PERM-1512,Service Desk configuration: admin,admin,RES-1152
+PERM-1513,Service Desk help pages: update,update,RES-1155
+PERM-1514,News pages: update,update,RES-1157
+PERM-1515,Intranet user directory: update,update,RES-1161
+PERM-1516,Intranet workflows: admin,admin,RES-1164
+PERM-1517,Intranet configuration: admin,admin,RES-1165
+PERM-1518,Intranet integration credentials: admin,admin,RES-1166
+PERM-1519,Email and Calendar archive: update,update,RES-1174
+PERM-1520,Email and Calendar workflows: admin,admin,RES-1178
+PERM-1521,Email and Calendar configuration: admin,admin,RES-1179
+PERM-1522,Contract Management templates: update,update,RES-1182
+PERM-1523,Contract Management attachments: update,update,RES-1185
+PERM-1524,Contract Management workflows: admin,admin,RES-1186
+PERM-1525,Billing integration credentials: admin,admin,RES-1194
+PERM-1526,Billing configuration: admin,admin,RES-1195
+PERM-1527,Billing workflows: admin,admin,RES-1201
+PERM-1528,Inventory Management configuration: admin,admin,RES-1205
+PERM-1529,Inventory Management workflows: admin,admin,RES-1207
+PERM-1530,Warehouse Management workflows: admin,admin,RES-1221
+PERM-1531,Warehouse Management integration credentials: admin,admin,RES-1222
+PERM-1532,Transport Management configuration: admin,admin,RES-1229
+PERM-1533,Transport Management workflows: admin,admin,RES-1234
+PERM-1534,Transport Management integration credentials: admin,admin,RES-1235
+PERM-1535,Learning Management workflows: admin,admin,RES-1237
+PERM-1536,Learning Management help pages: update,update,RES-1239
+PERM-1537,Learning Management templates: update,update,RES-1240
+PERM-1538,Learning Management integration credentials: admin,admin,RES-1242
+PERM-1539,Learning Management attachments: update,update,RES-1243
+PERM-1540,Learning Management configuration: admin,admin,RES-1244
+PERM-1541,Recruitment configuration: admin,admin,RES-1249
+PERM-1542,Recruitment help pages: update,update,RES-1253
+PERM-1543,Recruitment integration credentials: admin,admin,RES-1254
+PERM-1544,Recruitment user directory: update,update,RES-1255
+PERM-1545,Recruitment workflows: admin,admin,RES-1256
+PERM-1546,Recruitment attachments: update,update,RES-1258
+PERM-1547,Performance Reviews workflows: admin,admin,RES-1264
+PERM-1548,Performance Reviews integration credentials: admin,admin,RES-1268
+PERM-1549,Performance Reviews configuration: admin,admin,RES-1269
+PERM-1550,Customer Support Portal workflows: admin,admin,RES-1270
+PERM-1551,Customer Support Portal configuration: admin,admin,RES-1271
+PERM-1552,Customer Support Portal templates: update,update,RES-1273
+PERM-1553,Customer Support Portal integration credentials: admin,admin,RES-1274
+PERM-1554,Product Catalogue attachments: update,update,RES-1287
+PERM-1555,Product Catalogue configuration: admin,admin,RES-1289
+PERM-1556,Product Catalogue integration credentials: admin,admin,RES-1290
+PERM-1557,Product Catalogue workflows: admin,admin,RES-1291
+PERM-1558,E-commerce Back Office configuration: admin,admin,RES-1293
+PERM-1559,E-commerce Back Office integration credentials: admin,admin,RES-1296
+PERM-1560,E-commerce Back Office workflows: admin,admin,RES-1299
+PERM-1561,E-commerce Back Office data export: update,update,RES-1300
+PERM-1562,E-commerce Back Office help pages: update,update,RES-1302
+PERM-1563,Business Intelligence audit log: update,update,RES-1311
+PERM-1564,Business Intelligence integration credentials: admin,admin,RES-1312
+PERM-1565,Risk Register workflows: admin,admin,RES-1316
+PERM-1566,Risk Register user directory: update,update,RES-1317
+PERM-1567,Risk Register integration credentials: admin,admin,RES-1322
+PERM-1568,Risk Register configuration: admin,admin,RES-1327
+PERM-1569,Audit Management configuration: admin,admin,RES-1329
+PERM-1570,Audit Management integration credentials: admin,admin,RES-1331
+PERM-1571,Audit Management workflows: admin,admin,RES-1333
+PERM-1572,Audit Management attachments: update,update,RES-1334
+PERM-1573,Audit Management templates: update,update,RES-1335
+PERM-1574,Legal Case Management configuration: admin,admin,RES-1343
+PERM-1575,Legal Case Management integration credentials: admin,admin,RES-1345
+PERM-1576,Legal Case Management user directory: update,update,RES-1346
+PERM-1577,Legal Case Management workflows: admin,admin,RES-1348
+PERM-1578,Facilities Booking workflows: admin,admin,RES-1350
+PERM-1579,Facilities Booking configuration: admin,admin,RES-1354
+PERM-1580,Facilities Booking integration credentials: admin,admin,RES-1356
+PERM-1581,Facilities Booking records: update,update,RES-1360
+PERM-1582,Travel Booking configuration: admin,admin,RES-1365
+PERM-1583,Travel Booking integration credentials: admin,admin,RES-1367
+PERM-1584,Travel Booking help pages: update,update,RES-1370
+PERM-1585,Travel Booking workflows: admin,admin,RES-1371
+PERM-1586,Asset Register user directory: update,update,RES-1376
+PERM-1587,Asset Register archive: update,update,RES-1377
+PERM-1588,Asset Register integration credentials: admin,admin,RES-1379
+PERM-1589,Asset Register help pages: update,update,RES-1381
+PERM-1590,Asset Register records: update,update,RES-1383
+PERM-1591,Asset Register configuration: admin,admin,RES-1384
+PERM-1592,Identity Governance integration credentials: admin,admin,RES-1393
+PERM-1593,Identity Governance configuration: admin,admin,RES-1394
+PERM-1594,Shared admin credentials: admin,admin,RES-1397
+PERM-1595,Privileged Access Vault workflows: admin,admin,RES-1398
+PERM-1596,Privileged Access Vault data export: update,update,RES-1403
+PERM-1597,Privileged Access Vault audit log: update,update,RES-1404
+PERM-1598,Privileged Access Vault configuration: admin,admin,RES-1406
+PERM-1599,Endpoint Management integration credentials: admin,admin,RES-1407
+PERM-1600,Endpoint Management workflows: admin,admin,RES-1408
+PERM-1601,Endpoint Management audit log: update,update,RES-1415
+PERM-1602,Log Analytics workflows: admin,admin,RES-1418
+PERM-1603,Log Analytics archive: update,update,RES-1424
+PERM-1604,Log Analytics configuration: admin,admin,RES-1425
+PERM-1605,Log Analytics integration credentials: admin,admin,RES-1427
+PERM-1606,Network Management configuration: admin,admin,RES-1433
+PERM-1607,Network Management integration credentials: admin,admin,RES-1435
+PERM-1608,Network Management workflows: admin,admin,RES-1438
+PERM-1609,Banking Portal integration credentials: admin,admin,RES-1447
+PERM-1610,Banking Portal configuration: admin,admin,RES-1448
+PERM-1611,Vendor payments (GB01): create,create,RES-1001
+PERM-1612,Vendor payments (GB01): approve,approve,RES-1001
+PERM-1613,Vendor master (GB01): update,update,RES-1002
+PERM-1614,General ledger (GB01): post,post,RES-1003
+PERM-1615,General ledger (GB01): approve,approve,RES-1003
+PERM-1616,Payroll runs (GB01): create,create,RES-1023
+PERM-1617,Vendor payments (DE01): create,create,RES-1005
+PERM-1618,Vendor payments (DE01): approve,approve,RES-1005
+PERM-1619,Vendor master (DE01): update,update,RES-1006
+PERM-1620,General ledger (DE01): post,post,RES-1007
+PERM-1621,General ledger (DE01): approve,approve,RES-1007
+PERM-1622,Payroll runs (DE01): create,create,RES-1024
+PERM-1623,Vendor payments (FR01): create,create,RES-1009
+PERM-1624,Vendor payments (FR01): approve,approve,RES-1009
+PERM-1625,Vendor master (FR01): update,update,RES-1010
+PERM-1626,General ledger (FR01): post,post,RES-1011
+PERM-1627,General ledger (FR01): approve,approve,RES-1011
+PERM-1628,Payroll runs (FR01): create,create,RES-1025
+PERM-1629,Vendor payments (US01): create,create,RES-1013
+PERM-1630,Vendor payments (US01): approve,approve,RES-1013
+PERM-1631,Vendor master (US01): update,update,RES-1014
+PERM-1632,General ledger (US01): post,post,RES-1015
+PERM-1633,General ledger (US01): approve,approve,RES-1015
+PERM-1634,Payroll runs (US01): create,create,RES-1026
+PERM-1635,Finance ERP configuration: admin,admin,RES-1017
+PERM-1636,Payroll database: admin,admin,RES-1018
+PERM-1637,Payroll configuration: admin,admin,RES-1019
+PERM-1638,Bank payment files: approve,approve,RES-1027
+PERM-1639,Bank payment files: create,create,RES-1027
+PERM-1640,FX deals: create,create,RES-1029
