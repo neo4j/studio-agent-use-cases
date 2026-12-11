@@ -443,6 +443,31 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "digital-forensics-chain-of-custody",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/action_inputs.csv",
+          "sample-data/action_outputs.csv",
+          "sample-data/action_tools.csv",
+          "sample-data/actions.csv",
+          "sample-data/authorizations.csv",
+          "sample-data/evidence.csv",
+          "sample-data/investigation_people.csv",
+          "sample-data/investigations.csv",
+          "sample-data/persons.csv",
+          "sample-data/provenance_items.csv",
+          "sample-data/provenance_records.csv",
+          "sample-data/tools.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

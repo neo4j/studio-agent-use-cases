@@ -1,0 +1,1256 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "digital-forensics-chain-of-custody",
+  "version": "1",
+  "name": "Digital Forensics: Evidence Provenance and Chain of Custody",
+  "description": "Investigations, the authorities that permit their actions, the investigative actions taken on digital evidence, the people and tool versions behind each action, and the custody records and exhibit numbers that document the results. Answers how an exhibit was derived from a seized item, whether every step was recorded and authorised, and which exhibits a faulty tool version touched.",
+  "nodes": {
+    "Investigation": {
+      "label": "Investigation",
+      "description": "A forensic inquiry opened into an alleged offence, a security incident or a reported concern. It groups the investigative actions carried out under it, the authorities that permit them and the people taking part.",
+      "aliases": [
+        "Case",
+        "Matter"
+      ],
+      "reference": "https://ontology.caseontology.org/case/investigation/Investigation",
+      "properties": {
+        "investigationId": {
+          "type": "STRING",
+          "description": "Unique identifier of the investigation, stable for its whole life. e.g. `INV-0015`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name the team gives the investigation, such as an operation name or a case title. e.g. `Operation Duskwater`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/name"
+        },
+        "investigationForm": {
+          "type": "STRING",
+          "description": "What sort of inquiry this is, as a lower-case term: `case` for a criminal or civil matter, `incident` for a security or operational incident, `suspicious-activity` for a reported concern that is not yet a case. The standard leaves the list open. e.g. `case`.",
+          "reference": "https://ontology.caseontology.org/case/investigation/investigationForm"
+        },
+        "investigationStatus": {
+          "type": "STRING",
+          "description": "Where the investigation stands, as a lower-case term; `open` and `closed` are expected, and the standard leaves the list open. e.g. `open`.",
+          "reference": "https://ontology.caseontology.org/case/investigation/investigationStatus"
+        },
+        "focus": {
+          "type": "STRING",
+          "description": "What the investigation is about, as a short lower-case phrase naming the alleged offence or incident type. e.g. `extortion`.",
+          "reference": "https://ontology.caseontology.org/case/investigation/focus"
+        },
+        "startTime": {
+          "type": "ZONED DATETIME",
+          "description": "When the investigation was opened, as a date and time with a time zone. e.g. `2026-01-11T00:00:00Z`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/startTime"
+        },
+        "endTime": {
+          "type": "ZONED DATETIME",
+          "description": "When the investigation was closed, as a date and time with a time zone. Empty while it is open. e.g. `2025-04-08T22:07:00Z`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/endTime"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": -130
+        }
+      }
+    },
+    "Authorization": {
+      "label": "Authorization",
+      "description": "A legal or organisational permission to take investigative actions, such as a search warrant, a court order, written consent or an internal sign-off. It is in force from its start time to its end time; an action of an investigation that falls inside none of that investigation's windows had no authority in force.",
+      "aliases": [
+        "Warrant",
+        "Legal authority"
+      ],
+      "reference": "https://ontology.caseontology.org/case/investigation/Authorization",
+      "properties": {
+        "authorizationId": {
+          "type": "STRING",
+          "description": "Unique identifier of the authorisation record. Not the number the issuing body gives it, which is `authorizationIdentifier`. e.g. `AUTH-029`.",
+          "key": true
+        },
+        "authorizationIdentifier": {
+          "type": "STRING",
+          "description": "Reference the issuing body gives the authority, such as a warrant number or a court order number. e.g. `SW/2026/04308`.",
+          "aliases": [
+            "Warrant number"
+          ],
+          "reference": "https://ontology.caseontology.org/case/investigation/authorizationIdentifier"
+        },
+        "authorizationType": {
+          "type": "STRING",
+          "description": "Kind of authority, as a lower-case phrase such as `search warrant`, `court order`, `production order`, `consent` or `management authorisation`. The list is open. e.g. `search warrant`.",
+          "reference": "https://ontology.caseontology.org/case/investigation/authorizationType"
+        },
+        "startTime": {
+          "type": "ZONED DATETIME",
+          "description": "When the authority comes into force, as a date and time with a time zone. e.g. `2026-01-12T00:00:00Z`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/startTime"
+        },
+        "endTime": {
+          "type": "ZONED DATETIME",
+          "description": "When the authority lapses, as a date and time with a time zone; it does not cover an action that starts after this moment. Empty when the authority has no fixed end. e.g. `2026-02-26T23:59:59Z`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/endTime"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": -130
+        }
+      }
+    },
+    "InvestigativeAction": {
+      "label": "InvestigativeAction",
+      "description": "One step taken on evidence in an investigation: seizing an item, handing it to another custodian, acquiring an image, checking a hash, carving or parsing data, or analysing results. One person performs it, it may use tool versions, it acts on input items and it may produce output items. Chaining each item to the action that produced it, and that action to its inputs, gives an exhibit's provenance.",
+      "aliases": [
+        "Action",
+        "Forensic process step"
+      ],
+      "reference": "https://ontology.caseontology.org/case/investigation/InvestigativeAction",
+      "properties": {
+        "actionId": {
+          "type": "STRING",
+          "description": "Unique identifier of the action. e.g. `ACT-01300`.",
+          "key": true
+        },
+        "actionType": {
+          "type": "STRING",
+          "description": "What the action did, as a lower-case verb: `seize` brings an item into custody, `transfer` hands it to another custodian, `verify` checks its hash, and `acquire`, `carve`, `parse` and `analyse` derive new items from it. The list is open. e.g. `parse`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/name"
+        },
+        "actionStatus": {
+          "type": "STRING",
+          "description": "Outcome of the action as a capitalised term, such as `Success`, `Fail`, `Error`, `Pending` or `Ongoing`. The standard leaves the list open. e.g. `Success`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/action/actionStatus"
+        },
+        "startTime": {
+          "type": "ZONED DATETIME",
+          "description": "When the action began, as a date and time with a time zone. This is the moment compared with authorisation windows. e.g. `2026-03-14T16:00:00Z`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/action/startTime"
+        },
+        "endTime": {
+          "type": "ZONED DATETIME",
+          "description": "When the action finished, as a date and time with a time zone. e.g. `2026-03-14T16:41:00Z`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/action/endTime"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Evidence": {
+      "label": "Evidence",
+      "description": "An item handled in an investigation: a seized device or storage medium, an image acquired from it, or a file, record or report derived from that image. `kind` gives its type as one of the standard's observable-object classes.",
+      "aliases": [
+        "Evidence item",
+        "Observable object",
+        "Artefact"
+      ],
+      "reference": "https://ontology.unifiedcyberontology.org/uco/observable/ObservableObject",
+      "properties": {
+        "evidenceId": {
+          "type": "STRING",
+          "description": "Unique identifier of the item. e.g. `EV-01700`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Short readable label for the item, such as a device description or a file name. e.g. `64 GB USB flash drive`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/name"
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "Type of the item, as the name of an observable-object class in the standard, in its own upper camel case: for example `Laptop`, `SmartPhone`, `StorageMedium`, `Image`, `RecoveredObject` or `URLHistory`. e.g. `StorageMedium`.",
+          "one_of": [
+            "API",
+            "ARPCache",
+            "ARPCacheEntry",
+            "Account",
+            "Adaptor",
+            "Address",
+            "AlternateDataStream",
+            "AndroidDevice",
+            "AndroidPhone",
+            "AppleDevice",
+            "Appliance",
+            "Application",
+            "ApplicationAccount",
+            "ArchiveFile",
+            "Audio",
+            "AutonomousSystem",
+            "BlackberryPhone",
+            "BlockDeviceNode",
+            "BluetoothAddress",
+            "BotConfiguration",
+            "BrowserBookmark",
+            "BrowserCookie",
+            "Calendar",
+            "CalendarEntry",
+            "Call",
+            "CapturedTelecommunicationsInformation",
+            "CellSite",
+            "CharacterDeviceNode",
+            "Code",
+            "Computer",
+            "ComputerSpecification",
+            "ConfiguredSoftware",
+            "Contact",
+            "ContactList",
+            "ContentData",
+            "CookieHistory",
+            "Credential",
+            "CredentialDump",
+            "DNSCache",
+            "DNSRecord",
+            "Device",
+            "DigitalAccount",
+            "DigitalAddress",
+            "DigitalCamera",
+            "DigitalSignatureInfo",
+            "Directory",
+            "Disk",
+            "DiskPartition",
+            "DomainName",
+            "Drone",
+            "EmailAccount",
+            "EmailAddress",
+            "EmailMessage",
+            "EmbeddedDevice",
+            "EventLog",
+            "EventRecord",
+            "File",
+            "FileSystem",
+            "FileSystemObject",
+            "ForumPost",
+            "ForumPrivateMessage",
+            "GUI",
+            "GamingConsole",
+            "GenericObservableObject",
+            "GeoLocationEntry",
+            "GeoLocationLog",
+            "GeoLocationTrack",
+            "HTTPConnection",
+            "Hostname",
+            "ICMPConnection",
+            "IPAddress",
+            "IPNetmask",
+            "IPhone",
+            "IPv4Address",
+            "IPv6Address",
+            "Image",
+            "InstantMessagingAddress",
+            "Junction",
+            "Laptop",
+            "Library",
+            "MACAddress",
+            "Memory",
+            "Message",
+            "MessageThread",
+            "MobileAccount",
+            "MobileDevice",
+            "MobilePhone",
+            "Mutex",
+            "NTFSFile",
+            "NamedPipe",
+            "NetworkAppliance",
+            "NetworkConnection",
+            "NetworkFlow",
+            "NetworkInterface",
+            "NetworkProtocol",
+            "NetworkRoute",
+            "NetworkSubnet",
+            "Note",
+            "ObservableObject",
+            "OnlineService",
+            "OperatingSystem",
+            "PDFFile",
+            "PaymentCard",
+            "PhoneAccount",
+            "Pipe",
+            "Post",
+            "Process",
+            "ProcessThread",
+            "Profile",
+            "ProtocolConverter",
+            "RasterPicture",
+            "RecoveredObject",
+            "ReparsePoint",
+            "SIMCard",
+            "SIPAddress",
+            "SMSMessage",
+            "SQLiteBlob",
+            "SecurityAppliance",
+            "Semaphore",
+            "Server",
+            "ShopListing",
+            "SmartDevice",
+            "SmartPhone",
+            "Snapshot",
+            "Socket",
+            "SocketAddress",
+            "Software",
+            "StorageMedium",
+            "SymbolicLink",
+            "TCPConnection",
+            "TableField",
+            "Tablet",
+            "Tweet",
+            "UNIXAccount",
+            "UNIXFile",
+            "UNIXProcess",
+            "URL",
+            "URLHistory",
+            "URLVisit",
+            "UserAccount",
+            "UserSession",
+            "Volume",
+            "WearableDevice",
+            "WebPage",
+            "WhoIs",
+            "WifiAddress",
+            "Wiki",
+            "WikiArticle",
+            "WindowsAccount",
+            "WindowsActiveDirectoryAccount",
+            "WindowsComputerSpecification",
+            "WindowsCriticalSection",
+            "WindowsEvent",
+            "WindowsFilemapping",
+            "WindowsHandle",
+            "WindowsHook",
+            "WindowsMailslot",
+            "WindowsNetworkShare",
+            "WindowsPEBinaryFile",
+            "WindowsPrefetch",
+            "WindowsProcess",
+            "WindowsRegistryHive",
+            "WindowsRegistryKey",
+            "WindowsService",
+            "WindowsSystemRestore",
+            "WindowsTask",
+            "WindowsThread",
+            "WindowsWaitableTime",
+            "WirelessNetworkConnection",
+            "WriteBlocker",
+            "X509Certificate",
+            "X509V3Certificate"
+          ],
+          "reference": "https://ontology.unifiedcyberontology.org/uco/observable/ObservableObject"
+        },
+        "serialNumber": {
+          "type": "STRING",
+          "description": "Manufacturer's serial number of a physical device. Empty for images, files and other derived items. e.g. `P9EULYXR4JV9`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/observable/serialNumber"
+        },
+        "hashMethod": {
+          "type": "STRING",
+          "description": "Hash algorithm behind `hashValue`, named as the standard writes it, such as `SHA256`, `SHA1` or `MD5`. Empty when no hash was taken. e.g. `SHA256`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/types/hashMethod"
+        },
+        "hashValue": {
+          "type": "STRING",
+          "description": "Hash of the item's content as hexadecimal digits, computed with `hashMethod`; a later hash that differs means the content changed. Empty when no hash was taken, as for a physical device. e.g. `b806ffed64ccaa4b7b537a86d082c4317eb0144df053ad69731497796b637cb9`.",
+          "pattern": "^([0-9A-Fa-f]{2})+$",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/types/hashValue"
+        },
+        "sizeInBytes": {
+          "type": "INTEGER",
+          "description": "Size of the item's content in bytes. Empty for physical devices. e.g. `25974559`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/observable/sizeInBytes"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 65,
+          "y": 130
+        }
+      }
+    },
+    "ProvenanceRecord": {
+      "label": "ProvenanceRecord",
+      "description": "The custody record made for one investigative action. It documents the items the action produced, or the items it handled when it produced none, and carries an exhibit number when those items are presented as an exhibit. Records with an exhibit number are exhibits; the rest are custody entries such as hand-overs.",
+      "aliases": [
+        "Chain of custody record",
+        "Custody record",
+        "Exhibit record"
+      ],
+      "reference": "https://ontology.caseontology.org/case/investigation/ProvenanceRecord",
+      "properties": {
+        "provenanceRecordId": {
+          "type": "STRING",
+          "description": "Unique identifier of the record. e.g. `PR-01309`.",
+          "key": true
+        },
+        "exhibitNumber": {
+          "type": "STRING",
+          "description": "Number under which the documented items are presented as an exhibit, unique within the investigation. The numbering scheme is the organisation's own; a common one extends the source exhibit's number, so `4-1` is the first exhibit derived from exhibit `4`. Empty on custody entries that are not exhibits. e.g. `4-1`.",
+          "reference": "https://ontology.caseontology.org/case/investigation/exhibitNumber"
+        },
+        "rootExhibitNumber": {
+          "type": "STRING",
+          "description": "Exhibit number of the original seized item the documented items descend from. Empty on the seized item's own record, and where the items descend from more than one seized item. e.g. `4`.",
+          "reference": "https://ontology.caseontology.org/case/investigation/rootExhibitNumber"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -65,
+          "y": 130
+        }
+      }
+    },
+    "Tool": {
+      "label": "Tool",
+      "description": "One released version of a piece of forensic software used to carry out actions, such as a disk imager, a mobile extractor, a hash verifier, a file carver or an artefact parser. Each version is its own node, so a fault found in one version traces to exactly the actions that used it.",
+      "aliases": [
+        "Forensic tool",
+        "Software tool"
+      ],
+      "reference": "https://ontology.unifiedcyberontology.org/uco/tool/Tool",
+      "properties": {
+        "toolId": {
+          "type": "STRING",
+          "description": "Unique identifier of the tool version. e.g. `TL-019`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Product name of the tool, shared by all its versions. e.g. `Inkhorn Mail Parser`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/name"
+        },
+        "version": {
+          "type": "STRING",
+          "description": "Version string of this release, as the vendor publishes it. e.g. `2.2`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/tool/version"
+        },
+        "toolType": {
+          "type": "STRING",
+          "description": "What the tool does, as a lower-case phrase such as `disk imager`, `mobile extractor`, `hash verifier`, `file carver` or `artefact parser`. The list is open. e.g. `email parser`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/tool/toolType"
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "Tool class in the standard: `Tool` in general, `AnalyticTool` for software that interprets or explains data, `ConfiguredTool` for a tool recorded with its settings, `DefensiveTool` for protective security software and `MaliciousTool` for attack software. e.g. `AnalyticTool`.",
+          "one_of": [
+            "Tool",
+            "AnalyticTool",
+            "ConfiguredTool",
+            "DefensiveTool",
+            "MaliciousTool"
+          ],
+          "reference": "https://ontology.unifiedcyberontology.org/uco/tool/Tool"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    },
+    "Person": {
+      "label": "Person",
+      "description": "A natural person who takes part in investigations. Investigator, examiner, attorney and subject are roles a person plays, carried by relationships rather than separate labels, so one person's part across every investigation is a single node.",
+      "aliases": [
+        "Individual",
+        "Natural person"
+      ],
+      "reference": "https://ontology.unifiedcyberontology.org/uco/identity/Person",
+      "properties": {
+        "personId": {
+          "type": "STRING",
+          "description": "Unique identifier of the person, stable across loads. e.g. `P-0020`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Full name of the person. Not unique: two people can share a name, so match on personId. e.g. `Hollis Radcliffe`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/core/name"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": -65
+        }
+      }
+    }
+  },
+  "relationships": {
+    "authorizedBy": {
+      "type": "AUTHORIZED_BY",
+      "description": "Links an investigation to an authority issued for it. Every authorisation belongs to exactly one investigation; an investigation may hold several, in sequence or overlapping, or none.",
+      "from": {
+        "node": "Investigation"
+      },
+      "to": {
+        "node": "Authorization",
+        "count": 1
+      },
+      "reference": "https://ontology.caseontology.org/case/investigation/relevantAuthorization"
+    },
+    "involves": {
+      "type": "INVOLVES",
+      "description": "Links an investigation to a person taking part in it, with the part they play in `role`. An investigation may involve any number of people; a person may take part in any number of investigations, and in one investigation under more than one role.",
+      "from": {
+        "node": "Investigation"
+      },
+      "to": {
+        "node": "Person"
+      },
+      "properties": {
+        "role": {
+          "type": "STRING",
+          "description": "Part the person plays in the investigation, named after the standard's role classes: `Investigator`, `Examiner`, `Attorney` or `Subject`. The list is open. e.g. `Investigator`.",
+          "reference": "https://ontology.unifiedcyberontology.org/uco/role/Role"
+        }
+      }
+    },
+    "includes": {
+      "type": "INCLUDES",
+      "description": "Links an investigation to an action taken under it. Every action belongs to exactly one investigation; an investigation may include any number of actions.",
+      "from": {
+        "node": "Investigation"
+      },
+      "to": {
+        "node": "InvestigativeAction",
+        "count": 1
+      },
+      "reference": "https://ontology.unifiedcyberontology.org/uco/core/object"
+    },
+    "performedBy": {
+      "type": "PERFORMED_BY",
+      "description": "Links an action to the person who carried it out. Every action has exactly one performer; a person may perform any number of actions, or none.",
+      "from": {
+        "node": "InvestigativeAction",
+        "count": 1
+      },
+      "to": {
+        "node": "Person"
+      },
+      "reference": "https://ontology.unifiedcyberontology.org/uco/action/performer"
+    },
+    "used": {
+      "type": "USED",
+      "description": "Links an action to a tool version it ran. An action may use several tool versions, or none, as with a seizure or a hand-over; a tool version may be used by any number of actions.",
+      "from": {
+        "node": "InvestigativeAction"
+      },
+      "to": {
+        "node": "Tool"
+      },
+      "reference": "https://ontology.unifiedcyberontology.org/uco/action/instrument"
+    },
+    "actedOn": {
+      "type": "ACTED_ON",
+      "description": "Links an action to an item it took as input, such as the device imaged, the image carved or the item handed over. An action may act on several items, or on none when it brings a new item into custody; an item may be acted on by any number of actions.",
+      "from": {
+        "node": "InvestigativeAction"
+      },
+      "to": {
+        "node": "Evidence"
+      },
+      "reference": "https://ontology.unifiedcyberontology.org/uco/action/object"
+    },
+    "produced": {
+      "type": "PRODUCED",
+      "description": "Links an action to an item it created or brought into custody: a seized device, an acquired image, a carved or parsed file, a report. Each item is produced by at most one action; an action may produce several items, or none, as with a hand-over or a hash check. Following PRODUCED backwards and ACTED_ON forwards, in turn, walks an item back to the seized item it descends from.",
+      "from": {
+        "node": "InvestigativeAction"
+      },
+      "to": {
+        "node": "Evidence",
+        "max_count": 1
+      },
+      "reference": "https://ontology.unifiedcyberontology.org/uco/action/result"
+    },
+    "recordedIn": {
+      "type": "RECORDED_IN",
+      "description": "Links an action to the custody record made for it. Each record documents exactly one action; an action has at most one record, and an action with none is a gap in the chain of custody.",
+      "from": {
+        "node": "InvestigativeAction",
+        "max_count": 1
+      },
+      "to": {
+        "node": "ProvenanceRecord",
+        "count": 1
+      },
+      "reference": "https://ontology.unifiedcyberontology.org/uco/action/result"
+    },
+    "documents": {
+      "type": "DOCUMENTS",
+      "description": "Links a custody record to an item it documents: an item its action produced, or an item its action handled when it produced none. Every record documents at least one item; an item may appear in several records over its life, one for the action that produced it and one for each hand-over or check.",
+      "from": {
+        "node": "ProvenanceRecord",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Evidence"
+      },
+      "reference": "https://ontology.unifiedcyberontology.org/uco/core/object"
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "investigations.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "investigationId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "investigationForm",
+            "type": "string"
+          },
+          {
+            "name": "investigationStatus",
+            "type": "string"
+          },
+          {
+            "name": "focus",
+            "type": "string"
+          },
+          {
+            "name": "startTime",
+            "type": "string"
+          },
+          {
+            "name": "endTime",
+            "type": "string"
+          }
+        ]
+      },
+      "authorizations.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "authorizationId",
+            "type": "string"
+          },
+          {
+            "name": "investigationId",
+            "type": "string"
+          },
+          {
+            "name": "authorizationIdentifier",
+            "type": "string"
+          },
+          {
+            "name": "authorizationType",
+            "type": "string"
+          },
+          {
+            "name": "startTime",
+            "type": "string"
+          },
+          {
+            "name": "endTime",
+            "type": "string"
+          }
+        ]
+      },
+      "persons.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "personId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "investigation_people.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "investigationId",
+            "type": "string"
+          },
+          {
+            "name": "personId",
+            "type": "string"
+          },
+          {
+            "name": "role",
+            "type": "string"
+          }
+        ]
+      },
+      "tools.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "toolId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "version",
+            "type": "string"
+          },
+          {
+            "name": "toolType",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          }
+        ]
+      },
+      "actions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "actionId",
+            "type": "string"
+          },
+          {
+            "name": "investigationId",
+            "type": "string"
+          },
+          {
+            "name": "actionType",
+            "type": "string"
+          },
+          {
+            "name": "actionStatus",
+            "type": "string"
+          },
+          {
+            "name": "startTime",
+            "type": "string"
+          },
+          {
+            "name": "endTime",
+            "type": "string"
+          },
+          {
+            "name": "performerId",
+            "type": "string"
+          }
+        ]
+      },
+      "action_tools.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "actionId",
+            "type": "string"
+          },
+          {
+            "name": "toolId",
+            "type": "string"
+          }
+        ]
+      },
+      "action_inputs.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "actionId",
+            "type": "string"
+          },
+          {
+            "name": "evidenceId",
+            "type": "string"
+          }
+        ]
+      },
+      "action_outputs.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "actionId",
+            "type": "string"
+          },
+          {
+            "name": "evidenceId",
+            "type": "string"
+          }
+        ]
+      },
+      "evidence.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "evidenceId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "serialNumber",
+            "type": "string"
+          },
+          {
+            "name": "hashMethod",
+            "type": "string"
+          },
+          {
+            "name": "hashValue",
+            "type": "string"
+          },
+          {
+            "name": "sizeInBytes",
+            "type": "string"
+          }
+        ]
+      },
+      "provenance_records.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "provenanceRecordId",
+            "type": "string"
+          },
+          {
+            "name": "actionId",
+            "type": "string"
+          },
+          {
+            "name": "exhibitNumber",
+            "type": "string"
+          },
+          {
+            "name": "rootExhibitNumber",
+            "type": "string"
+          }
+        ]
+      },
+      "provenance_items.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "provenanceRecordId",
+            "type": "string"
+          },
+          {
+            "name": "evidenceId",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Investigation",
+          "table": "investigations.csv",
+          "mode": "MERGE",
+          "key": [
+            "investigationId"
+          ],
+          "properties": {
+            "investigationId": {
+              "column": "investigationId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "investigationForm": {
+              "column": "investigationForm"
+            },
+            "investigationStatus": {
+              "column": "investigationStatus"
+            },
+            "focus": {
+              "column": "focus"
+            },
+            "startTime": {
+              "column": "startTime"
+            },
+            "endTime": {
+              "column": "endTime"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Authorization",
+          "table": "authorizations.csv",
+          "mode": "MERGE",
+          "key": [
+            "authorizationId"
+          ],
+          "properties": {
+            "authorizationId": {
+              "column": "authorizationId"
+            },
+            "authorizationIdentifier": {
+              "column": "authorizationIdentifier"
+            },
+            "authorizationType": {
+              "column": "authorizationType"
+            },
+            "startTime": {
+              "column": "startTime"
+            },
+            "endTime": {
+              "column": "endTime"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Person",
+          "table": "persons.csv",
+          "mode": "MERGE",
+          "key": [
+            "personId"
+          ],
+          "properties": {
+            "personId": {
+              "column": "personId"
+            },
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Tool",
+          "table": "tools.csv",
+          "mode": "MERGE",
+          "key": [
+            "toolId"
+          ],
+          "properties": {
+            "toolId": {
+              "column": "toolId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "version": {
+              "column": "version"
+            },
+            "toolType": {
+              "column": "toolType"
+            },
+            "kind": {
+              "column": "kind"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "InvestigativeAction",
+          "table": "actions.csv",
+          "mode": "MERGE",
+          "key": [
+            "actionId"
+          ],
+          "properties": {
+            "actionId": {
+              "column": "actionId"
+            },
+            "actionType": {
+              "column": "actionType"
+            },
+            "actionStatus": {
+              "column": "actionStatus"
+            },
+            "startTime": {
+              "column": "startTime"
+            },
+            "endTime": {
+              "column": "endTime"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Evidence",
+          "table": "evidence.csv",
+          "mode": "MERGE",
+          "key": [
+            "evidenceId"
+          ],
+          "properties": {
+            "evidenceId": {
+              "column": "evidenceId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "serialNumber": {
+              "column": "serialNumber"
+            },
+            "hashMethod": {
+              "column": "hashMethod"
+            },
+            "hashValue": {
+              "column": "hashValue"
+            },
+            "sizeInBytes": {
+              "column": "sizeInBytes"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ProvenanceRecord",
+          "table": "provenance_records.csv",
+          "mode": "MERGE",
+          "key": [
+            "provenanceRecordId"
+          ],
+          "properties": {
+            "provenanceRecordId": {
+              "column": "provenanceRecordId"
+            },
+            "exhibitNumber": {
+              "column": "exhibitNumber"
+            },
+            "rootExhibitNumber": {
+              "column": "rootExhibitNumber"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "authorizedBy",
+          "table": "authorizations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Investigation",
+            "properties": {
+              "investigationId": {
+                "column": "investigationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Authorization",
+            "properties": {
+              "authorizationId": {
+                "column": "authorizationId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "involves",
+          "table": "investigation_people.csv",
+          "mode": "MERGE",
+          "key": [
+            "role"
+          ],
+          "from_node": {
+            "label": "Investigation",
+            "properties": {
+              "investigationId": {
+                "column": "investigationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Person",
+            "properties": {
+              "personId": {
+                "column": "personId"
+              }
+            }
+          },
+          "properties": {
+            "role": {
+              "column": "role"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "includes",
+          "table": "actions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Investigation",
+            "properties": {
+              "investigationId": {
+                "column": "investigationId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "InvestigativeAction",
+            "properties": {
+              "actionId": {
+                "column": "actionId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "performedBy",
+          "table": "actions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InvestigativeAction",
+            "properties": {
+              "actionId": {
+                "column": "actionId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Person",
+            "properties": {
+              "personId": {
+                "column": "performerId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "used",
+          "table": "action_tools.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InvestigativeAction",
+            "properties": {
+              "actionId": {
+                "column": "actionId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Tool",
+            "properties": {
+              "toolId": {
+                "column": "toolId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "actedOn",
+          "table": "action_inputs.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InvestigativeAction",
+            "properties": {
+              "actionId": {
+                "column": "actionId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Evidence",
+            "properties": {
+              "evidenceId": {
+                "column": "evidenceId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "produced",
+          "table": "action_outputs.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InvestigativeAction",
+            "properties": {
+              "actionId": {
+                "column": "actionId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Evidence",
+            "properties": {
+              "evidenceId": {
+                "column": "evidenceId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "recordedIn",
+          "table": "provenance_records.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InvestigativeAction",
+            "properties": {
+              "actionId": {
+                "column": "actionId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "ProvenanceRecord",
+            "properties": {
+              "provenanceRecordId": {
+                "column": "provenanceRecordId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "documents",
+          "table": "provenance_items.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProvenanceRecord",
+            "properties": {
+              "provenanceRecordId": {
+                "column": "provenanceRecordId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Evidence",
+            "properties": {
+              "evidenceId": {
+                "column": "evidenceId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

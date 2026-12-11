@@ -1,0 +1,26 @@
+toolId,name,version,toolType,kind
+TL-001,Kerfline Imager,3.2.0,disk imager,Tool
+TL-002,Kerfline Imager,3.4.1,disk imager,Tool
+TL-003,Kerfline Imager,3.5.0,disk imager,Tool
+TL-004,Burrwick Mobile Extractor,7.1,mobile extractor,Tool
+TL-005,Burrwick Mobile Extractor,7.3,mobile extractor,Tool
+TL-006,Burrwick Mobile Extractor,8.0,mobile extractor,Tool
+TL-007,Burrwick Mobile Extractor,8.1,mobile extractor,Tool
+TL-008,Tallyreed Hash,1.4.0,hash verifier,Tool
+TL-009,Tallyreed Hash,1.5.1,hash verifier,Tool
+TL-010,Tallyreed Hash,1.6.0,hash verifier,Tool
+TL-011,Gravelpit Carver,2.3.2,file carver,AnalyticTool
+TL-012,Gravelpit Carver,2.4.0,file carver,AnalyticTool
+TL-013,Gravelpit Carver,2.4.1,file carver,AnalyticTool
+TL-014,Siltsift Recover,1.9.0,file carver,AnalyticTool
+TL-015,Spindlewort Parser,5.0.2,artefact parser,AnalyticTool
+TL-016,Spindlewort Parser,5.1.0,artefact parser,AnalyticTool
+TL-017,Spindlewort Parser,5.2.0,artefact parser,AnalyticTool
+TL-018,Spindlewort Parser,5.2.1,artefact parser,AnalyticTool
+TL-019,Inkhorn Mail Parser,2.2,email parser,AnalyticTool
+TL-020,Hivebox Registry Reader,0.9.8,registry parser,AnalyticTool
+TL-021,Corbelstone SQLite Reader,3.3,database parser,AnalyticTool
+TL-022,Weftmark Timeline,4.0,timeline builder,AnalyticTool
+TL-023,Weftmark Timeline,4.1,timeline builder,AnalyticTool
+TL-024,Lanternfold Reporter,6.2,report generator,AnalyticTool
+TL-025,Lanternfold Reporter,6.3,report generator,AnalyticTool
