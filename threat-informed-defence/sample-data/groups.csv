@@ -1,0 +1,179 @@
+attackId,name,aliases,priority
+G0001,Axiom,Group 72,false
+G0002,Moafee,,false
+G0003,Cleaver,Threat Group 2889|TG-2889,false
+G0004,Ke3chang,APT15|Mirage|Vixen Panda|GREF|Playful Dragon|RoyalAPT|NICKEL|Nylon Typhoon,false
+G0005,APT12,IXESHE|DynCalc|Numbered Panda|DNSCALC,false
+G0006,APT1,Comment Crew|Comment Group|Comment Panda,false
+G0007,APT28,IRON TWILIGHT|SNAKEMACKEREL|Swallowtail|Group 74|Sednit|Sofacy|Pawn Storm|Fancy Bear|STRONTIUM|Tsar Team|Threat Group-4127|TG-4127|Forest Blizzard|FROZENLAKE|GruesomeLarch,false
+G0008,Carbanak,Anunak,false
+G0009,Deep Panda,Shell Crew|WebMasters|KungFu Kittens|PinkPanther|Black Vine,false
+G0010,Turla,IRON HUNTER|Group 88|Waterbug|WhiteBear|Snake|Krypton|Venomous Bear|Secret Blizzard|BELUGASTURGEON,false
+G0011,PittyTiger,,false
+G0012,Darkhotel,DUBNIUM|Zigzag Hail,false
+G0013,APT30,,false
+G0016,APT29,IRON RITUAL|IRON HEMLOCK|NobleBaron|Dark Halo|NOBELIUM|UNC2452|YTTRIUM|The Dukes|Cozy Bear|CozyDuke|SolarStorm|Blue Kitsune|UNC3524|Midnight Blizzard,false
+G0017,DragonOK,,false
+G0018,admin@338,,false
+G0019,Naikon,,false
+G0020,Equation,,false
+G0021,Molerats,Operation Molerats|Gaza Cybergang,false
+G0022,APT3,Gothic Panda|Pirpi|UPS Team|Buckeye|Threat Group-0110|TG-0110,false
+G0023,APT16,,false
+G0024,Putter Panda,APT2|MSUpdater,false
+G0025,APT17,Deputy Dog,false
+G0026,APT18,TG-0416|Dynamite Panda|Threat Group-0416,false
+G0027,Threat Group-3390,Earth Smilodon|TG-3390|Emissary Panda|BRONZE UNION|APT27|Iron Tiger|LuckyMouse|Linen Typhoon,false
+G0028,Threat Group-1314,TG-1314,false
+G0029,Scarlet Mimic,,false
+G0030,Lotus Blossom,DRAGONFISH|Spring Dragon|RADIUM|Raspberry Typhoon|Bilbug|Thrip,false
+G0032,Lazarus Group,Labyrinth Chollima|HIDDEN COBRA|Guardians of Peace|ZINC|NICKEL ACADEMY|Diamond Sleet,false
+G0033,Poseidon Group,,false
+G0034,Sandworm Team,ELECTRUM|Telebots|IRON VIKING|BlackEnergy (Group)|Quedagh|Voodoo Bear|IRIDIUM|Seashell Blizzard|FROZENBARENTS|APT44,false
+G0035,Dragonfly,TEMP.Isotope|DYMALLOY|Berserk Bear|TG-4192|Crouching Yeti|IRON LIBERTY|Energetic Bear|Ghost Blizzard|BROMINE,false
+G0036,GCMAN,,false
+G0037,FIN6,Magecart Group 6|ITG08|Skeleton Spider|TAAL|Camouflage Tempest,false
+G0038,Stealth Falcon,,false
+G0039,Suckfly,,false
+G0040,Patchwork,Hangover Group|Dropping Elephant|Chinastrats|MONSOON|Operation Hangover,false
+G0041,Strider,ProjectSauron,false
+G0043,Group5,,false
+G0044,Winnti Group,Blackfly,false
+G0045,menuPass,Cicada|POTASSIUM|Stone Panda|APT10|Red Apollo|CVNX|HOGFISH|BRONZE RIVERSIDE,false
+G0046,FIN7,GOLD NIAGARA|ITG14|Carbon Spider|ELBRUS|Sangria Tempest,false
+G0047,Gamaredon Group,IRON TILDEN|Primitive Bear|ACTINIUM|Armageddon|Shuckworm|DEV-0157|Aqua Blizzard|NastyShrew,false
+G0048,RTM,,false
+G0049,OilRig,COBALT GYPSY|IRN2|APT34|Helix Kitten|Evasive Serpens|Hazel Sandstorm|EUROPIUM|ITG13|Earth Simnavaz|Crambus|TA452,false
+G0050,APT32,SeaLotus|OceanLotus|APT-C-00|Canvas Cyclone|BISMUTH,false
+G0051,FIN10,,false
+G0052,CopyKittens,,false
+G0053,FIN5,,false
+G0054,Sowbug,,false
+G0055,NEODYMIUM,,false
+G0056,PROMETHIUM,StrongPity,true
+G0059,Magic Hound,TA453|COBALT ILLUSION|Charming Kitten|ITG18|Phosphorus|Newscaster|APT35|Mint Sandstorm,false
+G0060,BRONZE BUTLER,REDBALDKNIGHT|Tick,false
+G0061,FIN8,Syssphinx,false
+G0062,TA459,,false
+G0063,BlackOasis,,false
+G0064,APT33,HOLMIUM|Elfin|Peach Sandstorm,false
+G0065,Leviathan,MUDCARP|Kryptonite Panda|Gadolinium|BRONZE MOHAWK|TEMP.Jumper|APT40|TEMP.Periscope|Gingham Typhoon,false
+G0066,Elderwood,Elderwood Gang|Beijing Group|Sneaky Panda,false
+G0067,APT37,InkySquid|ScarCruft|Reaper|Group123|TEMP.Reaper|Ricochet Chollima,false
+G0068,PLATINUM,,false
+G0069,MuddyWater,Earth Vetala|MERCURY|Static Kitten|Seedworm|TEMP.Zagros|Mango Sandstorm|TA450|MuddyKrill,false
+G0070,Dark Caracal,,false
+G0071,Orangeworm,,false
+G0073,APT19,Codoso|C0d0so0|Codoso Team|Sunshop Group,false
+G0075,Rancor,,false
+G0076,Thrip,,false
+G0077,Leafminer,Raspite,false
+G0078,Gorgon Group,,false
+G0079,DarkHydrus,,false
+G0080,Cobalt Group,GOLD KINGSWOOD|Cobalt Gang|Cobalt Spider,false
+G0081,Tropic Trooper,Pirate Panda|KeyBoy,false
+G0082,APT38,NICKEL GLADSTONE|BeagleBoyz|Bluenoroff|Stardust Chollima|Sapphire Sleet|COPERNICIUM,false
+G0083,SilverTerrier,,false
+G0084,Gallmaker,,false
+G0085,FIN4,,false
+G0087,APT39,ITG07|Chafer|Remix Kitten,false
+G0088,TEMP.Veles,XENOTIME,false
+G0089,The White Company,,false
+G0090,WIRTE,Ashen Lepus,false
+G0091,Silence,Whisper Spider,false
+G0092,TA505,Hive0065|Spandex Tempest|CHIMBORAZO,false
+G0093,GALLIUM,Granite Typhoon,false
+G0094,Kimsuky,Black Banshee|Velvet Chollima|Emerald Sleet|THALLIUM|APT43|TA427|Springtail|Earth Kumiho|PatheticSlug,false
+G0095,Machete,APT-C-43|El Machete,false
+G0096,APT41,Wicked Panda|Brass Typhoon|BARIUM,false
+G0098,BlackTech,Palmerworm,false
+G0099,APT-C-36,Blind Eagle|TAG-144|AguilaCiega|APT-Q-98,false
+G0100,Inception,Inception Framework|Cloud Atlas,false
+G0102,Wizard Spider,UNC1878|TEMP.MixMaster|Grim Spider|FIN12|GOLD BLACKBURN|ITG23|Periwinkle Tempest|DEV-0193|Pistachio Tempest|DEV-0237,false
+G0103,Mofang,,false
+G0105,DarkVishnya,,false
+G0106,Rocke,,false
+G0107,Whitefly,,false
+G0108,Blue Mockingbird,,false
+G0112,Windshift,Bahamut,false
+G0114,Chimera,,false
+G0115,GOLD SOUTHFIELD,Pinchy Spider,false
+G0117,Fox Kitten,UNC757|Parisite|Pioneer Kitten|RUBIDIUM|Lemon Sandstorm,false
+G0119,Indrik Spider,Evil Corp|Manatee Tempest|DEV-0243|UNC2165,false
+G0120,Evilnum,,false
+G0121,Sidewinder,T-APT-04|Rattlesnake,false
+G0122,Silent Librarian,TA407|COBALT DICKENS,false
+G0123,Volatile Cedar,Lebanese Cedar,false
+G0124,Windigo,,false
+G0125,HAFNIUM,Operation Exchange Marauder|Silk Typhoon,false
+G0126,Higaisa,,false
+G0127,TA551,GOLD CABIN|Shathak,false
+G0128,ZIRCONIUM,APT31|Violet Typhoon,false
+G0129,Mustang Panda,TA416|RedDelta|BRONZE PRESIDENT|STATELY TAURUS|FIREANT|CAMARO DRAGON|EARTH PRETA|HIVE0154|TWILL TYPHOON|TANTALUM|LUMINOUS MOTH|UNC6384|TEMP.Hex|Red Lich|ClumsyToad,false
+G0130,Ajax Security Team,Operation Woolen-Goldfish|AjaxTM|Rocket Kitten|Flying Kitten|Operation Saffron Rose,false
+G0131,Tonto Team,Earth Akhlut|BRONZE HUNTLEY|CactusPete|Karma Panda,false
+G0133,Nomadic Octopus,DustSquad,false
+G0134,Transparent Tribe,COPPER FIELDSTONE|APT36|Mythic Leopard|ProjectM,false
+G0135,BackdoorDiplomacy,,false
+G0136,IndigoZebra,,false
+G0137,Ferocious Kitten,,false
+G0138,Andariel,Silent Chollima|PLUTONIUM|Onyx Sleet,false
+G0139,TeamTNT,,false
+G0140,LazyScripter,,false
+G0142,Confucius,Confucius APT,false
+G0143,Aquatic Panda,,false
+G1001,HEXANE,Lyceum|Siamesekitten|Spirlin,false
+G1002,BITTER,T-APT-17,false
+G1003,Ember Bear,UNC2589|Bleeding Bear|DEV-0586|Cadet Blizzard|Frozenvista|UAC-0056,false
+G1004,LAPSUS$,DEV-0537|Strawberry Tempest,false
+G1005,POLONIUM,Plaid Rain,false
+G1006,Earth Lusca,TAG-22|Charcoal Typhoon|CHROMIUM|ControlX,false
+G1007,Aoqin Dragon,,false
+G1008,SideCopy,,false
+G1009,Moses Staff,DEV-0500|Marigold Sandstorm,false
+G1011,EXOTIC LILY,,false
+G1012,CURIUM,Crimson Sandstorm|TA456|Tortoise Shell|Yellow Liderc,false
+G1013,Metador,,false
+G1014,LuminousMoth,,false
+G1015,Scattered Spider,Roasted 0ktapus|Octo Tempest|Storm-0875|UNC3944,false
+G1016,FIN13,Elephant Beetle,false
+G1017,Volt Typhoon,BRONZE SILHOUETTE|Vanguard Panda|DEV-0391|UNC3236|Voltzite|Insidious Taurus|DazedToad,true
+G1018,TA2541,,false
+G1019,MoustachedBouncer,,false
+G1020,Mustard Tempest,DEV-0206|TA569|GOLD PRELUDE|UNC1543,false
+G1021,Cinnamon Tempest,DEV-0401|Emperor Dragonfly|BRONZE STARLIGHT,false
+G1022,ToddyCat,,false
+G1023,APT5,Mulberry Typhoon|MANGANESE|BRONZE FLEETWOOD|Keyhole Panda|UNC2630,false
+G1024,Akira,GOLD SAHARA|PUNK SPIDER|Howling Scorpius,false
+G1026,Malteiro,,false
+G1028,APT-C-23,Mantis|Arid Viper|Desert Falcon|TAG-63|Grey Karkadann|Big Bang APT|Two-tailed Scorpion,false
+G1030,Agrius,Pink Sandstorm|AMERICIUM|Agonizing Serpens|BlackShadow,false
+G1031,Saint Bear,Storm-0587|TA471|UAC-0056|Lorec53,false
+G1032,INC Ransom,GOLD IONIC,false
+G1033,Star Blizzard,SEABORGIUM|Callisto Group|TA446|COLDRIVER,false
+G1034,Daggerfly,Evasive Panda|BRONZE HIGHLAND,false
+G1035,Winter Vivern,TA473|UAC-0114,false
+G1036,Moonstone Sleet,Storm-1789,false
+G1037,TA577,,false
+G1038,TA578,,false
+G1039,RedCurl,,false
+G1040,Play,,false
+G1041,Sea Turtle,Teal Kurma|Marbled Dust|Cosmic Wolf|SILICON,false
+G1042,RedEcho,,false
+G1043,BlackByte,Hecamede,false
+G1044,APT42,,false
+G1045,Salt Typhoon,,false
+G1046,Storm-1811,,false
+G1047,Velvet Ant,,false
+G1048,UNC3886,,true
+G1049,AppleJeus,Gleaming Pisces|Citrine Sleet|UNC1720|UNC4736,false
+G1050,Water Galura,GOLD FEATHER,false
+G1051,Medusa Group,,false
+G1052,Contagious Interview,DeceptiveDevelopment|Gwisin Gang|Tenacious Pungsan|DEV#POPPER|PurpleBravo|TAG-121,false
+G1053,Storm-0501,,false
+G1054,MirrorFace,Earth Kasha,false
+G1055,VOID MANTICORE,COBALT MYSTIQUE|Handala Hack|Homeland Justice|Karma|Karmabelow80|BANISHED KITTEN|Red Sandstorm,false
+G1056,TeamPCP,PCPCat|ShellForce|DeadCatx3|SHADOW-WATER-058|UNC6780,false
+G1057,ShinyHunters,UNC6240|Bling Libra,false
+G1058,The Gentlemen,Storm-2697|GOLD SHERWOOD,false
+G1059,NIMBUS MANTICORE,UNC1549|TA455|COBALT SMOKEY,true

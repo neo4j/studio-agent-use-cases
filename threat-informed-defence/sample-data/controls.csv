@@ -1,0 +1,45 @@
+controlId,name,category,deployed
+CTL-001,Endpoint detection and response sensor,Endpoint,true
+CTL-002,Endpoint anti-malware file scanning,Endpoint,true
+CTL-003,Server application allowlisting,Endpoint,true
+CTL-004,Workstation software installation restrictions,Endpoint,true
+CTL-005,User Account Control at its highest setting,Endpoint,true
+CTL-006,Operating system and application patching,Endpoint,true
+CTL-007,Authenticated vulnerability scanning,Endpoint,true
+CTL-008,File system permission hardening,Endpoint,true
+CTL-009,Registry permission hardening,Endpoint,true
+CTL-010,Removal of unused features and services from builds,Endpoint,true
+CTL-011,Script and driver signature enforcement,Endpoint,true
+CTL-012,Browser and document isolation,Endpoint,true
+CTL-013,Secure and measured boot,Endpoint,true
+CTL-014,Exploit protection settings on workstations,Endpoint,true
+CTL-015,Email attachment detonation sandbox,Email,true
+CTL-016,Mail content and attachment-type filtering,Email,true
+CTL-017,Phishing awareness training,Awareness,true
+CTL-018,Network intrusion prevention at the perimeter,Network,true
+CTL-019,Perimeter and internal firewall rules,Network,true
+CTL-020,Segmentation between user and server zones,Network,true
+CTL-021,Web proxy category and file-type blocking,Network,true
+CTL-022,Protective DNS filtering,Network,true
+CTL-023,Access lists on management interfaces,Network,true
+CTL-024,Multi-factor authentication for all staff,Identity,true
+CTL-025,Privileged access management vault,Identity,true
+CTL-026,"Joiner, mover and leaver account process",Identity,true
+CTL-027,Password policy enforcement,Identity,true
+CTL-028,Account lockout and logon-hours policy,Identity,true
+CTL-029,Directory service hardening,Identity,true
+CTL-030,Application configuration baselines,Application,true
+CTL-031,Encryption of server data in transit and at rest,Data,true
+CTL-032,Central security log forwarding,Data,true
+CTL-033,File server and database backups,Data,true
+CTL-034,Quarterly permission and configuration audits,Governance,true
+CTL-035,Threat intelligence subscription and triage,Governance,true
+CTL-036,Endpoint and email data loss prevention,Data,false
+CTL-037,Workstation and server hardening baseline,Endpoint,false
+CTL-038,Outbound TLS inspection at the web proxy,Network,false
+CTL-039,Credential isolation on workstations,Identity,false
+CTL-040,Library search-order hardening,Endpoint,false
+CTL-041,Out-of-band incident communications,Governance,false
+CTL-042,USB and peripheral device control,Endpoint,false
+CTL-043,Laptop full-disk encryption,Data,false
+CTL-044,Hardware security keys for administrators,Identity,false

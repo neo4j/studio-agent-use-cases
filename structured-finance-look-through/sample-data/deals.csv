@@ -1,0 +1,13 @@
+dealId,name,dealType,closingDate,trusteeId,managerId
+DL-01,Quillfield Residential Mortgage Trust 2021-1,RMBS,2021-03-18T00:00:00Z,LE-020,
+DL-02,Harrowmere Mortgage Trust 2021-2,RMBS,2021-06-24T00:00:00Z,LE-021,
+DL-03,Penwarden Home Loan Trust 2022-1,RMBS,2022-03-17T00:00:00Z,LE-020,
+DL-04,Bexmoor Residential Trust 2022-1,RMBS,2022-05-19T00:00:00Z,LE-021,
+DL-05,Quillfield Residential Mortgage Trust 2023-1,RMBS,2023-04-20T00:00:00Z,LE-020,
+DL-06,Bexmoor Residential Trust 2023-2,RMBS,2023-09-14T00:00:00Z,LE-021,
+DL-07,Silverpine Mortgage Trust 2020-1,RMBS,2020-10-15T00:00:00Z,LE-020,
+DL-08,Cardewell Auto Receivables Trust 2023-A,auto ABS,2023-11-09T00:00:00Z,LE-021,
+DL-09,Veldmoor CLO 2022-1,CLO,2022-02-10T00:00:00Z,LE-020,LE-030
+DL-10,Tamsworth ABS CDO 2022-1,ABS CDO,2022-06-29T00:00:00Z,LE-021,LE-031
+DL-11,Tamsworth Mezzanine CDO 2021-2,ABS CDO,2021-09-30T00:00:00Z,LE-020,LE-031
+DL-12,Corvane CDO Squared 2022-1,CDO squared,2022-10-27T00:00:00Z,LE-021,LE-032

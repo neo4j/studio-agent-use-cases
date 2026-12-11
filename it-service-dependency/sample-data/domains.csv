@@ -1,0 +1,9 @@
+domainId,name
+domain:default/commerce,commerce
+domain:default/customer,customer
+domain:default/data,data
+domain:default/finance,finance
+domain:default/fulfilment,fulfilment
+domain:default/marketing,marketing
+domain:default/payments,payments
+domain:default/platform,platform

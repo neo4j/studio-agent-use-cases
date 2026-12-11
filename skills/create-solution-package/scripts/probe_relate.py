@@ -447,6 +447,15 @@ cy("qpp_group_variables", "QPP group variables become lists, and concatenate",
 cy("qpp_cycle", "QPP closing a cycle (s) … (s)",
    "MATCH (s:Q) ((x)-[:T]->(y)){3} (s) RETURN s.id ORDER BY s.id", [[1], [2], [3]],
    setup=("CREATE (a:Q {id: 1})-[:T]->(b:Q {id: 2})-[:T]->(c:Q {id: 3})-[:T]->(a)",), uses=("QPP",))
+cy("exists_qpp_outer_ref", "Inline WHERE NOT EXISTS { QPP } whose group WHERE reads an outer variable",
+   "MATCH (a:N {id: 'a'}), (b:N {id: 'b'}), (z:K {id: 'k1'}) "
+   "WHERE NOT EXISTS { MATCH (a)((p:N)-[:R]->(m:K)-[:R]->(q:N) WHERE m <> z){1,3}(b) } RETURN 'not exists' AS r",
+   [["not exists"]],
+   setup=("CREATE (a:N {id: 'a'})-[:R]->(:K {id: 'k1'})-[:R]->(:N {id: 'b'}), "
+          "(a)-[:R]->(:K {id: 'k2'})-[:R]->(:N {id: 'c'})",),
+   neo4j="One row: the only route from a to b passes k1. Relate 1.0.1 returned none (the same predicate after a WITH, "
+         "or in RETURN, was right); fixed by 1.6.0. cim-cgmes's bridge query has this shape.",
+   uses=("EXISTS {}", "QPP"))
 cy("rel_type_negation", "Relationship type negation [r:!R]",
    "MATCH (:P {id: 1})-[r:!R]->(x) RETURN x.id", [[5]], uses=("label expression !",))
 cy("node_label_disjunction", "Node label disjunction (x:P|Q)",

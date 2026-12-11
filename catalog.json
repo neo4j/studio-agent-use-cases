@@ -332,7 +332,86 @@
           "sample-data/terminals.csv",
           "sample-data/voltage_levels.csv",
           "human_description.md",
-          "QUERIES.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "structured-finance-look-through",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/deals.csv",
+          "sample-data/funds.csv",
+          "sample-data/holdings.csv",
+          "sample-data/legal_entities.csv",
+          "sample-data/loans.csv",
+          "sample-data/pool_loans.csv",
+          "sample-data/pool_securities.csv",
+          "sample-data/pools.csv",
+          "sample-data/properties.csv",
+          "sample-data/securities.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "it-service-dependency",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/api_consumers.csv",
+          "sample-data/api_providers.csv",
+          "sample-data/apis.csv",
+          "sample-data/business_service_support.csv",
+          "sample-data/business_services.csv",
+          "sample-data/component_dependencies.csv",
+          "sample-data/component_resource_dependencies.csv",
+          "sample-data/components.csv",
+          "sample-data/domains.csv",
+          "sample-data/infrastructure_resources.csv",
+          "sample-data/resource_dependencies.csv",
+          "sample-data/systems.csv",
+          "sample-data/teams.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "threat-informed-defence",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/campaign_attributions.csv",
+          "sample-data/campaign_software.csv",
+          "sample-data/campaign_techniques.csv",
+          "sample-data/campaigns.csv",
+          "sample-data/control_mitigations.csv",
+          "sample-data/controls.csv",
+          "sample-data/detections.csv",
+          "sample-data/group_software.csv",
+          "sample-data/group_techniques.csv",
+          "sample-data/groups.csv",
+          "sample-data/mitigates.csv",
+          "sample-data/mitigations.csv",
+          "sample-data/software.csv",
+          "sample-data/software_techniques.csv",
+          "sample-data/tactics.csv",
+          "sample-data/technique_tactics.csv",
+          "sample-data/techniques.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
           "TESTS.md"
         ],
         "markdown": "SKILL.md"

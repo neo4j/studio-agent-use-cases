@@ -1,0 +1,31 @@
+businessServiceId,name,tier
+BS-001,Online checkout,1
+BS-002,Customer accounts,1
+BS-003,Product search,2
+BS-004,Order tracking,2
+BS-005,Gift cards,3
+BS-006,Card payments,1
+BS-007,Order fulfilment,2
+BS-008,Product catalogue browsing,2
+BS-009,Price display,2
+BS-010,Promotions,1
+BS-011,Product reviews,3
+BS-012,Wishlists,2
+BS-013,Store locator,1
+BS-014,Customer support,3
+BS-015,Customer notifications,3
+BS-016,Loyalty rewards,2
+BS-017,Marketing campaigns,2
+BS-018,Email newsletters,2
+BS-019,Affiliate programme,2
+BS-020,Content publishing,1
+BS-021,Sales reporting,3
+BS-022,Shipping,3
+BS-023,Delivery slot booking,3
+BS-024,Carrier labels,3
+BS-025,Seller payouts,1
+BS-026,Subscriptions,3
+BS-027,Digital wallet,2
+BS-028,Supplier invoices,3
+BS-029,Tax filing,2
+BS-030,Expense claims,3
