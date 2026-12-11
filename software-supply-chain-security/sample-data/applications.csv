@@ -1,0 +1,41 @@
+applicationId,name,tier,businessUnit
+APP-101,Customer Portal,P0,Payments
+APP-102,Checkout Web,P2,Commerce
+APP-103,Merchant Dashboard,P2,Commerce
+APP-104,Mobile API Gateway,P0,Digital
+APP-105,Loyalty Rewards Site,P2,Commerce
+APP-106,Order Tracking UI,P2,Digital
+APP-107,Support Chat Widget,P2,Customer Service
+APP-108,Partner Onboarding,P0,Commerce
+APP-109,Pricing Admin Console,P1,Payments
+APP-110,Store Locator,P0,Commerce
+APP-111,Marketing Microsites,P1,Customer Service
+APP-112,Returns Portal,P1,Payments
+APP-113,Gift Card Service,P0,Digital
+APP-114,Notification Hub,P0,Payments
+APP-115,Product Catalogue UI,P2,Payments
+APP-116,Agent Workbench,P2,Commerce
+APP-117,Payments Web SDK,P0,Digital
+APP-118,Service Status Page,P0,Commerce
+APP-119,Settlement Engine,P3,Payments
+APP-120,Fraud Scoring Service,P2,Operations
+APP-121,Claims Adjudication,P0,Finance
+APP-122,Policy Administration,P1,Operations
+APP-123,Inventory Service,P1,Claims
+APP-124,Billing Engine,P0,Operations
+APP-125,Ledger Reconciliation,P3,Claims
+APP-126,Identity Provider,P1,Payments
+APP-127,Document Archive,P1,Payments
+APP-128,Warehouse Management,P1,Operations
+APP-129,Pricing Engine,P0,Finance
+APP-130,Regulatory Reporting Batch,P2,Platform
+APP-131,Risk Analytics Service,P0,Operations
+APP-132,Demand Forecasting,P1,Platform
+APP-133,Data Quality Checks,P2,Data
+APP-134,Recommendation API,P1,Operations
+APP-135,Document OCR Pipeline,P2,Risk
+APP-136,Churn Model Training,P2,Platform
+APP-137,Feature Store Sync,P1,Risk
+APP-138,Log Enrichment Worker,P2,Risk
+APP-139,ETL Orchestrator,P1,Risk
+APP-140,Research Sandbox,P2,Platform
