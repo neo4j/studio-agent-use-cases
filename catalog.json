@@ -416,6 +416,33 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "iam-effective-access",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/applications.csv",
+          "sample-data/group_memberships.csv",
+          "sample-data/group_role_assignments.csv",
+          "sample-data/groups.csv",
+          "sample-data/permission_conflicts.csv",
+          "sample-data/permissions.csv",
+          "sample-data/resources.csv",
+          "sample-data/role_permissions.csv",
+          "sample-data/roles.csv",
+          "sample-data/sod_rule_permissions.csv",
+          "sample-data/sod_rules.csv",
+          "sample-data/user_memberships.csv",
+          "sample-data/user_role_assignments.csv",
+          "sample-data/users.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }
