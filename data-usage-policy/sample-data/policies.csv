@@ -1,0 +1,152 @@
+policyId,name,kind,conflict
+POL-0001,Absence records product policy,set,
+POL-0002,Accounts receivable product policy,set,
+POL-0003,Ad measurement terms,set,
+POL-0004,App store reviews product policy,set,
+POL-0005,Brand tracking product policy,set,
+POL-0006,Budget and forecast product policy,set,
+POL-0007,Calendar product policy,set,
+POL-0008,Campaign audience sharing terms,set,perm
+POL-0009,Campaign audiences product policy,set,
+POL-0010,Campaign performance product policy,set,
+POL-0011,Channel partner sales product policy,set,
+POL-0012,Collections product policy,set,
+POL-0013,Country codes product policy,set,
+POL-0014,Credit scoring product policy,set,
+POL-0015,Currency rates product policy,set,
+POL-0016,Customer 360 product policy,set,
+POL-0017,Customer data domain terms,set,prohibit
+POL-0018,Customer feedback product policy,set,
+POL-0019,Customer identity product policy,set,prohibit
+POL-0020,Customer interactions product policy,set,perm
+POL-0021,Customer segments product policy,set,
+POL-0022,Data minimisation rules,set,
+POL-0023,Data stewardship terms,set,
+POL-0024,Engagement survey product policy,set,
+POL-0025,Enterprise data baseline,set,prohibit
+POL-0026,Expense claims product policy,set,
+POL-0027,Experiment results product policy,set,perm
+POL-0028,Feature adoption product policy,set,
+POL-0029,Finance data domain terms,set,prohibit
+POL-0030,Fraud signals product policy,set,prohibit
+POL-0031,General ledger product policy,set,
+POL-0032,Learning records product policy,set,
+POL-0033,Loyalty programme product policy,set,prohibit
+POL-0034,Marketing data domain terms,set,prohibit
+POL-0035,Marketing spend product policy,set,
+POL-0036,Order book product policy,set,
+POL-0037,Organisation hierarchy product policy,set,
+POL-0038,Payroll records product policy,set,
+POL-0039,People data domain terms,set,prohibit
+POL-0040,Price lists product policy,set,
+POL-0041,Product catalogue product policy,set,perm
+POL-0042,Product data domain terms,set,
+POL-0043,Product taxonomy product policy,set,
+POL-0044,Product usage product policy,set,
+POL-0045,Recruitment pipeline product policy,set,
+POL-0046,Reference data domain terms,set,
+POL-0047,Regulatory returns product policy,set,
+POL-0048,Release metrics product policy,set,
+POL-0049,Revenue reporting product policy,set,perm
+POL-0050,Risk appetite product policy,set,prohibit
+POL-0051,Risk data domain terms,set,prohibit
+POL-0052,Sales data domain terms,set,perm
+POL-0053,Sales pipeline product policy,set,prohibit
+POL-0054,Sales quotes product policy,set,
+POL-0055,Social listening product policy,set,
+POL-0056,Store locations product policy,set,
+POL-0057,Territory plans product policy,set,
+POL-0058,Third-party data licence terms,set,perm
+POL-0059,Transaction monitoring product policy,set,
+POL-0060,Treasury positions product policy,set,
+POL-0061,Web analytics product policy,set,
+POL-0062,Workforce roster product policy,set,perm
+POL-0063,Employee data privacy notice,privacy,prohibit
+POL-0064,Accounts receivable marketplace offer,offer,
+POL-0065,Currency rates marketplace offer,offer,
+POL-0066,Customer 360 marketplace offer,offer,
+POL-0067,Expense claims marketplace offer,offer,perm
+POL-0068,Product taxonomy marketplace offer,offer,perm
+POL-0069,Revenue reporting marketplace offer,offer,perm
+POL-0070,Risk appetite marketplace offer,offer,prohibit
+POL-0071,Sales pipeline marketplace offer,offer,prohibit
+POL-0072,Sales quotes marketplace offer,offer,prohibit
+POL-0073,Transaction monitoring marketplace offer,offer,perm
+POL-0074,Web analytics marketplace offer,offer,perm
+POL-0075,Product catalogue trial ticket,ticket,
+POL-0076,Store locations trial ticket,ticket,
+POL-0077,Accounts payable access to Country codes,agreement,
+POL-0078,Brand insights access to Customer segments,agreement,perm
+POL-0079,Brand insights access to Fraud signals,agreement,prohibit
+POL-0080,Brand insights access to Transaction monitoring,agreement,prohibit
+POL-0081,Campaign enrichment agreement,agreement,
+POL-0082,Campaign measurement agreement,agreement,
+POL-0083,Channel sales access to Regulatory returns,agreement,prohibit
+POL-0084,Channel sales access to Release metrics,agreement,
+POL-0085,Channel sales access to Risk appetite,agreement,
+POL-0086,Churn model training agreement,agreement,
+POL-0087,Complaints analytics agreement,agreement,prohibit
+POL-0088,Complaints handling access to Brand tracking,agreement,perm
+POL-0089,Complaints handling access to Revenue reporting,agreement,perm
+POL-0090,Contact centre access to App store reviews,agreement,
+POL-0091,Contact centre access to Order book,agreement,perm
+POL-0092,Contact centre access to Product catalogue,agreement,
+POL-0093,Credit risk access to Accounts receivable,agreement,prohibit
+POL-0094,Data Science access to customer data,agreement,prohibit
+POL-0095,Experience design access to Accounts receivable,agreement,
+POL-0096,Experience design access to Revenue reporting,agreement,
+POL-0097,Financial planning access to Marketing spend,agreement,
+POL-0098,Forecasting lab access to Brand tracking,agreement,perm
+POL-0099,Forecasting lab access to Customer segments,agreement,
+POL-0100,Forecasting lab access to General ledger,agreement,prohibit
+POL-0101,Forecasting lab access to Release metrics,agreement,perm
+POL-0102,Forecasting lab access to Treasury positions,agreement,
+POL-0103,Fraud analytics access to Customer identity,agreement,prohibit
+POL-0104,Fraud analytics access to Store locations,agreement,prohibit
+POL-0105,Fraud analytics access to Territory plans,agreement,
+POL-0106,Key accounts access to Regulatory returns,agreement,perm
+POL-0107,Marketing operations access to Fraud signals,agreement,
+POL-0108,Marketing operations access to General ledger,agreement,
+POL-0109,Marketing operations access to Loyalty programme,agreement,
+POL-0110,Marketplace licence for Accounts receivable (customer 04),agreement,
+POL-0111,Marketplace licence for Currency rates (customer 03),agreement,
+POL-0112,Marketplace licence for Currency rates (customer 04),agreement,
+POL-0113,Marketplace licence for Customer 360,agreement,
+POL-0114,Marketplace licence for Revenue reporting (customer 02),agreement,
+POL-0115,Marketplace licence for Risk appetite (customer 03),agreement,
+POL-0116,Marketplace licence for Sales pipeline (customer 02),agreement,
+POL-0117,Marketplace licence for Sales quotes (customer 05),agreement,
+POL-0118,Marketplace licence for Transaction monitoring (customer 04),agreement,
+POL-0119,Marketplace licence for Web analytics (customer 02),agreement,
+POL-0120,Payroll access to Customer feedback,agreement,
+POL-0121,Pricing science access to Marketing spend,agreement,prohibit
+POL-0122,Product analytics access to Collections,agreement,
+POL-0123,Product analytics access to Customer identity,agreement,prohibit
+POL-0124,Product analytics access to Fraud signals,agreement,perm
+POL-0125,Product analytics access to Product taxonomy,agreement,prohibit
+POL-0126,Product management access to Calendar,agreement,prohibit
+POL-0127,Product management access to Channel partner sales,agreement,prohibit
+POL-0128,Product management access to Sales pipeline,agreement,
+POL-0129,Product management access to Territory plans,agreement,prohibit
+POL-0130,Recruitment access to Sales quotes,agreement,prohibit
+POL-0131,Recruitment access to Social listening,agreement,perm
+POL-0132,Recruitment access to Transaction monitoring,agreement,prohibit
+POL-0133,Regulatory reporting access to Expense claims,agreement,perm
+POL-0134,Research agreement with Economics institute E on Social listening,agreement,prohibit
+POL-0135,Research agreement with Health research consortium D on Experiment results,agreement,prohibit
+POL-0136,Research agreement with Independent research lab C on Sales quotes,agreement,
+POL-0137,Research agreement with Open data cooperative F on Sales quotes,agreement,prohibit
+POL-0138,Research agreement with Partner university A on Currency rates,agreement,prohibit
+POL-0139,Research agreement with Partner university B on App store reviews,agreement,prohibit
+POL-0140,Sales operations access to Accounts receivable,agreement,perm
+POL-0141,Sales operations access to Product catalogue,agreement,
+POL-0142,Service quality access to Budget and forecast,agreement,prohibit
+POL-0143,Service quality access to Price lists,agreement,
+POL-0144,Service quality access to Web analytics,agreement,
+POL-0145,Service quality review agreement,agreement,
+POL-0146,Brand insights request for Product catalogue,request,
+POL-0147,Campaign analytics request to sell audiences,request,
+POL-0148,Churn modelling request for Customer 360,request,
+POL-0149,Experience design request for Territory plans,request,
+POL-0150,Regulatory reporting request for Sales pipeline,request,
+POL-0151,Partner university A claimed terms for Brand tracking,assertion,

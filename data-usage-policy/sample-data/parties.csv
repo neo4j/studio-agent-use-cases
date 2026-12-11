@@ -1,0 +1,301 @@
+partyId,name,kind,partyType
+PTY-0001,All staff,collection,organisation
+PTY-0002,Customer Service department,collection,department
+PTY-0003,Data Science department,collection,department
+PTY-0004,Finance department,collection,department
+PTY-0005,Marketing department,collection,department
+PTY-0006,People department,collection,department
+PTY-0007,Product department,collection,department
+PTY-0008,Risk and Compliance department,collection,department
+PTY-0009,Sales department,collection,department
+PTY-0010,Accounts payable team,collection,team
+PTY-0011,Brand insights team,collection,team
+PTY-0012,Campaign analytics team,collection,team
+PTY-0013,Channel sales team,collection,team
+PTY-0014,Churn modelling team,collection,team
+PTY-0015,Complaints handling team,collection,team
+PTY-0016,Contact centre team,collection,team
+PTY-0017,Credit risk team,collection,team
+PTY-0018,Data governance office,collection,team
+PTY-0019,Experience design team,collection,team
+PTY-0020,Financial planning team,collection,team
+PTY-0021,Forecasting lab team,collection,team
+PTY-0022,Fraud analytics team,collection,team
+PTY-0023,Key accounts team,collection,team
+PTY-0024,Marketing operations team,collection,team
+PTY-0025,Payroll team,collection,team
+PTY-0026,People analytics team,collection,team
+PTY-0027,Pricing science team,collection,team
+PTY-0028,Product analytics team,collection,team
+PTY-0029,Product management team,collection,team
+PTY-0030,Recruitment team,collection,team
+PTY-0031,Regulatory reporting team,collection,team
+PTY-0032,Sales operations team,collection,team
+PTY-0033,Service quality team,collection,team
+PTY-0034,Treasury analytics team,collection,team
+PTY-0035,Contractors,collection,segment
+PTY-0036,Data stewards,collection,segment
+PTY-0037,Marketplace customers,collection,segment
+PTY-0038,Research partners,collection,segment
+PTY-0039,Amara Abernethy,party,person
+PTY-0040,Amara Bergqvist,party,person
+PTY-0041,Amara Fairbanks,party,person
+PTY-0042,Amara Kerrigan,party,person
+PTY-0043,Amara Oyelaran,party,person
+PTY-0044,Anders Esposito,party,person
+PTY-0045,Anders Halvorsen,party,person
+PTY-0046,Anders Ilić,party,person
+PTY-0047,Anders Novak,party,person
+PTY-0048,Anders Sandoval,party,person
+PTY-0049,Beatriz Bergqvist,party,person
+PTY-0050,Beatriz Delacroix,party,person
+PTY-0051,Beatriz Gallagher,party,person
+PTY-0052,Beatriz Lindgren,party,person
+PTY-0053,Beatriz Marchetti,party,person
+PTY-0054,Beatriz Ostrowski,party,person
+PTY-0055,Beatriz Uhlmann,party,person
+PTY-0056,Beatriz Varga,party,person
+PTY-0057,Beatriz Yilmaz,party,person
+PTY-0058,Bruno Bergqvist,party,person
+PTY-0059,Bruno Esposito,party,person
+PTY-0060,Bruno Gallagher,party,person
+PTY-0061,Bruno Juhasz,party,person
+PTY-0062,Bruno Kowalczyk,party,person
+PTY-0063,Bruno Mbeki,party,person
+PTY-0064,Bruno Varga,party,person
+PTY-0065,Chiara Gallagher,party,person
+PTY-0066,Chiara Hoekstra,party,person
+PTY-0067,Chiara Iwasaki,party,person
+PTY-0068,Chiara Kowalczyk,party,person
+PTY-0069,Chiara Lombardi,party,person
+PTY-0070,Chiara Novak,party,person
+PTY-0071,Chiara Sandoval,party,person
+PTY-0072,Cyril Abernethy,party,person
+PTY-0073,Cyril Eriksen,party,person
+PTY-0074,Cyril Esposito,party,person
+PTY-0075,Cyril Ferreira,party,person
+PTY-0076,Cyril Ilić,party,person
+PTY-0077,Cyril Jankowski,party,person
+PTY-0078,Cyril Kerrigan,party,person
+PTY-0079,Cyril Oyelaran,party,person
+PTY-0080,Cyril Yilmaz,party,person
+PTY-0081,Dalia Castellano,party,person
+PTY-0082,Dalia Iwasaki,party,person
+PTY-0083,Dmitri Dragomir,party,person
+PTY-0084,Dmitri Lindgren,party,person
+PTY-0085,Dmitri Nieminen,party,person
+PTY-0086,Dmitri Ostrowski,party,person
+PTY-0087,Dmitri Oyelaran,party,person
+PTY-0088,Dmitri Takahashi,party,person
+PTY-0089,Elena Abernethy,party,person
+PTY-0090,Elena Dragomir,party,person
+PTY-0091,Elena Juhasz,party,person
+PTY-0092,Elena Mbeki,party,person
+PTY-0093,Elena Novak,party,person
+PTY-0094,Elena Rasmussen,party,person
+PTY-0095,Elena Zielinski,party,person
+PTY-0096,Emil Achterberg,party,person
+PTY-0097,Emil Hoekstra,party,person
+PTY-0098,Emil Ilić,party,person
+PTY-0099,Emil Novak,party,person
+PTY-0100,Emil Rasmussen,party,person
+PTY-0101,Farid Bergqvist,party,person
+PTY-0102,Farid Hoekstra,party,person
+PTY-0103,Farid Nieminen,party,person
+PTY-0104,Farid Varga,party,person
+PTY-0105,Farid Yilmaz,party,person
+PTY-0106,Fiona Jankowski,party,person
+PTY-0107,Fiona Sandoval,party,person
+PTY-0108,Fiona Takahashi,party,person
+PTY-0109,Fiona Whitlock,party,person
+PTY-0110,Goran Achterberg,party,person
+PTY-0111,Goran Gallagher,party,person
+PTY-0112,Goran Kowalczyk,party,person
+PTY-0113,Goran Quintero,party,person
+PTY-0114,Goran Takahashi,party,person
+PTY-0115,Goran Whitlock,party,person
+PTY-0116,Greta Delacroix,party,person
+PTY-0117,Greta Novak,party,person
+PTY-0118,Greta Varga,party,person
+PTY-0119,Greta Yilmaz,party,person
+PTY-0120,Hanna Eriksen,party,person
+PTY-0121,Hanna Fairbanks,party,person
+PTY-0122,Hanna Jankowski,party,person
+PTY-0123,Hanna Uhlmann,party,person
+PTY-0124,Hugo Grimaldi,party,person
+PTY-0125,Hugo Iwasaki,party,person
+PTY-0126,Hugo Jankowski,party,person
+PTY-0127,Hugo Ostrowski,party,person
+PTY-0128,Hugo Rasmussen,party,person
+PTY-0129,Ilse Hoekstra,party,person
+PTY-0130,Ilse Iwasaki,party,person
+PTY-0131,Ilse Pellegrini,party,person
+PTY-0132,Ines Moreau,party,person
+PTY-0133,Ivo Abernethy,party,person
+PTY-0134,Ivo Bergqvist,party,person
+PTY-0135,Ivo Castellano,party,person
+PTY-0136,Ivo Hoekstra,party,person
+PTY-0137,Ivo Juhasz,party,person
+PTY-0138,Ivo Mbeki,party,person
+PTY-0139,Ivo Rasmussen,party,person
+PTY-0140,Ivo Takahashi,party,person
+PTY-0141,Ivo Zielinski,party,person
+PTY-0142,Jasmin Gallagher,party,person
+PTY-0143,Jasmin Jankowski,party,person
+PTY-0144,Jasmin Nieminen,party,person
+PTY-0145,Jasmin Novak,party,person
+PTY-0146,Jasmin Petrov,party,person
+PTY-0147,Jasmin Varga,party,person
+PTY-0148,Jonas Gallagher,party,person
+PTY-0149,Jonas Hoekstra,party,person
+PTY-0150,Jonas Jankowski,party,person
+PTY-0151,Jonas Kerrigan,party,person
+PTY-0152,Jonas Petrov,party,person
+PTY-0153,Jonas Sandoval,party,person
+PTY-0154,Keiko Delacroix,party,person
+PTY-0155,Keiko Ferreira,party,person
+PTY-0156,Keiko Kowalczyk,party,person
+PTY-0157,Keiko Mbeki,party,person
+PTY-0158,Keiko Zielinski,party,person
+PTY-0159,Kofi Fairbanks,party,person
+PTY-0160,Kofi Hoekstra,party,person
+PTY-0161,Kofi Juhasz,party,person
+PTY-0162,Kofi Rasmussen,party,person
+PTY-0163,Kofi Sandoval,party,person
+PTY-0164,Lars Fairbanks,party,person
+PTY-0165,Lars Novak,party,person
+PTY-0166,Lars Ostrowski,party,person
+PTY-0167,Lena Achterberg,party,person
+PTY-0168,Lena Gallagher,party,person
+PTY-0169,Lena Hoekstra,party,person
+PTY-0170,Lena Juhasz,party,person
+PTY-0171,Lena Lindgren,party,person
+PTY-0172,Lena Lombardi,party,person
+PTY-0173,Lena Whitlock,party,person
+PTY-0174,Mateo Abernethy,party,person
+PTY-0175,Mateo Bellamy,party,person
+PTY-0176,Mateo Bergqvist,party,person
+PTY-0177,Mateo Delacroix,party,person
+PTY-0178,Mateo Ferreira,party,person
+PTY-0179,Mateo Halvorsen,party,person
+PTY-0180,Mateo Kerrigan,party,person
+PTY-0181,Mateo Marchetti,party,person
+PTY-0182,Mateo Nieminen,party,person
+PTY-0183,Mireille Abernethy,party,person
+PTY-0184,Mireille Delacroix,party,person
+PTY-0185,Mireille Quintero,party,person
+PTY-0186,Mireille Uhlmann,party,person
+PTY-0187,Nikhil Abernethy,party,person
+PTY-0188,Nikhil Bellamy,party,person
+PTY-0189,Nikhil Castellano,party,person
+PTY-0190,Nikhil Dragomir,party,person
+PTY-0191,Nikhil Eriksen,party,person
+PTY-0192,Nikhil Kowalczyk,party,person
+PTY-0193,Nikhil Ostrowski,party,person
+PTY-0194,Nikhil Rasmussen,party,person
+PTY-0195,Nikhil Sandoval,party,person
+PTY-0196,Noor Dragomir,party,person
+PTY-0197,Noor Kerrigan,party,person
+PTY-0198,Noor Kowalczyk,party,person
+PTY-0199,Noor Pellegrini,party,person
+PTY-0200,Noor Takahashi,party,person
+PTY-0201,Olga Dragomir,party,person
+PTY-0202,Olga Gallagher,party,person
+PTY-0203,Olga Sandoval,party,person
+PTY-0204,Olga Uhlmann,party,person
+PTY-0205,Olga Whitlock,party,person
+PTY-0206,Pavel Bergqvist,party,person
+PTY-0207,Pavel Delacroix,party,person
+PTY-0208,Pavel Eriksen,party,person
+PTY-0209,Pavel Esposito,party,person
+PTY-0210,Pavel Gallagher,party,person
+PTY-0211,Pavel Grimaldi,party,person
+PTY-0212,Pavel Novak,party,person
+PTY-0213,Pavel Sandoval,party,person
+PTY-0214,Pavel Yilmaz,party,person
+PTY-0215,Quinn Bellamy,party,person
+PTY-0216,Quinn Juhasz,party,person
+PTY-0217,Quinn Kowalczyk,party,person
+PTY-0218,Quinn Novak,party,person
+PTY-0219,Quinn Petrov,party,person
+PTY-0220,Quinn Uhlmann,party,person
+PTY-0221,Rosa Castellano,party,person
+PTY-0222,Rosa Eriksen,party,person
+PTY-0223,Rosa Fairbanks,party,person
+PTY-0224,Rosa Ferreira,party,person
+PTY-0225,Rosa Yilmaz,party,person
+PTY-0226,Stefan Abernethy,party,person
+PTY-0227,Stefan Gallagher,party,person
+PTY-0228,Stefan Jankowski,party,person
+PTY-0229,Stefan Juhasz,party,person
+PTY-0230,Stefan Marchetti,party,person
+PTY-0231,Stefan Mbeki,party,person
+PTY-0232,Stefan Novak,party,person
+PTY-0233,Stefan Quintero,party,person
+PTY-0234,Talia Delacroix,party,person
+PTY-0235,Talia Halvorsen,party,person
+PTY-0236,Talia Hoekstra,party,person
+PTY-0237,Talia Sandoval,party,person
+PTY-0238,Tomas Brandt,party,person
+PTY-0239,Umar Achterberg,party,person
+PTY-0240,Umar Bergqvist,party,person
+PTY-0241,Umar Castellano,party,person
+PTY-0242,Umar Gallagher,party,person
+PTY-0243,Umar Rasmussen,party,person
+PTY-0244,Umar Sandoval,party,person
+PTY-0245,Vera Achterberg,party,person
+PTY-0246,Vera Bergqvist,party,person
+PTY-0247,Vera Novak,party,person
+PTY-0248,Vera Ostrowski,party,person
+PTY-0249,Vera Pellegrini,party,person
+PTY-0250,Vera Quintero,party,person
+PTY-0251,Vera Takahashi,party,person
+PTY-0252,Wim Iwasaki,party,person
+PTY-0253,Wim Jankowski,party,person
+PTY-0254,Wim Marchetti,party,person
+PTY-0255,Wim Ostrowski,party,person
+PTY-0256,Wim Sandoval,party,person
+PTY-0257,Wim Varga,party,person
+PTY-0258,Xenia Abernethy,party,person
+PTY-0259,Xenia Fairbanks,party,person
+PTY-0260,Xenia Ferreira,party,person
+PTY-0261,Xenia Sandoval,party,person
+PTY-0262,Xenia Takahashi,party,person
+PTY-0263,Yusuf Ferreira,party,person
+PTY-0264,Yusuf Ilić,party,person
+PTY-0265,Yusuf Petrov,party,person
+PTY-0266,Zofia Abernethy,party,person
+PTY-0267,Zofia Achterberg,party,person
+PTY-0268,Zofia Bellamy,party,person
+PTY-0269,Zofia Gallagher,party,person
+PTY-0270,Zofia Ilić,party,person
+PTY-0271,Zofia Iwasaki,party,person
+PTY-0272,Zofia Kerrigan,party,person
+PTY-0273,Zofia Lindgren,party,person
+PTY-0274,Zofia Nieminen,party,person
+PTY-0275,Zofia Oyelaran,party,person
+PTY-0276,Zofia Petrov,party,person
+PTY-0277,Zofia Sandoval,party,person
+PTY-0278,Zofia Yilmaz,party,person
+PTY-0279,Campaign export service,party,service account
+PTY-0280,Churn model training pipeline,party,service account
+PTY-0281,Finance reporting job,party,service account
+PTY-0282,Forecast batch runner,party,service account
+PTY-0283,Fraud scoring service,party,service account
+PTY-0284,Payroll export job,party,service account
+PTY-0285,Search indexing service,party,service account
+PTY-0286,Service desk assistant,party,service account
+PTY-0287,Economics institute E,party,partner organisation
+PTY-0288,Health research consortium D,party,partner organisation
+PTY-0289,Independent research lab C,party,partner organisation
+PTY-0290,Marketplace customer 01 (retailer),party,partner organisation
+PTY-0291,Marketplace customer 02 (insurer),party,partner organisation
+PTY-0292,Marketplace customer 03 (bank),party,partner organisation
+PTY-0293,Marketplace customer 04 (advertising agency),party,partner organisation
+PTY-0294,Marketplace customer 05 (logistics),party,partner organisation
+PTY-0295,Marketplace customer 06 (telecoms),party,partner organisation
+PTY-0296,Marketplace customer 07 (publisher),party,partner organisation
+PTY-0297,Marketplace customer 08 (travel),party,partner organisation
+PTY-0298,Open data cooperative F,party,partner organisation
+PTY-0299,Partner university A,party,partner organisation
+PTY-0300,Partner university B,party,partner organisation
