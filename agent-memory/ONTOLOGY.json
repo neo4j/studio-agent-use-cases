@@ -1,0 +1,1011 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "agent-memory",
+  "version": "1",
+  "name": "Agent Memory",
+  "description": "Agent memory as one connected graph in four layers. Short-term memory holds users, conversations and messages; long-term memory holds facts and preferences, with validity periods, confidence and provenance; reasoning memory holds agent runs and their tool steps; grounding holds the components, teams and incidents the agent works on. The cross-layer relationships are what make it useful: they tie what was said, what was learned and what was done to each other and to the things they concern.",
+  "nodes": {
+    "User": {
+      "label": "User",
+      "description": "Short-term memory: a person who talks with the agent. A user holds conversations and preferences and belongs to one team.",
+      "properties": {
+        "identifier": {
+          "type": "STRING",
+          "description": "Stable identifier of the person, assigned by the application that hosts the agent and unchanged across conversations and assistants. e.g. `u-oskar-nieminen`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Display name of the person. e.g. `Oskar Nieminen`."
+        }
+      },
+      "extensions": {"display": {"x": -260, "y": 0}}
+    },
+    "Conversation": {
+      "label": "Conversation",
+      "description": "Short-term memory: one exchange between a user and an assistant, holding its messages in order. Several assistants may write to one memory; each conversation is handled by one.",
+      "aliases": ["Session", "Thread"],
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the conversation. e.g. `conv-0006`.",
+          "key": true
+        },
+        "title": {
+          "type": "STRING",
+          "description": "Short title of the conversation, as the assistant or the application set it. e.g. `orders-db-replica errors`."
+        },
+        "agent": {
+          "type": "STRING",
+          "description": "Identifier of the assistant that handled the conversation, so a memory shared by several assistants records which one heard what. The set is open. TODO(review): the neo4j-agent-memory library has no such property. e.g. `ops-assistant`."
+        },
+        "created_at": {
+          "type": "ZONED DATETIME",
+          "description": "When the conversation started, ISO 8601 with time zone. e.g. `2026-09-08T07:33:00Z`."
+        }
+      },
+      "extensions": {"display": {"x": -260, "y": -130}}
+    },
+    "Message": {
+      "label": "Message",
+      "description": "Short-term memory: one turn of a conversation, from the user, the assistant, the system prompt or a tool. Messages are the evidence the other layers point back to: facts are extracted from them, runs start from them, and they mention components.",
+      "aliases": ["Turn", "Utterance"],
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the message. e.g. `msg-00002`.",
+          "key": true
+        },
+        "role": {
+          "type": "STRING",
+          "description": "Who produced the message: the person (user), the assistant (assistant), the system prompt (system), or a tool whose output was relayed into the conversation (tool). e.g. `assistant`.",
+          "must_exist": true,
+          "one_of": ["user", "assistant", "system", "tool"]
+        },
+        "content": {
+          "type": "STRING",
+          "description": "Text of the message, verbatim. e.g. `Starting the promotions-service 7.3.3 deploy now.`."
+        },
+        "timestamp": {
+          "type": "ZONED DATETIME",
+          "description": "When the message was said, ISO 8601 with time zone. e.g. `2026-09-07T11:12:34Z`."
+        },
+        "index": {
+          "type": "INTEGER",
+          "description": "Position of the message in its conversation, counting from 0. e.g. `1`."
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": -130}}
+    },
+    "ReasoningTrace": {
+      "label": "ReasoningTrace",
+      "description": "Reasoning memory: one agent run on a task, from the request that started it to its outcome. Its steps record the tools called, what they acted on and which facts were recalled.",
+      "aliases": ["Run", "Trajectory"],
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the run. e.g. `trace-0002`.",
+          "key": true
+        },
+        "task": {
+          "type": "STRING",
+          "description": "The task the run set out to do, in the agent's words. e.g. `Deploy stock-sync-worker 2.28.8`."
+        },
+        "success": {
+          "type": "BOOLEAN",
+          "description": "Whether the run achieved its task. e.g. `true`."
+        },
+        "error_kind": {
+          "type": "STRING",
+          "description": "Why an unsuccessful run failed, as a short snake_case category set by the agent or its framework, such as timeout, no_results, user_aborted, tool_error or wrong_target. The set is open. Null when the run succeeded. e.g. `tool_error`."
+        },
+        "started_at": {
+          "type": "ZONED DATETIME",
+          "description": "When the run started, ISO 8601 with time zone; never before the message that initiated it. e.g. `2026-09-07T11:30:11Z`."
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": -260}}
+    },
+    "ReasoningStep": {
+      "label": "ReasoningStep",
+      "description": "Reasoning memory: one step of a run, recorded as a single tool call: what the agent did, with which tool, how the call ended and how long it took.",
+      "aliases": ["Tool call", "Span"],
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the step. e.g. `step-00008`.",
+          "key": true
+        },
+        "step_number": {
+          "type": "INTEGER",
+          "description": "Position of the step in its run, counting from 1. e.g. `4`."
+        },
+        "action": {
+          "type": "STRING",
+          "description": "What the step did, in the agent's words, naming what it acted on. e.g. `Get the error rate of stock-sync-worker before the deploy`."
+        },
+        "tool_name": {
+          "type": "STRING",
+          "description": "Name of the tool the step called, as registered with the agent. e.g. `get_metrics`."
+        },
+        "status": {
+          "type": "STRING",
+          "description": "How the tool call ended: pending (not yet finished), success, failure (the tool ran and reported failure), error (the call raised an error), timeout, or cancelled. e.g. `success`.",
+          "one_of": ["pending", "success", "failure", "error", "timeout", "cancelled"]
+        },
+        "duration_ms": {
+          "type": "INTEGER",
+          "description": "Wall-clock duration of the tool call, in milliseconds. e.g. `652`."
+        }
+      },
+      "extensions": {"display": {"x": 130, "y": -130}}
+    },
+    "Fact": {
+      "label": "Fact",
+      "description": "Long-term memory: something the agent learned, as a subject-predicate-object statement with a confidence and a validity period. A fact is the agent's belief, not the record; the grounding nodes are the record.",
+      "aliases": ["Belief", "Semantic memory"],
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the fact. e.g. `fact-0013`.",
+          "key": true
+        },
+        "subject": {
+          "type": "STRING",
+          "description": "Name of what the statement is about, as stated. e.g. `stock-sync-worker`."
+        },
+        "predicate": {
+          "type": "STRING",
+          "description": "The relation asserted, as a snake_case verb phrase such as depends_on, owned_by, runs_on or primary_region. The set is open. e.g. `runs_on`."
+        },
+        "object": {
+          "type": "STRING",
+          "description": "The value or thing the subject is related to, as stated. e.g. `k8s-cluster-b`."
+        },
+        "confidence": {
+          "type": "FLOAT",
+          "description": "The extractor's confidence, from 0 to 1, that the statement was asserted in its source message. Not the probability that the statement is true. e.g. `0.96`."
+        },
+        "valid_from": {
+          "type": "ZONED DATETIME",
+          "description": "Start of the period the agent treats the fact as holding, ISO 8601 with time zone. e.g. `2026-09-07T19:07:06Z`."
+        },
+        "valid_until": {
+          "type": "ZONED DATETIME",
+          "description": "End of that period: set when the fact is superseded or expires, null while it holds. A superseded fact's valid_until equals its successor's valid_from. e.g. `2026-10-09T16:18:40Z`."
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": -130}}
+    },
+    "Preference": {
+      "label": "Preference",
+      "description": "Long-term memory: an instruction a user gave the agent about how to work, which holds until it is withdrawn or replaced.",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the preference. e.g. `pref-001`.",
+          "key": true
+        },
+        "category": {
+          "type": "STRING",
+          "description": "Kind of preference, as a short snake_case label such as paging, change_management, communication or tooling. The set is open. e.g. `tooling`."
+        },
+        "preference": {
+          "type": "STRING",
+          "description": "The instruction, in plain words. e.g. `Check logs before metrics when triaging search-index.`."
+        },
+        "valid_from": {
+          "type": "ZONED DATETIME",
+          "description": "When the preference took effect, ISO 8601 with time zone. e.g. `2026-09-07T12:15:15Z`."
+        },
+        "valid_until": {
+          "type": "ZONED DATETIME",
+          "description": "When the preference was withdrawn or replaced; null while it holds. e.g. `2026-09-16T16:09:49Z`."
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": 0}}
+    },
+    "Component": {
+      "label": "Component",
+      "description": "Grounding: a piece of software the agent works on, such as a service, website, database or cache. A catalogued component is the system of record; an extracted one is a name heard in conversation and not yet resolved to the catalogue.",
+      "aliases": ["Software component", "Application component"],
+      "properties": {
+        "componentId": {
+          "type": "STRING",
+          "description": "Identifier in Backstage entity-reference form, kind:namespace/name, lower-case: the catalogue's namespace for a catalogued component, the extracted namespace for a name heard in conversation. e.g. `component:default/ranking-service`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the component: its catalogue name, lower-case words joined by hyphens, or for an extracted component the name as it was said. e.g. `ranking-service`.",
+          "must_exist": true
+        },
+        "type": {
+          "type": "STRING",
+          "description": "Kind of software, lower-case, such as service, website, worker, database, cache, queue or search-index. The set is open. Null for an extracted component. e.g. `service`."
+        },
+        "criticality": {
+          "type": "STRING",
+          "description": "How much harm the component's failure would do, as rated by its owning team: critical, high, medium or low. Null for an extracted component. e.g. `medium`.",
+          "one_of": ["critical", "high", "medium", "low"]
+        },
+        "source": {
+          "type": "STRING",
+          "description": "Where the node comes from: the software catalogue (catalog), or extracted from conversation and not yet resolved (extracted). e.g. `catalog`.",
+          "must_exist": true,
+          "one_of": ["catalog", "extracted"]
+        }
+      },
+      "extensions": {"display": {"x": 0, "y": 0}}
+    },
+    "Team": {
+      "label": "Team",
+      "description": "Grounding: a team that owns components and that users belong to; the point of contact when a component fails.",
+      "aliases": ["Group", "Owning team", "Support group"],
+      "properties": {
+        "teamId": {
+          "type": "STRING",
+          "description": "Identifier in Backstage entity-reference form, kind:namespace/name, lower-case. e.g. `group:default/search-team`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the team, lower-case words joined by hyphens. e.g. `search-team`.",
+          "must_exist": true
+        }
+      },
+      "extensions": {"display": {"x": -130, "y": 130}}
+    },
+    "Incident": {
+      "label": "Incident",
+      "description": "Grounding: an unplanned disruption of service, recorded by the incident process, that affected one or more components.",
+      "aliases": ["Outage"],
+      "properties": {
+        "incidentId": {
+          "type": "STRING",
+          "description": "Identifier of the incident in the incident tracker. e.g. `INC-1001`.",
+          "key": true
+        },
+        "title": {
+          "type": "STRING",
+          "description": "Short title of the incident. e.g. `inventory-db replication lag`."
+        },
+        "severity": {
+          "type": "STRING",
+          "description": "Severity set by the incident process, from SEV1 (most severe) to SEV4 (least). e.g. `SEV4`.",
+          "one_of": ["SEV1", "SEV2", "SEV3", "SEV4"]
+        },
+        "opened_at": {
+          "type": "ZONED DATETIME",
+          "description": "When the incident was opened, ISO 8601 with time zone. e.g. `2026-09-08T18:53:00Z`."
+        },
+        "resolved_at": {
+          "type": "ZONED DATETIME",
+          "description": "When the incident was resolved; null while it is open. e.g. `2026-09-08T22:38:00Z`."
+        }
+      },
+      "extensions": {"display": {"x": 130, "y": 0}}
+    }
+  },
+  "relationships": {
+    "hasConversation": {
+      "type": "HAS_CONVERSATION",
+      "description": "Links a user to a conversation they held with an assistant. Every conversation belongs to exactly one user; a user has one or more conversations.",
+      "from": {"node": "User", "min_count": 1},
+      "to": {"node": "Conversation", "count": 1}
+    },
+    "hasMessage": {
+      "type": "HAS_MESSAGE",
+      "description": "Links a conversation to one of its messages. Every message belongs to exactly one conversation; a conversation has one or more messages.",
+      "from": {"node": "Conversation", "min_count": 1},
+      "to": {"node": "Message", "count": 1}
+    },
+    "initiatedBy": {
+      "type": "INITIATED_BY",
+      "description": "Cross-layer link (reasoning → short-term): the message whose request started the run, and through it who asked and in which conversation. A run has at most one initiating message; a message may start any number of runs.",
+      "from": {"node": "ReasoningTrace", "max_count": 1},
+      "to": {"node": "Message"}
+    },
+    "hasStep": {
+      "type": "HAS_STEP",
+      "description": "Links a run to one of its steps. Every step belongs to exactly one run; a run has any number of steps.",
+      "from": {"node": "ReasoningTrace"},
+      "to": {"node": "ReasoningStep", "count": 1}
+    },
+    "touchedComponent": {
+      "type": "TOUCHED",
+      "description": "Cross-layer link (reasoning → grounding): the step acted on the component, such as reading its logs, restarting it or deploying it. Many to many: a step may touch several components and a component may be touched by many steps.",
+      "from": {"node": "ReasoningStep"},
+      "to": {"node": "Component"}
+    },
+    "touchedIncident": {
+      "type": "TOUCHED",
+      "description": "Cross-layer link (reasoning → grounding): the step acted on the incident record, such as adding to its timeline. Many to many: a step may touch several incidents and an incident may be touched by many steps.",
+      "from": {"node": "ReasoningStep"},
+      "to": {"node": "Incident"}
+    },
+    "recalled": {
+      "type": "RECALLED",
+      "description": "Cross-layer link (reasoning → long-term): the step read the fact from memory and acted on it. Many to many. Shows which beliefs a run relied on, and which runs a belief later found stale or contested affected. An extension of this reference ontology; the neo4j-agent-memory library does not record it. TODO(review): package extension.",
+      "from": {"node": "ReasoningStep"},
+      "to": {"node": "Fact"}
+    },
+    "mentions": {
+      "type": "MENTIONS",
+      "description": "Cross-layer link (short-term → grounding): the message names the component. Many to many: a message may mention several components and a component may be mentioned in many messages.",
+      "from": {"node": "Message"},
+      "to": {"node": "Component"}
+    },
+    "extractedFrom": {
+      "type": "EXTRACTED_FROM",
+      "description": "Cross-layer link (long-term → short-term): the message the fact was learned from, and through it who said it and when. Every fact has exactly one source message; a message may yield any number of facts.",
+      "from": {"node": "Fact", "count": 1},
+      "to": {"node": "Message"}
+    },
+    "about": {
+      "type": "ABOUT",
+      "description": "Cross-layer link (long-term → grounding): the component the fact describes, the one its subject names. A fact is about at most one component; a component may have any number of facts about it.",
+      "from": {"node": "Fact", "max_count": 1},
+      "to": {"node": "Component"}
+    },
+    "supersededBy": {
+      "type": "SUPERSEDED_BY",
+      "description": "Links a fact to the newer fact that replaced it. A fact is superseded by at most one fact and supersedes at most one, so versions form a chain; the older fact's valid_until equals the newer one's valid_from.",
+      "from": {"node": "Fact", "max_count": 1},
+      "to": {"node": "Fact", "max_count": 1}
+    },
+    "contradicts": {
+      "type": "CONTRADICTS",
+      "description": "Links a fact to an earlier fact it conflicts with, such as a second value for a predicate that takes one. Many to many. The conflict is open while both facts hold.",
+      "from": {"node": "Fact"},
+      "to": {"node": "Fact"}
+    },
+    "hasPreference": {
+      "type": "HAS_PREFERENCE",
+      "description": "Cross-layer link (short-term → long-term): the user who gave the preference. Every preference belongs to exactly one user; a user may have any number of preferences.",
+      "from": {"node": "User"},
+      "to": {"node": "Preference", "count": 1}
+    },
+    "appliesTo": {
+      "type": "APPLIES_TO",
+      "description": "Cross-layer link (long-term → grounding): the component the preference is about. A preference applies to at most one component, or to none when it covers the user's work in general; a component may have any number of preferences.",
+      "from": {"node": "Preference", "max_count": 1},
+      "to": {"node": "Component"}
+    },
+    "sameAs": {
+      "type": "SAME_AS",
+      "description": "Proposes that two components are the same thing, as an entity resolver records it: usually an extracted name pointing at the catalogued component it may be. Many to many.",
+      "from": {"node": "Component"},
+      "to": {"node": "Component"},
+      "properties": {
+        "confidence": {
+          "type": "FLOAT",
+          "description": "The resolver's match score, from 0 to 1. e.g. `0.78`."
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Review state of the proposal: pending (not yet reviewed), confirmed, rejected, or auto_consolidated (merged automatically on a high match score). e.g. `pending`.",
+          "must_exist": true,
+          "one_of": ["pending", "confirmed", "rejected", "auto_consolidated"]
+        }
+      }
+    },
+    "dependsOn": {
+      "type": "DEPENDS_ON",
+      "description": "States that the from-component needs the to-component to function. A component may depend on many components and be depended on by many. A failure of the target can stop the dependant unless the dependency is a failover.",
+      "from": {"node": "Component"},
+      "to": {"node": "Component"},
+      "properties": {
+        "mode": {
+          "type": "STRING",
+          "description": "Whether the dependant relies on the target in normal operation (primary) or only as a standby it switches to when its primary target is unavailable (failover). e.g. `primary`.",
+          "must_exist": true,
+          "one_of": ["primary", "failover"]
+        }
+      }
+    },
+    "ownedBy": {
+      "type": "OWNED_BY",
+      "description": "Names the team accountable for the component. A catalogued component has exactly one owning team and an extracted one has none; a team may own many components.",
+      "from": {"node": "Component", "max_count": 1},
+      "to": {"node": "Team"}
+    },
+    "memberOf": {
+      "type": "MEMBER_OF",
+      "description": "Cross-layer link (short-term → grounding): the team the user belongs to. Every user belongs to exactly one team; a team has any number of members.",
+      "from": {"node": "User", "count": 1},
+      "to": {"node": "Team"}
+    },
+    "affected": {
+      "type": "AFFECTED",
+      "description": "Links an incident to a component it disrupted. Every incident affected one or more components; a component may be affected by any number of incidents.",
+      "from": {"node": "Incident", "min_count": 1},
+      "to": {"node": "Component"}
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "users.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "identifier", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "team_id", "type": "string"}
+        ]
+      },
+      "teams.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "teamId", "type": "string"},
+          {"name": "name", "type": "string"}
+        ]
+      },
+      "conversations.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "user_identifier", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "agent", "type": "string"},
+          {"name": "created_at", "type": "string"}
+        ]
+      },
+      "messages.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "conversation_id", "type": "string"},
+          {"name": "index", "type": "string"},
+          {"name": "role", "type": "string"},
+          {"name": "timestamp", "type": "string"},
+          {"name": "content", "type": "string"}
+        ]
+      },
+      "reasoning_traces.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "message_id", "type": "string"},
+          {"name": "task", "type": "string"},
+          {"name": "started_at", "type": "string"},
+          {"name": "success", "type": "string"},
+          {"name": "error_kind", "type": "string"}
+        ]
+      },
+      "reasoning_steps.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "trace_id", "type": "string"},
+          {"name": "step_number", "type": "string"},
+          {"name": "tool_name", "type": "string"},
+          {"name": "action", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "duration_ms", "type": "string"}
+        ]
+      },
+      "facts.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "message_id", "type": "string"},
+          {"name": "component_id", "type": "string"},
+          {"name": "subject", "type": "string"},
+          {"name": "predicate", "type": "string"},
+          {"name": "object", "type": "string"},
+          {"name": "confidence", "type": "string"},
+          {"name": "valid_from", "type": "string"},
+          {"name": "valid_until", "type": "string"},
+          {"name": "superseded_by", "type": "string"}
+        ]
+      },
+      "preferences.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "user_identifier", "type": "string"},
+          {"name": "component_id", "type": "string"},
+          {"name": "category", "type": "string"},
+          {"name": "preference", "type": "string"},
+          {"name": "valid_from", "type": "string"},
+          {"name": "valid_until", "type": "string"}
+        ]
+      },
+      "components.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "componentId", "type": "string"},
+          {"name": "name", "type": "string"},
+          {"name": "type", "type": "string"},
+          {"name": "criticality", "type": "string"},
+          {"name": "source", "type": "string"},
+          {"name": "ownerTeamId", "type": "string"}
+        ]
+      },
+      "incidents.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "incidentId", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "severity", "type": "string"},
+          {"name": "opened_at", "type": "string"},
+          {"name": "resolved_at", "type": "string"}
+        ]
+      },
+      "component_dependencies.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "componentId", "type": "string"},
+          {"name": "dependsOnComponentId", "type": "string"},
+          {"name": "mode", "type": "string"}
+        ]
+      },
+      "incident_components.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "incidentId", "type": "string"},
+          {"name": "componentId", "type": "string"}
+        ]
+      },
+      "step_components.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "step_id", "type": "string"},
+          {"name": "componentId", "type": "string"}
+        ]
+      },
+      "step_incidents.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "step_id", "type": "string"},
+          {"name": "incidentId", "type": "string"}
+        ]
+      },
+      "step_recalls.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "step_id", "type": "string"},
+          {"name": "fact_id", "type": "string"}
+        ]
+      },
+      "message_mentions.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "message_id", "type": "string"},
+          {"name": "componentId", "type": "string"}
+        ]
+      },
+      "fact_contradictions.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "fact_id", "type": "string"},
+          {"name": "contradicts_fact_id", "type": "string"}
+        ]
+      },
+      "same_as.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "componentId", "type": "string"},
+          {"name": "sameAsComponentId", "type": "string"},
+          {"name": "confidence", "type": "string"},
+          {"name": "status", "type": "string"}
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "User",
+          "table": "users.csv",
+          "mode": "MERGE",
+          "key": ["identifier"],
+          "properties": {
+            "identifier": {"column": "identifier"},
+            "name": {"column": "name"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Conversation",
+          "table": "conversations.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "title": {"column": "title"},
+            "agent": {"column": "agent"},
+            "created_at": {"column": "created_at"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Message",
+          "table": "messages.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "role": {"column": "role"},
+            "content": {"column": "content"},
+            "timestamp": {"column": "timestamp"},
+            "index": {"column": "index"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ReasoningTrace",
+          "table": "reasoning_traces.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "task": {"column": "task"},
+            "success": {"column": "success"},
+            "error_kind": {"column": "error_kind"},
+            "started_at": {"column": "started_at"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ReasoningStep",
+          "table": "reasoning_steps.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "step_number": {"column": "step_number"},
+            "action": {"column": "action"},
+            "tool_name": {"column": "tool_name"},
+            "status": {"column": "status"},
+            "duration_ms": {"column": "duration_ms"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Fact",
+          "table": "facts.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "subject": {"column": "subject"},
+            "predicate": {"column": "predicate"},
+            "object": {"column": "object"},
+            "confidence": {"column": "confidence"},
+            "valid_from": {"column": "valid_from"},
+            "valid_until": {"column": "valid_until"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Preference",
+          "table": "preferences.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "category": {"column": "category"},
+            "preference": {"column": "preference"},
+            "valid_from": {"column": "valid_from"},
+            "valid_until": {"column": "valid_until"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Component",
+          "table": "components.csv",
+          "mode": "MERGE",
+          "key": ["componentId"],
+          "properties": {
+            "componentId": {"column": "componentId"},
+            "name": {"column": "name"},
+            "type": {"column": "type"},
+            "criticality": {"column": "criticality"},
+            "source": {"column": "source"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Team",
+          "table": "teams.csv",
+          "mode": "MERGE",
+          "key": ["teamId"],
+          "properties": {"teamId": {"column": "teamId"}, "name": {"column": "name"}}
+        },
+        {
+          "type": "NODE",
+          "node": "Incident",
+          "table": "incidents.csv",
+          "mode": "MERGE",
+          "key": ["incidentId"],
+          "properties": {
+            "incidentId": {"column": "incidentId"},
+            "title": {"column": "title"},
+            "severity": {"column": "severity"},
+            "opened_at": {"column": "opened_at"},
+            "resolved_at": {"column": "resolved_at"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasConversation",
+          "table": "conversations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "User",
+            "properties": {"identifier": {"column": "user_identifier"}}
+          },
+          "to_node": {
+            "label": "Conversation",
+            "properties": {"id": {"column": "id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasMessage",
+          "table": "messages.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Conversation",
+            "properties": {"id": {"column": "conversation_id"}}
+          },
+          "to_node": {"label": "Message", "properties": {"id": {"column": "id"}}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "initiatedBy",
+          "table": "reasoning_traces.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ReasoningTrace",
+            "properties": {"id": {"column": "id"}}
+          },
+          "to_node": {
+            "label": "Message",
+            "properties": {"id": {"column": "message_id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasStep",
+          "table": "reasoning_steps.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ReasoningTrace",
+            "properties": {"id": {"column": "trace_id"}}
+          },
+          "to_node": {
+            "label": "ReasoningStep",
+            "properties": {"id": {"column": "id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "touchedComponent",
+          "table": "step_components.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ReasoningStep",
+            "properties": {"id": {"column": "step_id"}}
+          },
+          "to_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "componentId"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "touchedIncident",
+          "table": "step_incidents.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ReasoningStep",
+            "properties": {"id": {"column": "step_id"}}
+          },
+          "to_node": {
+            "label": "Incident",
+            "properties": {"incidentId": {"column": "incidentId"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "recalled",
+          "table": "step_recalls.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ReasoningStep",
+            "properties": {"id": {"column": "step_id"}}
+          },
+          "to_node": {
+            "label": "Fact",
+            "properties": {"id": {"column": "fact_id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "mentions",
+          "table": "message_mentions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Message",
+            "properties": {"id": {"column": "message_id"}}
+          },
+          "to_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "componentId"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "extractedFrom",
+          "table": "facts.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Fact", "properties": {"id": {"column": "id"}}},
+          "to_node": {
+            "label": "Message",
+            "properties": {"id": {"column": "message_id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "about",
+          "table": "facts.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Fact", "properties": {"id": {"column": "id"}}},
+          "to_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "component_id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "supersededBy",
+          "table": "facts.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {"label": "Fact", "properties": {"id": {"column": "id"}}},
+          "to_node": {
+            "label": "Fact",
+            "properties": {"id": {"column": "superseded_by"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "contradicts",
+          "table": "fact_contradictions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Fact",
+            "properties": {"id": {"column": "fact_id"}}
+          },
+          "to_node": {
+            "label": "Fact",
+            "properties": {"id": {"column": "contradicts_fact_id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasPreference",
+          "table": "preferences.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "User",
+            "properties": {"identifier": {"column": "user_identifier"}}
+          },
+          "to_node": {
+            "label": "Preference",
+            "properties": {"id": {"column": "id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "appliesTo",
+          "table": "preferences.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Preference",
+            "properties": {"id": {"column": "id"}}
+          },
+          "to_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "component_id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "sameAs",
+          "table": "same_as.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "componentId"}}
+          },
+          "to_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "sameAsComponentId"}}
+          },
+          "properties": {
+            "confidence": {"column": "confidence"},
+            "status": {"column": "status"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "dependsOn",
+          "table": "component_dependencies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "componentId"}}
+          },
+          "to_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "dependsOnComponentId"}}
+          },
+          "properties": {"mode": {"column": "mode"}}
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ownedBy",
+          "table": "components.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "componentId"}}
+          },
+          "to_node": {
+            "label": "Team",
+            "properties": {"teamId": {"column": "ownerTeamId"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "memberOf",
+          "table": "users.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "User",
+            "properties": {"identifier": {"column": "identifier"}}
+          },
+          "to_node": {
+            "label": "Team",
+            "properties": {"teamId": {"column": "team_id"}}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "affected",
+          "table": "incident_components.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Incident",
+            "properties": {"incidentId": {"column": "incidentId"}}
+          },
+          "to_node": {
+            "label": "Component",
+            "properties": {"componentId": {"column": "componentId"}}
+          }
+        }
+      ]
+    }
+  }
+}

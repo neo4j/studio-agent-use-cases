@@ -1,0 +1,7 @@
+teamId,name
+group:default/storefront-team,storefront-team
+group:default/payments-team,payments-team
+group:default/platform-team,platform-team
+group:default/fulfilment-team,fulfilment-team
+group:default/search-team,search-team
+group:default/data-team,data-team

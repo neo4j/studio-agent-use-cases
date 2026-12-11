@@ -1,0 +1,15 @@
+componentId,sameAsComponentId,confidence,status
+component:extracted/payments-service,component:default/payments-api,0.84,pending
+component:extracted/payment-api,component:default/payments-api,0.91,pending
+component:extracted/paymnts-api,component:extracted/payment-api,0.81,pending
+component:extracted/payment-api,component:default/payouts-api,0.64,rejected
+component:default/payments-api,component:default/payouts-api,0.71,rejected
+component:extracted/order-api,component:default/order-service,0.78,pending
+component:extracted/inv-service,component:default/inventory-service,0.74,pending
+component:extracted/checkout-svc,component:default/checkout-api,0.95,auto_consolidated
+component:extracted/sesh-cache,component:default/session-cache,0.88,confirmed
+component:extracted/search-svc,component:default/search-api,0.90,confirmed
+component:default/search-api,component:default/research-api,0.82,rejected
+component:default/cart-service,component:default/cart-events-queue,0.57,rejected
+component:default/order-service,component:default/orders-db,0.55,rejected
+component:default/inventory-service,component:default/inventory-db,0.60,rejected
