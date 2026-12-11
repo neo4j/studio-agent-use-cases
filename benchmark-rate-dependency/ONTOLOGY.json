@@ -1,0 +1,1141 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "benchmark-rate-dependency",
+  "version": "1",
+  "name": "Benchmark Rates: Contract Dependency and Fallbacks",
+  "description": "A pragmatic reading of the FIBO interest rate benchmark concepts in the Indices and Indicators (IND) domain, joined to the contracts that reference them. Six entity types: rates, their administrators, and the loans, debt securities, swap trades and swap legs whose floating payments reset against a rate. Rates are linked to the rates they are calculated from and, step by step, to the replacement rates named in fallback provisions; each contract names the provision it follows. Built for benchmark transition, treasury and model-risk questions: which contracts depend on a rate directly or through derived rates, which have no working fallback, which hedges reference a different rate from the item they hedge, and how much of the book depends on one administrator. Rate fixings, curves and counterparty exposure are out of scope.",
+  "nodes": {
+    "Rate": {
+      "label": "Rate",
+      "description": "An interest rate benchmark that floating-rate contracts reset against: an overnight rate, an interbank offered rate, a term rate, a compounded index or average built from an overnight rate, a credit-sensitive rate or a lender's base rate. Each rate is published in one currency by one administrator and, apart from compounded indices and base rates, for one tenor. A rate can be calculated from other rates (DERIVED_FROM) and named as a replacement in fallback provisions (FALLS_BACK_TO); its status says whether it is still fit for use.",
+      "aliases": [
+        "Interest rate benchmark",
+        "Benchmark rate",
+        "Reference rate",
+        "Floating rate index"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/ReferenceInterestRate",
+      "properties": {
+        "rateId": {
+          "type": "STRING",
+          "description": "Identifier of the rate, unique within the dataset and stable across loads. e.g. `RATE-001`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the rate as its administrator publishes it, usually naming the currency and, for term rates, the tenor. e.g. `Castmoor Dollar Overnight Rate`.",
+          "must_exist": true,
+          "aliases": [
+            "Rate name",
+            "Index name"
+          ]
+        },
+        "rateType": {
+          "type": "STRING",
+          "description": "Kind of rate. FIBO labels where FIBO has one: overnight rate, interbank offered rate, base rate. Otherwise: term rate (a forward-looking rate for a tenor, built from overnight-rate derivatives), compounded average (an overnight rate compounded over the tenor), compounded index (the running compounded value of an overnight rate) or credit-sensitive rate. Other values can appear in the user's data. e.g. `overnight rate`.",
+          "must_exist": true,
+          "aliases": [
+            "Rate type",
+            "Index type"
+          ]
+        },
+        "tenor": {
+          "type": "STRING",
+          "description": "Period the rate covers: `ON` for overnight, otherwise a count and a unit such as `1M`, `3M`, `6M` or `12M`. Empty for compounded indices and base rates, which have no tenor. e.g. `ON`.",
+          "aliases": [
+            "Term",
+            "Designated maturity"
+          ],
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/hasTenor"
+        },
+        "currency": {
+          "type": "STRING",
+          "description": "Currency the rate is quoted for, as an ISO 4217 alphabetic code. e.g. `USD`.",
+          "must_exist": true,
+          "pattern": "^[A-Z]{3}$",
+          "aliases": [
+            "Reference currency"
+          ],
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/IND/InterestRates/InterestRates/hasReferenceCurrency"
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Whether the rate can still be used: `active` (published and representative), `non-representative` (still published for a period but declared no longer representative of its market, which triggers fallbacks in most contracts) or `ceased` (no longer published). A contract on a rate that is not active needs a working fallback. e.g. `active`.",
+          "must_exist": true,
+          "one_of": [
+            "active",
+            "ceased",
+            "non-representative"
+          ],
+          "aliases": [
+            "Benchmark status"
+          ]
+        },
+        "cessationDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date publication stopped or, for a rate still published, the announced date it will stop. Empty when no cessation has been announced. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2023-06-30T00:00:00Z`.",
+          "aliases": [
+            "Cessation date",
+            "End date"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "LegalEntity": {
+      "label": "LegalEntity",
+      "description": "A legal entity that administers interest rate benchmarks: it sets each rate's methodology, calculates it and publishes it. Roles are relationships, not labels, so the same entity can also be a borrower, an issuer or a counterparty in the user's other data.",
+      "aliases": [
+        "Company",
+        "Business entity",
+        "Legal person",
+        "Organisation"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/BusinessEntity",
+      "properties": {
+        "entityId": {
+          "type": "STRING",
+          "description": "Identifier of the legal entity, unique within the dataset and stable across loads. Distinct from the LEI, which not every entity has. e.g. `LE-001`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Registered legal name of the entity, including its legal-form suffix (Ltd, plc, GmbH, LLC, LP). e.g. `Castmoor Rate Administration Inc.`."
+        },
+        "lei": {
+          "type": "STRING",
+          "description": "ISO 17442 Legal Entity Identifier: 18 alphanumeric characters and two check digits. Empty when the entity has no LEI; only LEI-registered entities report direct and ultimate parents. e.g. `WG2300SSZ0IN1N4NVJ86`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifier",
+          "pattern": "^[A-Z0-9]{18}[0-9]{2}$"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    },
+    "Loan": {
+      "label": "Loan",
+      "description": "A floating-rate loan on the user's books whose interest resets against a benchmark rate. Only the fields needed to size benchmark exposure are kept here: identifier, outstanding balance and maturity.",
+      "aliases": [
+        "Credit agreement",
+        "Loan account"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/LOAN/LoansGeneral/Loans/Loan",
+      "properties": {
+        "loanId": {
+          "type": "STRING",
+          "description": "Unique identifier for the loan. e.g. `L-00031`.",
+          "key": true
+        },
+        "currentBalance": {
+          "type": "FLOAT",
+          "description": "Outstanding principal in US dollars as of balanceAsOfDate; zero once paid in full. Unpaid interest and fees are not included. e.g. `17253778.82`.",
+          "must_exist": true
+        },
+        "balanceAsOfDate": {
+          "type": "ZONED DATETIME",
+          "description": "Calendar date the servicer snapshot (currentBalance and status) was taken, as an ISO 8601 zoned datetime at midnight UTC; only the calendar date carries meaning. e.g. `2026-11-30T00:00:00Z`."
+        },
+        "maturityDate": {
+          "type": "ZONED DATETIME",
+          "description": "Calendar date the final scheduled payment is due, as an ISO 8601 zoned datetime at midnight UTC; only the calendar date carries meaning. e.g. `2034-02-20T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": -130
+        }
+      }
+    },
+    "Security": {
+      "label": "Security",
+      "description": "A floating-rate debt security held or issued by the user, such as a floating-rate note or an asset-backed note, whose coupon resets against a benchmark rate. Only the fields needed to size benchmark exposure are kept here.",
+      "aliases": [
+        "Financial instrument",
+        "Instrument",
+        "Issue"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Security",
+      "properties": {
+        "securityId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Internal identifier of the security, unique within the dataset and stable across loads. Market identifiers (ISIN, CUSIP, SEDOL, FIGI) are separate Identifier nodes, because they can be missing, change or collide. e.g. `SEC-00020`."
+        },
+        "name": {
+          "type": "STRING",
+          "must_exist": true,
+          "description": "Descriptive name of the security: issuer short name plus instrument description, in the spirit of an ISO 18774 financial instrument short name. e.g. `Quenby Utilities Inc. Floating Rate Sr Notes 2027`."
+        },
+        "securityType": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "common share",
+            "preferred share",
+            "depositary receipt",
+            "corporate bond",
+            "government bond",
+            "municipal bond",
+            "convertible bond",
+            "asset-backed security",
+            "mortgage-backed security",
+            "money market instrument",
+            "fund unit"
+          ],
+          "description": "Kind of security, using FIBO class labels: common share, preferred share, depositary receipt (evidence of deposited shares of another issuer), corporate, government or municipal bond, convertible bond (also exchangeable bonds that convert into another issuer's shares), asset-backed or mortgage-backed security, money market instrument (traded short-term debt), or fund unit (a share of a pooled fund). e.g. `corporate bond`."
+        },
+        "currency": {
+          "type": "STRING",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Currency of denomination: the currency of the face amount and coupon for debt, of the nominal value for shares. ISO 4217 alphabetic code. e.g. `USD`."
+        },
+        "maturityDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the principal falls due for repayment. Empty for shares, fund units and perpetual instruments. A security whose maturity date has passed is expected to be delisted. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2027-07-27T00:00:00Z`."
+        },
+        "faceAmountOutstanding": {
+          "type": "FLOAT",
+          "description": "Principal amount of the issue outstanding, in units of the security's currency (not thousands or millions). Debt only; empty for shares and fund units. e.g. `435000000`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 130
+        }
+      }
+    },
+    "Trade": {
+      "label": "Trade",
+      "description": "One interest rate derivative transaction on the user's books: an interest rate swap, an overnight index swap, a basis swap or a cross-currency swap. Its floating legs carry the benchmark dependency; a trade booked as a hedge points at the loan or security it hedges.",
+      "aliases": [
+        "Derivative trade",
+        "OTC derivative",
+        "Derivative contract",
+        "Transaction"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/OverTheCounterDerivativeInstrument",
+      "properties": {
+        "tradeId": {
+          "type": "STRING",
+          "description": "Internal trade reference from the booking system, unique within the dataset and stable across loads. e.g. `T-00047`.",
+          "key": true
+        },
+        "productType": {
+          "type": "STRING",
+          "description": "Kind of derivative, using FIBO derivative class labels: interest rate swap, overnight index swap, cross-currency interest rate swap, single name credit default swap, index credit default swap, interest rate option, equity option, forward (here a currency forward), forward rate agreement or equity forward. Other FIBO labels can appear in the user's data. e.g. `overnight index swap`.",
+          "must_exist": true,
+          "aliases": [
+            "Product",
+            "Instrument type"
+          ]
+        },
+        "notional": {
+          "type": "FLOAT",
+          "description": "Notional amount of the trade in units of notionalCurrency (not thousands or millions): the amount on which payments are calculated. For a cross-currency swap, the notional of its first leg. e.g. `15000000`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasNotionalAmount"
+        },
+        "notionalCurrency": {
+          "type": "STRING",
+          "description": "Currency of the notional amount, as an ISO 4217 alphabetic code. e.g. `USD`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "maturityDate": {
+          "type": "ZONED DATETIME",
+          "description": "Scheduled termination date of the trade. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2042-04-13T00:00:00Z`.",
+          "aliases": [
+            "Termination date",
+            "Expiry date"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 260,
+          "y": 0
+        }
+      }
+    },
+    "SwapLeg": {
+      "label": "SwapLeg",
+      "description": "One stream of payments in a swap, paid or received by the user: a fixed leg at a stated rate, or a floating leg that resets against a benchmark rate. A basis swap has two floating legs on different rates. The leg, not the trade, references the rate and names the fallback provision it follows.",
+      "aliases": [
+        "Leg",
+        "Payment stream",
+        "Fixed leg",
+        "Floating leg"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapLeg",
+      "properties": {
+        "legId": {
+          "type": "STRING",
+          "description": "Identifier of the leg: its trade's tradeId followed by the leg number. Unique within the dataset and stable across loads. e.g. `T-00047-1`.",
+          "key": true
+        },
+        "legType": {
+          "type": "STRING",
+          "description": "Whether the leg pays a fixed rate (`fixed`) or a rate that resets against a reference index (`floating`). e.g. `fixed`.",
+          "one_of": [
+            "fixed",
+            "floating"
+          ],
+          "must_exist": true
+        },
+        "payReceive": {
+          "type": "STRING",
+          "description": "Whether the user pays (`pay`) or receives (`receive`) this leg's payments. The other legs of the same swap run the other way. e.g. `receive`.",
+          "one_of": [
+            "pay",
+            "receive"
+          ],
+          "must_exist": true
+        },
+        "notional": {
+          "type": "FLOAT",
+          "description": "Notional amount of the leg in units of its currency (not thousands or millions). Equal across the legs of a single-currency swap; differs by currency on a cross-currency swap. e.g. `15000000`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasNotionalAmount"
+        },
+        "currency": {
+          "type": "STRING",
+          "description": "Currency of the leg's notional and payments, as an ISO 4217 alphabetic code. e.g. `USD`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "fixedRate": {
+          "type": "FLOAT",
+          "description": "Annual fixed rate of a fixed leg, as a percentage (2.875 means 2.875% a year). Empty on floating legs. e.g. `4.287`.",
+          "aliases": [
+            "Fixed rate",
+            "Swap rate"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    }
+  },
+  "relationships": {
+    "administeredBy": {
+      "type": "ADMINISTERED_BY",
+      "description": "The rate is administered by this legal entity, which sets its methodology, calculates it and publishes it. Every rate has exactly one administrator; an administrator can publish many rates.",
+      "aliases": [
+        "Benchmark administrator",
+        "Published by"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/isProducedBy",
+      "from": {
+        "node": "Rate",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "derivedFrom": {
+      "type": "DERIVED_FROM",
+      "description": "The rate is calculated from this source rate: a compounded index or average from its overnight rate, a term rate from derivatives on the overnight rate. A rate can draw on several sources and feed many rates; overnight rates, interbank offered rates and base rates usually have none. Chains are short and contain no cycles.",
+      "aliases": [
+        "Calculated from",
+        "Based on"
+      ],
+      "from": {
+        "node": "Rate"
+      },
+      "to": {
+        "node": "Rate"
+      }
+    },
+    "fallsBackTo": {
+      "type": "FALLS_BACK_TO",
+      "description": "One step of a fallback provision: when the from-rate is no longer usable, contracts that follow this provision switch to the to-rate. A provision is a waterfall written for one starting rate; its steps chain rate to rate in fallbackOrder, each starting where the previous one ended, so several provisions can link the same two rates and are told apart by fallbackProvision. A rate can have many fallback steps out and in, or none.",
+      "aliases": [
+        "Fallback rate",
+        "Replacement rate",
+        "Successor rate"
+      ],
+      "from": {
+        "node": "Rate"
+      },
+      "to": {
+        "node": "Rate"
+      },
+      "properties": {
+        "fallbackProvision": {
+          "type": "STRING",
+          "description": "Identifier of the fallback provision (an industry protocol or a contract's own fallback language) this step belongs to. e.g. `FBP-01`.",
+          "must_exist": true
+        },
+        "fallbackOrder": {
+          "type": "INTEGER",
+          "description": "Position of the step in the provision's waterfall: 1 for the first replacement rate, 2 for the rate used if that one is also unusable, and so on. e.g. `1`.",
+          "must_exist": true
+        },
+        "spreadAdjustment": {
+          "type": "FLOAT",
+          "description": "Spread added to the replacement rate, in basis points, so the contract pays about what it paid on the rate the provision was written for. Stated against that original rate, so the steps of one waterfall usually carry the same value. e.g. `11.25`.",
+          "aliases": [
+            "Spread adjustment",
+            "Credit adjustment spread"
+          ]
+        }
+      }
+    },
+    "hasLeg": {
+      "type": "HAS_LEG",
+      "description": "The swap has this leg. A swap has two or more legs; other products have none. Every leg belongs to exactly one trade.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/hasLeg",
+      "from": {
+        "node": "Trade"
+      },
+      "to": {
+        "node": "SwapLeg",
+        "count": 1
+      }
+    },
+    "legReferencesRate": {
+      "type": "REFERENCES_RATE",
+      "description": "The floating leg resets against this rate. Every floating leg references exactly one rate and a fixed leg none; a rate can be referenced by many legs.",
+      "aliases": [
+        "Floating rate index",
+        "Reference rate"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/hasUnderlier",
+      "from": {
+        "node": "SwapLeg",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Rate"
+      },
+      "properties": {
+        "fallbackProvision": {
+          "type": "STRING",
+          "description": "Fallback provision the contract follows if the rate stops being usable: the fallbackProvision of the FALLS_BACK_TO steps to walk from the rate. Empty when the contract has no fallback language. e.g. `FBP-10`."
+        }
+      }
+    },
+    "loanReferencesRate": {
+      "type": "REFERENCES_RATE",
+      "description": "The loan's interest rate resets against this rate. A floating-rate loan references exactly one rate and a fixed-rate loan none; a rate can be referenced by many loans.",
+      "aliases": [
+        "Floating rate index",
+        "Reference rate"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/FloatingInterestRate",
+      "from": {
+        "node": "Loan",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Rate"
+      },
+      "properties": {
+        "fallbackProvision": {
+          "type": "STRING",
+          "description": "Fallback provision the contract follows if the rate stops being usable: the fallbackProvision of the FALLS_BACK_TO steps to walk from the rate. Empty when the contract has no fallback language. e.g. `FBP-14`."
+        }
+      }
+    },
+    "securityReferencesRate": {
+      "type": "REFERENCES_RATE",
+      "description": "The security's coupon resets against this rate. A floating-rate security references exactly one rate and a fixed-rate security none; a rate can be referenced by many securities.",
+      "aliases": [
+        "Floating rate index",
+        "Reference rate"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/FloatingInterestRate",
+      "from": {
+        "node": "Security",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Rate"
+      },
+      "properties": {
+        "fallbackProvision": {
+          "type": "STRING",
+          "description": "Fallback provision the contract follows if the rate stops being usable: the fallbackProvision of the FALLS_BACK_TO steps to walk from the rate. Empty when the contract has no fallback language. e.g. `FBP-14`."
+        }
+      }
+    },
+    "hedgesLoan": {
+      "type": "HEDGES",
+      "description": "The trade was booked to hedge the interest rate risk of this loan. A trade hedges at most one item (a loan or a security); a loan can be hedged by several trades or none.",
+      "aliases": [
+        "Hedged item",
+        "Hedge designation"
+      ],
+      "from": {
+        "node": "Trade",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Loan"
+      }
+    },
+    "hedgesSecurity": {
+      "type": "HEDGES",
+      "description": "The trade was booked to hedge the interest rate risk of this security. A trade hedges at most one item (a loan or a security); a security can be hedged by several trades or none.",
+      "aliases": [
+        "Hedged item",
+        "Hedge designation"
+      ],
+      "from": {
+        "node": "Trade",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Security"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "legal_entities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "lei",
+            "type": "string"
+          }
+        ]
+      },
+      "rates.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "rateId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "rateType",
+            "type": "string"
+          },
+          {
+            "name": "tenor",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "cessationDate",
+            "type": "string"
+          },
+          {
+            "name": "administratorId",
+            "type": "string"
+          }
+        ]
+      },
+      "rate_derivations.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "rateId",
+            "type": "string"
+          },
+          {
+            "name": "sourceRateId",
+            "type": "string"
+          }
+        ]
+      },
+      "fallback_steps.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "fromRateId",
+            "type": "string"
+          },
+          {
+            "name": "toRateId",
+            "type": "string"
+          },
+          {
+            "name": "fallbackProvision",
+            "type": "string"
+          },
+          {
+            "name": "fallbackOrder",
+            "type": "string"
+          },
+          {
+            "name": "spreadAdjustment",
+            "type": "string"
+          }
+        ]
+      },
+      "loans.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "loanId",
+            "type": "string"
+          },
+          {
+            "name": "currentBalance",
+            "type": "string"
+          },
+          {
+            "name": "balanceAsOfDate",
+            "type": "string"
+          },
+          {
+            "name": "maturityDate",
+            "type": "string"
+          },
+          {
+            "name": "rateId",
+            "type": "string"
+          },
+          {
+            "name": "fallbackProvision",
+            "type": "string"
+          }
+        ]
+      },
+      "securities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "securityType",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "maturityDate",
+            "type": "string"
+          },
+          {
+            "name": "faceAmountOutstanding",
+            "type": "string"
+          },
+          {
+            "name": "rateId",
+            "type": "string"
+          },
+          {
+            "name": "fallbackProvision",
+            "type": "string"
+          }
+        ]
+      },
+      "trades.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "tradeId",
+            "type": "string"
+          },
+          {
+            "name": "productType",
+            "type": "string"
+          },
+          {
+            "name": "notional",
+            "type": "string"
+          },
+          {
+            "name": "notionalCurrency",
+            "type": "string"
+          },
+          {
+            "name": "maturityDate",
+            "type": "string"
+          },
+          {
+            "name": "hedgedLoanId",
+            "type": "string"
+          },
+          {
+            "name": "hedgedSecurityId",
+            "type": "string"
+          }
+        ]
+      },
+      "swap_legs.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "legId",
+            "type": "string"
+          },
+          {
+            "name": "tradeId",
+            "type": "string"
+          },
+          {
+            "name": "legType",
+            "type": "string"
+          },
+          {
+            "name": "payReceive",
+            "type": "string"
+          },
+          {
+            "name": "notional",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "fixedRate",
+            "type": "string"
+          },
+          {
+            "name": "rateId",
+            "type": "string"
+          },
+          {
+            "name": "fallbackProvision",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Rate",
+          "table": "rates.csv",
+          "mode": "MERGE",
+          "key": [
+            "rateId"
+          ],
+          "properties": {
+            "rateId": {
+              "column": "rateId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "rateType": {
+              "column": "rateType"
+            },
+            "tenor": {
+              "column": "tenor"
+            },
+            "currency": {
+              "column": "currency"
+            },
+            "status": {
+              "column": "status"
+            },
+            "cessationDate": {
+              "column": "cessationDate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "LegalEntity",
+          "table": "legal_entities.csv",
+          "mode": "MERGE",
+          "key": [
+            "entityId"
+          ],
+          "properties": {
+            "entityId": {
+              "column": "entityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "lei": {
+              "column": "lei"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Loan",
+          "table": "loans.csv",
+          "mode": "MERGE",
+          "key": [
+            "loanId"
+          ],
+          "properties": {
+            "loanId": {
+              "column": "loanId"
+            },
+            "currentBalance": {
+              "column": "currentBalance"
+            },
+            "balanceAsOfDate": {
+              "column": "balanceAsOfDate"
+            },
+            "maturityDate": {
+              "column": "maturityDate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Security",
+          "table": "securities.csv",
+          "mode": "MERGE",
+          "key": [
+            "securityId"
+          ],
+          "properties": {
+            "securityId": {
+              "column": "securityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "securityType": {
+              "column": "securityType"
+            },
+            "currency": {
+              "column": "currency"
+            },
+            "maturityDate": {
+              "column": "maturityDate"
+            },
+            "faceAmountOutstanding": {
+              "column": "faceAmountOutstanding"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Trade",
+          "table": "trades.csv",
+          "mode": "MERGE",
+          "key": [
+            "tradeId"
+          ],
+          "properties": {
+            "tradeId": {
+              "column": "tradeId"
+            },
+            "productType": {
+              "column": "productType"
+            },
+            "notional": {
+              "column": "notional"
+            },
+            "notionalCurrency": {
+              "column": "notionalCurrency"
+            },
+            "maturityDate": {
+              "column": "maturityDate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "SwapLeg",
+          "table": "swap_legs.csv",
+          "mode": "MERGE",
+          "key": [
+            "legId"
+          ],
+          "properties": {
+            "legId": {
+              "column": "legId"
+            },
+            "legType": {
+              "column": "legType"
+            },
+            "payReceive": {
+              "column": "payReceive"
+            },
+            "notional": {
+              "column": "notional"
+            },
+            "currency": {
+              "column": "currency"
+            },
+            "fixedRate": {
+              "column": "fixedRate"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "administeredBy",
+          "table": "rates.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rate",
+            "properties": {
+              "rateId": {
+                "column": "rateId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "administratorId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "derivedFrom",
+          "table": "rate_derivations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rate",
+            "properties": {
+              "rateId": {
+                "column": "rateId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rate",
+            "properties": {
+              "rateId": {
+                "column": "sourceRateId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "fallsBackTo",
+          "table": "fallback_steps.csv",
+          "mode": "MERGE",
+          "key": [
+            "fallbackProvision"
+          ],
+          "from_node": {
+            "label": "Rate",
+            "properties": {
+              "rateId": {
+                "column": "fromRateId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rate",
+            "properties": {
+              "rateId": {
+                "column": "toRateId"
+              }
+            }
+          },
+          "properties": {
+            "fallbackProvision": {
+              "column": "fallbackProvision"
+            },
+            "fallbackOrder": {
+              "column": "fallbackOrder"
+            },
+            "spreadAdjustment": {
+              "column": "spreadAdjustment"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasLeg",
+          "table": "swap_legs.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Trade",
+            "properties": {
+              "tradeId": {
+                "column": "tradeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "SwapLeg",
+            "properties": {
+              "legId": {
+                "column": "legId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "legReferencesRate",
+          "table": "swap_legs.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "SwapLeg",
+            "properties": {
+              "legId": {
+                "column": "legId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rate",
+            "properties": {
+              "rateId": {
+                "column": "rateId"
+              }
+            }
+          },
+          "properties": {
+            "fallbackProvision": {
+              "column": "fallbackProvision"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "loanReferencesRate",
+          "table": "loans.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Loan",
+            "properties": {
+              "loanId": {
+                "column": "loanId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rate",
+            "properties": {
+              "rateId": {
+                "column": "rateId"
+              }
+            }
+          },
+          "properties": {
+            "fallbackProvision": {
+              "column": "fallbackProvision"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "securityReferencesRate",
+          "table": "securities.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rate",
+            "properties": {
+              "rateId": {
+                "column": "rateId"
+              }
+            }
+          },
+          "properties": {
+            "fallbackProvision": {
+              "column": "fallbackProvision"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hedgesLoan",
+          "table": "trades.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Trade",
+            "properties": {
+              "tradeId": {
+                "column": "tradeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Loan",
+            "properties": {
+              "loanId": {
+                "column": "hedgedLoanId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hedgesSecurity",
+          "table": "trades.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Trade",
+            "properties": {
+              "tradeId": {
+                "column": "tradeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "hedgedSecurityId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

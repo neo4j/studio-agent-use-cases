@@ -1,0 +1,26 @@
+rateId,name,rateType,tenor,currency,status,cessationDate,administratorId
+RATE-001,Castmoor Dollar Overnight Rate,overnight rate,ON,USD,active,,LE-001
+RATE-002,Castmoor Dollar Overnight Compounded Index,compounded index,,USD,active,,LE-001
+RATE-003,Castmoor Dollar 30-Day Average,compounded average,1M,USD,active,,LE-001
+RATE-004,Castmoor Dollar 90-Day Average,compounded average,3M,USD,active,,LE-001
+RATE-005,Ellery Dollar Term Rate 1M,term rate,1M,USD,active,,LE-002
+RATE-006,Ellery Dollar Term Rate 3M,term rate,3M,USD,active,,LE-002
+RATE-007,Tarrant Dollar Fallback Rate 1M,compounded average,1M,USD,active,,LE-008
+RATE-008,Tarrant Dollar Fallback Rate 3M,compounded average,3M,USD,active,,LE-008
+RATE-009,Brightwater Dollar Interbank Offered Rate 1M,interbank offered rate,1M,USD,ceased,2023-06-30T00:00:00Z,LE-003
+RATE-010,Brightwater Dollar Interbank Offered Rate 3M,interbank offered rate,3M,USD,ceased,2023-06-30T00:00:00Z,LE-003
+RATE-011,Brightwater Dollar Interbank Offered Rate 6M,interbank offered rate,6M,USD,ceased,2023-06-30T00:00:00Z,LE-003
+RATE-012,Tarrant Dollar Credit-Sensitive Rate 3M,credit-sensitive rate,3M,USD,active,,LE-008
+RATE-013,Tarrant Dollar Lending Base Rate,base rate,,USD,active,,LE-008
+RATE-014,Aubrac Euro Overnight Rate,overnight rate,ON,EUR,active,,LE-004
+RATE-015,Aubrac Euro Overnight Compounded Index,compounded index,,EUR,active,,LE-004
+RATE-016,Ellery Euro Term Rate 3M,term rate,3M,EUR,active,,LE-002
+RATE-017,Vauden Euro Interbank Offered Rate 3M,interbank offered rate,3M,EUR,active,,LE-005
+RATE-018,Vauden Euro Interbank Offered Rate 6M,interbank offered rate,6M,EUR,active,,LE-005
+RATE-019,Vauden Euro Overnight Rate,overnight rate,ON,EUR,ceased,2022-01-03T00:00:00Z,LE-005
+RATE-020,Ravensby Sterling Overnight Rate,overnight rate,ON,GBP,active,,LE-006
+RATE-021,Ellery Sterling Term Rate 3M,term rate,3M,GBP,active,,LE-002
+RATE-022,Brightwater Sterling Interbank Offered Rate 3M,interbank offered rate,3M,GBP,ceased,2024-03-28T00:00:00Z,LE-003
+RATE-023,Brightwater Sterling Interbank Offered Rate 6M,interbank offered rate,6M,GBP,non-representative,2027-03-31T00:00:00Z,LE-003
+RATE-024,Kisaragi Yen Overnight Average Rate,overnight rate,ON,JPY,active,,LE-007
+RATE-025,Kisaragi Yen Interbank Offered Rate 3M,interbank offered rate,3M,JPY,active,2027-12-31T00:00:00Z,LE-007

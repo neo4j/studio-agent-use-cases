@@ -465,6 +465,27 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "benchmark-rate-dependency",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/fallback_steps.csv",
+          "sample-data/legal_entities.csv",
+          "sample-data/loans.csv",
+          "sample-data/rate_derivations.csv",
+          "sample-data/rates.csv",
+          "sample-data/securities.csv",
+          "sample-data/swap_legs.csv",
+          "sample-data/trades.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

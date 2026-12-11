@@ -1,0 +1,301 @@
+securityId,name,securityType,currency,maturityDate,faceAmountOutstanding,rateId,fallbackProvision
+SEC-00001,Wexcombe Water Finance plc Floating Rate Sr Notes 2030,corporate bond,GBP,2030-12-23T00:00:00Z,60000000,RATE-022,
+SEC-00002,Hollins Gate Mortgages 2025-2 Class A Floating Rate Notes 2031,asset-backed security,GBP,2031-03-20T00:00:00Z,695000000,RATE-022,
+SEC-00003,Abbotsley Homes plc Floating Rate Sr Notes 2033,corporate bond,GBP,2033-01-12T00:00:00Z,330000000,RATE-022,
+SEC-00004,Pemberly Card Funding LLC Floating Rate Sr Notes 2033,corporate bond,USD,2033-12-10T00:00:00Z,350000000,RATE-011,
+SEC-00005,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2033,corporate bond,USD,2033-02-26T00:00:00Z,190000000,RATE-011,
+SEC-00006,Saint-Aubin Consumer Loans 2026-2 Class A Floating Rate Notes 2032,asset-backed security,EUR,2032-08-18T00:00:00Z,545000000,RATE-019,
+SEC-00007,Hadley Industrial Finance LLC Floating Rate Sr Notes 2031,corporate bond,USD,2031-12-12T00:00:00Z,220000000,RATE-010,FBP-06
+SEC-00008,Tamsworth Health Finance LLC Floating Rate Sr Notes 2029,corporate bond,USD,2029-02-23T00:00:00Z,605000000,RATE-010,FBP-06
+SEC-00009,Lessway Homes Funding Inc. Floating Rate Sr Notes 2029,corporate bond,USD,2029-10-28T00:00:00Z,555000000,RATE-010,FBP-06
+SEC-00010,Quenby Utilities Inc. Floating Rate Sr Notes 2030,corporate bond,USD,2030-08-24T00:00:00Z,575000000,RATE-010,FBP-06
+SEC-00011,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2035,corporate bond,USD,2035-09-27T00:00:00Z,80000000,RATE-010,FBP-06
+SEC-00012,Tamsworth Health Finance LLC Floating Rate Sr Notes 2030,corporate bond,USD,2030-02-18T00:00:00Z,510000000,RATE-010,FBP-07
+SEC-00013,Lessway Homes Funding Inc. Floating Rate Sr Notes 2033,corporate bond,USD,2033-10-27T00:00:00Z,450000000,RATE-010,FBP-07
+SEC-00014,Orrin Bay Energy Inc. Floating Rate Sr Notes 2030,corporate bond,USD,2030-02-06T00:00:00Z,540000000,RATE-010,FBP-07
+SEC-00015,Fenmarsh Rail Finance plc Floating Rate Sr Notes 2033,corporate bond,GBP,2033-07-19T00:00:00Z,150000000,RATE-023,
+SEC-00016,Hollins Gate Mortgages 2034-3 Class A Floating Rate Notes 2036,asset-backed security,GBP,2036-11-20T00:00:00Z,715000000,RATE-023,
+SEC-00017,Ashcombe Motor Credit Corp. Floating Rate Sr Notes 2027,corporate bond,USD,2027-08-03T00:00:00Z,175000000,RATE-012,
+SEC-00018,Kerkhove Bank N.V. Floating Rate Sr Notes 2028,corporate bond,EUR,2028-12-09T00:00:00Z,595000000,RATE-017,FBP-09
+SEC-00019,Fenmarsh Rail Finance plc Floating Rate Sr Notes 2028,corporate bond,GBP,2028-03-06T00:00:00Z,385000000,RATE-021,
+SEC-00020,Quenby Utilities Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-07-27T00:00:00Z,435000000,RATE-006,FBP-14
+SEC-00021,Varenne Banque S.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-04-13T00:00:00Z,380000000,RATE-017,FBP-09
+SEC-00022,Pemberly Card Funding LLC Floating Rate Sr Notes 2032,corporate bond,USD,2032-06-15T00:00:00Z,645000000,RATE-006,FBP-14
+SEC-00023,Wexcombe Water Finance plc Floating Rate Sr Notes 2032,corporate bond,GBP,2032-08-21T00:00:00Z,50000000,RATE-021,
+SEC-00024,Pemberly Card Funding LLC Floating Rate Sr Notes 2036,corporate bond,USD,2036-09-04T00:00:00Z,520000000,RATE-006,FBP-14
+SEC-00025,Sallent Autopistas S.A. Floating Rate Sr Notes 2031,corporate bond,EUR,2031-08-06T00:00:00Z,195000000,RATE-017,FBP-09
+SEC-00026,Dunmere Bank plc Floating Rate Sr Notes 2036,corporate bond,GBP,2036-12-19T00:00:00Z,240000000,RATE-023,FBP-11
+SEC-00027,Pemberly Card Funding LLC Floating Rate Sr Notes 2027,corporate bond,USD,2027-11-15T00:00:00Z,130000000,RATE-002,
+SEC-00028,Dunmere Bank plc Floating Rate Sr Notes 2032,corporate bond,GBP,2032-01-13T00:00:00Z,290000000,RATE-023,FBP-11
+SEC-00029,Albereda Energia S.p.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-05-18T00:00:00Z,605000000,RATE-017,FBP-09
+SEC-00030,Varenne Banque S.A. Floating Rate Sr Notes 2030,corporate bond,EUR,2030-09-04T00:00:00Z,655000000,RATE-014,
+SEC-00031,Orrin Bay Energy Inc. Floating Rate Sr Notes 2035,corporate bond,USD,2035-07-21T00:00:00Z,455000000,RATE-008,
+SEC-00032,Varenne Banque S.A. Floating Rate Sr Notes 2036,corporate bond,EUR,2036-10-09T00:00:00Z,415000000,RATE-017,FBP-09
+SEC-00033,Varenne Banque S.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-03-18T00:00:00Z,510000000,RATE-015,
+SEC-00034,Abbotsley Homes plc Floating Rate Sr Notes 2033,corporate bond,GBP,2033-08-28T00:00:00Z,145000000,RATE-020,
+SEC-00035,Albereda Energia S.p.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-04-19T00:00:00Z,740000000,RATE-017,
+SEC-00036,Greywell Bancorp Inc. Floating Rate Sr Notes 2032,corporate bond,USD,2032-03-19T00:00:00Z,485000000,RATE-006,FBP-14
+SEC-00037,Sallent Autopistas S.A. Floating Rate Sr Notes 2028,corporate bond,EUR,2028-12-28T00:00:00Z,450000000,RATE-017,
+SEC-00038,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2030,corporate bond,EUR,2030-01-09T00:00:00Z,675000000,RATE-015,
+SEC-00039,Quenby Utilities Inc. Floating Rate Sr Notes 2032,corporate bond,USD,2032-02-28T00:00:00Z,590000000,RATE-012,
+SEC-00040,Wexcombe Water Finance plc Floating Rate Sr Notes 2035,corporate bond,GBP,2035-08-04T00:00:00Z,520000000,RATE-020,
+SEC-00041,Tamsworth Health Finance LLC Floating Rate Sr Notes 2030,corporate bond,USD,2030-11-04T00:00:00Z,465000000,RATE-003,
+SEC-00042,Quenby Utilities Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-04-01T00:00:00Z,510000000,RATE-008,
+SEC-00043,Hollins Gate Mortgages 2029-3 Class A Floating Rate Notes 2035,asset-backed security,GBP,2035-02-02T00:00:00Z,170000000,RATE-021,
+SEC-00044,Hoshimura Trading K.K. Floating Rate Sr Notes 2034,corporate bond,JPY,2034-12-15T00:00:00Z,112000000000,RATE-024,
+SEC-00045,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2036,corporate bond,EUR,2036-09-15T00:00:00Z,495000000,RATE-019,FBP-08
+SEC-00046,Asagiri Electric Power K.K. Floating Rate Sr Notes 2027,corporate bond,JPY,2027-05-19T00:00:00Z,113000000000,RATE-024,
+SEC-00047,Wexcombe Water Finance plc Floating Rate Sr Notes 2035,corporate bond,GBP,2035-07-18T00:00:00Z,415000000,RATE-021,
+SEC-00048,Northern Local Authorities Funding Agency Floating Rate Notes 2029,government bond,GBP,2029-11-19T00:00:00Z,600000000,RATE-023,FBP-11
+SEC-00049,Saint-Aubin Consumer Loans 2024-3 Class A Floating Rate Notes 2029,asset-backed security,EUR,2029-07-16T00:00:00Z,80000000,RATE-014,
+SEC-00050,Asagiri Electric Power K.K. Floating Rate Sr Notes 2027,corporate bond,JPY,2027-08-25T00:00:00Z,108000000000,RATE-024,
+SEC-00051,Tamsworth Health Finance LLC Floating Rate Sr Notes 2036,corporate bond,USD,2036-04-13T00:00:00Z,625000000,RATE-003,
+SEC-00052,Abbotsley Homes plc Floating Rate Sr Notes 2036,corporate bond,GBP,2036-09-19T00:00:00Z,525000000,RATE-022,FBP-10
+SEC-00053,Albereda Energia S.p.A. Floating Rate Sr Notes 2034,corporate bond,EUR,2034-12-05T00:00:00Z,305000000,RATE-014,
+SEC-00054,Tamsworth Health Finance LLC Floating Rate Sr Notes 2033,corporate bond,USD,2033-03-17T00:00:00Z,750000000,RATE-003,
+SEC-00055,Quenby Utilities Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-10-06T00:00:00Z,585000000,RATE-012,
+SEC-00056,Wexcombe Water Finance plc Floating Rate Sr Notes 2033,corporate bond,GBP,2033-12-12T00:00:00Z,480000000,RATE-020,
+SEC-00057,Orrin Bay Energy Inc. Floating Rate Sr Notes 2035,corporate bond,USD,2035-02-22T00:00:00Z,630000000,RATE-006,FBP-14
+SEC-00058,Federal Home Lending Agency Floating Rate Notes 2031,government bond,USD,2031-12-03T00:00:00Z,710000000,RATE-011,FBP-15
+SEC-00059,Dunmere Bank plc Floating Rate Sr Notes 2031,corporate bond,GBP,2031-04-17T00:00:00Z,65000000,RATE-022,FBP-10
+SEC-00060,Hadley Industrial Finance LLC Floating Rate Sr Notes 2034,corporate bond,USD,2034-02-12T00:00:00Z,515000000,RATE-008,
+SEC-00061,Pemberly Card Funding LLC Floating Rate Sr Notes 2027,corporate bond,USD,2027-07-26T00:00:00Z,690000000,RATE-002,
+SEC-00062,Federal Home Lending Agency Floating Rate Notes 2032,government bond,USD,2032-09-12T00:00:00Z,730000000,RATE-002,
+SEC-00063,Tamsworth Health Finance LLC Floating Rate Sr Notes 2034,corporate bond,USD,2034-03-23T00:00:00Z,665000000,RATE-012,
+SEC-00064,Kerkhove Bank N.V. Floating Rate Sr Notes 2029,corporate bond,EUR,2029-07-10T00:00:00Z,385000000,RATE-017,
+SEC-00065,Orrin Bay Energy Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-05-24T00:00:00Z,675000000,RATE-012,
+SEC-00066,Quenby Utilities Inc. Floating Rate Sr Notes 2034,corporate bond,USD,2034-11-05T00:00:00Z,330000000,RATE-002,
+SEC-00067,Tamsworth Health Finance LLC Floating Rate Sr Notes 2033,corporate bond,USD,2033-09-02T00:00:00Z,720000000,RATE-006,FBP-14
+SEC-00068,Varenne Banque S.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-09-19T00:00:00Z,240000000,RATE-014,
+SEC-00069,Lessway Homes Funding Inc. Floating Rate Sr Notes 2029,corporate bond,USD,2029-06-11T00:00:00Z,650000000,RATE-002,
+SEC-00070,Orrin Bay Energy Inc. Floating Rate Sr Notes 2032,corporate bond,USD,2032-09-27T00:00:00Z,510000000,RATE-003,
+SEC-00071,Sallent Autopistas S.A. Floating Rate Sr Notes 2029,corporate bond,EUR,2029-04-12T00:00:00Z,150000000,RATE-018,FBP-13
+SEC-00072,Kerkhove Bank N.V. Floating Rate Sr Notes 2035,corporate bond,EUR,2035-11-21T00:00:00Z,65000000,RATE-019,FBP-08
+SEC-00073,Hadley Industrial Finance LLC Floating Rate Sr Notes 2027,corporate bond,USD,2027-11-15T00:00:00Z,435000000,RATE-003,
+SEC-00074,Wexcombe Water Finance plc Floating Rate Sr Notes 2029,corporate bond,GBP,2029-01-05T00:00:00Z,425000000,RATE-022,FBP-10
+SEC-00075,Kerkhove Bank N.V. Floating Rate Sr Notes 2027,corporate bond,EUR,2027-01-23T00:00:00Z,520000000,RATE-015,
+SEC-00076,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2032,corporate bond,EUR,2032-09-22T00:00:00Z,405000000,RATE-017,
+SEC-00077,Tamsworth Health Finance LLC Floating Rate Sr Notes 2032,corporate bond,USD,2032-01-20T00:00:00Z,60000000,RATE-003,
+SEC-00078,Dunmere Bank plc Floating Rate Sr Notes 2029,corporate bond,GBP,2029-08-08T00:00:00Z,395000000,RATE-020,
+SEC-00079,Ashcombe Motor Credit Corp. Floating Rate Sr Notes 2031,corporate bond,USD,2031-10-17T00:00:00Z,100000000,RATE-006,FBP-14
+SEC-00080,Greywell Bancorp Inc. Floating Rate Sr Notes 2031,corporate bond,USD,2031-04-27T00:00:00Z,620000000,RATE-006,FBP-14
+SEC-00081,Varenne Banque S.A. Floating Rate Sr Notes 2030,corporate bond,EUR,2030-12-20T00:00:00Z,85000000,RATE-019,FBP-08
+SEC-00082,Saint-Aubin Consumer Loans 2025-3 Class A Floating Rate Notes 2030,asset-backed security,EUR,2030-02-19T00:00:00Z,230000000,RATE-014,
+SEC-00083,Hollins Gate Mortgages 2027-1 Class A Floating Rate Notes 2029,asset-backed security,GBP,2029-11-07T00:00:00Z,535000000,RATE-022,FBP-10
+SEC-00084,Tamsworth Health Finance LLC Floating Rate Sr Notes 2030,corporate bond,USD,2030-08-13T00:00:00Z,225000000,RATE-008,
+SEC-00085,Abbotsley Homes plc Floating Rate Sr Notes 2033,corporate bond,GBP,2033-08-12T00:00:00Z,350000000,RATE-023,FBP-11
+SEC-00086,Marlowe Street Auto Receivables Trust 2024-2 Class A Floating Rate Notes 2030,asset-backed security,USD,2030-07-02T00:00:00Z,180000000,RATE-009,FBP-01
+SEC-00087,Agence Regionale de Financement Floating Rate Notes 2028,government bond,EUR,2028-02-28T00:00:00Z,700000000,RATE-017,
+SEC-00088,Orrin Bay Energy Inc. Floating Rate Sr Notes 2035,corporate bond,USD,2035-12-08T00:00:00Z,220000000,RATE-011,FBP-15
+SEC-00089,Tamsworth Health Finance LLC Floating Rate Sr Notes 2036,corporate bond,USD,2036-09-26T00:00:00Z,610000000,RATE-010,FBP-02
+SEC-00090,Wexcombe Water Finance plc Floating Rate Sr Notes 2036,corporate bond,GBP,2036-06-03T00:00:00Z,175000000,RATE-021,
+SEC-00091,Abbotsley Homes plc Floating Rate Sr Notes 2032,corporate bond,GBP,2032-06-21T00:00:00Z,340000000,RATE-020,
+SEC-00092,Asagiri Electric Power K.K. Floating Rate Sr Notes 2033,corporate bond,JPY,2033-06-09T00:00:00Z,14000000000,RATE-025,FBP-12
+SEC-00093,Varenne Banque S.A. Floating Rate Sr Notes 2031,corporate bond,EUR,2031-10-21T00:00:00Z,180000000,RATE-014,
+SEC-00094,Wexcombe Water Finance plc Floating Rate Sr Notes 2029,corporate bond,GBP,2029-11-15T00:00:00Z,365000000,RATE-020,
+SEC-00095,Tamsworth Health Finance LLC Floating Rate Sr Notes 2033,corporate bond,USD,2033-01-04T00:00:00Z,315000000,RATE-003,
+SEC-00096,Saint-Aubin Consumer Loans 2026-3 Class A Floating Rate Notes 2031,asset-backed security,EUR,2031-10-01T00:00:00Z,525000000,RATE-015,
+SEC-00097,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2032,corporate bond,USD,2032-02-15T00:00:00Z,595000000,RATE-002,
+SEC-00098,Quenby Utilities Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-11-23T00:00:00Z,545000000,RATE-007,
+SEC-00099,Hadley Industrial Finance LLC Floating Rate Sr Notes 2028,corporate bond,USD,2028-08-27T00:00:00Z,145000000,RATE-012,
+SEC-00100,Marlowe Street Auto Receivables Trust 2032-3 Class A Floating Rate Notes 2034,asset-backed security,USD,2034-04-22T00:00:00Z,440000000,RATE-010,FBP-02
+SEC-00101,Saint-Aubin Consumer Loans 2029-1 Class A Floating Rate Notes 2034,asset-backed security,EUR,2034-10-25T00:00:00Z,520000000,RATE-018,FBP-13
+SEC-00102,Abbotsley Homes plc Floating Rate Sr Notes 2036,corporate bond,GBP,2036-06-27T00:00:00Z,415000000,RATE-022,FBP-10
+SEC-00103,Kirinoya Leasing K.K. Floating Rate Sr Notes 2034,corporate bond,JPY,2034-10-24T00:00:00Z,91000000000,RATE-024,
+SEC-00104,Marlowe Street Auto Receivables Trust 2024-1 Class A Floating Rate Notes 2028,asset-backed security,USD,2028-10-24T00:00:00Z,360000000,RATE-003,
+SEC-00105,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2033,corporate bond,EUR,2033-09-17T00:00:00Z,205000000,RATE-018,FBP-13
+SEC-00106,Lessway Homes Funding Inc. Floating Rate Sr Notes 2030,corporate bond,USD,2030-07-08T00:00:00Z,430000000,RATE-003,
+SEC-00107,Hollins Gate Mortgages 2029-3 Class A Floating Rate Notes 2035,asset-backed security,GBP,2035-06-11T00:00:00Z,510000000,RATE-021,
+SEC-00108,Dunmere Bank plc Floating Rate Sr Notes 2034,corporate bond,GBP,2034-11-15T00:00:00Z,520000000,RATE-021,
+SEC-00109,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2030,corporate bond,USD,2030-07-15T00:00:00Z,390000000,RATE-001,
+SEC-00110,Greywell Bancorp Inc. Floating Rate Sr Notes 2036,corporate bond,USD,2036-12-17T00:00:00Z,585000000,RATE-002,
+SEC-00111,Albereda Energia S.p.A. Floating Rate Sr Notes 2035,corporate bond,EUR,2035-05-01T00:00:00Z,145000000,RATE-018,FBP-13
+SEC-00112,Marlowe Street Auto Receivables Trust 2024-3 Class A Floating Rate Notes 2030,asset-backed security,USD,2030-03-02T00:00:00Z,630000000,RATE-008,
+SEC-00113,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2031,corporate bond,EUR,2031-09-05T00:00:00Z,70000000,RATE-017,
+SEC-00114,Varenne Banque S.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-01-19T00:00:00Z,620000000,RATE-018,FBP-13
+SEC-00115,Quenby Utilities Inc. Floating Rate Sr Notes 2032,corporate bond,USD,2032-05-20T00:00:00Z,120000000,RATE-002,
+SEC-00116,Shirakawa Auto Loan Trust 2022-2 Class A Floating Rate Notes 2028,asset-backed security,JPY,2028-05-16T00:00:00Z,105000000000,RATE-025,FBP-12
+SEC-00117,Greywell Bancorp Inc. Floating Rate Sr Notes 2028,corporate bond,USD,2028-09-02T00:00:00Z,330000000,RATE-001,
+SEC-00118,Quenby Utilities Inc. Floating Rate Sr Notes 2032,corporate bond,USD,2032-04-06T00:00:00Z,155000000,RATE-006,FBP-14
+SEC-00119,Quenby Utilities Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-04-06T00:00:00Z,680000000,RATE-010,FBP-02
+SEC-00120,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2030,corporate bond,EUR,2030-04-07T00:00:00Z,615000000,RATE-017,FBP-09
+SEC-00121,Kirinoya Leasing K.K. Floating Rate Sr Notes 2032,corporate bond,JPY,2032-03-03T00:00:00Z,63000000000,RATE-025,FBP-12
+SEC-00122,Saint-Aubin Consumer Loans 2027-3 Class A Floating Rate Notes 2029,asset-backed security,EUR,2029-04-22T00:00:00Z,255000000,RATE-017,
+SEC-00123,Tamsworth Health Finance LLC Floating Rate Sr Notes 2034,corporate bond,USD,2034-05-10T00:00:00Z,620000000,RATE-009,FBP-01
+SEC-00124,Wexcombe Water Finance plc Floating Rate Sr Notes 2034,corporate bond,GBP,2034-08-10T00:00:00Z,85000000,RATE-022,FBP-10
+SEC-00125,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2034,corporate bond,USD,2034-06-14T00:00:00Z,50000000,RATE-003,
+SEC-00126,Sallent Autopistas S.A. Floating Rate Sr Notes 2034,corporate bond,EUR,2034-11-19T00:00:00Z,425000000,RATE-017,FBP-09
+SEC-00127,Saint-Aubin Consumer Loans 2026-1 Class A Floating Rate Notes 2032,asset-backed security,EUR,2032-02-21T00:00:00Z,185000000,RATE-017,FBP-09
+SEC-00128,Wexcombe Water Finance plc Floating Rate Sr Notes 2030,corporate bond,GBP,2030-08-24T00:00:00Z,420000000,RATE-021,
+SEC-00129,Sallent Autopistas S.A. Floating Rate Sr Notes 2027,corporate bond,EUR,2027-06-27T00:00:00Z,280000000,RATE-017,FBP-09
+SEC-00130,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2028,corporate bond,EUR,2028-09-02T00:00:00Z,265000000,RATE-015,
+SEC-00131,Dunmere Bank plc Floating Rate Sr Notes 2033,corporate bond,GBP,2033-07-27T00:00:00Z,510000000,RATE-022,FBP-10
+SEC-00132,Northern Local Authorities Funding Agency Floating Rate Notes 2029,government bond,GBP,2029-05-07T00:00:00Z,690000000,RATE-020,
+SEC-00133,Quenby Utilities Inc. Floating Rate Sr Notes 2033,corporate bond,USD,2033-11-08T00:00:00Z,175000000,RATE-003,
+SEC-00134,Kirinoya Leasing K.K. Floating Rate Sr Notes 2034,corporate bond,JPY,2034-06-12T00:00:00Z,139000000000,RATE-025,FBP-12
+SEC-00135,Kerkhove Bank N.V. Floating Rate Sr Notes 2035,corporate bond,EUR,2035-03-21T00:00:00Z,465000000,RATE-015,
+SEC-00136,Hollins Gate Mortgages 2029-2 Class A Floating Rate Notes 2033,asset-backed security,GBP,2033-03-01T00:00:00Z,745000000,RATE-023,FBP-11
+SEC-00137,Greywell Bancorp Inc. Floating Rate Sr Notes 2036,corporate bond,USD,2036-01-11T00:00:00Z,585000000,RATE-006,FBP-14
+SEC-00138,Varenne Banque S.A. Floating Rate Sr Notes 2030,corporate bond,EUR,2030-09-26T00:00:00Z,700000000,RATE-019,FBP-08
+SEC-00139,Orrin Bay Energy Inc. Floating Rate Sr Notes 2032,corporate bond,USD,2032-05-09T00:00:00Z,465000000,RATE-001,
+SEC-00140,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2029,corporate bond,EUR,2029-02-17T00:00:00Z,610000000,RATE-017,
+SEC-00141,Abbotsley Homes plc Floating Rate Sr Notes 2033,corporate bond,GBP,2033-02-18T00:00:00Z,625000000,RATE-023,FBP-11
+SEC-00142,Quenby Utilities Inc. Floating Rate Sr Notes 2029,corporate bond,USD,2029-02-23T00:00:00Z,625000000,RATE-010,FBP-02
+SEC-00143,Abbotsley Homes plc Floating Rate Sr Notes 2029,corporate bond,GBP,2029-06-05T00:00:00Z,475000000,RATE-020,
+SEC-00144,Sallent Autopistas S.A. Floating Rate Sr Notes 2028,corporate bond,EUR,2028-06-02T00:00:00Z,120000000,RATE-018,FBP-13
+SEC-00145,Sallent Autopistas S.A. Floating Rate Sr Notes 2028,corporate bond,EUR,2028-01-13T00:00:00Z,255000000,RATE-015,
+SEC-00146,Nihon Regional Finance Agency Floating Rate Notes 2032,government bond,JPY,2032-02-23T00:00:00Z,132000000000,RATE-025,FBP-12
+SEC-00147,Saint-Aubin Consumer Loans 2027-3 Class A Floating Rate Notes 2030,asset-backed security,EUR,2030-08-28T00:00:00Z,385000000,RATE-015,
+SEC-00148,Pemberly Card Funding LLC Floating Rate Sr Notes 2032,corporate bond,USD,2032-07-12T00:00:00Z,365000000,RATE-002,
+SEC-00149,Kerkhove Bank N.V. Floating Rate Sr Notes 2035,corporate bond,EUR,2035-09-16T00:00:00Z,725000000,RATE-017,
+SEC-00150,Sallent Autopistas S.A. Floating Rate Sr Notes 2027,corporate bond,EUR,2027-01-13T00:00:00Z,290000000,RATE-014,
+SEC-00151,Marlowe Street Auto Receivables Trust 2030-2 Class A Floating Rate Notes 2034,asset-backed security,USD,2034-06-05T00:00:00Z,180000000,RATE-001,
+SEC-00152,Albereda Energia S.p.A. Floating Rate Sr Notes 2033,corporate bond,EUR,2033-12-07T00:00:00Z,105000000,RATE-017,FBP-09
+SEC-00153,Albereda Energia S.p.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-05-20T00:00:00Z,115000000,RATE-017,FBP-09
+SEC-00154,Hoshimura Trading K.K. Floating Rate Sr Notes 2031,corporate bond,JPY,2031-11-25T00:00:00Z,99000000000,RATE-025,FBP-12
+SEC-00155,Kirinoya Leasing K.K. Floating Rate Sr Notes 2031,corporate bond,JPY,2031-11-13T00:00:00Z,23000000000,RATE-025,FBP-12
+SEC-00156,Varenne Banque S.A. Floating Rate Sr Notes 2028,corporate bond,EUR,2028-12-28T00:00:00Z,290000000,RATE-017,FBP-09
+SEC-00157,Orrin Bay Energy Inc. Floating Rate Sr Notes 2033,corporate bond,USD,2033-05-15T00:00:00Z,385000000,RATE-001,
+SEC-00158,Greywell Bancorp Inc. Floating Rate Sr Notes 2034,corporate bond,USD,2034-12-11T00:00:00Z,345000000,RATE-010,FBP-02
+SEC-00159,Pemberly Card Funding LLC Floating Rate Sr Notes 2028,corporate bond,USD,2028-02-01T00:00:00Z,490000000,RATE-006,FBP-14
+SEC-00160,Lessway Homes Funding Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-06-11T00:00:00Z,175000000,RATE-003,
+SEC-00161,Ashcombe Motor Credit Corp. Floating Rate Sr Notes 2029,corporate bond,USD,2029-03-18T00:00:00Z,385000000,RATE-002,
+SEC-00162,Albereda Energia S.p.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-01-22T00:00:00Z,620000000,RATE-014,
+SEC-00163,Pemberly Card Funding LLC Floating Rate Sr Notes 2029,corporate bond,USD,2029-04-03T00:00:00Z,75000000,RATE-003,
+SEC-00164,Orrin Bay Energy Inc. Floating Rate Sr Notes 2031,corporate bond,USD,2031-10-05T00:00:00Z,330000000,RATE-012,
+SEC-00165,Kirinoya Leasing K.K. Floating Rate Sr Notes 2035,corporate bond,JPY,2035-02-09T00:00:00Z,50000000000,RATE-024,
+SEC-00166,Tamsworth Health Finance LLC Floating Rate Sr Notes 2033,corporate bond,USD,2033-11-08T00:00:00Z,660000000,RATE-012,
+SEC-00167,Dunmere Bank plc Floating Rate Sr Notes 2032,corporate bond,GBP,2032-12-12T00:00:00Z,630000000,RATE-021,
+SEC-00168,Hollins Gate Mortgages 2030-3 Class A Floating Rate Notes 2033,asset-backed security,GBP,2033-03-12T00:00:00Z,615000000,RATE-022,FBP-10
+SEC-00169,Asagiri Electric Power K.K. Floating Rate Sr Notes 2036,corporate bond,JPY,2036-08-08T00:00:00Z,45000000000,RATE-024,
+SEC-00170,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2028,corporate bond,EUR,2028-03-21T00:00:00Z,105000000,RATE-015,
+SEC-00171,Tamsworth Health Finance LLC Floating Rate Sr Notes 2032,corporate bond,USD,2032-10-20T00:00:00Z,490000000,RATE-001,
+SEC-00172,Fenmarsh Rail Finance plc Floating Rate Sr Notes 2032,corporate bond,GBP,2032-05-09T00:00:00Z,585000000,RATE-020,
+SEC-00173,Marlowe Street Auto Receivables Trust 2022-1 Class A Floating Rate Notes 2028,asset-backed security,USD,2028-06-08T00:00:00Z,645000000,RATE-012,
+SEC-00174,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2036,corporate bond,EUR,2036-06-26T00:00:00Z,195000000,RATE-014,
+SEC-00175,Tamsworth Health Finance LLC Floating Rate Sr Notes 2030,corporate bond,USD,2030-04-17T00:00:00Z,55000000,RATE-012,
+SEC-00176,Marlowe Street Auto Receivables Trust 2027-3 Class A Floating Rate Notes 2032,asset-backed security,USD,2032-12-21T00:00:00Z,555000000,RATE-012,
+SEC-00177,Hadley Industrial Finance LLC Floating Rate Sr Notes 2035,corporate bond,USD,2035-06-24T00:00:00Z,145000000,RATE-001,
+SEC-00178,Pemberly Card Funding LLC Floating Rate Sr Notes 2029,corporate bond,USD,2029-08-17T00:00:00Z,245000000,RATE-001,
+SEC-00179,Marlowe Street Auto Receivables Trust 2026-1 Class A Floating Rate Notes 2030,asset-backed security,USD,2030-06-11T00:00:00Z,720000000,RATE-002,
+SEC-00180,Greywell Bancorp Inc. Floating Rate Sr Notes 2031,corporate bond,USD,2031-03-24T00:00:00Z,730000000,RATE-001,
+SEC-00181,Hoshimura Trading K.K. Floating Rate Sr Notes 2034,corporate bond,JPY,2034-02-28T00:00:00Z,123000000000,RATE-025,FBP-12
+SEC-00182,Hoshimura Trading K.K. Floating Rate Sr Notes 2033,corporate bond,JPY,2033-10-04T00:00:00Z,103000000000,RATE-024,
+SEC-00183,Kerkhove Bank N.V. Floating Rate Sr Notes 2029,corporate bond,EUR,2029-07-24T00:00:00Z,265000000,RATE-018,FBP-13
+SEC-00184,Hadley Industrial Finance LLC Floating Rate Sr Notes 2028,corporate bond,USD,2028-11-26T00:00:00Z,245000000,RATE-003,
+SEC-00185,Tamsworth Health Finance LLC Floating Rate Sr Notes 2031,corporate bond,USD,2031-10-21T00:00:00Z,680000000,RATE-010,FBP-02
+SEC-00186,Pemberly Card Funding LLC Floating Rate Sr Notes 2027,corporate bond,USD,2027-08-18T00:00:00Z,330000000,RATE-003,
+SEC-00187,Albereda Energia S.p.A. Floating Rate Sr Notes 2035,corporate bond,EUR,2035-07-16T00:00:00Z,205000000,RATE-017,
+SEC-00188,Wexcombe Water Finance plc Floating Rate Sr Notes 2030,corporate bond,GBP,2030-08-03T00:00:00Z,390000000,RATE-021,
+SEC-00189,Quenby Utilities Inc. Floating Rate Sr Notes 2030,corporate bond,USD,2030-07-18T00:00:00Z,140000000,RATE-012,
+SEC-00190,Albereda Energia S.p.A. Floating Rate Sr Notes 2034,corporate bond,EUR,2034-11-01T00:00:00Z,445000000,RATE-014,
+SEC-00191,Kerkhove Bank N.V. Floating Rate Sr Notes 2034,corporate bond,EUR,2034-02-18T00:00:00Z,665000000,RATE-014,
+SEC-00192,Wexcombe Water Finance plc Floating Rate Sr Notes 2031,corporate bond,GBP,2031-11-20T00:00:00Z,70000000,RATE-022,FBP-10
+SEC-00193,Kirinoya Leasing K.K. Floating Rate Sr Notes 2029,corporate bond,JPY,2029-12-17T00:00:00Z,59000000000,RATE-024,
+SEC-00194,Albereda Energia S.p.A. Floating Rate Sr Notes 2031,corporate bond,EUR,2031-10-04T00:00:00Z,310000000,RATE-017,FBP-09
+SEC-00195,Saint-Aubin Consumer Loans 2025-1 Class A Floating Rate Notes 2031,asset-backed security,EUR,2031-11-13T00:00:00Z,350000000,RATE-017,
+SEC-00196,Greywell Bancorp Inc. Floating Rate Sr Notes 2029,corporate bond,USD,2029-10-08T00:00:00Z,100000000,RATE-003,
+SEC-00197,Wexcombe Water Finance plc Floating Rate Sr Notes 2036,corporate bond,GBP,2036-04-07T00:00:00Z,590000000,RATE-020,
+SEC-00198,Quenby Utilities Inc. Floating Rate Sr Notes 2030,corporate bond,USD,2030-03-06T00:00:00Z,470000000,RATE-002,
+SEC-00199,Marlowe Street Auto Receivables Trust 2031-1 Class A Floating Rate Notes 2035,asset-backed security,USD,2035-01-16T00:00:00Z,165000000,RATE-010,FBP-02
+SEC-00200,Saint-Aubin Consumer Loans 2029-1 Class A Floating Rate Notes 2034,asset-backed security,EUR,2034-10-03T00:00:00Z,310000000,RATE-018,FBP-13
+SEC-00201,Pemberly Card Funding LLC Floating Rate Sr Notes 2030,corporate bond,USD,2030-10-04T00:00:00Z,125000000,RATE-001,
+SEC-00202,Asagiri Electric Power K.K. Floating Rate Sr Notes 2034,corporate bond,JPY,2034-03-11T00:00:00Z,40000000000,RATE-025,FBP-12
+SEC-00203,Greywell Bancorp Inc. Floating Rate Sr Notes 2035,corporate bond,USD,2035-02-05T00:00:00Z,570000000,RATE-012,
+SEC-00204,Kerkhove Bank N.V. Floating Rate Sr Notes 2028,corporate bond,EUR,2028-02-13T00:00:00Z,570000000,RATE-015,
+SEC-00205,Asagiri Electric Power K.K. Floating Rate Sr Notes 2032,corporate bond,JPY,2032-07-18T00:00:00Z,131000000000,RATE-025,FBP-12
+SEC-00206,Quenby Utilities Inc. Floating Rate Sr Notes 2035,corporate bond,USD,2035-09-21T00:00:00Z,545000000,RATE-010,FBP-02
+SEC-00207,Hollins Gate Mortgages 2030-2 Class A Floating Rate Notes 2033,asset-backed security,GBP,2033-12-24T00:00:00Z,380000000,RATE-020,
+SEC-00208,Albereda Energia S.p.A. Floating Rate Sr Notes 2029,corporate bond,EUR,2029-07-27T00:00:00Z,215000000,RATE-017,FBP-09
+SEC-00209,Greywell Bancorp Inc. Floating Rate Sr Notes 2028,corporate bond,USD,2028-08-04T00:00:00Z,365000000,RATE-002,
+SEC-00210,Orrin Bay Energy Inc. Floating Rate Sr Notes 2030,corporate bond,USD,2030-01-03T00:00:00Z,345000000,RATE-003,
+SEC-00211,Ashcombe Motor Credit Corp. Floating Rate Sr Notes 2027,corporate bond,USD,2027-03-13T00:00:00Z,100000000,RATE-012,
+SEC-00212,Tamsworth Health Finance LLC Floating Rate Sr Notes 2031,corporate bond,USD,2031-06-07T00:00:00Z,620000000,RATE-012,
+SEC-00213,Sallent Autopistas S.A. Floating Rate Sr Notes 2034,corporate bond,EUR,2034-12-20T00:00:00Z,510000000,RATE-017,
+SEC-00214,Marlowe Street Auto Receivables Trust 2033-3 Class A Floating Rate Notes 2036,asset-backed security,USD,2036-10-09T00:00:00Z,560000000,RATE-003,
+SEC-00215,Pemberly Card Funding LLC Floating Rate Sr Notes 2027,corporate bond,USD,2027-07-10T00:00:00Z,420000000,RATE-003,
+SEC-00216,Quenby Utilities Inc. Floating Rate Sr Notes 2033,corporate bond,USD,2033-11-06T00:00:00Z,580000000,RATE-010,FBP-02
+SEC-00217,Greywell Bancorp Inc. Floating Rate Sr Notes 2036,corporate bond,USD,2036-03-27T00:00:00Z,75000000,RATE-001,
+SEC-00218,Marlowe Street Auto Receivables Trust 2031-2 Class A Floating Rate Notes 2034,asset-backed security,USD,2034-11-12T00:00:00Z,365000000,RATE-006,FBP-14
+SEC-00219,Wexcombe Water Finance plc Floating Rate Sr Notes 2031,corporate bond,GBP,2031-09-07T00:00:00Z,120000000,RATE-020,
+SEC-00220,Varenne Banque S.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-04-02T00:00:00Z,455000000,RATE-017,FBP-09
+SEC-00221,Orrin Bay Energy Inc. Floating Rate Sr Notes 2034,corporate bond,USD,2034-06-17T00:00:00Z,475000000,RATE-002,
+SEC-00222,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2036,corporate bond,USD,2036-12-23T00:00:00Z,250000000,RATE-003,
+SEC-00223,Marlowe Street Auto Receivables Trust 2029-2 Class A Floating Rate Notes 2031,asset-backed security,USD,2031-04-03T00:00:00Z,230000000,RATE-007,
+SEC-00224,Agence Regionale de Financement Floating Rate Notes 2036,government bond,EUR,2036-07-14T00:00:00Z,525000000,RATE-018,FBP-13
+SEC-00225,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2035,corporate bond,USD,2035-09-10T00:00:00Z,695000000,RATE-009,FBP-01
+SEC-00226,Lessway Homes Funding Inc. Floating Rate Sr Notes 2029,corporate bond,USD,2029-08-10T00:00:00Z,260000000,RATE-010,FBP-02
+SEC-00227,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2027,corporate bond,USD,2027-06-10T00:00:00Z,650000000,RATE-002,
+SEC-00228,Quenby Utilities Inc. Floating Rate Sr Notes 2031,corporate bond,USD,2031-09-01T00:00:00Z,605000000,RATE-012,
+SEC-00229,Orrin Bay Energy Inc. Floating Rate Sr Notes 2033,corporate bond,USD,2033-12-27T00:00:00Z,265000000,RATE-002,
+SEC-00230,Hoshimura Trading K.K. Floating Rate Sr Notes 2031,corporate bond,JPY,2031-06-19T00:00:00Z,36000000000,RATE-024,
+SEC-00231,Dunmere Bank plc Floating Rate Sr Notes 2034,corporate bond,GBP,2034-01-14T00:00:00Z,80000000,RATE-020,
+SEC-00232,Ashcombe Motor Credit Corp. Floating Rate Sr Notes 2033,corporate bond,USD,2033-11-26T00:00:00Z,360000000,RATE-003,
+SEC-00233,Dunmere Bank plc Floating Rate Sr Notes 2028,corporate bond,GBP,2028-01-26T00:00:00Z,385000000,RATE-020,
+SEC-00234,Marlowe Street Auto Receivables Trust 2025-1 Class A Floating Rate Notes 2028,asset-backed security,USD,2028-01-21T00:00:00Z,650000000,RATE-009,FBP-01
+SEC-00235,Saint-Aubin Consumer Loans 2022-1 Class A Floating Rate Notes 2028,asset-backed security,EUR,2028-09-04T00:00:00Z,500000000,RATE-017,FBP-09
+SEC-00236,Hoshimura Trading K.K. Floating Rate Sr Notes 2035,corporate bond,JPY,2035-03-23T00:00:00Z,69000000000,RATE-025,
+SEC-00237,Hoshimura Trading K.K. Floating Rate Sr Notes 2030,corporate bond,JPY,2030-12-09T00:00:00Z,84000000000,RATE-025,FBP-12
+SEC-00238,Greywell Bancorp Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-01-03T00:00:00Z,325000000,RATE-009,FBP-01
+SEC-00239,Lessway Homes Funding Inc. Floating Rate Sr Notes 2031,corporate bond,USD,2031-08-25T00:00:00Z,170000000,RATE-001,
+SEC-00240,Varenne Banque S.A. Floating Rate Sr Notes 2032,corporate bond,EUR,2032-07-13T00:00:00Z,585000000,RATE-017,
+SEC-00241,Varenne Banque S.A. Floating Rate Sr Notes 2031,corporate bond,EUR,2031-03-25T00:00:00Z,465000000,RATE-017,
+SEC-00242,Shirakawa Auto Loan Trust 2026-1 Class A Floating Rate Notes 2032,asset-backed security,JPY,2032-02-23T00:00:00Z,99000000000,RATE-024,
+SEC-00243,Shirakawa Auto Loan Trust 2031-2 Class A Floating Rate Notes 2036,asset-backed security,JPY,2036-05-20T00:00:00Z,51000000000,RATE-025,FBP-12
+SEC-00244,Pemberly Card Funding LLC Floating Rate Sr Notes 2033,corporate bond,USD,2033-07-05T00:00:00Z,535000000,RATE-010,FBP-02
+SEC-00245,Pemberly Card Funding LLC Floating Rate Sr Notes 2029,corporate bond,USD,2029-10-20T00:00:00Z,240000000,RATE-010,FBP-02
+SEC-00246,Federal Home Lending Agency Floating Rate Notes 2035,government bond,USD,2035-05-04T00:00:00Z,105000000,RATE-006,FBP-14
+SEC-00247,Fenmarsh Rail Finance plc Floating Rate Sr Notes 2030,corporate bond,GBP,2030-12-03T00:00:00Z,575000000,RATE-021,
+SEC-00248,Hollins Gate Mortgages 2031-1 Class A Floating Rate Notes 2033,asset-backed security,GBP,2033-08-15T00:00:00Z,620000000,RATE-020,
+SEC-00249,Federal Home Lending Agency Floating Rate Notes 2029,government bond,USD,2029-05-02T00:00:00Z,130000000,RATE-001,
+SEC-00250,Greywell Bancorp Inc. Floating Rate Sr Notes 2028,corporate bond,USD,2028-01-25T00:00:00Z,605000000,RATE-003,
+SEC-00251,Federal Home Lending Agency Floating Rate Notes 2036,government bond,USD,2036-01-13T00:00:00Z,330000000,RATE-010,FBP-02
+SEC-00252,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2032,corporate bond,EUR,2032-10-01T00:00:00Z,420000000,RATE-015,
+SEC-00253,Ashcombe Motor Credit Corp. Floating Rate Sr Notes 2029,corporate bond,USD,2029-10-06T00:00:00Z,445000000,RATE-009,FBP-01
+SEC-00254,Lessway Homes Funding Inc. Floating Rate Sr Notes 2036,corporate bond,USD,2036-06-19T00:00:00Z,270000000,RATE-002,
+SEC-00255,Hollins Gate Mortgages 2027-1 Class A Floating Rate Notes 2030,asset-backed security,GBP,2030-06-12T00:00:00Z,255000000,RATE-022,FBP-10
+SEC-00256,Asagiri Electric Power K.K. Floating Rate Sr Notes 2033,corporate bond,JPY,2033-12-01T00:00:00Z,52000000000,RATE-024,
+SEC-00257,Abbotsley Homes plc Floating Rate Sr Notes 2033,corporate bond,GBP,2033-09-02T00:00:00Z,680000000,RATE-021,
+SEC-00258,Ashcombe Motor Credit Corp. Floating Rate Sr Notes 2027,corporate bond,USD,2027-05-22T00:00:00Z,595000000,RATE-009,FBP-01
+SEC-00259,Tamsworth Health Finance LLC Floating Rate Sr Notes 2031,corporate bond,USD,2031-06-14T00:00:00Z,550000000,RATE-001,
+SEC-00260,Hollins Gate Mortgages 2027-3 Class A Floating Rate Notes 2032,asset-backed security,GBP,2032-07-03T00:00:00Z,740000000,RATE-020,
+SEC-00261,Pemberly Card Funding LLC Floating Rate Sr Notes 2029,corporate bond,USD,2029-05-21T00:00:00Z,410000000,RATE-012,
+SEC-00262,Asagiri Electric Power K.K. Floating Rate Sr Notes 2033,corporate bond,JPY,2033-09-22T00:00:00Z,149000000000,RATE-025,FBP-12
+SEC-00263,Hadley Industrial Finance LLC Floating Rate Sr Notes 2035,corporate bond,USD,2035-05-15T00:00:00Z,295000000,RATE-006,FBP-14
+SEC-00264,Tamsworth Health Finance LLC Floating Rate Sr Notes 2034,corporate bond,USD,2034-11-09T00:00:00Z,725000000,RATE-001,
+SEC-00265,Hadley Industrial Finance LLC Floating Rate Sr Notes 2031,corporate bond,USD,2031-06-20T00:00:00Z,235000000,RATE-002,
+SEC-00266,Kerkhove Bank N.V. Floating Rate Sr Notes 2029,corporate bond,EUR,2029-06-21T00:00:00Z,90000000,RATE-018,FBP-13
+SEC-00267,Abbotsley Homes plc Floating Rate Sr Notes 2035,corporate bond,GBP,2035-08-07T00:00:00Z,735000000,RATE-020,
+SEC-00268,Marlowe Street Auto Receivables Trust 2028-3 Class A Floating Rate Notes 2031,asset-backed security,USD,2031-06-09T00:00:00Z,60000000,RATE-003,
+SEC-00269,Sallent Autopistas S.A. Floating Rate Sr Notes 2029,corporate bond,EUR,2029-12-01T00:00:00Z,220000000,RATE-018,FBP-13
+SEC-00270,Marlowe Street Auto Receivables Trust 2025-2 Class A Floating Rate Notes 2027,asset-backed security,USD,2027-01-13T00:00:00Z,715000000,RATE-002,
+SEC-00271,Saint-Aubin Consumer Loans 2029-3 Class A Floating Rate Notes 2032,asset-backed security,EUR,2032-04-12T00:00:00Z,710000000,RATE-017,
+SEC-00272,Saint-Aubin Consumer Loans 2031-2 Class A Floating Rate Notes 2034,asset-backed security,EUR,2034-01-25T00:00:00Z,380000000,RATE-017,
+SEC-00273,Dunmere Bank plc Floating Rate Sr Notes 2032,corporate bond,GBP,2032-01-09T00:00:00Z,365000000,RATE-020,
+SEC-00274,Dunmere Bank plc Floating Rate Sr Notes 2032,corporate bond,GBP,2032-02-17T00:00:00Z,50000000,RATE-022,FBP-10
+SEC-00275,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2031,corporate bond,USD,2031-08-15T00:00:00Z,720000000,RATE-012,
+SEC-00276,Quenby Utilities Inc. Floating Rate Sr Notes 2029,corporate bond,USD,2029-02-19T00:00:00Z,310000000,RATE-012,
+SEC-00277,Pemberly Card Funding LLC Floating Rate Sr Notes 2033,corporate bond,USD,2033-12-22T00:00:00Z,135000000,RATE-010,FBP-02
+SEC-00278,Hoshimura Trading K.K. Floating Rate Sr Notes 2031,corporate bond,JPY,2031-06-16T00:00:00Z,23000000000,RATE-024,
+SEC-00279,Albereda Energia S.p.A. Floating Rate Sr Notes 2034,corporate bond,EUR,2034-12-24T00:00:00Z,140000000,RATE-017,
+SEC-00280,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2036,corporate bond,EUR,2036-03-19T00:00:00Z,80000000,RATE-014,
+SEC-00281,Lessway Homes Funding Inc. Floating Rate Sr Notes 2029,corporate bond,USD,2029-11-20T00:00:00Z,620000000,RATE-010,FBP-02
+SEC-00282,Pemberly Card Funding LLC Floating Rate Sr Notes 2032,corporate bond,USD,2032-07-11T00:00:00Z,440000000,RATE-003,
+SEC-00283,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2029,corporate bond,USD,2029-03-21T00:00:00Z,305000000,RATE-010,FBP-02
+SEC-00284,Orrin Bay Energy Inc. Floating Rate Sr Notes 2029,corporate bond,USD,2029-01-15T00:00:00Z,380000000,RATE-006,FBP-14
+SEC-00285,Greywell Bancorp Inc. Floating Rate Sr Notes 2035,corporate bond,USD,2035-07-06T00:00:00Z,95000000,RATE-009,FBP-01
+SEC-00286,Hadley Industrial Finance LLC Floating Rate Sr Notes 2036,corporate bond,USD,2036-06-10T00:00:00Z,200000000,RATE-001,
+SEC-00287,Asagiri Electric Power K.K. Floating Rate Sr Notes 2030,corporate bond,JPY,2030-09-17T00:00:00Z,145000000000,RATE-024,
+SEC-00288,Corrigan Telecom Capital LLC Floating Rate Sr Notes 2031,corporate bond,USD,2031-03-07T00:00:00Z,65000000,RATE-002,
+SEC-00289,Quenby Utilities Inc. Floating Rate Sr Notes 2027,corporate bond,USD,2027-04-16T00:00:00Z,535000000,RATE-003,
+SEC-00290,Saint-Aubin Consumer Loans 2024-1 Class A Floating Rate Notes 2028,asset-backed security,EUR,2028-08-16T00:00:00Z,545000000,RATE-018,FBP-13
+SEC-00291,Marlowe Street Auto Receivables Trust 2030-3 Class A Floating Rate Notes 2035,asset-backed security,USD,2035-10-10T00:00:00Z,570000000,RATE-001,
+SEC-00292,Wexcombe Water Finance plc Floating Rate Sr Notes 2031,corporate bond,GBP,2031-04-15T00:00:00Z,305000000,RATE-020,
+SEC-00293,Pemberly Card Funding LLC Floating Rate Sr Notes 2030,corporate bond,USD,2030-02-09T00:00:00Z,255000000,RATE-002,
+SEC-00294,Holtzbrand Finanz GmbH Floating Rate Sr Notes 2034,corporate bond,EUR,2034-08-27T00:00:00Z,295000000,RATE-014,
+SEC-00295,Pemberly Card Funding LLC Floating Rate Sr Notes 2032,corporate bond,USD,2032-08-21T00:00:00Z,695000000,RATE-012,
+SEC-00296,Ashcombe Motor Credit Corp. Floating Rate Sr Notes 2035,corporate bond,USD,2035-11-09T00:00:00Z,420000000,RATE-012,
+SEC-00297,Saint-Aubin Consumer Loans 2027-2 Class A Floating Rate Notes 2031,asset-backed security,EUR,2031-10-04T00:00:00Z,225000000,RATE-015,
+SEC-00298,Dunmere Bank plc Floating Rate Sr Notes 2036,corporate bond,GBP,2036-09-08T00:00:00Z,160000000,RATE-020,
+SEC-00299,Hollins Gate Mortgages 2025-1 Class A Floating Rate Notes 2030,asset-backed security,GBP,2030-05-16T00:00:00Z,315000000,RATE-021,
+SEC-00300,Lessway Homes Funding Inc. Floating Rate Sr Notes 2030,corporate bond,USD,2030-04-11T00:00:00Z,630000000,RATE-009,FBP-01
