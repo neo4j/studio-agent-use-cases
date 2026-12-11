@@ -1,0 +1,6 @@
+ruleId,name,severity
+SOD-001,Create and approve vendor payments,critical
+SOD-002,Maintain vendor master and approve payments,high
+SOD-003,Post and approve journal entries,high
+SOD-004,Merge code and deploy to production,medium
+SOD-005,Prepare and release bank payment files,critical
