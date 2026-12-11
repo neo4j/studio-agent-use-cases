@@ -1,6 +1,6 @@
 ---
 name: cim-cgmes
-description: Model an electricity transmission grid as the IEC Common Information Model (CIM) describes it and CGMES (IEC 61970-600) exchanges it, in Neo4j, for transmission system operators, grid planners and power system engineers. Connects regions, substations, voltage levels, lines, conducting equipment (line segments, transformers, generators, loads, switches, compensators), terminals and buses in the bus-branch view a power flow works on, with the power flow solution on buses and terminals and operational limits on equipment. Provides a reference ontology, bundled sample data from a fictional transmission area with a solved AC power flow, and Cypher for grid inventory, substation single-line views, line topology, shortest electrical routes, single-circuit (N-1) exposure, line and transformer loading against PATL and TATL limits, bus voltage limits, generator dispatch against operating range, tap changer regulation, outages and abnormal switch states, de-energised buses and power-balance data-quality checks.
+description: Model an electricity transmission grid as IEC CIM describes it and CGMES (IEC 61970-600) exchanges it, in Neo4j, for transmission system operators, grid planners and power system engineers. Connects regions, substations, voltage levels, lines, equipment (line segments, transformers, generators, loads, switches, compensators), terminals and buses in the bus-branch view a power flow works on, with the solution on buses and terminals and operational limits on equipment. Provides a reference ontology, sample data from a fictional grid with a solved AC power flow, and Cypher for grid inventory, substation views, shortest and alternative electrical routes, branches whose loss splits the network, what a trip cuts off, supply paths traced along the power flow, line and transformer loading against PATL and TATL limits, voltage limits, generator dispatch, tap changer regulation, outages and abnormal switch states, de-energised buses and power-balance checks.
 metadata:
   neo4j-card-title: "Transmission Grid: IEC CIM and CGMES"
   neo4j-card-category: Manufacturing & Supply Chain
@@ -36,7 +36,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 - Units and signs: voltages in kV phase to phase, power in MW and Mvar, current in A, length in km, impedance in ohms, angles in degrees, durations in seconds. A terminal's `p` and `q` are the solved flow from the bus into the equipment (a generator's terminal is negative). An equipment's `p` and `q` are set points in the load sign convention (a generator's output is `-p`). Bus `v`, `angle` and `island` are empty on a de-energised bus.
 - How it relates to CGMES: each node stands for one or more CIM classes, named in its `aliases` (`TopologicalNode` for `Bus`, `OperationalLimit` for `Limit`, `ConductingEquipment` for `Equipment`), and relationship aliases name the CIM associations. A transformer's ends, tap changer and regulating control, a generator's generating unit, the state variables `SvVoltage` and `SvPowerFlow`, and a substation's location are folded into properties of the node they describe. Connectivity nodes (node-breaker detail), line charging, transformer impedances and tap ranges are not part of it.
 - Every node, relationship and property the queries use is loaded by Import; no query creates anything.
-- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.md`.
+- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data model" or "ontology" — treat these as the same thing. Engineers also say "grid model" or "network model" for the grid data itself.
 - Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`, `pattern`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias such as `TopologicalNode`, `Terminal.ConductingEquipment` or `SvPowerFlow.p` often names the user's equivalent), and never contradict them.
 
@@ -51,7 +51,7 @@ End with a clear next step, such as asking whether they'd like to explore the re
 | Rating | `Limit`, `LIMITS`, `MONITORED_AT` | A value and quantity per piece of equipment, tied to the end where it is checked, with permanent and temporary kinds |
 | Operating point | `Equipment` set points, `REGULATES_AT` | Generator and load set points with operating range, and each regulator's target and the point it regulates |
 
-When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.md`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit. A graph with no power flow solution supports the inventory, topology, route, N-1 and outage queries but not the loading, voltage, regulation or balance ones.
+When the user's database differs from the reference ontology, map their labels onto these roles before rewriting anything from `QUERIES.cypher`. A role with no counterpart in their data means the patterns resting on it have no analogue — say so plainly rather than forcing a fit. A graph with no power flow solution supports the inventory, topology, route, N-1 and outage queries but not the loading, voltage, regulation or balance ones.
 
 ## Operational Constraints
 
@@ -66,7 +66,8 @@ When the user's database differs from the reference ontology, map their labels o
 - Walk the electrical network bus to bus through a terminal, the equipment and its other terminal; never through `IN_SUBSTATION` or `IN_VOLTAGE_LEVEL`, which revisit the same relationship when a path passes through a substation and silently drop routes. Bound every walk.
 - Read flows and voltages as one power flow study's results, not as measurements of the grid at a moment. Loading and voltage checks only mean something on a solved, energised bus; skip buses with no `v`.
 - Mind the sign conventions: terminal flows are into the equipment, equipment set points use the load convention, so generation is negative in both.
-- The single-circuit (N-1) query is a structural screen that counts circuits; it is not a contingency analysis and says nothing about whether the remaining circuits can carry the load.
+- The single-circuit, branches-whose-loss and trip queries are topological N-1 checks: they say what loses its connection, not whether the remaining network stays within its limits, which needs a contingency power flow. Supply paths follow the direction of the solved flow; never present them as how much of a generator's output reaches a load.
+- Several network queries return `p`, the path itself. Show it as a graph where the client can draw one, alongside the table of names.
 
 ## Response Shape
 

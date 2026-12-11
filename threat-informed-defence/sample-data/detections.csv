@@ -1,0 +1,707 @@
+attackId,name,techniqueId,platforms,dataComponents,deployed
+DET0001,Detect Access to Cloud Instance Metadata API (IaaS),T1552.005,IaaS,Cloud Service Metadata|Network Connection Creation|Network Traffic Content,true
+DET0002,Behavioral Detection of Publish/Subscribe Protocol Misuse for C2,T1071.005,Linux|Network Devices|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0003,T1136.002 Detection Strategy - Domain Account Creation Across Platforms,T1136.002,Linux|Windows|macOS,Command Execution|Logon Session Creation|Process Creation|User Account Authentication|User Account Creation,true
+DET0004,Detection Strategy for Hijack Execution Flow using Path Interception by PATH Environment Variable.,T1574.007,Linux|Windows|macOS,File Creation|File Modification|Process Creation|Windows Registry Key Modification,true
+DET0005,Renamed Legitimate Utility Execution with Metadata Mismatch and Suspicious Path,T1036.003,Linux|Windows|macOS,Command Execution|File Creation|File Metadata|File Modification|Process Creation|Process Metadata,true
+DET0006,Detection Strategy for Network Boundary Bridging,T1599,Network Devices,Network Traffic Content|Network Traffic Flow,false
+DET0007,"Detection of Domain Trust Discovery via API, Script, and CLI Enumeration",T1482,Windows,Active Directory Object Access|Command Execution|Module Load|Process Access|Process Creation,false
+DET0008,Behavioral Detection of Remote Cloud Logins via Valid Accounts,T1021.007,IaaS|Identity Provider|Office Suite|SaaS,Command Execution|File Access|Logon Session Creation,false
+DET0009,Supply-chain tamper in dependencies/dev-tools (manager→write/install→first-run→egress),T1195.001,Linux|Windows|macOS,File Creation|File Metadata|Module Load|Network Traffic Flow|Process Creation|Process Modification|Windows Registry Key Modification,true
+DET0010,Behavioral Detection of Event Triggered Execution Across Platforms,T1546,IaaS|Linux|Office Suite|SaaS|Windows|macOS,Cloud Service Modification|Command Execution|File Metadata|File Modification|Network Traffic Content|Process Creation|Scheduled Job Creation|Script Execution|WMI Creation|Windows Registry Key Modification,true
+DET0011,Detecting Junk Data in C2 Channels via Behavioral Analysis,T1001.001,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Process Access|Process Creation,true
+DET0012,Detection Strategy for VBA Stomping,T1564.007,Linux|Windows|macOS,File Creation|File Metadata|Process Creation,true
+DET0013,Detection of Local Browser Artifact Access for Reconnaissance,T1217,Linux|Windows|macOS,Command Execution|File Access|File Creation|Process Creation,true
+DET0014,Detection of Data Staging Prior to Exfiltration,T1074,ESXi|IaaS|Linux|Windows|macOS,Cloud Storage Access|Command Execution|File Access|File Creation|Process Creation,true
+DET0015,Detection Strategy for Exclusive Control,T1668,Linux|Windows|macOS,Command Execution|Process Creation|Process Termination,true
+DET0016,Security Software Discovery Across Platforms,T1518.001,Linux|Windows|macOS,Command Execution|Module Load|Process Creation,true
+DET0017,Detection Strategy for Application Shimming via sdbinst.exe and Registry Artifacts (Windows),T1546.011,Windows,File Creation|Module Load|Process Creation|Windows Registry Key Modification,false
+DET0018,"Behavior-chain, platform-aware detection strategy for T1129 Shared Modules",T1129,Linux|Windows|macOS,File Access|File Creation|Module Load|Network Connection Creation|Network Traffic Content|Process Creation|Process Metadata,true
+DET0019,Detection Strategy for Stripped Payloads Across Platforms,T1027.008,Linux|Network Devices|Windows|macOS,File Creation|File Metadata|File Modification|Network Traffic Content|Process Creation,false
+DET0020,Detect Shell Configuration Modification for Persistence via Event-Triggered Execution,T1546.004,Linux|macOS,File Modification|Network Traffic Content|Process Creation,true
+DET0021,Behavioral Detection for Service Stop across Platforms,T1489,ESXi|Linux|Windows|macOS,File Deletion|Logon Session Metadata|Process Creation|Process Termination|Service Creation|Service Metadata,false
+DET0022,Detect Forced SMB/WebDAV Authentication via lure files and outbound NTLM,T1187,Windows,File Creation|File Modification|Network Traffic Content|Network Traffic Flow,false
+DET0023,Obfuscated Binary Unpacking Detection via Behavioral Patterns,T1027.002,Linux|Windows|macOS,Process Access|Process Creation|Process Modification,true
+DET0024,Detect Kerberos Ccache File Theft or Abuse (T1558.005),T1558.005,Linux|macOS,File Access|Process Creation,true
+DET0025,Detecting Electron Application Abuse for Proxy Execution,T1218.015,Linux|Windows|macOS,File Creation|Module Load|Network Connection Creation|Process Creation,true
+DET0026,Windows Detection Strategy for T1547.012 - Print Processor DLL Persistence,T1547.012,Windows,File Creation|Module Load|Process Access|Windows Registry Key Modification,false
+DET0027,"Detection of Web Protocol-Based C2 Over HTTP, HTTPS, or WebSockets",T1071.001,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0028,"Detect Excessive or Unauthorized Bandwidth Usage for Botnet, Proxyjacking, or Scanning Purposes",T1496.002,Containers|IaaS|Linux|Windows|macOS,Instance Start|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0029,Detect Persistence via Outlook Custom Forms Triggered by Malicious Email,T1137.003,Office Suite|Windows,Application Log Content|Command Execution|Module Load|Process Creation,true
+DET0030,Detect Conditional Access Policy Modification in Identity and Cloud Platforms,T1556.009,IaaS|Identity Provider,Active Directory Object Modification|Application Log Content|Cloud Service Modification,false
+DET0031,Invalid Code Signature Execution Detection via Metadata and Behavioral Context,T1036.001,Windows|macOS,Command Execution|File Metadata|File Modification|Process Creation,false
+DET0032,Detection Strategy for Hidden Files and Directories,T1564.001,Linux|Windows|macOS,Command Execution|File Creation|File Metadata|Process Creation,true
+DET0033,Detection Strategy for Accessibility Feature Hijacking via Binary Replacement or Registry Modification,T1546.008,Windows,File Creation|File Metadata|Process Creation|Windows Registry Key Modification,false
+DET0034,Detection of Adversarial Process Discovery Behavior,T1057,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Access|Process Access|Process Creation|Process Metadata,true
+DET0035,Detect Bidirectional Web Service C2 Channels via Process & Network Correlation,T1102.002,Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0036,Suspicious Device Registration via Entra ID or MFA Platform,T1098.005,Identity Provider|Windows,Active Directory Object Creation|Application Log Content|User Account Modification,false
+DET0037,Detect Suspicious Access to Browser Credential Stores,T1555.003,Linux|Windows|macOS,File Access|Process Access|Process Creation,false
+DET0038,Detection Strategy for Hijack Execution Flow using Executable Installer File Permissions Weakness,T1574.005,Windows,File Creation|File Metadata|Module Load|Process Creation,false
+DET0039,Detection Strategy for Dynamic Resolution across OS Platforms,T1568,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0040,Detection of Persistence Artifact Removal Across Host Platforms,T1070.009,ESXi|Linux|Windows|macOS,Command Execution|File Deletion|Process Creation|Scheduled Job Creation|User Account Deletion|Windows Registry Key Modification,true
+DET0041,Detection of Lifecycle Policy Modifications for Triggered Deletion in IaaS Cloud Storage,T1485.001,IaaS,Cloud Storage Modification,false
+DET0042,Detection Strategy for T1218.012 Verclsid Abuse,T1218.012,Windows,Module Load|Network Connection Creation|Process Creation|Windows Registry Key Modification,false
+DET0043,Detection Strategy for System Location Discovery,T1614,IaaS|Linux|Windows|macOS,Command Execution|Network Traffic Content|OS API Execution|Process Creation,true
+DET0044,Detecting Malicious Browser Extensions Across Platforms,T1176.001,Linux|Windows|macOS,Command Execution|File Access|File Creation|Network Connection Creation|Network Traffic Content|Process Creation|Windows Registry Key Modification,false
+DET0045,Detection Strategy for Process Argument Spoofing on Windows,T1564.010,Windows,Process Access|Process Creation,false
+DET0046,Detection Strategy for T1497 Virtualization/Sandbox Evasion,T1497,Linux|Windows|macOS,Command Execution|Module Load|Process Creation,true
+DET0047,Detect Local Email Collection via Outlook Data File Access and Command Line Tooling,T1114.001,Windows,File Access|File Creation|Network Connection Creation|Process Creation,true
+DET0048,Detect Remote Email Collection via Abnormal Login and Programmatic Access,T1114.002,Office Suite|Windows,Application Log Content|Command Execution|Logon Session Creation|Network Connection Creation,false
+DET0049,Behavioral Detection of Network History and Configuration Tampering,T1070.007,Linux|Network Devices|Windows|macOS,Command Execution|File Modification|Firewall Rule Modification|Network Traffic Content|Process Creation|Windows Registry Key Modification,true
+DET0050,Detect Persistence via Malicious Office Add-ins,T1137.006,Office Suite|Windows,Application Log Content|Command Execution|File Creation|File Modification|Process Creation|Windows Registry Key Modification,false
+DET0051,Detection Strategy for File/Path Exclusions,T1564.012,Linux|Windows|macOS,File Access|File Creation|File Metadata|Process Creation,false
+DET0052,Behavioral Detection Strategy for Abuse of Sudo and Sudo Caching,T1548.003,Linux|macOS,Command Execution|File Modification|Process Metadata|Process Termination,true
+DET0053,Detect Obfuscated C2 via Network Traffic Analysis,T1001,Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Process Creation,false
+DET0054,Internal Spearphishing via Trusted Accounts,T1534,Linux|Office Suite|SaaS|Windows|macOS,Application Log Content|Command Execution|Logon Session Creation|Logon Session Metadata|Network Traffic Content|Process Creation|User Account Authentication,false
+DET0055,Detection strategy for Group Policy Discovery on Windows,T1615,Windows,Active Directory Object Access|Command Execution|Network Traffic Content|Process Creation,true
+DET0056,Detection Strategy for Subvert Trust Controls via Install Root Certificate.,T1553.004,Linux|Windows|macOS,Command Execution|File Modification|Process Creation|Windows Registry Key Creation|Windows Registry Key Modification,false
+DET0057,Detect Suspicious Access to securityd Memory for Credential Extraction,T1555.002,Linux|macOS,Command Execution|File Access|Process Access|Process Creation,true
+DET0058,Detection Strategy for Web Service: Dead Drop Resolver,T1102.001,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow,true
+DET0059,Detection Strategy for Data Manipulation,T1565,Linux|Windows|macOS,File Access|File Creation|File Metadata|File Modification|Network Traffic Content|OS API Execution,true
+DET0060,Detect Ingress Tool Transfers via Behavioral Chain,T1105,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Creation|Network Connection Creation|Network Traffic Flow|Process Creation,false
+DET0061,Detect Default File Association Hijack via Registry & Execution Correlation on Windows,T1546.001,Windows,Logon Session Metadata|Process Creation|Windows Registry Key Modification,false
+DET0062,Detection Strategy for Disable or Modify Linux Audit System Log,T1685.004,Linux,Command Execution|File Modification|Process Modification|Service Metadata,true
+DET0063,Cross-Platform Behavioral Detection of Python Execution,T1059.006,ESXi|Linux|Windows|macOS,Command Execution|Network Traffic Content|Process Creation|Script Execution,true
+DET0064,Detection Strategy for Hijack Execution Flow through Path Interception by Unquoted Path,T1574.009,Windows,File Creation|File Metadata|Process Creation|Windows Registry Key Modification,true
+DET0065,Detection Strategy for Container Administration Command Abuse,T1609,Containers,Command Execution|Process Creation,false
+DET0066,User Execution – Malicious Link (click → suspicious egress → download/write → follow-on activity),T1204.001,Linux|Windows|macOS,File Creation|Network Connection Creation|Network Traffic Content|Process Creation,false
+DET0067,Detection Strategy for Ignore Process Interrupts,T1564.011,Linux|Windows|macOS,Command Execution|Process Creation,true
+DET0068,Detection Strategy for T1505.004 - Malicious IIS Components,T1505.004,Windows,Application Log Content|File Creation|File Modification|Module Load|Process Creation|Service Modification,false
+DET0069,Detect unauthorized or suspicious Hardware Additions (USB/Thunderbolt/Network),T1200,Linux|Windows|macOS,Application Log Content|Drive Creation|Driver Load|File Creation|Module Load|Network Connection Creation|Network Traffic Flow|Process Creation,true
+DET0070,Detection Strategy for Phishing across platforms.,T1566,Identity Provider|Linux|Office Suite|SaaS|Windows|macOS,Application Log Content|File Creation|Logon Session Creation|Process Creation,false
+DET0071,Detection of Remote Data Staging Prior to Exfiltration,T1074.002,ESXi|IaaS|Linux|Windows|macOS,Cloud Storage Access|Command Execution|File Access|File Creation|Network Share Access|Network Traffic Content|Process Creation,false
+DET0072,Detect Logon Script Modifications and Execution,T1037.001,Windows,File Access|Logon Session Creation|Process Creation|Script Execution,true
+DET0073,Detection Strategy for System Services: Systemctl,T1569.003,Linux,Command Execution|File Modification|Process Creation|Service Creation,false
+DET0074,Detect Use of Stolen Web Session Cookies Across Platforms,T1550.004,IaaS|Office Suite|SaaS,Logon Session Creation|User Account Authentication|Web Credential Usage,false
+DET0075,Internal Proxy Behavior via Lateral Host-to-Host C2 Relay,T1090.001,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Firewall Rule Modification|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation|Service Creation,true
+DET0076,Behavioral Detection of Visual Basic Execution (VBS/VBA/VBScript),T1059.005,Linux|Windows|macOS,Command Execution|Module Load|Process Creation|Script Execution,false
+DET0077,Detection of Exfiltration Over Alternate Network Interfaces,T1011,Linux|Windows|macOS,Command Execution|File Creation|Host Status|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0078,Behavioral Detection of Malicious Cloud API Scripting,T1059.009,IaaS,Cloud Service Modification|Command Execution|User Account Authentication,false
+DET0079,Detection of Remote Service Session Hijacking,T1563,Linux|Windows|macOS,Command Execution|Logon Session Creation|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0080,Exploit Public-Facing Application – multi-signal correlation (request → error → post-exploit process/egress),T1190,Containers|ESXi|IaaS|Linux|Network Devices|Windows|macOS,Application Log Content|Module Load|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0081,Detection of Proxy Execution via Trusted Signed Binaries Across Platforms,T1218,Linux|Windows|macOS,Module Load|Network Connection Creation|Process Creation,true
+DET0082,Internal Website and System Content Defacement via UI or Messaging Modifications,T1491.001,ESXi|Linux|Windows|macOS,Command Execution|File Access|File Creation|File Modification|Process Creation|Script Execution|User Account Modification,true
+DET0083,Container CLI and API Abuse via Docker/Kubernetes (T1059.013),T1059.013,Containers,Command Execution|Container Creation|Container Start|Pod Creation|Process Creation,true
+DET0084,Detection Strategy for Modify Cloud Compute Infrastructure: Delete Cloud Instance,T1578.003,IaaS,Instance Deletion|Instance Metadata|Instance Stop,true
+DET0085,Credential Dumping from SAM via Registry Dump and Local File Access,T1003.002,Windows,File Creation|File Modification|Process Creation|Windows Registry Key Modification,false
+DET0086,Detect WMI Event Subscription for Persistence via WmiPrvSE Process and MOF Compilation,T1546.003,Windows,Module Load|Process Creation|WMI Creation,false
+DET0087,Encrypted or Encoded File Payload Detection Strategy,T1027.013,Linux|Windows|macOS,Command Execution|Module Load|Network Connection Creation|Process Access|Process Creation|Process Modification,false
+DET0088,"Backup Software Discovery via CLI, Registry, and Process Inspection (T1518.002)",T1518.002,Linux|Windows|macOS,File Access|File Creation|Process Creation|Windows Registry Key Modification,true
+DET0089,Behavioral Detection of Keylogging Activity Across Platforms,T1056.001,Linux|Network Devices|Windows|macOS,File Access|Firmware Modification|Network Traffic Content|OS API Execution|Process Access|Process Creation|Process Metadata|Service Creation|Windows Registry Key Modification,true
+DET0090,Cross-host C2 via Removable Media Relay,T1092,Linux|Windows|macOS,Drive Creation|File Creation|Process Creation,true
+DET0091,Detection Strategy for Dynamic API Resolution via Hash-Based Function Lookups,T1027.007,Windows,Module Load|OS API Execution|Process Creation,true
+DET0092,Detection of Malicious or Unauthorized Software Extensions,T1176,Linux|Windows|macOS,Command Execution|File Creation|Network Connection Creation|Network Traffic Flow|Process Creation|Windows Registry Key Modification,false
+DET0093,Behavioral Detection of User Discovery via Local and Remote Enumeration,T1033,Linux|Network Devices|Windows|macOS,Command Execution|OS API Execution|Process Creation,true
+DET0094,Cross-Platform Behavioral Detection of Scheduled Task/Job Abuse,T1053,Containers|ESXi|Linux|Windows|macOS,Command Execution|File Creation|File Modification|Process Creation|Scheduled Job Creation,false
+DET0095,Detect Persistence via Malicious Outlook Rules,T1137.005,Office Suite|Windows,Application Log Content|Command Execution|Module Load|Process Creation,false
+DET0096,Account Manipulation Behavior Chain Detection,T1098,ESXi|Identity Provider|Linux|SaaS|Windows|macOS,Active Directory Object Modification|File Modification|Process Creation|User Account Modification,false
+DET0097,Detection of Application Window Enumeration via API or Scripting,T1010,Linux|Windows|macOS,Command Execution|OS API Execution|Process Access|Process Creation,true
+DET0098,"Detect abuse of Windows BITS Jobs for download, execution and persistence",T1197,Windows,Command Execution|Network Connection Creation|Process Creation|Service Creation,true
+DET0099,Detection Strategy for T1542.001 Pre-OS Boot: System Firmware,T1542.001,Network Devices|Windows,Drive Access|Drive Modification|File Creation|Firmware Modification|Process Creation,true
+DET0100,Behavioral Detection of Asynchronous Procedure Call (APC) Injection via Remote Thread Queuing,T1055.004,Windows,OS API Execution|Process Access|Process Creation|Process Modification,true
+DET0101,Detection Strategy for Lua Scripting Abuse,T1059.011,Linux|Network Devices|Windows|macOS,Command Execution|File Creation|File Metadata|Process Creation|Script Execution,true
+DET0102,Behavioral Detection of Input Capture Across Platforms,T1056,Linux|Network Devices|Windows|macOS,File Access|File Modification|Network Connection Creation|Network Traffic Content|OS API Execution|Process Access|Process Creation|Process Metadata,true
+DET0103,Behavioral Detection of Network Share Connection Removal via CLI and SMB Disconnects,T1070.005,Windows,Command Execution|Logon Session Creation|Network Traffic Content|Process Creation,true
+DET0104,Detect Modification of Authentication Processes Across Platforms,T1556,IaaS|Identity Provider|Linux|Windows|macOS,Cloud Service Modification|File Modification|Module Load|Process Access|Process Creation|User Account Modification|Windows Registry Key Modification,false
+DET0105,Post-Credential Dump Password Cracking Detection via Suspicious File Access and Hash Analysis Tools,T1110.002,Identity Provider|Linux|Network Devices|Windows|macOS,File Access|File Creation|Process Access|Process Creation|User Account Authentication,true
+DET0106,Behavioral Detection of PE Injection via Remote Memory Mapping,T1055.002,Windows,File Creation|Process Access|Process Creation|Process Modification,false
+DET0107,Detection Strategy for Spearphishing Links,T1566.002,Identity Provider|Linux|Windows|macOS,Application Log Content|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0108,Detection Strategy for Data Encoding in C2 Channels,T1132,ESXi|Linux|Windows|macOS,Command Execution|Network Connection Creation|Network Traffic Content|Process Creation|User Account Authentication,true
+DET0109,Detection Strategy for Plist File Modification (T1647),T1647,macOS,Command Execution|File Modification|Process Creation,false
+DET0110,Setuid/Setgid Privilege Abuse Detection (Linux/macOS),T1548.001,Linux|macOS,Command Execution|Process Creation|Process Metadata,false
+DET0111,Detect Unsecured Credentials Shared in Chat Messages,T1552.008,Office Suite|SaaS,Application Log Content|User Account Authentication,false
+DET0112,Boot or Logon Initialization Scripts Detection Strategy,T1037,ESXi|Linux|Network Devices|Windows|macOS,File Access|File Metadata|File Modification|Process Creation|Scheduled Job Creation|Script Execution|Service Metadata|Windows Registry Key Modification,false
+DET0113,Detect AS-REP Roasting Attempts (T1558.004),T1558.004,Windows,Active Directory Credential Request|Process Creation,true
+DET0114,Behavioral Detection of Local Group Enumeration Across OS Platforms,T1069.001,Linux|Windows|macOS,Process Creation,false
+DET0115,Detection Strategy for Spearphishing via a Service across OS Platforms,T1566.003,Linux|Windows|macOS,Application Log Content|File Creation|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0116,Detection Strategy for Safe Mode Boot Abuse,T1688,Windows,Process Creation|Windows Registry Key Creation|Windows Registry Key Modification,true
+DET0117,Detection of Masqueraded Tasks or Services with Suspicious Naming and Execution,T1036.004,Linux|Windows|macOS,Process Creation|Scheduled Job Creation|Scheduled Job Metadata|Scheduled Job Modification|Service Creation|Service Metadata,true
+DET0118,Exploitation of Remote Services – multi-platform lateral movement detection,T1210,ESXi|Linux|Windows|macOS,Application Log Content|File Creation|Module Load|Network Connection Creation|Network Traffic Content|Process Access|Process Creation,true
+DET0119,Detection Strategy for Steganographic Abuse in File & Script Execution,T1027.003,Linux|Windows|macOS,File Access|Network Connection Creation|Process Creation,true
+DET0120,Account Access Removal via Multi-Platform Audit Correlation,T1531,ESXi|Linux|Office Suite|SaaS|Windows|macOS,Command Execution|Process Creation|User Account Authentication|User Account Deletion|User Account Modification,true
+DET0121,Detection Strategy for T1547.015 – Login Items on macOS,T1547.015,macOS,File Modification|OS API Execution|Process Creation|Script Execution,true
+DET0122,Detect Abuse of Windows Time Providers for Persistence,T1547.003,Windows,File Creation|Module Load|Process Creation|Windows Registry Key Modification,false
+DET0123,Detection of Data Exfiltration via Removable Media,T1052,Linux|Windows|macOS,Command Execution|Drive Creation|File Access|File Creation|Process Creation,false
+DET0124,"Behavior-chain detection for T1132.001 Data Encoding: Standard Encoding (Base64/Hex/MIME) across Windows, Linux, macOS, ESXi",T1132.001,ESXi|Linux|Windows|macOS,Application Log Content|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation|Script Execution,true
+DET0125,Detect persistence via reopened application plist modification (macOS),T1547.007,macOS,File Metadata|File Modification|Logon Session Metadata|Process Creation,false
+DET0126,Detection Strategy for SSH Key Injection in Authorized Keys,T1098.004,ESXi|IaaS|Linux|Network Devices|macOS,Command Execution|File Modification|Process Creation,false
+DET0127,Behavioral Detection of Masquerading Across Platforms via Metadata and Execution Discrepancy,T1036,Containers|ESXi|Linux|Windows|macOS,Command Execution|File Metadata|File Modification|Image Metadata|Process Creation|Process Metadata|Service Creation|Service Metadata,false
+DET0128,Detection Strategy for Hidden Windows,T1564.003,Linux|Windows|macOS,Command Execution|File Modification|Process Creation|Process Metadata|Windows Registry Key Modification,true
+DET0129,Domain Account Enumeration Across Platforms,T1087.002,Linux|Windows|macOS,Command Execution|Network Traffic Content|Process Creation,false
+DET0130,Detect Unauthorized Access to Cloud Secrets Management Stores,T1555.006,IaaS,Cloud Service Enumeration,false
+DET0131,Behavioral Detection Strategy for Exfiltration Over Alternative Protocol,T1048,ESXi|IaaS|Linux|Windows|macOS,Cloud Storage Access|Command Execution|File Access|File Creation|File Modification|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0132,Detection of Mutex-Based Execution Guardrails Across Platforms,T1480.002,Linux|Windows|macOS,File Access|File Creation|OS API Execution|Process Creation|Process Termination,false
+DET0133,"IDE Tunneling Detection via Process, File, and Network Behaviors",T1219.001,Linux|Windows|macOS,File Creation|Network Connection Creation|Process Creation,true
+DET0134,Detect Suspicious Access to Windows Credential Manager,T1555.004,Windows,File Metadata|Process Access|Process Creation,true
+DET0135,"Detection of Mail Protocol-Based C2 Activity (SMTP, IMAP, POP3)",T1071.003,Linux|Network Devices|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0136,Behavior-chain detection for T1134.005 Access Token Manipulation: SID-History Injection (Windows),T1134.005,Windows,Active Directory Object Modification|OS API Execution|User Account Metadata,true
+DET0137,Detection Strategy for Disk Wipe via Direct Disk Access and Destructive Commands,T1561,Linux|Network Devices|Windows|macOS,Command Execution|Drive Access|Drive Modification|Driver Load|Process Creation|User Account Authentication|User Account Metadata,true
+DET0138,Detection of Malicious Code Execution via InstallUtil.exe,T1218.004,Windows,Command Execution|File Creation|Module Load|Process Creation,true
+DET0139,Detection of Credential Harvesting via API Hooking,T1056.004,Linux|Windows|macOS,File Access|Module Load|Process Access|Process Creation|Process Modification,true
+DET0140,Behavioral Detection of Malicious File Deletion,T1070.004,ESXi|Linux|Windows|macOS,Command Execution|File Access|File Deletion|File Modification|Process Creation,false
+DET0141,"Detect Time-Based Evasion via Sleep, Timer Loops, and Delayed Execution",T1497.003,Linux|Windows|macOS,File Metadata|Module Load|OS API Execution|Process Creation,false
+DET0142,Behavioral Detection of CLI Abuse on Network Devices,T1059.008,Network Devices,Command Execution|Network Traffic Content|User Account Authentication,false
+DET0143,Detection Strategy for Encrypted Channel via Symmetric Cryptography across OS Platforms,T1573.001,ESXi|Linux|Network Devices|Windows|macOS,Application Log Content|Module Load|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0144,Detect Forged Kerberos Golden Tickets (T1558.001),T1558.001,Windows,Active Directory Credential Request|Logon Session Metadata|Process Access,true
+DET0145,Detection of Disabled or Modified System Firewalls across OS Platforms.,T1686,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Firewall Rule Modification|Process Creation|Windows Registry Key Modification,false
+DET0146,Detection of Data Destruction Across Platforms via Mass Overwrite and Deletion Patterns,T1485,Containers|ESXi|IaaS|Linux|Windows|macOS,Cloud Storage Deletion|Command Execution|File Creation|File Deletion|Process Creation|Process Termination|Volume Deletion,true
+DET0147,Detection Strategy for Cloud Service Hijacking via SaaS Abuse,T1496.004,SaaS,Application Log Content|Cloud Service Modification|User Account Metadata,false
+DET0148,Detection Strategy for Forged SAML Tokens,T1606.002,IaaS|Identity Provider|Office Suite|SaaS|Windows,Logon Session Creation|Logon Session Metadata|User Account Authentication|Web Credential Creation|Web Credential Usage,false
+DET0149,Detection of Exfiltration Over Unencrypted Non-C2 Protocol,T1048.003,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Access|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0150,Detection Strategy for File Creation or Modification of Boot Files,T1542.003,Linux|Windows,Drive Access|Drive Modification|File Creation|File Modification,false
+DET0151,"Behavior-chain, platform-aware detection strategy for T1124 System Time Discovery",T1124,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Creation|File Modification|Module Load|OS API Execution|Process Access|Process Creation|Process Metadata|Scheduled Job Creation|Scheduled Job Metadata|User Account Authentication,true
+DET0152,Detection Strategy for Hijack Execution Flow: Dylib Hijacking,T1574.004,macOS,File Creation|File Modification|Module Load,false
+DET0153,Detection Strategy for Exfiltration Over Webhook,T1567.004,ESXi|Linux|SaaS|Windows|macOS,Application Log Content|Command Execution|File Access|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0154,Detect Screensaver-Based Persistence via Registry and Execution Chains,T1546.002,Windows,Process Creation|Windows Registry Key Modification,true
+DET0155,Detection Strategy for Modify Cloud Resource Hierarchy,T1666,IaaS,Cloud Service Modification,false
+DET0156,Detection Strategy for Resource Hijacking: SMS Pumping via SaaS Application Logs,T1496.003,SaaS,Application Log Content|User Account Authentication,false
+DET0157,Detect Kerberoasting Attempts (T1558.003),T1558.003,Windows,Active Directory Credential Request|Logon Session Creation|Logon Session Metadata|Process Access,false
+DET0158,"Detection of Msiexec Abuse for Local, Network, and DLL Execution",T1218.007,Windows,Module Load|Network Connection Creation|Process Creation,false
+DET0159,"Detect Remote Access via USB Hardware (TinyPilot, PiKVM)",T1219.003,Linux|Windows|macOS,Drive Creation,false
+DET0160,Detection Strategy for Multi-Factor Authentication Request Generation (T1621),T1621,IaaS|Identity Provider|Linux|SaaS|Windows|macOS,Application Log Content|Logon Session Metadata|User Account Authentication,false
+DET0161,Password Policy Discovery – cross-platform behavior-chain analytics,T1201,IaaS|Identity Provider|Linux|Network Devices|SaaS|Windows|macOS,Active Directory Object Access|Command Execution|Process Creation|User Account Metadata,false
+DET0162,Socket-filter trigger → on-host raw-socket activity → reverse connection (T1205.002),T1205.002,Linux|Windows|macOS,Driver Load|Module Load|Network Connection Creation|Network Traffic Content|Process Creation|Service Creation,false
+DET0163,Detection Strategy for Network Address Translation Traversal,T1599.001,Network Devices,Network Traffic Content|Network Traffic Flow,false
+DET0164,Detection Strategy for Overwritten Process Arguments Masquerading,T1036.011,Linux,Process Metadata|Process Modification,true
+DET0165,Behavioral Detection of Command History Clearing,T1070.003,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Deletion|File Modification|Process Creation,true
+DET0166,Detection Strategy for T1505.002 - Transport Agent Abuse (Windows/Linux),T1505.002,Linux|Windows,Application Log Content|Command Execution|File Creation|File Modification|Module Load|Process Creation,false
+DET0167,Firmware Modification via Flash Tool or Corrupted Firmware Upload,T1495,Linux|Network Devices|Windows|macOS,Driver Load|Firmware Modification|Network Traffic Content|Process Creation,true
+DET0168,"Virtualization/Sandbox Evasion via System Checks across Windows, Linux, macOS",T1497.001,Linux|Windows|macOS,Module Load|Process Access|Process Creation,true
+DET0169,Detection Strategy for Cloud Infrastructure Discovery,T1580,IaaS,Cloud Storage Enumeration|Instance Enumeration|Instance Metadata,true
+DET0170,Detection Strategy for Modify System Image on Network Devices,T1601,Network Devices,Command Execution|File Modification,true
+DET0171,Detection Strategy for Forged Web Cookies,T1606.001,IaaS|Linux|SaaS|Windows|macOS,File Access|File Creation|Logon Session Creation|Network Connection Creation|Web Credential Usage,false
+DET0172,"Behavior-chain, platform-aware detection strategy for T1127 Trusted Developer Utilities Proxy Execution (Windows)",T1127,Windows,File Creation|Module Load|Network Connection Creation|Process Creation|Process Metadata,false
+DET0173,Detection Strategy for Endpoint DoS via Service Exhaustion Flood,T1499.002,IaaS|Linux|Windows|macOS,Application Log Content|Firewall Rule Modification|Host Status|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Access,false
+DET0174,Detection Strategy for Exploitation for Credential Access,T1212,Identity Provider|Linux|Windows|macOS,Application Log Content|Process Access|Process Creation|User Account Authentication,true
+DET0175,Detection Strategy for T1542.004 Pre-OS Boot: ROMMONkit,T1542.004,Network Devices,Firmware Modification|Network Connection Creation|OS API Execution,false
+DET0176,"Drive-by Compromise — Behavior-based, Multi-platform Detection Strategy (T1189)",T1189,Identity Provider|Linux|Windows|macOS,Application Log Content|File Creation|Logon Session Creation|Network Connection Creation|Network Traffic Content|Process Creation|Process Modification|User Account Authentication|User Account Metadata,false
+DET0177,Detect Persistence via Outlook Home Page Exploitation,T1137.004,Office Suite|Windows,Application Log Content|Command Execution|Module Load|Process Creation,true
+DET0178,Behavioral Detection of Unauthorized VNC Remote Control Sessions,T1021.005,Linux|Windows|macOS,Logon Session Creation|Logon Session Metadata|Network Traffic Flow|Process Creation,false
+DET0179,Behavioral Detection of Permission Groups Discovery,T1069,Linux|Windows|macOS,Command Execution|Process Creation,true
+DET0180,Detection Strategy for T1547.009 – Shortcut Modification (Windows),T1547.009,Windows,File Creation|File Metadata|File Modification|Process Creation,true
+DET0181,Detection Strategy for SQL Stored Procedures Abuse via T1505.001,T1505.001,Linux|Windows,Module Load|Process Creation|Script Execution,false
+DET0182,"Behavior-chain detection for T1135 Network Share Discovery across Windows, Linux, and macOS",T1135,Linux|Windows|macOS,Command Execution|Named Pipe Metadata|Network Connection Creation|Network Traffic Flow|OS API Execution|Process Creation,false
+DET0183,Detection Strategy for Lateral Tool Transfer across OS platforms,T1570,ESXi|Linux|Windows|macOS,Command Execution|File Creation|File Metadata|Network Share Access|Process Creation,true
+DET0184,Behavioral Detection of Indicator Removal Across Platforms,T1070,Containers|ESXi|Linux|Office Suite|Windows|macOS,Application Log Content|File Deletion|File Metadata|File Modification|Scheduled Job Modification|Windows Registry Key Modification,false
+DET0185,Behavioral Detection Strategy for Use Alternate Authentication Material: Application Access Token (T1550.001),T1550.001,Containers|IaaS|Identity Provider|Office Suite|SaaS,User Account Authentication|Web Credential Usage,false
+DET0186,Automated File and API Collection Detection Across Platforms,T1119,Linux|SaaS|Windows|macOS,File Access|File Creation|Process Creation|Script Execution|User Account Authentication,false
+DET0187,Detect Disabled Windows Event Log,T1685.001,Windows,Application Log Content|Process Creation|Service Metadata|Windows Registry Key Modification,true
+DET0188,Local Storage Discovery via Drive Enumeration and Filesystem Probing,T1680,ESXi|Linux|Windows|macOS,Command Execution|Process Creation|User Account Authentication,false
+DET0189,Detection Strategy for Indicator Removal from Tools - Post-AV Evasion Modification,T1027.005,Linux|Windows|macOS,Application Log Content|File Creation|File Metadata|Process Creation|Process Modification,true
+DET0190,Detect MFA Modification or Disabling Across Platforms,T1556.006,IaaS|Identity Provider|Linux|Office Suite|SaaS|Windows|macOS,Active Directory Object Modification|Application Log Content|Cloud Service Modification|File Modification|Script Execution|User Account Authentication|User Account Modification,false
+DET0191,Behavior-chain detection strategy for T1127.002 Trusted Developer Utilities Proxy Execution: ClickOnce (Windows),T1127.002,Windows,Module Load|Process Creation|Process Metadata,true
+DET0192,Detection Strategy for Email Hiding Rules,T1564.008,Linux|Office Suite|Windows|macOS,Application Log Content|Command Execution|File Modification|Process Creation,true
+DET0193,Detection Strategy for Stored Data Manipulation across OS Platforms.,T1565.001,Linux|Windows|macOS,File Creation|File Deletion|File Metadata|File Modification,true
+DET0194,Detection of Malicious Control Panel Item Execution via control.exe or Rundll32,T1218.002,Windows,File Creation|Module Load|Process Creation|Windows Registry Key Creation,true
+DET0195,Behavioral Detection of System Network Configuration Discovery,T1016,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Process Creation,true
+DET0196,Domain Fronting Behavior via Mismatched TLS SNI and HTTP Host Headers,T1090.004,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Process Creation,false
+DET0197,"Behavior-chain, platform-aware detection strategy for T1125 Video Capture",T1125,Linux|Windows|macOS,Command Execution|File Access|File Creation|Module Load|Network Connection Creation|Network Traffic Content|OS API Execution|Process Creation|Process Metadata,false
+DET0198,Detect Abuse of Container APIs for Credential Access,T1552.007,Containers,Application Log Content|Command Execution|Process Creation|User Account Authentication,false
+DET0199,Detection Strategy for Virtual Machine Discovery,T1673,ESXi|Linux|Windows|macOS,Command Execution|Process Creation,false
+DET0200,Indirect Command Execution – Windows utility abuse behavior chain,T1202,Windows,File Creation|Network Connection Creation|Process Creation,false
+DET0201,Detection Strategy for Hijack Execution Flow for DLLs,T1574.001,Windows,File Creation|File Metadata|Module Load|Process Creation|Windows Registry Key Modification,true
+DET0202,Behavioral Detection of Windows Command Shell Execution,T1059.003,Windows,Module Load|Process Creation|Script Execution,false
+DET0203,Detection Strategy for Ptrace-Based Process Injection on Linux,T1055.008,Linux,OS API Execution|Process Creation|Process Metadata,true
+DET0204,Detection Strategy for T1547.010 – Port Monitor DLL Persistence via spoolsv.exe (Windows),T1547.010,Windows,File Creation|Module Load|OS API Execution|Process Creation|Windows Registry Key Modification,true
+DET0205,Detect XSL Script Abuse via msxsl and wmic,T1220,Windows,Module Load|Process Creation,true
+DET0206,Detection of Malicious Kubernetes CronJob Scheduling,T1053.007,Containers,Container Creation|Network Traffic Content|Scheduled Job Creation,true
+DET0207,Detect LSA Authentication Package Persistence via Registry and LSASS DLL Load,T1547.002,Windows,Module Load|Windows Registry Key Modification,true
+DET0208,Endpoint Resource Saturation and Crash Pattern Detection Across Platforms,T1499,Containers|IaaS|Linux|Windows|macOS,Application Log Content|Host Status|Instance Start|Network Traffic Flow|Process Creation,true
+DET0209,Detection of Registry Query for Environmental Discovery,T1012,Windows,Command Execution|Process Creation|Windows Registry Key Modification,false
+DET0210,Abuse of Domain Accounts,T1078.002,ESXi|Linux|Windows|macOS,Logon Session Metadata|Network Connection Creation|Process Creation|User Account Authentication,false
+DET0211,Detection of Direct VM Console Access via Cloud-Native Methods,T1021.008,IaaS,Logon Session Creation|Process Creation,false
+DET0212,Detection Strategy for T1505.005 – Terminal Services DLL Modification (Windows),T1505.005,Windows,File Creation|Module Load|Process Creation|Windows Registry Key Modification,true
+DET0213,Detection Strategy for Data Transfer Size Limits and Chunked Exfiltration,T1030,Linux|Windows|macOS,Network Connection Creation|Network Traffic Flow,true
+DET0214,Detection Strategy for Embedded Payloads,T1027.009,Linux|Windows|macOS,File Access|File Creation|File Metadata|File Modification|Process Creation,true
+DET0215,Detection of Multi-Platform File Encryption for Impact,T1486,ESXi|IaaS|Linux|Windows|macOS,Cloud Storage Modification|Command Execution|File Creation|File Modification|Process Creation,false
+DET0216,Detection Strategy for LC_LOAD_DYLIB Modification in Mach-O Binaries on macOS,T1546.006,macOS,File Metadata|File Modification|Module Load,true
+DET0217,Detection Strategy for Extra Window Memory (EWM) Injection on Windows,T1055.011,Windows,OS API Execution|Process Access|Process Creation,true
+DET0218,Detection Strategy for Hijack Execution Flow across OS platforms.,T1574,Linux|Windows|macOS,File Creation|File Modification|Module Load|Process Creation|Service Metadata|Windows Registry Key Modification,false
+DET0219,Detection Strategy for Escape to Host,T1611,Containers|ESXi|Linux|Windows,Container Creation|File Creation|Kernel Module Load|OS API Execution|Process Creation|Volume Modification,true
+DET0220,Detection of USB-Based Data Exfiltration,T1052.001,Linux|Windows|macOS,Drive Creation|File Access|File Creation|Process Creation,true
+DET0221,"Behavioral Detection Strategy for T1123 Audio Capture Across Windows, Linux, macOS",T1123,Linux|Windows|macOS,File Access|File Creation|OS API Execution|Process Access|Process Creation,false
+DET0222,Detecting MMC (.msc) Proxy Execution and Malicious COM Activation,T1218.014,Windows,Command Execution|File Creation|Module Load|Network Connection Creation|OS API Execution|Process Creation|Windows Registry Key Creation|Windows Registry Key Modification,true
+DET0223,Detection of Adversary Abuse of Software Deployment Tools,T1072,Linux|Network Devices|SaaS|Windows|macOS,Application Log Content|Command Execution|Network Traffic Flow|Process Creation,true
+DET0224,Detect Abuse of Component Object Model (T1559.001),T1559.001,Windows,Module Load|Process Creation|Windows Registry Key Access,false
+DET0225,Detect unauthorized LSASS driver persistence via LSA plugin abuse (Windows),T1547.008,Windows,Driver Load|File Creation|File Modification|Module Load|Windows Registry Key Creation|Windows Registry Key Modification,true
+DET0226,Detection Strategy for Masquerading via File Type Modification,T1036.008,Linux|Windows|macOS,File Creation|File Metadata|Process Creation,false
+DET0227,Detection Strategy for Non-Standard Ports,T1571,ESXi|Linux|Windows|macOS,Application Log Content|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0228,Detect Multi-Stage Command and Control Channels,T1104,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Flow|Process Creation,false
+DET0229,Enumeration of Global Address Lists via Email Account Discovery,T1087.003,Office Suite|Windows,Application Log Content|Command Execution|Process Creation|User Account Authentication|User Account Metadata,true
+DET0230,Detect Suspicious or Malicious Code Signing Abuse,T1553.002,Windows|macOS,File Metadata|Module Load|Process Creation,false
+DET0231,Behavioral Detection of Systemd Timer Abuse for Scheduled Execution,T1053.006,Linux,File Creation|Process Creation|Scheduled Job Creation,false
+DET0232,Detection Strategy for ESXi Administration Command,T1675,ESXi,Application Log Content,false
+DET0233,Detection Strategy for Network Device Configuration Dump via Config Repositories,T1602.002,Network Devices,Command Execution|Network Connection Creation|Network Traffic Content|User Account Authentication,false
+DET0234,Credential Dumping via Sensitive Memory and Registry Access Correlation,T1003,Linux|Windows|macOS,Active Directory Object Access|File Access|Process Access|Process Creation|Process Metadata,true
+DET0235,Detecting Steganographic Command and Control via File + Network Correlation,T1001.002,ESXi|Linux|Windows|macOS,File Creation|File Metadata|Network Connection Creation|Network Traffic Content|Process Creation,true
+DET0236,Detection Strategy for Spearphishing Attachment across OS Platforms,T1566.001,Linux|Windows|macOS,Application Log Content|File Creation|Network Connection Creation|Network Traffic Flow|Process Creation,false
+DET0237,Detection Strategy for Boot or Logon Initialization Scripts: RC Scripts,T1037.004,ESXi|Linux|Network Devices|macOS,Command Execution|File Creation|File Modification|Process Creation|Script Execution,true
+DET0238,Defacement via File and Web Content Modification Across Platforms,T1491,ESXi|IaaS|Linux|Windows|macOS,Application Log Content|Cloud Storage Access|File Creation|File Modification|Network Traffic Content|Process Creation,true
+DET0240,Detection Strategy for Steal or Forge Authentication Certificates,T1649,Identity Provider|Linux|Windows|macOS,Active Directory Credential Request|Active Directory Object Modification|Application Log Content|Command Execution|File Access|Windows Registry Key Access,true
+DET0241,Detect Forged Kerberos Silver Tickets (T1558.002),T1558.002,Windows,Active Directory Credential Request|Logon Session Metadata|Process Access,true
+DET0242,Suspicious Database Access and Dump Activity Across Environments (T1213.006),T1213.006,IaaS|Linux|SaaS|Windows|macOS,Application Log Content|Cloud Service Metadata|Cloud Storage Access|File Access|File Creation|Network Connection Creation|Network Traffic Content|Process Creation,false
+DET0243,Detection Strategy for Weaken Encryption: Reduce Key Space on Network Devices,T1600.001,Network Devices,Command Execution|File Modification|Network Traffic Content,false
+DET0244,Detection Strategy for Login Hook Persistence on macOS,T1037.002,macOS,File Modification|Process Creation,false
+DET0245,Detection Strategy for Spearphishing Voice across OS platforms,T1566.004,Identity Provider|Linux|Windows|macOS,Application Log Content,false
+DET0246,Detection Strategy for MFA Interception via Input Capture and Smart Card Proxying,T1111,Linux|Windows|macOS,Driver Load|Logon Session Creation|OS API Execution|Process Access|Process Creation|Windows Registry Key Modification,false
+DET0247,Detection of Adversary Use of Unused or Unsupported Cloud Regions (IaaS),T1535,IaaS,Cloud Storage Creation|Instance Start|Network Connection Creation|User Account Metadata,true
+DET0248,User Execution – Malicious Image (containers & IaaS) – pull/run → start → anomalous behavior (T1204.003),T1204.003,Linux|Windows,Command Execution|Container Creation|Container Start|Image Creation|Instance Creation|Instance Start|Network Traffic Content|Process Creation,false
+DET0249,Behavior-chain detection for T1610 Deploy Container across Docker & Kubernetes control/node planes,T1610,Containers,Application Log Content|Container Start|Network Traffic Content|Process Creation,true
+DET0250,Detect Credential Discovery via Windows Registry Enumeration,T1552.002,Windows,Process Creation|Windows Registry Key Access|Windows Registry Key Modification,true
+DET0251,Behavioral Detection of Cloud Group Enumeration via API and CLI Access,T1069.003,IaaS|Office Suite|SaaS,Command Execution|Group Enumeration|Group Metadata,false
+DET0252,User-Initiated Malicious Library Installation via Package Manager (T1204.005),T1204.005,Linux|Windows|macOS,File Creation|File Metadata|Network Connection Creation|Network Traffic Content|Process Creation,false
+DET0253,Detection of Systemd Service Creation or Modification on Linux,T1543.002,Linux,Command Execution|File Creation|File Modification|Process Creation|Service Creation,true
+DET0254,Detection Strategy of Transmitted Data Manipulation,T1565.002,Linux|Windows|macOS,File Metadata|Network Connection Creation|Network Traffic Content|Network Traffic Flow|OS API Execution,false
+DET0255,Detection Strategy for Log Enumeration,T1654,ESXi|IaaS|Linux|Windows|macOS,Command Execution|File Access|Process Creation,false
+DET0256,Detection Strategy for SSH Session Hijacking,T1563.001,Linux|macOS,Logon Session Creation|Network Connection Creation|Process Creation|Process Metadata,true
+DET0257,Detect Mark-of-the-Web (MOTW) Bypass via Container and Disk Image Files,T1553.005,Windows,File Access|File Creation|File Metadata,true
+DET0258,Linux Python Startup Hook Persistence via .pth and Customize Files (T1546.018),T1546.018,Linux,File Metadata|File Modification|Network Traffic Content|Process Creation,true
+DET0259,Remote Desktop Software Execution and Beaconing Detection,T1219.002,Linux|Windows|macOS,File Creation|Firewall Rule Modification|Network Connection Creation|Process Creation,true
+DET0260,Detection Strategy for Forged Web Credentials,T1606,IaaS|Identity Provider|Linux|Office Suite|SaaS|Windows|macOS,File Access|Logon Session Creation|Network Traffic Content|Process Access|Web Credential Creation|Web Credential Usage,false
+DET0261,Detection of Local Data Staging Prior to Exfiltration,T1074.001,ESXi|Linux|Windows|macOS,Command Execution|File Access|File Creation|Process Creation|Snapshot Creation,true
+DET0262,Detection Strategy for Dynamic Resolution through DNS Calculation,T1568.003,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0263,Detecting Bulk or Anomalous Access to Private Code Repositories via SaaS Platforms,T1213.003,SaaS,Application Log Content|Cloud Service Metadata|Logon Session Creation,true
+DET0264,Cross-Platform Detection of JavaScript Execution Abuse,T1059.007,Linux|Windows|macOS,Command Execution|Module Load|Process Creation|Script Execution,true
+DET0265,Detection Strategy for System Services: Launchctl,T1569.001,macOS,Command Execution|File Modification|Process Creation|Service Creation,true
+DET0266,Behavioral Detection of Mailbox Data and Log Deletion for Anti-Forensics,T1070.008,Linux|Office Suite|Windows|macOS,Application Log Content|Command Execution|File Deletion|File Modification|Process Creation,true
+DET0267,Resource Hijacking Detection Strategy,T1496,Containers|IaaS|Linux|SaaS|Windows|macOS,Application Log Content|Cloud Service Modification|Host Status|Instance Start|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0268,Detect Archiving via Library (T1560.002),T1560.002,Linux|Windows|macOS,Command Execution|File Creation|Module Load|Process Creation,false
+DET0269,Behavioral Detection Strategy for Remote Service Logins and Post-Access Activity,T1021,ESXi|IaaS|Linux|Windows|macOS,Command Execution|Logon Session Creation|Network Connection Creation|Process Creation,false
+DET0270,Detection of Domain or Tenant Policy Modifications via AD and Identity Provider,T1484,Identity Provider|Windows,Active Directory Object Modification|Application Log Content|File Modification|Process Creation|User Account Authentication,false
+DET0271,Detect Domain Controller Authentication Process Modification (Skeleton Key),T1556.001,Windows,File Modification|Logon Session Creation|Module Load|Process Access,true
+DET0272,Detect Modification of Network Device Authentication via Patched System Images,T1556.004,Network Devices,File Modification|User Account Authentication,false
+DET0273,Detection Strategy for Encrypted Channel across OS Platforms,T1573,ESXi|Linux|Network Devices|Windows|macOS,Application Log Content|Module Load|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0274,Boot or Logon Autostart Execution Detection Strategy,T1547,Linux|Windows|macOS,File Creation|File Modification|Process Creation|Service Metadata|Windows Registry Key Modification,false
+DET0275,Detect Adversary Deobfuscation or Decoding of Files and Payloads,T1140,Linux|Windows|macOS,Command Execution|File Creation|Process Access|Process Creation,true
+DET0276,Detection Strategy for Rogue Domain Controller (DCShadow) Registration and Replication Abuse,T1207,Windows,Active Directory Credential Request|Active Directory Object Access|Active Directory Object Creation|Active Directory Object Modification|Network Traffic Content,true
+DET0277,Detection Strategy for Role Addition to Cloud Accounts,T1098.003,IaaS|Identity Provider|Office Suite,User Account Modification,true
+DET0278,Detection Strategy for T1542 Pre-OS Boot,T1542,Linux|Network Devices|Windows|macOS,Command Execution|Drive Access|Drive Modification|File Creation|File Modification|Firmware Modification|Process Creation,false
+DET0279,Detection Strategy for System Services across OS platforms.,T1569,Linux|Windows|macOS,File Modification|Process Creation|Service Creation|Windows Registry Key Modification,false
+DET0280,Behavior-Based Registry Modification Detection on Windows,T1112,Windows,Process Creation|Windows Registry Key Modification,false
+DET0281,Detection Strategy for Compressed Payload Creation and Execution,T1027.015,Linux|Windows|macOS,File Access|File Creation|File Metadata|File Modification|Process Creation,true
+DET0282,Detection Strategy for System Binary Proxy Execution: Regsvr32,T1218.010,Windows,Module Load|Network Connection Creation|Process Creation,true
+DET0283,Behavior-chain detection for T1134 Access Token Manipulation on Windows,T1134,Windows,Active Directory Object Modification|Logon Session Metadata|OS API Execution|Process Access|Process Creation,true
+DET0284,Detection Strategy for Exfiltration to Text Storage Sites,T1567.003,ESXi|Linux|Windows|macOS,Command Execution|File Access|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0285,Multi-Event Behavioral Detection for DCOM-Based Remote Code Execution,T1021.003,Windows,Logon Session Creation|Module Load|Network Connection Creation|Process Creation,true
+DET0286,Detection Strategy for Impersonation,T1684.001,Linux|Office Suite|SaaS|Windows|macOS,Application Log Content|Command Execution|Logon Session Creation,true
+DET0287,Exploitation for Client Execution – cross-platform behavior chain (browser/Office/3rd-party apps),T1203,Linux|Windows|macOS,Application Log Content|File Access|File Creation|File Modification|Network Connection Creation|Network Traffic Flow|Process Creation,true
+DET0288,Detect Gatekeeper Bypass via Quarantine Flag and Trust Control Manipulation,T1553.001,macOS,File Metadata|File Modification|Process Creation,false
+DET0289,Detection Strategy for Disable or Modify Cloud Log,T1685.002,IaaS|Identity Provider|Office Suite|SaaS,Cloud Service Disable|Cloud Service Modification|User Account Modification,false
+DET0290,Cross-Platform Detection of Cron Job Abuse for Persistence and Execution,T1053.003,ESXi|Linux|macOS,File Modification|Process Creation|Scheduled Job Creation,true
+DET0291,Detection of Cloud Service Dashboard Usage via GUI-Based Cloud Access,T1538,IaaS|Identity Provider|Office Suite|SaaS,Application Log Content|Cloud Storage Metadata|Logon Session Creation|User Account Authentication,false
+DET0292,Masquerading via Space After Filename - Behavioral Detection Strategy,T1036.006,Linux|macOS,File Access|File Metadata|Process Creation,false
+DET0293,Detect Hybrid Identity Authentication Process Modification,T1556.007,IaaS|Identity Provider|Office Suite|SaaS|Windows,Active Directory Object Modification|Application Log Content|Cloud Service Modification|Logon Session Creation|Module Load|User Account Modification,true
+DET0294,User Execution – Malicious File via download/open → spawn chain (T1204.002),T1204.002,Linux|Windows|macOS,File Creation|File Metadata|Process Creation,false
+DET0295,Behavioral Detection of Thread Execution Hijacking via Thread Suspension and Context Switching,T1055.003,Windows,OS API Execution|Process Access|Process Creation|Process Modification,true
+DET0296,Detect Adversary-in-the-Middle via Network and Configuration Anomalies,T1557,Linux|Network Devices|Windows|macOS,Application Log Content|File Modification|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Windows Registry Key Modification,true
+DET0297,Detection Strategy for Disk Structure Wipe via Boot/Partition Overwrite,T1561.002,Linux|Network Devices|Windows|macOS,Command Execution|Drive Access|Drive Modification|Driver Load|Process Creation|User Account Authentication|User Account Metadata,false
+DET0298,Detect Archiving via Utility (T1560.001),T1560.001,Linux|Windows|macOS,Command Execution|File Creation|Module Load|Process Creation,true
+DET0299,Multi-Platform File and Directory Permissions Modification Detection Strategy,T1222,ESXi|Linux|Windows|macOS,Active Directory Object Modification|Command Execution|File Creation|File Metadata|Process Creation,true
+DET0300,Detection Strategy for Reflective Code Loading,T1620,Linux|Windows|macOS,Module Load|OS API Execution|Process Access|Process Creation|Script Execution,false
+DET0301,Removable Media Execution Chain Detection via File and Process Activity,T1091,Windows,Drive Creation|File Access|File Creation|Process Creation,true
+DET0302,Port-knock → rule/daemon change → first successful connect (T1205.001),T1205.001,Linux|Network Devices|Windows|macOS,Network Connection Creation|Network Traffic Flow|Process Creation,false
+DET0303,Local Account Enumeration Across Host Platforms,T1087.001,ESXi|Linux|Windows|macOS,File Access|Process Creation|User Account Metadata,false
+DET0304,Detection Strategy for Endpoint DoS via Application or System Exploitation,T1499.004,IaaS|Linux|Windows|macOS,Application Log Content|Instance Stop|Network Traffic Content|Process Creation|Process Termination|Service Creation,true
+DET0305,Detection of Group Policy Modifications via AD Object Changes and File Activity,T1484.001,Windows,Active Directory Object Modification|File Creation|File Modification|Process Creation|User Account Modification,true
+DET0306,Detection of Unauthorized Network Firewall Rule Modification,T1686.002,Network Devices,Command Execution|Firewall Rule Modification|Logon Session Creation|Network Connection Creation,false
+DET0307,Detect Access to Unsecured Credential Files Across Platforms,T1552.001,Containers|IaaS|Linux|Windows|macOS,Command Execution|File Access|File Creation|Logon Session Creation|Network Connection Creation|Process Creation,true
+DET0308,Detection Strategy for Modify Cloud Compute Infrastructure,T1578,IaaS,Cloud Service Metadata|Instance Start|Instance Stop|Snapshot Creation|Snapshot Deletion|Snapshot Modification|Volume Creation|Volume Deletion|Volume Modification,false
+DET0309,Compromised software/update chain (installer/write → first-run/child → egress/signature anomaly),T1195.002,Linux|Windows|macOS,Driver Load|File Creation|File Metadata|Module Load|Network Connection Creation|Network Traffic Flow|Process Creation|Windows Registry Key Modification,false
+DET0310,Suspicious Addition to Local or Domain Groups,T1098.007,Linux|Windows|macOS,User Account Modification,true
+DET0311,Detection for Spoofing Tool UI across OS Platforms,T1685.003,Linux|Windows|macOS,Host Status|Process Creation|Service Creation,true
+DET0312,Detect Active Setup Persistence via StubPath Execution,T1547.014,Windows,Logon Session Metadata|Process Creation|Windows Registry Key Creation|Windows Registry Key Modification,true
+DET0313,Detection Strategy for HTML Smuggling via JavaScript Blob + Dynamic File Drop,T1027.006,Linux|Windows|macOS,File Creation|File Metadata|Network Traffic Content|Process Creation,false
+DET0314,Detection Strategy for Network Sniffing Across Platforms,T1040,IaaS|Linux|Network Devices|Windows|macOS,Cloud Service Modification|Command Execution|Network Traffic Content|Process Creation|Service Creation|User Account Authentication,true
+DET0315,Detect Persistence via Office Test Registry DLL Injection,T1137.002,Office Suite|Windows,Command Execution|File Creation|Module Load|Process Creation|Windows Registry Key Modification,true
+DET0316,Detection Strategy for Disk Content Wipe via Direct Access and Overwrite,T1561.001,Linux|Network Devices|Windows|macOS,Command Execution|Drive Access|Drive Modification|Driver Load|Process Creation|User Account Authentication|User Account Metadata,true
+DET0318,Detection Strategy for Exfiltration to Code Repository,T1567.001,ESXi|Linux|Windows|macOS,Command Execution|File Access|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0319,"Detection Strategy for T1136.003 - Cloud Account Creation across IaaS, IdP, SaaS, Office",T1136.003,IaaS|Identity Provider|Office Suite|SaaS,Group Modification|User Account Authentication|User Account Creation|User Account Modification,false
+DET0320,Detection of System Network Connections Discovery Across Platforms,T1049,ESXi|IaaS|Linux|Network Devices|Windows|macOS,Command Execution|Network Traffic Content|OS API Execution|Process Creation,false
+DET0321,Detection Strategy for Hidden Virtual Instance Execution,T1564.006,ESXi|Linux|Windows|macOS,Command Execution|File Creation|File Modification|Image Metadata|Process Creation|Service Creation|Windows Registry Key Modification,true
+DET0322,Detection Strategy for Junk Code Obfuscation with Suspicious Execution Patterns,T1027.016,Linux|Windows|macOS,File Creation|Process Access|Process Creation|Process Modification,false
+DET0323,Detection Strategy for T1542.002 Pre-OS Boot: Component Firmware,T1542.002,Linux|Windows|macOS,Driver Load|Firmware Modification,false
+DET0324,Detection Strategy for Polymorphic Code Mutation and Execution,T1027.014,Linux|Windows|macOS,File Creation|File Modification|Module Load|Process Access|Process Creation|Process Metadata|Process Modification,true
+DET0325,External Proxy Behavior via Outbound Relay to Intermediate Infrastructure,T1090.002,ESXi|Linux|Network Devices|Windows|macOS,Firewall Rule Modification|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0326,"Behavior-chain detection for T1132.002 Data Encoding: Non-Standard Encoding across Windows, Linux, macOS, ESXi",T1132.002,ESXi|Linux|Windows|macOS,Application Log Content|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation|Script Execution,false
+DET0327,Multi-event Detection Strategy for RDP-Based Remote Logins and Post-Access Activity,T1021.001,Windows,Logon Session Creation|Logon Session Metadata|Network Connection Creation|Process Creation,true
+DET0328,Detection of Malicious Profile Installation via CMSTP.exe,T1218.003,Windows,Command Execution|File Creation|Network Connection Creation|Process Access|Process Creation|Windows Registry Key Creation|Windows Registry Key Modification,false
+DET0329,Behavioral Detection for T1490 - Inhibit System Recovery,T1490,ESXi|IaaS|Linux|Network Devices|Windows,Cloud Storage Deletion|Command Execution|File Deletion|Process Creation|Service Metadata|Snapshot Deletion|Windows Registry Key Modification,false
+DET0330,Detection Strategy for T1546.016 - Event Triggered Execution via Installer Packages,T1546.016,Linux|Windows|macOS,File Creation|Process Creation,true
+DET0331,Detection Strategy for ListPlanting Injection on Windows,T1055.015,Windows,OS API Execution|Process Access|Process Creation|Process Modification,false
+DET0332,Detection Strategy for AutoHotKey & AutoIT Abuse,T1059.010,Windows,File Creation|Process Access|Process Creation,true
+DET0333,Cross-Platform Detection of Scheduled Task/Job Abuse via `at` Utility,T1053.002,Linux|Windows|macOS,Command Execution|File Modification|Process Creation|Scheduled Job Creation,true
+DET0334,Detection Strategy for T1525 – Implant Internal Image,T1525,Containers|IaaS,Image Creation|Image Modification|Instance Start,true
+DET0335,Detect Abuse of XPC Services (T1559.003),T1559.003,macOS,Named Pipe Metadata|Process Access|Process Creation,true
+DET0336,Detect Compromise of Host Software Binaries,T1554,ESXi|Linux|Windows|macOS,File Creation|File Modification|Module Load|Process Creation,true
+DET0337,Detection Strategy for Modify Cloud Compute Infrastructure: Revert Cloud Instance,T1578.004,IaaS,Instance Modification|Instance Start|Instance Stop,false
+DET0338,Behavioral Detection Strategy for Use Alternate Authentication Material (T1550),T1550,Containers|IaaS|Identity Provider|Linux|Office Suite|SaaS|Windows,Application Log Content|Logon Session Creation|Process Creation|User Account Authentication|User Account Metadata|Web Credential Usage,true
+DET0339,Detection Strategy for Weaken Encryption on Network Devices,T1600,Network Devices,File Modification|Module Load|Network Traffic Content,true
+DET0340,User Execution – Malicious Copy & Paste (browser/email → shell with obfuscated one-liner) – T1204.004,T1204.004,Linux|Windows|macOS,Command Execution|File Creation|Network Connection Creation|Network Traffic Content|Process Creation,true
+DET0341,Clipboard Data Access with Anomalous Context,T1115,Linux|Windows|macOS,Process Access|Process Creation,true
+DET0342,Detection of Suspicious Compiled HTML File Execution via hh.exe,T1218.001,Windows,File Creation|Module Load|Network Connection Creation|Process Creation,false
+DET0343,"Direct Network Flood Detection across IaaS, Linux, Windows, and macOS",T1498.001,IaaS|Linux|Windows|macOS,Host Status|Network Connection Creation|Network Traffic Flow|Process Creation,true
+DET0344,"Detection Strategy for Fileless Storage via Registry, WMI, and Shared Memory",T1027.011,Linux|Windows,File Creation|File Metadata|WMI Creation|Windows Registry Key Modification,false
+DET0345,Detection Strategy for Abuse Elevation Control Mechanism (T1548),T1548,IaaS|Identity Provider|Linux|Windows|macOS,File Metadata|Logon Session Metadata|OS API Execution|Process Creation|Process Metadata|User Account Modification|Windows Registry Key Modification,true
+DET0346,Detect Screen Capture via Commands and API Calls,T1113,Linux|Windows|macOS,Module Load|Process Creation,true
+DET0347,Detection Strategy for Masquerading via Legitimate Resource Name or Location,T1036.005,Containers|ESXi|Linux|Windows|macOS,File Access|File Creation|File Metadata|Image Metadata|Module Load|Process Creation|Process Metadata|Process Modification|Scheduled Job Creation|Service Metadata,true
+DET0348,Detection Strategy for Exfiltration Over C2 Channel,T1041,ESXi|Linux|Windows|macOS,File Access|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0349,Detection Strategy for Content Injection,T1659,Linux|Windows|macOS,Command Execution|File Creation|Network Traffic Content|Process Creation,false
+DET0350,Detecting Downgrade Attacks,T1689,Linux|Windows|macOS,Command Execution|Process Creation|Process Metadata|Windows Registry Key Modification,false
+DET0351,Unix-like File Permission Manipulation Behavioral Chain Detection Strategy,T1222.002,Linux|macOS,Command Execution|File Metadata|File Modification|Process Creation,true
+DET0352,Detection Strategy for T1550.003 - Pass the Ticket (Windows),T1550.003,Windows,Active Directory Credential Request|Logon Session Creation|Module Load|Process Access|User Account Authentication,false
+DET0353,Detection Strategy for Hidden User Accounts,T1564.002,Linux|Windows|macOS,Command Execution|File Modification|User Account Creation|User Account Metadata|Windows Registry Key Modification,false
+DET0354,"Behavior-chain detection for T1133 External Remote Services across Windows, Linux, macOS, Containers",T1133,Containers|Linux|Windows|macOS,Application Log Content|Logon Session Metadata|Network Connection Creation|Network Traffic Flow|User Account Authentication,true
+DET0355,Detection Strategy for Email Bombing,T1667,Linux|Office Suite|Windows|macOS,Application Log Content|File Creation,true
+DET0356,Endpoint DoS via OS Exhaustion Flood Detection Strategy,T1499.001,Linux|Windows|macOS,Host Status|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0357,Behavioral Detection of Internet Connection Discovery,T1016.001,ESXi|Linux|Windows|macOS,Command Execution|Network Connection Creation|Process Creation|Script Execution,true
+DET0358,Programmatic and Excessive Access to Confluence Documentation,T1213.001,SaaS,Application Log Content|Logon Session Creation|Network Traffic Content,false
+DET0359,"Multi-hop Proxy Behavior via Relay Node Chaining, Onion Routing, and Network Tunneling",T1090.003,ESXi|Linux|Network Devices|Windows|macOS,Firmware Modification|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0360,Behavioral Detection of Domain Group Discovery,T1069.002,Linux|Windows|macOS,Command Execution|Network Traffic Content|Process Creation,true
+DET0361,Detecting .NET COM Registration Abuse via Regsvcs/Regasm,T1218.009,Windows,Command Execution|File Creation|Module Load|Network Connection Creation|Process Creation|Windows Registry Key Creation|Windows Registry Key Modification,true
+DET0362,Detection Strategy for AppCert DLLs Persistence via Registry Injection,T1546.009,Windows,Module Load|Process Creation|Windows Registry Key Modification,true
+DET0363,Detection of Credential Dumping from LSASS Memory via Access and Dump Sequence,T1003.001,Windows,File Creation|Process Access|Process Creation|User Account Metadata|Windows Registry Key Modification,true
+DET0364,Behavioral Detection Strategy for WMI Execution Abuse on Windows,T1047,Windows,Network Connection Creation|Process Creation|WMI Creation,true
+DET0365,Detect Registry and Startup Folder Persistence (Windows),T1547.001,Windows,File Creation|Process Creation|Windows Registry Key Modification,true
+DET0366,Detection Strategy for Double File Extension Masquerading,T1036.007,Windows,File Creation|Process Creation,false
+DET0367,Detect Network Logon Script Abuse via Multi-Event Correlation on Windows,T1037.003,Windows,Network Share Access|Process Creation|Script Execution,false
+DET0368,Hardware Supply Chain Compromise Detection via Host Status & Boot Integrity Checks,T1195.003,Linux|Windows|macOS,Driver Load|File Metadata|Host Status|Module Load|Process Access,true
+DET0369,Detection Strategy for Event Triggered Execution via Trap (T1546.005),T1546.005,Linux|macOS,File Access|File Modification|Process Creation,true
+DET0370,Recursive Enumeration of Files and Directories Across Privilege Contexts,T1083,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Access|File Creation|Process Creation,true
+DET0371,Detection Strategy for Debugger Evasion (T1622),T1622,Linux|Windows|macOS,File Access|OS API Execution|Process Creation,false
+DET0372,Multi-Platform Detection Strategy for T1678 - Delay Execution,T1678,Linux|Windows|macOS,Module Load|Process Creation|Script Execution,true
+DET0373,Detection Strategy for Addition of Email Delegate Permissions,T1098.002,Office Suite|Windows,Application Log Content|Process Creation|User Account Modification,false
+DET0374,Detection Strategy for Serverless Execution (T1648),T1648,IaaS|Office Suite|SaaS,Application Log Content|Cloud Service Modification,true
+DET0375,Detection Strategy for T1546.017 - Udev Rules (Linux),T1546.017,Linux,Command Execution|File Modification|Process Creation,true
+DET0376,Behavioral Detection Strategy for Network Service Discovery Across Platforms,T1046,Containers|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0377,Detection of Kernel/User-Level Rootkit Behavior Across Platforms,T1014,Linux|Windows|macOS,Driver Load|File Creation|File Modification|Module Load|Process Creation|Service Creation,true
+DET0378,Behavioral Detection of Obfuscated Files or Information,T1027,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Creation|File Metadata|File Modification|Network Traffic Content|OS API Execution|Process Creation,false
+DET0379,Detect Evil Twin Wi-Fi Access Points on Network Devices,T1557.004,Network Devices,Application Log Content|Network Traffic Content|Network Traffic Flow,false
+DET0380,Detection of Local Data Collection Prior to Exfiltration,T1005,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Access|File Creation|Process Creation,false
+DET0381,Detect Access and Decryption of Group Policy Preference (GPP) Credentials in SYSVOL,T1552.006,Windows,File Creation|Network Share Access|Process Creation|Script Execution,false
+DET0382,Detection Strategy for Process Hollowing on Windows,T1055.012,Windows,OS API Execution|Process Access|Process Creation|Process Modification,true
+DET0383,Detection Strategy for Masquerading via Account Name Similarity,T1036.010,Containers|Identity Provider|Linux|Windows,User Account Creation|User Account Metadata|User Account Modification,true
+DET0384,Behavioral Detection of Unix Shell Execution,T1059.004,ESXi|Linux|Network Devices|macOS,Command Execution|Logon Session Creation|Network Connection Creation|Network Traffic Flow|Process Creation|Script Execution,true
+DET0385,Detect Access and Parsing of .bash_history Files for Credential Harvesting,T1552.003,Linux|macOS,File Access|File Creation|Process Creation|Process Metadata,false
+DET0386,"Cloud Account Enumeration via API, CLI, and Scripting Interfaces",T1087.004,IaaS|Identity Provider|Office Suite|SaaS,Application Log Content|Command Execution|User Account Authentication|User Account Metadata,false
+DET0387,"Detect ARP Cache Poisoning Across Linux, Windows, and macOS",T1557.002,Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow,false
+DET0388,Detection Strategy for T1548.002 – Bypass User Account Control (UAC),T1548.002,Windows,Logon Session Metadata|Module Load|Process Access|Process Creation|Windows Registry Key Modification,true
+DET0389,Behavioral Detection of DLL Injection via Windows API,T1055.001,Windows,Module Load|Named Pipe Metadata|Process Access|Process Creation,false
+DET0390,Linux Detection Strategy for T1547.013 - XDG Autostart Entries,T1547.013,Linux,File Access|File Creation|File Metadata|Logon Session Creation|Process Creation,false
+DET0391,Detection Strategy for Runtime Data Manipulation.,T1565.003,Linux|Windows|macOS,File Creation|File Metadata|File Modification|OS API Execution|Windows Registry Key Modification,true
+DET0392,Multi-Platform Software Discovery Behavior Chain,T1518,ESXi|IaaS|Linux|Windows|macOS,Application Log Content|Cloud Service Enumeration|Command Execution|Process Creation,true
+DET0393,Detection Strategy for Temporary Elevated Cloud Access Abuse (T1548.005),T1548.005,IaaS|Identity Provider|Office Suite,Application Log Content|User Account Authentication|User Account Metadata,false
+DET0394,Web Shell Detection via Server Behavior and File Execution Chains,T1505.003,Linux|Windows|macOS,File Creation|File Modification|Logon Session Creation|Network Traffic Content|Process Creation,false
+DET0395,macOS AuthorizationExecuteWithPrivileges Elevation Prompt Detection,T1548.004,macOS,OS API Execution|Process Creation|User Account Authentication,true
+DET0396,Detect Access to macOS Keychain for Credential Theft,T1555.001,macOS,File Access|OS API Execution|Process Creation,true
+DET0397,Automated Exfiltration Detection Strategy,T1020,Linux|Windows|macOS,Network Connection Creation|Process Creation|Scheduled Job Creation,false
+DET0398,"Detect Office Startup-Based Persistence via Macros, Forms, and Registry Hooks",T1137,Office Suite|Windows,Application Log Content|File Creation|Process Creation|User Account Modification|Windows Registry Key Modification,false
+DET0399,Detection Strategy for Scheduled Transfer and Recurrent Exfiltration Patterns,T1029,Linux|Windows|macOS,Network Connection Creation|Network Traffic Flow|Process Creation|Scheduled Job Metadata,true
+DET0400,Behavioral Detection of DNS Tunneling and Application Layer Abuse,T1071.004,ESXi|Linux|Network Devices|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0401,Detection Strategy for Launch Daemon Creation or Modification (macOS),T1543.004,macOS,File Creation|File Modification|Process Creation|Service Creation,false
+DET0402,Detection Strategy for Cloud Service Discovery,T1526,IaaS|Identity Provider|Office Suite|SaaS,Cloud Service Enumeration|Logon Session Creation|User Account Metadata,true
+DET0403,Detection Strategy for Traffic Duplication via Mirroring in IaaS and Network Devices,T1020.001,IaaS|Network Devices,Network Connection Creation|Network Traffic Flow,true
+DET0404,Detect Winlogon Helper DLL Abuse via Registry and Process Artifacts on Windows,T1547.004,Windows,Module Load|Process Creation|Windows Registry Key Access|Windows Registry Key Modification,true
+DET0405,Detection Strategy for LNK Icon Smuggling,T1027.012,Windows,File Metadata|Network Connection Creation|Process Creation,false
+DET0406,Detection Strategy for Extended Attributes Abuse,T1564.014,Linux|macOS,Command Execution|File Metadata,true
+DET0407,Detection of Local Account Abuse for Initial Access and Persistence,T1078.003,Linux|Windows|macOS,Logon Session Creation|Logon Session Metadata|User Account Authentication,true
+DET0408,Detection Strategy for Reflection Amplification DoS (T1498.002),T1498.002,IaaS|Linux|Windows|macOS,Command Execution|Firewall Rule Modification|Host Status|Network Connection Creation|Network Traffic Flow|Process Creation,true
+DET0409,Detection Strategy for T1550.002 - Pass the Hash (Windows),T1550.002,Windows,Active Directory Credential Request|Logon Session Creation|Network Connection Creation|Process Creation,true
+DET0410,Detection Strategy for Data from Network Shared Drive,T1039,Linux|Windows|macOS,Drive Access|File Access|File Creation|Network Share Access,true
+DET0411,Detection Strategy for Hide Infrastructure,T1665,ESXi|Linux|Network Devices|Windows|macOS,Domain Registration|Network Connection Creation|Network Traffic Content|Process Creation|Response Content|Response Metadata,false
+DET0412,Detect Access or Search for Unsecured Credentials Across Platforms,T1552,Containers|Identity Provider|Linux|Network Devices|SaaS|Windows|macOS,Application Log Content|Cloud Service Metadata|Command Execution|File Access|File Creation|Network Traffic Content|Process Creation|User Account Authentication|Windows Registry Key Modification,false
+DET0413,Abuse of Information Repositories for Data Collection,T1213,Linux|SaaS|Windows|macOS,Application Log Content|Cloud Service Modification|Cloud Storage Access|Command Execution|File Access|Network Connection Creation|Network Share Access|Process Creation,true
+DET0414,Detection of AppleScript-Based Execution on macOS,T1059.002,macOS,Process Creation,true
+DET0415,Application Exhaustion Flood Detection Across Platforms,T1499.003,IaaS|Linux|Windows|macOS,Application Log Content|Cloud Service Metadata|Host Status|Network Traffic Content|Process Creation,false
+DET0416,"Detection of File Transfer Protocol-Based C2 (FTP, FTPS, SMB, TFTP)",T1071.002,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0417,Detection Strategy for Power Settings Abuse,T1653,Linux|Windows|macOS,Command Execution|File Modification|Process Creation,false
+DET0418,Windows DACL Manipulation Behavioral Chain Detection Strategy,T1222.001,Windows,Active Directory Object Modification|Command Execution|File Creation|File Metadata|Process Creation|WMI Creation,true
+DET0419,Detection Strategy for Dynamic Resolution using Domain Generation Algorithms.,T1568.002,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0420,Detect User Activity Based Sandbox Evasion via Input & Artifact Probing,T1497.002,Linux|Windows|macOS,Command Execution|File Access|Logon Session Metadata|OS API Execution|Process Access|Process Creation,true
+DET0421,Detection Strategy for System Services Service Execution,T1569.002,Windows,Network Connection Creation|Process Creation|Service Creation|Windows Registry Key Modification,true
+DET0422,Detection Strategy for IFEO Injection on Windows,T1546.012,Windows,Process Access|Process Creation|Windows Registry Key Creation|Windows Registry Key Modification,false
+DET0423,Detection Strategy for Modify Cloud Compute Infrastructure: Create Snapshot,T1578.001,IaaS,Snapshot Creation|Snapshot Metadata,true
+DET0424,Detection Strategy for Disable or Modify Cloud Firewall,T1686.001,IaaS,Firewall Disable|Firewall Rule Modification,true
+DET0425,Suspicious Use of Web Services for C2,T1102,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow,false
+DET0426,Detection of Direct Volume Access for File System Evasion,T1006,Network Devices|Windows,Command Execution|Process Access|Process Creation,true
+DET0427,Detection Strategy for Hijack Execution Flow through Service Registry Premission Weakness.,T1574.011,Windows,Process Creation|Service Modification|Windows Registry Key Modification,true
+DET0428,Detection Strategy for Bind Mounts on Linux,T1564.013,Linux,File Creation|OS API Execution|Process Metadata,true
+DET0429,Detect Modification of macOS Startup Items,T1037.005,macOS,File Creation|Process Creation,true
+DET0430,Detect Credentials Access from Password Stores,T1555,IaaS|Linux|Windows|macOS,Cloud Service Enumeration|File Access|OS API Execution|Process Access|Process Creation,true
+DET0431,Detection Strategy for Email Spoofing,T1684.002,Linux|Office Suite|Windows|macOS,Application Log Content,true
+DET0432,Detection Strategy for NTFS File Attribute Abuse (ADS/EAs),T1564.004,Windows,File Creation|File Metadata|OS API Execution|Process Creation,false
+DET0433,Detecting Code Injection via mavinject.exe (App-V Injector),T1218.013,Windows,Command Execution|File Creation|Module Load|Network Connection Creation|Process Access|Process Creation,true
+DET0434,Detection of Launch Agent Creation or Modification on macOS,T1543.001,macOS,Command Execution|File Creation|File Modification|Service Creation,false
+DET0435,Detection Strategy for Hijack Execution Flow: Dynamic Linker Hijacking,T1574.006,Linux|macOS,File Creation|File Modification|Module Load|Process Creation|Process Metadata,false
+DET0436,Detection Strategy for Hijack Execution Flow through Services File Permissions Weakness.,T1574.010,Windows,File Creation|File Metadata|Process Creation|Service Creation,false
+DET0437,Detection of LSA Secrets Dumping via Registry and Memory Extraction,T1003.004,Windows,File Modification|Module Load|Process Access|Process Creation,false
+DET0438,Detect Archiving via Custom Method (T1560.003),T1560.003,Linux|Windows|macOS,Command Execution|File Creation|Process Access|Process Creation|Process Modification,false
+DET0439,Detection of Malware Relocation via Suspicious File Movement,T1070.010,Linux|Network Devices|Windows|macOS,Command Execution|File Creation|File Deletion|File Modification,false
+DET0440,Detecting PowerShell Execution via SyncAppvPublishingServer.vbs Proxy Abuse,T1216.002,Windows,Command Execution|Module Load|Process Access|Process Creation,false
+DET0441,Detection of Suspicious Scheduled Task Creation and Execution on Windows,T1053.005,Windows,File Creation|Process Creation|Scheduled Job Creation|Scheduled Job Modification|Windows Registry Key Modification,false
+DET0442,Detection Strategy for Subvert Trust Controls using SIP and Trust Provider Hijacking.,T1553.003,Windows,File Modification|Module Load|Windows Registry Key Modification,false
+DET0443,Detection Strategy for Masquerading via Breaking Process Trees,T1036.009,Linux|macOS,OS API Execution|Process Creation,false
+DET0444,Detection of Command and Control Over Application Layer Protocols,T1071,Linux|Network Devices|Windows|macOS,Command Execution|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0445,Detection of Proxy Infrastructure Setup and Traffic Bridging,T1090,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Firewall Rule Modification|Network Connection Creation|Network Traffic Flow|Process Creation,false
+DET0446,Credential Access via /etc/passwd and /etc/shadow Parsing,T1003.008,Linux,File Access|Process Creation,true
+DET0447,T1136.001 Detection Strategy - Local Account Creation Across Platforms,T1136.001,Containers|ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Modification|Process Creation|User Account Creation,true
+DET0448,Detection Strategy for VDSO Hijacking on Linux,T1055.014,Linux,Module Load|OS API Execution|Process Creation|Process Modification,true
+DET0449,Detection Strategy for Modify Cloud Compute Infrastructure: Create Cloud Instance,T1578.002,IaaS,Instance Creation|Instance Metadata|Instance Start,false
+DET0450,Detection Strategy for Kernel Modules and Extensions Autostart Execution,T1547.006,Linux|macOS,Command Execution|File Creation|File Modification|Kernel Module Load|Process Creation,false
+DET0451,Detection Strategy for PowerShell Profile Persistence via profile.ps1 Modification,T1546.013,Windows,Command Execution|File Creation|File Modification|Process Creation,false
+DET0452,"Detect Subversion of Trust Controls via Certificate, Registry, and Attribute Manipulation",T1553,Linux|Windows|macOS,Command Execution|File Creation|File Metadata|Process Creation|Windows Registry Key Modification,true
+DET0453,Detection Strategy for SNMP (MIB Dump) on Network Devices,T1602.001,Network Devices,File Modification|Network Connection Creation|Network Traffic Content,true
+DET0454,Detect Malicious Modification of Pluggable Authentication Modules (PAM),T1556.003,Linux|macOS,File Modification|Logon Session Creation|Process Creation,true
+DET0455,Abuse of PowerShell for Arbitrary Execution,T1059.001,Windows,Command Execution|Module Load|Process Creation|Process Metadata,true
+DET0456,Behavior-chain detection for T1134.002 Create Process with Token (Windows),T1134.002,Windows,Active Directory Object Modification|Logon Session Metadata|OS API Execution|Process Access|Process Creation,true
+DET0457,Detection of Non-Application Layer Protocols for C2,T1095,ESXi|Linux|Network Devices|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow,true
+DET0458,Detection of Trust Relationship Modifications in Domain or Tenant Policies,T1484.002,Identity Provider|Windows,Active Directory Object Modification|Application Log Content|Command Execution|Process Creation|User Account Modification,true
+DET0459,Detection Strategy for Build Image on Host,T1612,Containers,Image Creation|Network Connection Creation,true
+DET0460,Credential Stuffing Detection via Reused Breached Credentials Across Services,T1110.004,Containers|IaaS|Identity Provider|Linux|Network Devices|Office Suite|SaaS|Windows|macOS,User Account Authentication,true
+DET0461,Detection Strategy for Hidden File System Abuse,T1564.005,Linux|Windows|macOS,Command Execution|File Modification|Firmware Modification|Process Creation|Windows Registry Key Modification,false
+DET0462,Detect LLMNR/NBT-NS Poisoning and SMB Relay on Windows,T1557.001,Windows,Network Traffic Content|Network Traffic Flow|Service Creation|Windows Registry Key Modification,false
+DET0463,Brute Force Authentication Failures with Multi-Platform Log Correlation,T1110,Identity Provider|Linux|SaaS|Windows|macOS,User Account Authentication,true
+DET0464,Behavioral Detection of Wi-Fi Discovery Activity,T1016.002,Linux|Windows|macOS,Command Execution|File Access|Process Creation,true
+DET0465,Detection of Default Account Abuse Across Platforms,T1078.001,ESXi|Identity Provider|Linux|Network Devices|Windows,Logon Session Creation|Logon Session Metadata|User Account Authentication,true
+DET0466,Detection of Script-Based Proxy Execution via Signed Microsoft Utilities,T1216,Windows,Command Execution|File Creation|Module Load|Process Access|Process Creation,true
+DET0467,Detection Strategy for TLS Callback Injection via PE Memory Modification and Hollowing,T1055.005,Windows,Module Load|OS API Execution|Process Access|Process Modification,false
+DET0468,"Detect DHCP Spoofing Across Linux, Windows, and macOS",T1557.003,Linux|Windows|macOS,Application Log Content|Network Traffic Content|Network Traffic Flow,false
+DET0469,Detection Strategy for Patch System Image on Network Devices,T1601.001,Network Devices,Command Execution|File Modification|Firmware Modification,false
+DET0470,"Detecting Protocol or Service Impersonation via Anomalous TLS, HTTP Header, and Port Mismatch Correlation",T1001.003,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Process Creation|Process Metadata,true
+DET0471,Detection of Tainted Content Written to Shared Storage,T1080,Linux|Office Suite|SaaS|Windows|macOS,File Creation|File Modification|Network Share Access,true
+DET0472,Detect Malicious Password Filter DLL Registration,T1556.002,Windows,File Creation|Module Load|Windows Registry Key Modification,true
+DET0473,Detect persistent or elevated container services via container runtime or cluster manipulation,T1543.005,Containers,Container Creation|Pod Creation|Process Creation|Service Creation,false
+DET0474,Environmental Keying Discovery-to-Decryption Behavioral Chain Detection Strategy,T1480.001,Linux|Windows|macOS,Command Execution|File Access|Logon Session Creation|Module Load|Network Connection Creation|Process Access|Process Creation|WMI Creation,true
+DET0475,Detection Strategy for T1218.011 Rundll32 Abuse,T1218.011,Windows,File Creation|Module Load|Network Connection Creation|Process Creation,true
+DET0476,Email Collection via Local Email Access and Auto-Forwarding Behavior,T1114,Linux|Office Suite|Windows|macOS,Application Log Content|Command Execution|File Access|Logon Session Creation|Network Connection Creation|Network Share Access|Process Creation,false
+DET0477,Behavioral Detection of WinRM-Based Remote Access,T1021.006,Windows,Logon Session Creation|Network Traffic Flow|Process Creation|Service Metadata,false
+DET0478,User Execution – multi-surface behavior chain (documents/links → helper/unpacker → LOLBIN/child → egress),T1204,Containers|IaaS|Linux|Windows|macOS,Application Log Content|Container Creation|Container Start|File Access|File Creation|File Modification|Instance Creation|Instance Start|Network Connection Creation|Network Traffic Content|Process Creation,false
+DET0479,Detection Strategy for Hijack Execution Flow using the Windows COR_PROFILER.,T1574.012,Windows,File Creation|Module Load|Process Creation|Windows Registry Key Modification,true
+DET0480,Detection of Credential Harvesting via Web Portal Modification,T1056.003,Linux|Windows|macOS,File Creation|File Modification|Network Traffic Content,false
+DET0481,Windows COM Hijacking Detection via Registry and DLL Load Correlation,T1546.015,Windows,Module Load|Process Creation|Windows Registry Key Modification,true
+DET0482,Behavior-chain detection for T1134.001 Access Token Manipulation: Token Impersonation/Theft on Windows,T1134.001,Windows,OS API Execution|Process Access|Process Creation,false
+DET0483,Detection of System Service Discovery Commands Across OS Platforms,T1007,Linux|Windows|macOS,Command Execution|Process Creation,false
+DET0484,Multi-Platform Cloud Storage Exfiltration Behavior Chain,T1530,IaaS|Office Suite|SaaS,Cloud Storage Access|Network Traffic Content|User Account Authentication|User Account Metadata,true
+DET0485,Detection Strategy for Dynamic Resolution using Fast Flux DNS,T1568.001,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Flow|Process Creation,false
+DET0486,Detecting Odbcconf Proxy Execution of Malicious DLLs,T1218.008,Windows,Module Load|Network Connection Creation|Process Creation,false
+DET0487,Distributed Password Spraying via Authentication Failures Across Multiple Accounts,T1110.003,Containers|Identity Provider|Linux|Network Devices|Office Suite|SaaS|Windows|macOS,User Account Authentication,true
+DET0488,Detect abuse of Trusted Relationships (third-party and delegated admin access),T1199,IaaS|Identity Provider|Linux|Office Suite|SaaS|Windows|macOS,Application Log Content|Logon Session Creation|Logon Session Metadata|Network Connection Creation|Network Traffic Content,false
+DET0489,Behavior-chain detection for T1134.004 Access Token Manipulation: Parent PID Spoofing (Windows),T1134.004,Windows,OS API Execution|Process Creation|Process Metadata,false
+DET0490,Detection Strategy for Container and Resource Discovery,T1613,Containers,Container Enumeration|Pod Enumeration,false
+DET0491,Peripheral Device Enumeration via System Utilities and API Calls,T1120,Linux|Windows|macOS,Drive Access|File Access|Process Access|Process Creation,true
+DET0492,Detection Strategy for Modify Cloud Compute Infrastructure: Modify Cloud Compute Configurations,T1578.005,IaaS,Cloud Service Modification,true
+DET0493,Detect Abuse of Inter-Process Communication (T1559),T1559,Linux|Windows|macOS,File Access|Named Pipe Metadata|Process Access|Process Creation|Script Execution,false
+DET0494,Detection Strategy for Weaken Encryption: Disable Crypto Hardware on Network Devices,T1600.002,Network Devices,Command Execution|File Modification|Network Traffic Content,true
+DET0495,Detection Strategy for Financial Theft,T1657,Linux|Office Suite|SaaS|Windows|macOS,Application Log Content|Command Execution|File Modification|Logon Session Creation|Process Creation,true
+DET0496,Behavior-Chain Detection for Remote Access Tools (Tool-Agnostic),T1219,Linux|Windows|macOS,File Creation|Network Connection Creation|Process Creation|Service Creation|Windows Registry Key Creation|Windows Registry Key Modification,true
+DET0497,Detection of Defense Impairment through Disabled or Modified Tools across OS Platforms.,T1685,Containers|ESXi|IaaS|Linux|Network Devices|Windows|macOS,Cloud Service Modification|Command Execution|Host Status|Process Creation|Process Termination|Service Creation|Service Metadata|Service Modification|Windows Registry Key Modification,true
+DET0498,Behavior‑chain detection for T1134.003 Make and Impersonate Token (Windows),T1134.003,Windows,Logon Session Metadata|OS API Execution|Process Creation,true
+DET0499,Behavioral Detection of Fallback or Alternate C2 Channels,T1008,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Flow,true
+DET0500,Detecting Abnormal SharePoint Data Mining by Privileged or Rare Users,T1213.002,Windows,Application Log Content|Cloud Service Metadata|Logon Session Creation,false
+DET0501,Detection Strategy for Compile After Delivery - Source Code to Executable Transformation,T1027.004,Linux|Windows|macOS,File Creation|Network Connection Creation|Process Creation,false
+DET0502,Detection Strategy for Hidden Artifacts Across Platforms,T1564,ESXi|Linux|Office Suite|Windows|macOS,Application Log Content|Command Execution|File Creation|File Metadata|Process Creation|Windows Registry Key Modification,true
+DET0503,Behavioral Detection Strategy for Exfiltration Over Symmetric Encrypted Non-C2 Protocol,T1048.001,ESXi|Linux|Windows|macOS,Command Execution|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0504,Detect Abuse of Dynamic Data Exchange (T1559.002),T1559.002,Windows,Module Load|Process Creation|Windows Registry Key Access,false
+DET0505,Detection Strategy for Command Obfuscation,T1027.010,Linux|Windows|macOS,Command Execution|Process Creation,false
+DET0506,Detecting Mshta-based Proxy Execution via Suspicious HTA or Script Invocation,T1218.005,Windows,File Creation|Network Connection Creation|Process Creation,true
+DET0507,"Detect browser session hijacking via privilege, handle access, and remote thread into browsers",T1185,Windows,Logon Session Creation|Logon Session Metadata|Module Load|Network Connection Creation|Process Access|Process Modification|User Account Metadata,true
+DET0508,Behavioral Detection of Process Injection Across Platforms,T1055,Linux|Windows|macOS,File Access|Module Load|OS API Execution|Process Access|Process Creation|Process Metadata|Process Modification,false
+DET0509,"Detection of Web Session Cookie Theft via File, Memory, and Network Artifacts",T1539,Linux|Office Suite|SaaS|Windows|macOS,Application Log Content|File Access|File Modification|Logon Session Creation|Process Access|Process Creation|User Account Authentication,true
+DET0510,Detection Strategy for SVG Smuggling with Script Execution and Delivery Behavior,T1027.017,Linux|Windows|macOS,File Creation|File Modification|Network Connection Creation|Network Traffic Content|Process Creation,false
+DET0511,Detection of Data Access and Collection from Removable Media,T1025,Linux|Windows|macOS,Drive Creation|File Access|Process Creation,true
+DET0512,Detection of Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,T1048.002,ESXi|Linux|Windows|macOS,Command Execution|File Access|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0513,Detection of Cached Domain Credential Dumping via Local Hash Cache Access,T1003.005,Linux|Windows,File Access|Process Access|Process Creation,false
+DET0514,Detection Strategy for Exploitation for Privilege Escalation,T1068,Containers|Linux|Windows|macOS,Container Enumeration|Driver Load|Logon Session Creation|Logon Session Metadata|Module Load|Process Access|Process Creation,false
+DET0515,Detection Strategy for T1528 - Steal Application Access Token,T1528,Containers|IaaS|Identity Provider|Office Suite|SaaS,Application Log Content|Cloud Service Enumeration|Cloud Service Modification|Cloud Storage Access|File Access|User Account Authentication,true
+DET0516,Behavioral Detection of Command and Scripting Interpreter Abuse,T1059,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Process Creation|User Account Authentication,true
+DET0517,Detection Strategy for Hijack Execution Flow through the AppDomainManager on Windows.,T1574.014,Windows,File Creation|Module Load|Process Creation,false
+DET0518,Behavioral Detection of T1498 – Network Denial of Service Across Platforms,T1498,Linux|Windows,Network Connection Creation|Network Traffic Flow|Process Creation,false
+DET0519,Detect Persistence via Office Template Macro Injection or Registry Hijack,T1137.001,Office Suite|Windows,Command Execution|File Creation|File Metadata|Process Creation|Windows Registry Key Modification,false
+DET0520,Behavioral Detection of Log File Clearing on Linux and macOS,T1685.006,Linux|macOS,File Deletion|File Modification|Process Creation,true
+DET0521,Behavioral Detection of Spoofed GUI Credential Prompts,T1056.002,Linux|Windows|macOS,Command Execution|Process Creation|Script Execution,true
+DET0522,Detect Kerberos Ticket Theft or Forgery (T1558),T1558,Linux|Windows|macOS,Active Directory Credential Request|File Access|Logon Session Metadata|Process Access,false
+DET0523,Detect Code Signing Policy Modification (Windows & macOS),T1553.006,Windows|macOS,Command Execution|Process Creation|Windows Registry Key Modification,true
+DET0524,Traffic Signaling (Port-knock / magic-packet → firewall or service activation) – T1205,T1205,Linux|Network Devices|Windows|macOS,Command Execution|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0525,System Discovery via Native and Remote Utilities,T1082,ESXi|IaaS|Linux|Network Devices|Windows|macOS,Command Execution|Instance Enumeration|Process Creation|Windows Registry Key Modification,true
+DET0526,Detect Archiving and Encryption of Collected Data (T1560),T1560,Linux|Windows|macOS,Command Execution|File Creation|Module Load|Process Creation,false
+DET0527,Right-to-Left Override Masquerading Detection via Filename and Execution Context,T1036.002,Linux|Windows|macOS,Command Execution|File Access|File Metadata|Process Creation,false
+DET0528,Detecting Remote Script Proxy Execution via PubPrn.vbs,T1216.001,Windows,Command Execution|Module Load|Network Connection Creation|Process Creation,false
+DET0529,Behavioral Detection of Native API Invocation via Unusual DLL Loads and Direct Syscalls,T1106,Linux|Windows|macOS,Module Load|Process Access|Process Creation,false
+DET0530,Multi-Event Detection for SMB Admin Share Lateral Movement,T1021.002,Windows,Logon Session Creation|Network Connection Creation|Process Creation,true
+DET0531,Detection Strategy for Additional Cloud Credentials in IaaS/IdP/SaaS,T1098.001,IaaS|Identity Provider|SaaS,Active Directory Object Creation|Active Directory Object Modification|User Account Modification,true
+DET0532,Detection of Event Log Clearing on Windows via Behavioral Chain,T1685.005,Windows,Application Log Content|File Deletion|Process Creation,false
+DET0533,Detection Strategy for Poisoned Pipeline Execution via SaaS CI/CD Workflows,T1677,SaaS,Cloud Service Metadata|Cloud Service Modification|Cloud Storage Access|Command Execution|File Metadata,false
+DET0534,TCC Database Manipulation via Launchctl and Unprotected SIP,T1548.006,macOS,Command Execution|File Modification|Host Status|Process Creation,true
+DET0535,Detect Abuse of vSphere Installation Bundles (VIBs) for Persistent Access,T1505.006,ESXi,Application Log Content|Command Execution|File Modification,false
+DET0536,Detection Strategy for Wi-Fi Networks,T1669,Linux|Network Devices|Windows|macOS,Firewall Rule Modification|Network Connection Creation|Network Traffic Content|Network Traffic Flow|User Account Authentication,false
+DET0537,Behavioral detection for Supply Chain Compromise (package/update tamper → install → first-run),T1195,Linux|Windows|macOS,File Creation|File Metadata|File Modification|Module Load|Network Traffic Flow|Process Creation|Process Modification,true
+DET0538,Detection Strategy for Protocol Tunneling accross OS platforms.,T1572,ESXi|Linux|Windows|macOS,Application Log Content|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0539,Detection Strategy for Cloud Application Integration,T1671,Office Suite|SaaS,Active Directory Object Modification|Application Log Content|Cloud Service Modification,true
+DET0540,Multi-Platform Behavioral Detection for Compute Hijacking,T1496.001,Containers|IaaS|Linux|Windows|macOS,Container Creation|Host Status|Instance Start|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation|Scheduled Job Creation,false
+DET0541,Detection Strategy for /proc Memory Injection on Linux,T1055.009,Linux,File Access|File Modification|OS API Execution,false
+DET0542,Registry and LSASS Monitoring for Security Support Provider Abuse,T1547.005,Windows,Module Load|Process Creation|Windows Registry Key Modification,false
+DET0543,Detection Strategy for Encrypted Channel via Asymmetric Cryptography across OS Platforms,T1573.002,ESXi|Linux|Network Devices|Windows|macOS,Application Log Content|Module Load|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0544,Detection Strategy for Process Doppelgänging on Windows,T1055.013,Windows,File Creation|OS API Execution|Process Access|Process Creation,true
+DET0545,Detection Strategy for Cloud Administration Command,T1651,IaaS,Command Execution|Process Creation|Script Execution,false
+DET0546,Detection of Abused or Compromised Cloud Accounts for Access and Persistence,T1078.004,IaaS|Identity Provider|Office Suite|SaaS,Logon Session Creation|Logon Session Metadata|User Account Authentication,true
+DET0547,Detection Strategy for T1505 - Server Software Component,T1505,ESXi|Linux|Windows|macOS,Application Log Content|Command Execution|Network Traffic Content|Network Traffic Flow|Process Creation|Scheduled Job Creation,false
+DET0548,Detection Strategy for Exfiltration Over Web Service,T1567,ESXi|Linux|SaaS|Windows|macOS,Application Log Content|Command Execution|File Access|File Creation|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,true
+DET0549,Detect Suspicious Access to Private Key Files and Export Attempts Across Platforms,T1552.004,Linux|Network Devices|Windows|macOS,Command Execution|File Access|File Creation|Network Share Access|Process Creation,false
+DET0550,Detecting Suspicious Access to CRM Data in SaaS Environments,T1213.004,SaaS,Application Log Content|Logon Session Creation,false
+DET0551,Password Guessing via Multi-Source Authentication Failure Correlation,T1110.001,Identity Provider|Linux|Network Devices|SaaS|Windows|macOS,User Account Authentication,false
+DET0552,Detection of Windows Service Creation or Modification,T1543.003,Windows,Driver Load|Process Creation|Service Creation|Windows Registry Key Modification,true
+DET0553,Detection Strategy for Obfuscated Files or Information: Binary Padding,T1027.001,Linux|Windows|macOS,File Access|File Creation|Process Creation,false
+DET0554,Detection of Bluetooth-Based Data Exfiltration,T1011.001,Linux|Windows|macOS,Command Execution|File Access|File Creation|Network Connection Creation|Process Creation,true
+DET0555,Detection Strategy for Event Triggered Execution via emond on macOS,T1546.014,macOS,Command Execution|File Creation|File Modification|Process Creation,true
+DET0556,Behavior-chain detection strategy for T1127.001 Trusted Developer Utilities Proxy Execution: MSBuild (Windows),T1127.001,Windows,File Creation|Module Load|Network Connection Creation|Process Access|Process Creation|Process Metadata|Process Modification|Script Execution,true
+DET0557,Detection Strategy for Event Triggered Execution: AppInit DLLs (Windows),T1546.010,Windows,Module Load|Process Creation|Windows Registry Key Modification,false
+DET0558,Detection Strategy for ESXi Hypervisor CLI Abuse,T1059.012,ESXi,Command Execution|User Account Authentication,false
+DET0559,Multi-Platform Shutdown or Reboot Detection via Execution and Host Status Events,T1529,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Host Status|Process Creation,false
+DET0560,Detection of Valid Account Abuse Across Platforms,T1078,Containers|Identity Provider|Linux|Windows|macOS,Logon Session Creation|Logon Session Metadata|Process Creation|User Account Authentication,true
+DET0561,Detect malicious IDE extension install/usage and IDE tunneling,T1176.002,Linux|Windows|macOS,File Creation|Network Connection Creation|Network Traffic Flow|Process Creation,false
+DET0562,Multi-Platform Execution Guardrails Environmental Validation Detection Strategy,T1480,ESXi|Linux|Windows|macOS,Command Execution|File Access|File Creation|Logon Session Creation|Module Load|Network Connection Creation|Process Creation|Process Modification|User Account Authentication|WMI Creation|Windows Registry Key Modification,true
+DET0563,Detection Strategy for Defense Impairment via Prevent Command History Logging across OS platforms.,T1690,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|Process Creation,true
+DET0564,Detection Strategy for Hijack Execution Flow using Path Interception by Search Order Hijacking,T1574.008,Windows,File Creation|File Metadata|Process Creation,true
+DET0565,Detection Strategy for System Language Discovery,T1614.001,Linux|Windows|macOS,Command Execution|OS API Execution|Process Creation|Windows Registry Key Access,true
+DET0566,Template Injection Detection - Windows,T1221,Windows,Network Connection Creation|Process Creation,true
+DET0567,Detecting Unauthorized Collection from Messaging Applications in SaaS and Office Environments,T1213.005,Office Suite|SaaS,Application Log Content|Logon Session Creation,true
+DET0568,Detection Strategy for Input Injection,T1674,Linux|Windows|macOS,Command Execution|Drive Creation|Process Creation|Script Execution,false
+DET0569,Detection Strategy for Downgrade System Image on Network Devices,T1601.002,Network Devices,Command Execution|File Metadata|File Modification,false
+DET0570,Detection Strategy for Exfiltration to Cloud Storage,T1567.002,ESXi|Linux|Windows|macOS,Command Execution|File Access|Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0571,Detection of System Process Creation or Modification Across Platforms,T1543,Containers|Linux|Windows|macOS,Command Execution|Container Creation|File Modification|Process Creation|Service Creation|Windows Registry Key Modification,true
+DET0572,Suspicious RoleBinding or ClusterRoleBinding Assignment in Kubernetes,T1098.006,Containers,User Account Modification,true
+DET0573,Cross-Platform Detection of Data Transfer to Cloud Account,T1537,IaaS|Office Suite|SaaS,Application Log Content|Cloud Storage Metadata|Cloud Storage Modification|Network Traffic Content|Snapshot Creation|Snapshot Metadata|Snapshot Modification,false
+DET0574,Detection Strategy for Remote System Enumeration Behavior,T1018,ESXi|Linux|Network Devices|Windows|macOS,Command Execution|File Access|Network Connection Creation|Process Creation,true
+DET0575,Detection Strategy for Netsh Helper DLL Persistence via Registry and Child Process Monitoring (Windows),T1546.007,Windows,Module Load|Process Creation|Windows Registry Key Modification,false
+DET0576,Email Forwarding Rule Abuse Detection Across Platforms,T1114.003,Linux|Office Suite|Windows|macOS,Application Log Content|Cloud Service Metadata|Command Execution|File Modification|Process Creation,true
+DET0577,Detection Strategy for Hijack Execution Flow through the KernelCallbackTable on Windows.,T1574.013,Windows,OS API Execution|Process Access|Process Creation,true
+DET0578,Detection Strategy for Cloud Storage Object Discovery,T1619,IaaS,Cloud Storage Access|Cloud Storage Enumeration,false
+DET0579,Detection Strategy for Device Driver Discovery,T1652,Linux|Windows|macOS,Command Execution|File Access|Process Creation|Windows Registry Key Modification,false
+DET0580,Detect Network Provider DLL Registration and Credential Capture,T1556.008,Windows,File Creation|Module Load|Process Access|Windows Registry Key Modification,true
+DET0581,Detect One-Way Web Service Command Channels,T1102.003,ESXi|Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0582,Detection Strategy for T1542.005 Pre-OS Boot: TFTP Boot,T1542.005,Network Devices,Command Execution|Firmware Modification|Network Connection Creation,true
+DET0583,Detection Strategy for T1136 - Create Account across platforms,T1136,IaaS|Identity Provider|Linux|Windows|macOS,Command Execution|File Modification|Process Creation|User Account Creation|User Account Modification,false
+DET0584,Detection Strategy for Resource Forking on macOS,T1564.009,macOS,Command Execution|File Metadata|Process Creation,true
+DET0585,Behavior-chain detection strategy for T1127.003 Trusted Developer Utilities Proxy Execution: JamPlus (Windows),T1127.003,Windows,File Creation|Network Connection Creation|Process Creation|Process Metadata,true
+DET0586,Detection of NTDS.dit Credential Dumping from Domain Controllers,T1003.003,Windows,File Creation|File Modification|Process Creation|Volume Creation,false
+DET0587,Enumeration of User or Account Information Across Platforms,T1087,ESXi|IaaS|Identity Provider|Linux|Office Suite|SaaS|Windows|macOS,Cloud Service Enumeration|Command Execution|File Access|Group Enumeration|Process Creation|Script Execution|User Account Metadata,true
+DET0588,Detection of Remote Service Session Hijacking for RDP.,T1563.002,Windows,Logon Session Creation|Network Connection Creation|Process Creation|Service Creation,false
+DET0589,Detect Modification of Authentication Process via Reversible Encryption,T1556.005,Windows,Active Directory Object Modification|Command Execution|Process Creation,false
+DET0590,Behavioral Detection of External Website Defacement across Platforms,T1491.002,IaaS|Linux|Windows|macOS,Cloud Storage Access|Cloud Storage Enumeration|File Creation|File Modification|Logon Session Metadata|Network Traffic Content|Process Creation,true
+DET0591,Cross-Platform Behavioral Detection of File Timestomping via Metadata Tampering,T1070.006,ESXi|Linux|Windows|macOS,Command Execution|File Access|File Metadata|File Modification|OS API Execution|Process Creation,true
+DET0592,Detection Strategy for Data from Configuration Repository on Network Devices,T1602,Network Devices,Network Connection Creation|Network Traffic Content,true
+DET0593,Detecting OS Credential Dumping via /proc Filesystem Access on Linux,T1003.007,Linux,File Access|File Modification|Process Access|Process Creation,true
+DET0594,Detection of Unauthorized DCSync Operations via Replication API Abuse,T1003.006,Windows,Active Directory Object Access|Active Directory Object Deletion|Network Traffic Content,true
+DET0595,Detection Strategy for Exploitation for Stealth,T1211,IaaS|Linux|SaaS|Windows|macOS,Application Log Content|Module Load|Process Creation,true
+DET0596,Behavioral Detection of Remote SSH Logins Followed by Post-Login Execution,T1021.004,ESXi|Linux|macOS,Command Execution|Logon Session Creation|Logon Session Metadata|Network Traffic Content|Network Traffic Flow|Process Creation,false
+DET0597,Detect Unauthorized Access to Password Managers,T1555.005,Linux|Windows|macOS,File Access|File Metadata|Process Access|Process Creation,false
+DET0805,Detection of Code Repositories,T1593.003,PRE,,true
+DET0806,Detection of Determine Physical Locations,T1591.001,PRE,,true
+DET0807,Detection of Identify Roles,T1591.004,PRE,,true
+DET0808,Detection of Vulnerabilities,T1588.006,PRE,,false
+DET0809,Detection of CDNs,T1596.004,PRE,,false
+DET0810,Detection of Search Victim-Owned Websites,T1594,PRE,Application Log Content,true
+DET0811,Detection of Search Engines,T1593.002,PRE,,true
+DET0812,Detection of Social Media,T1593.001,PRE,,true
+DET0813,Detection of Credentials,T1589.001,PRE,,true
+DET0814,Detection of Email Addresses,T1589.002,PRE,Network Traffic Content,false
+DET0815,Detection of IP Addresses,T1590.005,PRE,,false
+DET0816,Detection of Threat Intel Vendors,T1597.001,PRE,,true
+DET0817,Detection of Scanning IP Blocks,T1595.001,PRE,Network Traffic Content|Network Traffic Flow,true
+DET0818,Detection of Firmware,T1592.003,PRE,,true
+DET0819,Detection of Network Topology,T1590.004,PRE,,false
+DET0820,Detection of Client Configurations,T1592.004,PRE,Response Content,true
+DET0821,Detection of Spearphishing Service,T1598.001,PRE,Application Log Content|Network Traffic Content|Network Traffic Flow,true
+DET0822,Detection of Search Closed Sources,T1597,PRE,,true
+DET0823,Detection of Phishing for Information,T1598,PRE,Application Log Content|Network Traffic Content|Network Traffic Flow,true
+DET0824,Detection of Upload Malware,T1608.001,PRE,Response Content,true
+DET0825,Detection of Drive-by Target,T1608.004,PRE,Response Content,true
+DET0826,Detection of Gather Victim Host Information,T1592,PRE,Response Content,true
+DET0827,Detection of Exploits,T1588.005,PRE,,false
+DET0828,Detection of Network Trust Dependencies,T1590.003,PRE,,false
+DET0829,Detection of Serverless,T1583.007,PRE,Response Content,true
+DET0830,Detection of Active Scanning,T1595,PRE,Network Traffic Content|Network Traffic Flow,false
+DET0831,Detection of Digital Certificates,T1596.003,PRE,,true
+DET0832,Detection of WHOIS,T1596.002,PRE,,false
+DET0833,Detection of Code Signing Certificates,T1587.002,PRE,Malware Metadata,true
+DET0834,Detection of Upload Tool,T1608.002,PRE,Response Content,true
+DET0835,Detection of Email Accounts,T1585.002,PRE,,true
+DET0836,Detection of Malvertising,T1583.008,PRE,Response Content,true
+DET0837,Detection of Botnet,T1583.005,PRE,,true
+DET0838,Detection of Virtual Private Server,T1583.003,PRE,Response Content|Response Metadata,false
+DET0839,Detection of Stage Capabilities,T1608,PRE,Response Content,true
+DET0840,Detection of Install Digital Certificate,T1608.003,PRE,Response Content,false
+DET0841,Detection of Gather Victim Identity Information,T1589,PRE,Network Traffic Content,true
+DET0842,Detection of Artificial Intelligence,T1588.007,PRE,,false
+DET0843,Detection of DNS,T1590.002,PRE,,false
+DET0844,Detection of Digital Certificates,T1587.003,PRE,Response Content,true
+DET0845,Detection of Malware,T1588.001,PRE,Malware Content|Malware Metadata,false
+DET0846,Detection of Cloud Accounts,T1585.003,PRE,,true
+DET0847,Detection of Domain Properties,T1590.001,PRE,,false
+DET0848,Detection of Digital Certificates,T1588.004,PRE,Certificate Registration|Response Content,false
+DET0849,Detection of Identify Business Tempo,T1591.003,PRE,,false
+DET0850,Detection of Obtain Capabilities,T1588,PRE,Certificate Registration|Malware Content|Malware Metadata|Response Content,false
+DET0851,Detection of Social Media Accounts,T1585.001,PRE,Network Traffic Content|Social Media,false
+DET0852,Detection of Tool,T1588.002,PRE,Malware Metadata,true
+DET0853,Detection of Develop Capabilities,T1587,PRE,Malware Content|Malware Metadata|Response Content,true
+DET0854,Detection of Virtual Private Server,T1584.003,PRE,Response Content|Response Metadata,false
+DET0855,Detection of Business Relationships,T1591.002,PRE,,true
+DET0856,Detection of Search Open Websites/Domains,T1593,PRE,,true
+DET0857,Detection of Employee Names,T1589.003,PRE,,true
+DET0858,Detection of Scan Databases,T1596.005,PRE,,false
+DET0859,Detection of Network Devices,T1584.008,PRE,Response Content,true
+DET0860,Detection of Search Open Technical Databases,T1596,PRE,,true
+DET0861,Detection of Email Accounts,T1586.002,PRE,,true
+DET0862,Detection of DNS Server,T1583.002,PRE,,true
+DET0863,Detection of Domains,T1584.001,PRE,Active DNS|Domain Registration|Passive DNS,true
+DET0864,Detection of Serverless,T1584.007,PRE,Response Content,false
+DET0865,Detection of Spearphishing Attachment,T1598.002,PRE,Application Log Content|Network Traffic Content|Network Traffic Flow,true
+DET0866,Detection of Search Threat Vendor Data,T1681,PRE,,true
+DET0867,Detection of Vulnerability Scanning,T1595.002,PRE,Network Traffic Content|Network Traffic Flow,true
+DET0868,Detection of Wordlist Scanning,T1595.003,PRE,Network Traffic Content,true
+DET0869,Detection of Gather Victim Network Information,T1590,PRE,,true
+DET0870,Detection of Social Media Accounts,T1586.001,PRE,Network Traffic Content|Social Media,true
+DET0871,Detection of Server,T1583.004,PRE,Response Content|Response Metadata,false
+DET0872,Detection of Malware,T1587.001,PRE,Malware Content|Malware Metadata,false
+DET0873,Detection of Establish Accounts,T1585,PRE,Network Traffic Content|Social Media,false
+DET0874,Detection of Server,T1584.004,PRE,Response Content|Response Metadata,false
+DET0875,Detection of Code Signing Certificates,T1588.003,PRE,Malware Metadata,false
+DET0876,Detection of Compromise Accounts,T1586,PRE,Network Traffic Content|Social Media,true
+DET0877,Detection of DNS/Passive DNS,T1596.001,PRE,,true
+DET0878,Detection of Spearphishing Link,T1598.003,PRE,Application Log Content|Network Traffic Content|Network Traffic Flow,false
+DET0879,Detection of Cloud Accounts,T1586.003,PRE,,false
+DET0880,Detection of Purchase Technical Data,T1597.002,PRE,,true
+DET0881,Detection of SEO Poisoning,T1608.006,PRE,Response Content,false
+DET0882,Detection of Web Services,T1584.006,PRE,Response Content,true
+DET0883,Detection of Botnet,T1584.005,PRE,,false
+DET0884,Detection of Acquire Access,T1650,PRE,,true
+DET0885,Detection of Compromise Infrastructure,T1584,PRE,Active DNS|Domain Registration|Passive DNS|Response Content|Response Metadata,false
+DET0886,Detection of Spearphishing Voice,T1598.004,PRE,Application Log Content,false
+DET0887,Detection of Hardware,T1592.001,PRE,Response Content,false
+DET0888,Detection of Software,T1592.002,PRE,Response Content,false
+DET0889,Detection of Network Security Appliances,T1590.006,PRE,,false
+DET0890,Detection of Gather Victim Org Information,T1591,PRE,,true
+DET0891,Detection of DNS Server,T1584.002,PRE,Active DNS|Passive DNS,true
+DET0892,Detection of Domains,T1583.001,PRE,Active DNS|Domain Registration|Passive DNS,false
+DET0893,Detection of Link Target,T1608.005,PRE,Response Content,false
+DET0894,Detection of Exploits,T1587.004,PRE,,true
+DET0895,Detection of Acquire Infrastructure,T1583,PRE,Active DNS|Domain Registration|Passive DNS|Response Content|Response Metadata,true
+DET0896,Detection of Web Services,T1583.006,PRE,Response Content,false
+DET0897,Detection of Selective Exclusion,T1679,Windows,Command Execution|File Modification|Process Creation,false
+DET0898,Detection of Spoofed User-Agent,T1036.012,Linux|Windows|macOS,Network Connection Creation|Network Traffic Content|OS API Execution|Process Creation,true
+DET0899,Detect Social Engineering,T1684,Linux|Office Suite|SaaS|Windows|macOS,Application Log Content|Command Execution|File Access|File Creation|File Modification|Logon Session Creation|Network Connection Creation|Process Creation|User Account Authentication,true
+DET0900,Detection of Defense Impairment,T1687,IaaS|Linux|SaaS|Windows|macOS,Application Log Content|Cloud Service Disable|Command Execution|Driver Load|Driver Metadata|Firewall Rule Modification|Instance Modification|Network Traffic Content|Process Creation|Process Metadata|Service Metadata,true
+DET0901,Detect Windows Firewall,T1686.003,Windows,Network Connection Creation|Process Creation|Service Creation|Windows Registry Key Creation|Windows Registry Key Modification,true
+DET0916,Detection of Generate Content,T1683,PRE,,true
+DET0917,Detection of Written Content,T1683.001,PRE,,false
+DET0918,Detection of Audio-Visual Content,T1683.002,PRE,,false
+DET0919,Detection of Query Public AI Services,T1682,PRE,,false
+DET0920,Detection Strategy for Invisible Unicode,T1027.018,Linux|Windows|macOS,Command Execution|File Access|File Creation|File Metadata|Module Load|Network Connection Creation|Process Creation|Script Execution,true
+DET0922,Detection of AI Result Poisoning,T1608.007,PRE,,false
+DET0926,Suspicious Acquisition and Use of Application-Specific Passwords,T1697,Identity Provider|Office Suite|SaaS,Application Log Content|Logon Session Creation|User Account Authentication|User Account Modification,true
+DET0927,Detect AI-Enabled Exfiltration,T1700,Linux|SaaS|Windows,Application Log Content|File Access|Network Connection Creation|Process Creation|Script Execution,false
+DET0937,Detection of Automated CAPTCHA,T1696.001,SaaS,,false
+DET0938,Detection of Avoid CAPTCHA,T1696.002,SaaS,,true
+DET0939,Detection of Anti-Automation Evasion,T1696,SaaS,,false
+DET0941,Instruction Override with Unauthorized AI Activity,T1699,SaaS,Application Log Content,false
+DET0942,Retrieved Instruction with Unauthorized Agent Action,T1698,SaaS,Application Log Content,false
+DET0943,Adversarial Content Inducing Autonomous Defense Impairment,T1685.007,SaaS,,false

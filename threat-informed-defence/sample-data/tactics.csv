@@ -1,0 +1,16 @@
+attackId,name,shortname
+TA0001,Initial Access,initial-access
+TA0002,Execution,execution
+TA0003,Persistence,persistence
+TA0004,Privilege Escalation,privilege-escalation
+TA0005,Stealth,stealth
+TA0006,Credential Access,credential-access
+TA0007,Discovery,discovery
+TA0008,Lateral Movement,lateral-movement
+TA0009,Collection,collection
+TA0010,Exfiltration,exfiltration
+TA0011,Command and Control,command-and-control
+TA0040,Impact,impact
+TA0042,Resource Development,resource-development
+TA0043,Reconnaissance,reconnaissance
+TA0112,Defense Impairment,defense-impairment

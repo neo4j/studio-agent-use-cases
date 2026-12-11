@@ -1,0 +1,843 @@
+attackId,name,kind,aliases,platforms
+S0001,Trojan.Mebromi,malware,,Windows
+S0002,Mimikatz,tool,,Windows
+S0003,RIPTIDE,malware,,Windows
+S0004,TinyZBot,malware,,Windows
+S0005,Windows Credential Editor,tool,WCE,Windows
+S0006,pwdump,tool,,Windows
+S0007,Skeleton Key,malware,,Windows
+S0008,gsecdump,tool,,Windows
+S0009,Hikit,malware,,Windows
+S0010,Lurid,malware,Enfal,Windows
+S0011,Taidoor,malware,,Windows
+S0012,PoisonIvy,malware,Breut|Poison Ivy|Darkmoon,Windows
+S0013,PlugX,malware,Thoper|TVT|DestroyRAT|Sogu|Kaba|Korplug,Windows
+S0014,BS2005,malware,,Windows
+S0015,Ixeshe,malware,,Windows
+S0016,P2P ZeuS,malware,Peer-to-Peer ZeuS|Gameover ZeuS,Windows
+S0017,BISCUIT,malware,,Windows
+S0018,Sykipot,malware,,Windows
+S0019,Regin,malware,,Windows
+S0020,China Chopper,malware,,Windows
+S0021,Derusbi,malware,PHOTO,Windows|Linux
+S0022,Uroburos,malware,Snake,Linux|Windows|macOS
+S0023,CHOPSTICK,malware,Backdoor.SofacyX|SPLM|Xagent|X-Agent|webhp,Windows|Linux
+S0024,Dyre,malware,Dyzap|Dyreza,Windows
+S0025,CALENDAR,malware,,Windows
+S0026,GLOOXMAIL,malware,Trojan.GTALK,Windows
+S0027,Zeroaccess,malware,,
+S0028,SHIPSHAPE,malware,,
+S0029,PsExec,tool,,Windows
+S0030,Carbanak,malware,Anunak,Windows
+S0031,BACKSPACE,malware,Lecna,Windows
+S0032,gh0st RAT,malware,Mydoor|Moudoor,Windows|macOS
+S0033,NetTraveler,malware,,Windows
+S0034,NETEAGLE,malware,,Windows
+S0035,SPACESHIP,malware,,Windows
+S0036,FLASHFLOOD,malware,,Windows
+S0037,HAMMERTOSS,malware,HammerDuke|NetDuke,Windows
+S0038,Duqu,malware,,Windows
+S0039,Net,tool,net.exe,Windows
+S0040,HTRAN,tool,HUC Packet Transmit Tool,Linux|Windows
+S0041,Wiper,malware,,
+S0042,LOWBALL,malware,,Windows
+S0043,BUBBLEWRAP,malware,Backdoor.APT.FakeWinHTTPHelper,Windows
+S0044,JHUHUGIT,malware,Trojan.Sofacy|Seduploader|JKEYSKW|Sednit|GAMEFISH|SofacyCarberp,Windows
+S0045,ADVSTORESHELL,malware,AZZY|EVILTOSS|NETUI|Sedreco,Windows
+S0046,CozyCar,malware,CozyDuke|CozyBear|Cozer|EuroAPT,Windows
+S0047,Hacking Team UEFI Rootkit,malware,,
+S0048,PinchDuke,malware,,Windows
+S0049,GeminiDuke,malware,,Windows
+S0050,CosmicDuke,malware,TinyBaron|BotgenStudios|NemesisGemina,Windows
+S0051,MiniDuke,malware,,Windows
+S0052,OnionDuke,malware,,Windows
+S0053,SeaDuke,malware,SeaDaddy|SeaDesk,Windows
+S0054,CloudDuke,malware,MiniDionis|CloudLook,Windows
+S0055,RARSTONE,malware,,Windows
+S0056,Net Crawler,malware,NetC,Windows
+S0057,Tasklist,tool,,
+S0058,SslMM,malware,,Windows
+S0059,WinMM,malware,,Windows
+S0060,Sys10,malware,,Windows
+S0061,HDoor,malware,Custom HDoor,Windows
+S0062,DustySky,malware,NeD Worm,Windows
+S0063,SHOTPUT,malware,Backdoor.APT.CookieCutter|Pirpi,Windows
+S0064,ELMER,malware,,Windows
+S0065,4H RAT,malware,,Windows
+S0066,3PARA RAT,malware,,Windows
+S0067,pngdowner,malware,,Windows
+S0068,httpclient,malware,,Windows
+S0069,BLACKCOFFEE,malware,,Windows
+S0070,HTTPBrowser,malware,Token Control|HttpDump,Windows
+S0071,hcdLoader,malware,,Windows
+S0072,OwaAuth,malware,,Windows
+S0073,ASPXSpy,malware,ASPXTool,Windows
+S0074,Sakula,malware,Sakurel|VIPER,Windows
+S0075,Reg,tool,reg.exe,Windows
+S0076,FakeM,malware,,Windows
+S0077,CallMe,malware,,macOS
+S0078,Psylo,malware,,Windows
+S0079,MobileOrder,malware,,
+S0080,Mivast,malware,,Windows
+S0081,Elise,malware,BKDR_ESILE|Page,Windows
+S0082,Emissary,malware,,Windows
+S0083,Misdat,malware,,Windows
+S0084,Mis-Type,malware,,Windows
+S0085,S-Type,malware,,Windows
+S0086,ZLib,malware,,Windows
+S0087,Hi-Zor,malware,,Windows
+S0088,Kasidet,malware,,Windows
+S0089,BlackEnergy,malware,Black Energy,Windows
+S0090,Rover,malware,,Windows
+S0091,Epic,malware,Tavdig|Wipbot|WorldCupSec|TadjMakhal,Windows
+S0092,Agent.btz,malware,,Windows
+S0093,Backdoor.Oldrea,malware,Havex,Windows
+S0094,Trojan.Karagany,malware,xFrost|Karagany,Windows
+S0095,ftp,tool,ftp.exe,Linux|Windows|macOS
+S0096,Systeminfo,tool,,
+S0097,Ping,tool,,
+S0098,T9000,malware,,Windows
+S0099,Arp,tool,arp.exe,Linux|Windows|macOS
+S0100,ipconfig,tool,,
+S0101,ifconfig,tool,,
+S0102,nbtstat,tool,,
+S0103,route,tool,,
+S0104,netstat,tool,,
+S0105,dsquery,tool,dsquery.exe,Windows
+S0106,cmd,tool,cmd.exe,Windows
+S0107,Cherry Picker,malware,,Windows
+S0108,netsh,tool,netsh.exe,Windows
+S0109,WEBC2,malware,,Windows
+S0110,at,tool,at.exe,Linux|Windows|macOS
+S0111,schtasks,tool,schtasks.exe,Windows
+S0112,ROCKBOOT,malware,,Windows
+S0113,Prikormka,malware,,Windows
+S0114,BOOTRASH,malware,,Windows
+S0115,Crimson,malware,MSIL/Crimson,Windows
+S0116,UACMe,tool,,
+S0117,XTunnel,malware,Trojan.Shunnael|X-Tunnel|XAPS,Windows
+S0118,Nidiran,malware,Backdoor.Nidiran,Windows
+S0119,Cachedump,tool,,Windows
+S0120,Fgdump,tool,,Windows
+S0121,Lslsass,tool,,Windows
+S0122,Pass-The-Hash Toolkit,tool,,
+S0123,xCmd,tool,,
+S0124,Pisloader,malware,,Windows
+S0125,Remsec,malware,Backdoor.Remsec|ProjectSauron,Windows
+S0126,ComRAT,malware,,Windows
+S0127,BBSRAT,malware,,Windows
+S0128,BADNEWS,malware,,Windows
+S0129,AutoIt backdoor,malware,,Windows
+S0130,Unknown Logger,malware,,Windows
+S0131,TINYTYPHON,malware,,
+S0132,H1N1,malware,,Windows
+S0133,Miner-C,malware,,
+S0134,Downdelph,malware,Delphacy,Windows
+S0135,HIDEDRV,malware,,Windows
+S0136,USBStealer,malware,USB Stealer|Win32/USBStealer,Windows
+S0137,CORESHELL,malware,Sofacy|SOURFACE,Windows
+S0138,OLDBAIT,malware,Sasfis,Windows
+S0139,PowerDuke,malware,,Windows
+S0140,Shamoon,malware,Disttrack,Windows
+S0141,Winnti for Windows,malware,,Windows
+S0142,StreamEx,malware,,Windows
+S0143,Flame,malware,Flamer|sKyWIper,Windows
+S0144,ChChes,malware,Scorpion|HAYMAKER,Windows
+S0145,POWERSOURCE,malware,DNSMessenger,Windows
+S0146,TEXTMATE,malware,DNSMessenger,Windows
+S0147,Pteranodon,malware,Pterodo,Windows
+S0148,RTM,malware,Redaman,Windows
+S0149,MoonWind,malware,,Windows
+S0150,POSHSPY,malware,,Windows
+S0151,HALFBAKED,malware,,
+S0152,EvilGrab,malware,,Windows
+S0153,RedLeaves,malware,BUGJUICE,Windows
+S0154,Cobalt Strike,malware,,Linux|macOS|Windows
+S0155,WINDSHIELD,malware,,
+S0156,KOMPROGO,malware,,Windows
+S0157,SOUNDBITE,malware,,Windows
+S0158,PHOREAL,malware,,Windows
+S0159,SNUGRIDE,malware,,Windows
+S0160,certutil,tool,certutil.exe,Windows
+S0161,XAgentOSX,malware,OSX.Sofacy,macOS
+S0162,Komplex,malware,,macOS
+S0163,Janicab,malware,,macOS
+S0164,TDTESS,malware,,Windows
+S0165,OSInfo,malware,,Windows
+S0166,RemoteCMD,malware,,Windows
+S0167,Matryoshka,malware,,Windows
+S0168,Gazer,malware,WhiteBear,Windows
+S0169,RawPOS,malware,FIENDCRY|DUEBREW|DRIFTWOOD,Windows
+S0170,Helminth,malware,,Windows
+S0171,Felismus,malware,,Windows
+S0172,Reaver,malware,,Windows
+S0173,FLIPSIDE,malware,,Windows
+S0174,Responder,tool,,
+S0175,meek,tool,,Linux|Windows|macOS
+S0176,Wingbird,malware,,Windows
+S0177,Power Loader,malware,,
+S0178,Truvasys,malware,,Windows
+S0179,MimiPenguin,tool,,Linux
+S0180,Volgmer,malware,,Windows
+S0181,FALLCHILL,malware,,Windows
+S0182,FinFisher,malware,FinSpy,Windows|Android
+S0183,Tor,tool,,Linux|Windows|macOS
+S0184,POWRUNER,malware,,Windows
+S0185,SEASHARPEE,malware,,Windows
+S0186,DownPaper,malware,,Windows
+S0187,Daserf,malware,Muirim|Nioupale,Windows
+S0188,Starloader,malware,,Windows
+S0189,ISMInjector,malware,,Windows
+S0190,BITSAdmin,tool,,Windows
+S0191,Winexe,tool,,
+S0192,Pupy,tool,,Linux|Windows|macOS|Android
+S0193,Forfiles,tool,,
+S0194,PowerSploit,tool,,Windows
+S0195,SDelete,tool,,Windows
+S0196,PUNCHBUGGY,malware,ShellTea,Windows
+S0197,PUNCHTRACK,malware,PSVC,Windows
+S0198,NETWIRE,malware,,Windows|Linux|macOS
+S0199,TURNEDUP,malware,,Windows
+S0200,Dipsind,malware,,Windows
+S0201,JPIN,malware,,Windows
+S0202,adbupd,malware,,Windows
+S0203,Hydraq,malware,Roarur|MdmBot|HomeUnix|Homux|HidraQ|HydraQ|McRat|Aurora|9002 RAT,Windows
+S0204,Briba,malware,,Windows
+S0205,Naid,malware,,Windows
+S0206,Wiarp,malware,,Windows
+S0207,Vasport,malware,,Windows
+S0208,Pasam,malware,,Windows
+S0210,Nerex,malware,,Windows
+S0211,Linfo,malware,,Windows
+S0212,CORALDECK,malware,,Windows
+S0213,DOGCALL,malware,,Windows
+S0214,HAPPYWORK,malware,,
+S0215,KARAE,malware,,Windows
+S0216,POORAIM,malware,,Windows
+S0217,SHUTTERSPEED,malware,,
+S0218,SLOWDRIFT,malware,,Windows
+S0219,WINERACK,malware,,
+S0220,Chaos,malware,,Linux
+S0221,Umbreon,malware,,Linux
+S0222,CCBkdr,malware,,Windows
+S0223,POWERSTATS,malware,Powermud,Windows
+S0224,Havij,tool,,
+S0225,sqlmap,tool,,
+S0226,Smoke Loader,malware,Dofoil,Windows
+S0227,spwebmember,tool,,Windows
+S0228,NanHaiShu,malware,,Windows
+S0229,Orz,malware,AIRBREAK,Windows
+S0230,ZeroT,malware,,Windows
+S0231,Invoke-PSImage,tool,,
+S0232,HOMEFRY,malware,,Windows
+S0233,MURKYTOP,malware,,Windows
+S0234,Bandook,malware,,Windows
+S0235,CrossRAT,malware,,Linux|Windows|macOS
+S0236,Kwampirs,malware,,Windows
+S0237,GravityRAT,malware,,Windows
+S0238,Proxysvc,malware,,Windows
+S0239,Bankshot,malware,Trojan Manuscript,Windows
+S0240,ROKRAT,malware,,Windows
+S0241,RATANKBA,malware,,Windows
+S0242,SynAck,malware,,Windows
+S0243,DealersChoice,malware,,Windows
+S0244,Comnie,malware,,Windows
+S0245,BADCALL,malware,,Windows
+S0246,HARDRAIN,malware,,Windows
+S0247,NavRAT,malware,,Windows
+S0248,yty,malware,,Windows
+S0249,Gold Dragon,malware,,Windows
+S0250,Koadic,tool,,Windows
+S0251,Zebrocy,malware,Zekapab,Windows
+S0252,Brave Prince,malware,,Windows
+S0253,RunningRAT,malware,,Windows
+S0254,PLAINTEE,malware,,Windows
+S0255,DDKONG,malware,,
+S0256,Mosquito,malware,,Windows
+S0257,VERMIN,malware,,Windows
+S0258,RGDoor,malware,,Windows
+S0259,InnaputRAT,malware,,Windows
+S0260,InvisiMole,malware,,Windows
+S0261,Catchamas,malware,,Windows
+S0262,QuasarRAT,tool,xRAT,Windows
+S0263,TYPEFRAME,malware,,Windows
+S0264,OopsIE,malware,,Windows
+S0265,Kazuar,malware,,Windows|macOS
+S0266,TrickBot,malware,Totbrick|TSPY_TRICKLOAD,Windows
+S0267,FELIXROOT,malware,GreyEnergy mini,Windows
+S0268,Bisonal,malware,,Windows
+S0269,QUADAGENT,malware,,Windows
+S0270,RogueRobin,malware,,Windows
+S0271,KEYMARBLE,malware,,Windows
+S0272,NDiskMonitor,malware,,Windows
+S0273,Socksbot,malware,,Windows
+S0274,Calisto,malware,,macOS
+S0275,UPPERCUT,malware,ANEL,Windows
+S0276,Keydnap,malware,OSX/Keydnap,macOS
+S0277,FruitFly,malware,,macOS
+S0278,iKitten,malware,OSX/MacDownloader,macOS
+S0279,Proton,malware,,macOS
+S0280,MirageFox,malware,,Windows
+S0281,Dok,malware,Retefe,macOS
+S0282,MacSpy,malware,,macOS
+S0283,jRAT,malware,JSocket|AlienSpy|Frutas|Sockrat|Unrecom|jFrutas|Adwind|jBiFrost|Trojan.Maljava,Linux|Windows|macOS|Android
+S0284,More_eggs,malware,SKID|Terra Loader|SpicyOmelette,Windows
+S0330,Zeus Panda,malware,,Windows
+S0331,Agent Tesla,malware,,Windows
+S0332,Remcos,tool,,Windows
+S0333,UBoatRAT,malware,,Windows
+S0334,DarkComet,malware,DarkKomet|Fynloski|Krademok|FYNLOS,Windows
+S0335,Carbon,malware,,Windows
+S0336,NanoCore,malware,,Windows
+S0337,BadPatch,malware,,Windows
+S0338,Cobian RAT,malware,,Windows
+S0339,Micropsia,malware,,Windows
+S0340,Octopus,malware,,Windows
+S0341,Xbash,malware,,Windows|Linux
+S0342,GreyEnergy,malware,,Windows
+S0343,Exaramel for Windows,malware,,Windows
+S0344,Azorult,malware,,Windows
+S0345,Seasalt,malware,,Windows
+S0346,OceanSalt,malware,,Windows
+S0347,AuditCred,malware,Roptimizer,Windows
+S0348,Cardinal RAT,malware,,Windows
+S0349,LaZagne,tool,,Linux|macOS|Windows
+S0350,zwShell,malware,,Windows
+S0351,Cannon,malware,,Windows
+S0352,OSX_OCEANLOTUS.D,malware,Backdoor.MacOS.OCEANLOTUS.F,macOS
+S0353,NOKKI,malware,,Windows
+S0354,Denis,malware,,Windows
+S0355,Final1stspy,malware,,Windows
+S0356,KONNI,malware,,Windows
+S0357,Impacket,tool,,Linux|macOS|Windows
+S0358,Ruler,tool,,Windows|Office Suite
+S0359,Nltest,tool,,Windows
+S0360,BONDUPDATER,malware,,Windows
+S0361,Expand,tool,,Windows
+S0362,Linux Rabbit,malware,,Linux
+S0363,Empire,tool,EmPyre|PowerShell Empire,Linux|macOS|Windows
+S0364,RawDisk,tool,,Windows
+S0365,Olympic Destroyer,malware,,Windows
+S0366,WannaCry,malware,WanaCry|WanaCrypt|WanaCrypt0r|WCry,Windows
+S0367,Emotet,malware,Geodo,Windows
+S0368,NotPetya,malware,ExPetr|Diskcoder.C|GoldenEye|Petrwrap|Nyetya,Windows
+S0369,CoinTicker,malware,,macOS
+S0370,SamSam,malware,Samas,Windows
+S0371,POWERTON,malware,,Windows
+S0372,LockerGoga,malware,,Windows
+S0373,Astaroth,malware,Guildma,Windows
+S0374,SpeakUp,malware,,Linux|macOS
+S0375,Remexi,malware,,Windows
+S0376,HOPLIGHT,malware,,Windows
+S0377,Ebury,malware,,Linux
+S0378,PoshC2,tool,,Windows|Linux|macOS
+S0379,Revenge RAT,malware,,Windows
+S0380,StoneDrill,malware,DROPSHOT,Windows
+S0381,FlawedAmmyy,malware,,Windows
+S0382,ServHelper,malware,,Windows
+S0383,FlawedGrace,malware,,Windows
+S0384,Dridex,malware,Bugat v5,Windows
+S0385,njRAT,malware,Njw0rm|LV|Bladabindi,Windows
+S0386,Ursnif,malware,Gozi-ISFB|PE_URSNIF|Dreambot,Windows
+S0387,KeyBoy,malware,,Windows
+S0388,YAHOYAH,malware,,Windows
+S0389,JCry,malware,,
+S0390,SQLRat,malware,,
+S0391,HAWKBALL,malware,,Windows
+S0393,PowerStallion,malware,,Windows
+S0394,HiddenWasp,malware,,Linux
+S0395,LightNeuron,malware,,Windows|Linux
+S0396,EvilBunny,malware,,Windows
+S0397,LoJax,malware,,Windows
+S0398,HyperBro,malware,,Windows
+S0400,RobbinHood,malware,,Windows
+S0401,Exaramel for Linux,malware,,Linux
+S0402,OSX/Shlayer,malware,Zshlayer|Crossrider,macOS
+S0404,esentutl,tool,esentutl.exe,Windows
+S0409,Machete,malware,Pyark,Windows
+S0410,Fysbis,malware,,Linux
+S0412,ZxShell,malware,Sensocode,Windows
+S0413,MailSniper,tool,,Windows|Office Suite
+S0414,BabyShark,malware,LATEOP,Windows
+S0415,BOOSTWRITE,malware,,Windows
+S0416,RDFSNIFFER,malware,,Windows
+S0417,GRIFFON,malware,,Windows
+S0428,PoetRAT,malware,,Windows
+S0430,Winnti for Linux,malware,,Linux
+S0431,HotCroissant,malware,,Windows
+S0433,Rifdoor,malware,,Windows
+S0434,Imminent Monitor,tool,,Windows
+S0435,PLEAD,malware,,Windows
+S0436,TSCookie,malware,,Windows
+S0437,Kivars,malware,,Windows
+S0438,Attor,malware,,Windows
+S0439,Okrum,malware,,Windows
+S0441,PowerShower,malware,,Windows
+S0442,VBShower,malware,,Windows
+S0443,MESSAGETAP,malware,,Linux
+S0444,ShimRat,malware,,Windows
+S0445,ShimRatReporter,tool,,Windows
+S0446,Ryuk,malware,,Windows
+S0447,Lokibot,malware,,Windows
+S0448,Rising Sun,malware,,Windows
+S0449,Maze,malware,,Windows
+S0450,SHARPSTATS,malware,,Windows
+S0451,LoudMiner,malware,,macOS|Windows
+S0452,USBferry,malware,,Windows
+S0453,Pony,malware,,Windows
+S0454,Cadelspy,malware,,Windows
+S0455,Metamorfo,malware,Casbaneiro,Windows
+S0456,Aria-body,malware,,Windows
+S0457,Netwalker,malware,,Windows
+S0458,Ramsay,malware,,Windows
+S0459,MechaFlounder,malware,,Windows
+S0460,Get2,malware,,Windows
+S0461,SDBbot,malware,,Windows
+S0462,CARROTBAT,malware,,Windows
+S0464,SYSCON,malware,,Windows
+S0465,CARROTBALL,tool,,Windows
+S0466,WindTail,malware,,macOS
+S0467,TajMahal,malware,,Windows
+S0468,Skidmap,malware,,Linux
+S0469,ABK,malware,,Windows
+S0470,BBK,malware,,Windows
+S0471,build_downer,malware,,Windows
+S0472,down_new,malware,,Windows
+S0473,Avenger,malware,,Windows
+S0475,BackConfig,malware,,Windows
+S0476,Valak,malware,,Windows
+S0477,Goopy,malware,,Windows
+S0481,Ragnar Locker,malware,,Windows
+S0482,Bundlore,malware,OSX.Bundlore,macOS
+S0483,IcedID,malware,,Windows
+S0484,Carberp,malware,,Windows
+S0486,Bonadan,malware,,Linux
+S0487,Kessel,malware,,Linux
+S0488,CrackMapExec,tool,,Windows
+S0491,StrongPity,malware,,Windows|Android
+S0492,CookieMiner,malware,,macOS
+S0493,GoldenSpy,malware,,Windows
+S0495,RDAT,malware,,Windows
+S0496,REvil,malware,Sodin|Sodinokibi,Windows
+S0497,Dacls,malware,,macOS|Linux|Windows
+S0498,Cryptoistic,malware,,macOS
+S0499,Hancitor,malware,Chanitor,Windows
+S0500,MCMD,tool,,Windows
+S0501,PipeMon,malware,,Windows
+S0502,Drovorub,malware,,Linux
+S0503,FrameworkPOS,malware,Trinity,
+S0504,Anchor,malware,Anchor_DNS,Linux|Windows
+S0508,ngrok,tool,,Windows
+S0511,RegDuke,malware,,Windows
+S0512,FatDuke,malware,,Windows
+S0513,LiteDuke,malware,,Windows
+S0514,WellMess,malware,,Windows
+S0515,WellMail,malware,,Windows
+S0516,SoreFang,malware,,Windows
+S0517,Pillowmint,malware,,Windows
+S0518,PolyglotDuke,malware,,Windows
+S0519,SYNful Knock,malware,,Network Devices
+S0520,BLINDINGCAN,malware,,Windows
+S0521,BloodHound,tool,,Windows
+S0526,KGH_SPY,malware,,Windows
+S0527,CSPY Downloader,tool,,Windows
+S0528,Javali,malware,,Windows
+S0530,Melcoz,malware,,Windows
+S0531,Grandoreiro,malware,,Windows
+S0532,Lucifer,malware,,Windows
+S0533,SLOTHFULMEDIA,malware,JackOfHearts|QueenOfClubs,Windows
+S0534,Bazar,malware,KEGTAP|Team9|Bazaloader,Windows
+S0537,HyperStack,malware,,Windows
+S0538,Crutch,malware,,Windows
+S0543,Spark,malware,,Windows
+S0546,SharpStage,malware,,Windows
+S0547,DropBook,malware,,Windows
+S0552,AdFind,tool,,Windows
+S0553,MoleNet,malware,,Windows
+S0554,Egregor,malware,,Windows
+S0556,Pay2Key,malware,,Windows
+S0559,SUNBURST,malware,Solorigate,Windows
+S0560,TEARDROP,malware,,Windows
+S0561,GuLoader,malware,,Windows
+S0562,SUNSPOT,malware,,Windows
+S0564,BlackMould,malware,,Windows
+S0565,Raindrop,malware,,Windows
+S0567,Dtrack,malware,,Windows
+S0568,EVILNUM,malware,,Windows
+S0569,Explosive,malware,,Windows
+S0570,BitPaymer,malware,wp_encrypt|FriedEx,Windows
+S0572,Caterpillar WebShell,malware,,Windows
+S0574,BendyBear,malware,,Windows
+S0575,Conti,malware,,Windows
+S0576,MegaCortex,malware,,Windows
+S0578,SUPERNOVA,malware,,Windows
+S0579,Waterbear,malware,,Windows
+S0581,IronNetInjector,tool,,Windows
+S0582,LookBack,malware,,Windows
+S0583,Pysa,malware,Mespinoza,Windows
+S0584,AppleJeus,malware,,Windows|macOS
+S0585,Kerrdown,malware,,Windows
+S0586,TAINTEDSCRIBE,malware,,Windows
+S0587,Penquin,malware,Penquin 2.0|Penquin_x64,Linux
+S0588,GoldMax,malware,SUNSHUTTLE,Windows|Linux
+S0589,Sibot,malware,,Windows
+S0590,NBTscan,tool,,Windows|Linux|macOS
+S0591,ConnectWise,tool,ScreenConnect,Windows
+S0592,RemoteUtilities,tool,,Windows
+S0593,ECCENTRICBANDWAGON,malware,,Windows
+S0594,Out1,tool,,Windows
+S0595,ThiefQuest,malware,MacRansom.K|EvilQuest,macOS
+S0596,ShadowPad,malware,POISONPLUG.SHADOW,Windows
+S0597,GoldFinder,malware,,Windows
+S0598,P.A.S. Webshell,malware,Fobushell,Linux|Windows
+S0599,Kinsing,malware,,Containers|Linux
+S0600,Doki,malware,,Linux|Containers
+S0601,Hildegard,malware,,Linux|Containers|IaaS
+S0603,Stuxnet,malware,W32.Stuxnet,Windows
+S0604,Industroyer,malware,CRASHOVERRIDE|Win32/Industroyer,Windows
+S0605,EKANS,malware,SNAKEHOSE,Windows
+S0606,Bad Rabbit,malware,Win32/Diskcoder.D,Windows
+S0607,KillDisk,malware,Win32/KillDisk.NBI|Win32/KillDisk.NBH|Win32/KillDisk.NBD|Win32/KillDisk.NBC|Win32/KillDisk.NBB,Linux|Windows
+S0608,Conficker,malware,Kido|Downadup,Windows
+S0610,SideTwist,malware,,Windows
+S0611,Clop,malware,,Windows
+S0612,WastedLocker,malware,,Windows
+S0613,PS1,malware,,Windows
+S0614,CostaBricks,malware,,Windows
+S0615,SombRAT,malware,,Windows
+S0616,DEATHRANSOM,malware,,Windows
+S0617,HELLOKITTY,malware,,Windows
+S0618,FIVEHANDS,malware,,Windows
+S0622,AppleSeed,malware,,Windows|Android
+S0623,Siloscape,malware,,Windows|Containers
+S0624,Ecipekac,malware,HEAVYHAND|SigLoader|DESLoader,Windows
+S0625,Cuba,malware,,Windows
+S0626,P8RAT,malware,HEAVYPOT|GreetCake,Windows
+S0627,SodaMaster,malware,DARKTOWN|dfls|DelfsCake,Windows
+S0628,FYAnti,malware,DILLJUICE stage2,Windows
+S0629,RainyDay,malware,,Windows
+S0630,Nebulae,malware,,Windows
+S0631,Chaes,malware,,Windows
+S0632,GrimAgent,malware,,Windows
+S0633,Sliver,tool,,Windows|Linux|macOS
+S0634,EnvyScout,malware,,Windows
+S0635,BoomBox,malware,,Windows
+S0636,VaporRage,malware,,Windows
+S0637,NativeZone,malware,,Windows
+S0638,Babuk,malware,Babyk|Vasa Locker,Windows|Linux
+S0639,Seth-Locker,malware,,Windows
+S0640,Avaddon,malware,,Windows
+S0641,Kobalos,malware,,Linux
+S0642,BADFLICK,malware,,Windows
+S0643,Peppy,malware,,Windows
+S0644,ObliqueRAT,malware,,Windows
+S0645,Wevtutil,tool,,Windows
+S0646,SpicyOmelette,malware,,Windows
+S0647,Turian,malware,,Windows|Linux
+S0648,JSS Loader,malware,,Windows
+S0649,SMOKEDHAM,malware,,Windows
+S0650,QakBot,malware,Pinkslipbot|QuackBot|QBot,Windows
+S0651,BoxCaon,malware,,Windows
+S0652,MarkiRAT,malware,,Windows
+S0653,xCaon,malware,,Windows
+S0654,ProLock,malware,,Windows
+S0657,BLUELIGHT,malware,,Windows
+S0658,XCSSET,malware,OSX.DubRobber,macOS
+S0659,Diavol,malware,,Windows
+S0660,Clambling,malware,,Windows
+S0661,FoggyWeb,malware,,Windows
+S0662,RCSession,malware,,Windows
+S0663,SysUpdate,malware,HyperSSL|Soldier|FOCUSFJORD,Windows|Linux
+S0664,Pandora,malware,,Windows
+S0665,ThreatNeedle,malware,,Windows
+S0666,Gelsemium,malware,Gelsevirine|Gelsenicine|Gelsemine,Windows
+S0667,Chrommme,malware,,Windows
+S0668,TinyTurla,malware,,Windows
+S0669,KOCTOPUS,malware,,Windows
+S0670,WarzoneRAT,malware,Warzone|Ave Maria,Windows
+S0671,Tomiris,malware,,
+S0672,Zox,malware,Gresim|ZoxRPC|ZoxPNG,Windows
+S0673,DarkWatchman,malware,,Windows
+S0674,CharmPower,malware,,Windows
+S0677,AADInternals,tool,,Windows|Office Suite|Identity Provider
+S0678,Torisma,malware,,Windows
+S0679,Ferocious,malware,,Windows
+S0680,LitePower,malware,,Windows
+S0681,Lizar,malware,Tirion|Icebot|DiceLoader,Windows
+S0682,TrailBlazer,malware,,Windows
+S0683,Peirates,tool,,Containers
+S0684,ROADTools,tool,,Identity Provider
+S0685,PowerPunch,malware,,Windows
+S0686,QuietSieve,malware,,Windows
+S0687,Cyclops Blink,malware,,Network Devices
+S0688,Meteor,malware,,Windows
+S0689,WhisperGate,malware,,Windows
+S0690,Green Lambert,malware,,Windows|iOS|macOS|Linux
+S0691,Neoichor,malware,,Windows
+S0692,SILENTTRINITY,tool,,Windows
+S0693,CaddyWiper,malware,,Windows
+S0694,DRATzarus,malware,,Windows
+S0695,Donut,tool,,Windows
+S0696,Flagpro,malware,,Windows
+S0697,HermeticWiper,malware,Trojan.Killdisk|DriveSlayer,Windows
+S0698,HermeticWizard,malware,,Windows
+S0699,Mythic,tool,,Windows|Linux|macOS
+S1010,VPNFilter,malware,,Network Devices|Linux
+S1011,Tarrask,malware,,Windows
+S1012,PowerLess,malware,,Windows
+S1013,ZxxZ,malware,,Windows
+S1014,DanBot,malware,,Windows
+S1015,Milan,malware,James,Windows
+S1016,MacMa,malware,OSX.CDDS|DazzleSpy,macOS
+S1017,OutSteel,malware,,Windows
+S1018,Saint Bot,malware,,Windows
+S1019,Shark,malware,,Windows
+S1020,Kevin,malware,,Windows
+S1021,DnsSystem,malware,,Windows
+S1022,IceApple,malware,,Windows
+S1023,CreepyDrive,malware,,Windows|Office Suite
+S1024,CreepySnail,malware,,Windows
+S1025,Amadey,malware,,Windows
+S1026,Mongall,malware,,Windows
+S1027,Heyoka Backdoor,malware,,Windows
+S1028,Action RAT,malware,,Windows
+S1029,AuTo Stealer,malware,,Windows
+S1030,Squirrelwaffle,malware,,Windows
+S1031,PingPull,malware,,Windows
+S1032,PyDCrypt,malware,,Windows
+S1033,DCSrv,malware,,Windows
+S1034,StrifeWater,malware,,Windows
+S1035,Small Sieve,malware,GRAMDOOR,Windows
+S1037,STARWHALE,malware,CANOPY,Windows
+S1039,Bumblebee,malware,,Windows
+S1040,Rclone,tool,,Linux|Windows|macOS
+S1041,Chinoxy,malware,,Windows
+S1042,SUGARDUMP,malware,,Windows
+S1043,ccf32,malware,,Windows
+S1044,FunnyDream,malware,,Windows
+S1046,PowGoop,malware,,Windows
+S1047,Mori,malware,,Windows
+S1048,macOS.OSAMiner,malware,,macOS
+S1049,SUGARUSH,malware,,Windows
+S1050,PcShare,tool,,Windows
+S1051,KEYPLUG,malware,KEYPLUG.LINUX,Linux|Windows
+S1052,DEADEYE,malware,DEADEYE.EMBED|DEADEYE.APPEND,Windows
+S1053,AvosLocker,malware,,Linux|Windows
+S1058,Prestige,malware,,Windows
+S1059,metaMain,malware,,Windows
+S1060,Mafalda,malware,,Windows
+S1063,Brute Ratel C4,tool,BRc4,Windows
+S1064,SVCReady,malware,,Windows
+S1065,Woody RAT,malware,,Windows
+S1066,DarkTortilla,malware,,Windows
+S1068,BlackCat,malware,ALPHV|Noberus,Linux|Windows
+S1070,Black Basta,malware,,Windows|ESXi
+S1071,Rubeus,tool,,Windows
+S1072,Industroyer2,malware,,Field Controller/RTU/PLC/IED|Engineering Workstation
+S1073,Royal,malware,,Windows|ESXi
+S1074,ANDROMEDA,malware,,Windows
+S1075,KOPILUWAK,malware,,Windows
+S1076,QUIETCANARY,malware,Tunnus,Windows
+S1078,RotaJakiro,malware,,Linux
+S1081,BADHATCH,malware,,Windows
+S1084,QUIETEXIT,malware,,Network Devices
+S1085,Sardonic,malware,,Windows
+S1086,Snip3,malware,,Windows
+S1087,AsyncRAT,tool,,Windows
+S1088,Disco,malware,,Windows
+S1089,SharpDisco,malware,,Windows
+S1090,NightClub,malware,,Windows
+S1091,Pacu,tool,,IaaS
+S1096,Cheerscrypt,malware,,Windows|ESXi
+S1097,HUI Loader,malware,,Windows
+S1099,Samurai,malware,,Windows
+S1100,Ninja,malware,,Windows
+S1101,LoFiSe,malware,,Windows
+S1102,Pcexter,malware,,Windows
+S1104,SLOWPULSE,malware,,Network Devices
+S1105,COATHANGER,malware,,Linux|Network Devices
+S1106,NGLite,malware,,Windows
+S1107,NKAbuse,malware,,Linux|macOS|Windows
+S1108,PULSECHECK,malware,,Network Devices|Linux
+S1109,PACEMAKER,malware,,Network Devices|Linux
+S1110,SLIGHTPULSE,malware,,Network Devices|Linux
+S1111,DarkGate,malware,,Windows
+S1112,STEADYPULSE,malware,,Network Devices
+S1113,RAPIDPULSE,malware,,Network Devices|Linux
+S1114,ZIPLINE,malware,,Network Devices
+S1115,WIREFIRE,malware,GIFTEDVISITOR,Network Devices
+S1116,WARPWIRE,malware,,Network Devices
+S1117,GLASSTOKEN,malware,,Network Devices
+S1118,BUSHWALK,malware,,Network Devices
+S1119,LIGHTWIRE,malware,,Network Devices
+S1120,FRAMESTING,malware,,Network Devices
+S1121,LITTLELAMB.WOOLTEA,malware,,Network Devices
+S1122,Mispadu,malware,,Windows
+S1123,PITSTOP,malware,,Network Devices
+S1124,SocGholish,malware,FakeUpdates,Windows
+S1125,AcidRain,malware,,Network Devices|Linux
+S1129,Akira,malware,,Windows
+S1130,Raspberry Robin,malware,,Windows
+S1131,NPPSPY,tool,,Windows
+S1132,IPsec Helper,malware,,Windows
+S1133,Apostle,malware,,Windows
+S1134,DEADWOOD,malware,,Windows
+S1135,MultiLayer Wiper,malware,,Windows
+S1136,BFG Agonizer,malware,,Windows
+S1137,Moneybird,malware,,Windows
+S1138,Gootloader,malware,,Windows
+S1139,INC Ransomware,malware,,Windows
+S1140,Spica,malware,,Windows
+S1141,LunarWeb,malware,,Windows
+S1142,LunarMail,malware,,Windows
+S1143,LunarLoader,malware,,Windows
+S1144,FRP,tool,,Linux|macOS|Windows
+S1145,Pikabot,malware,,Windows
+S1146,MgBot,malware,,Windows
+S1147,Nightdoor,malware,,Windows
+S1148,Raccoon Stealer,malware,,Windows
+S1149,CHIMNEYSWEEP,malware,,Windows
+S1150,ROADSWEEP,malware,,Windows
+S1151,ZeroCleare,malware,ZEROCLEAR,Windows
+S1152,IMAPLoader,malware,,Windows
+S1153,Cuckoo Stealer,malware,,macOS
+S1154,VersaMem,malware,,Network Devices
+S1155,Covenant,tool,,Linux|macOS|Windows
+S1156,Manjusaka,malware,,Linux|Windows
+S1158,DUSTPAN,malware,,Windows
+S1159,DUSTTRAP,malware,,Windows
+S1160,Latrodectus,malware,IceNova|Unidentified 111,Windows
+S1161,BPFDoor,malware,JustForFun|Backdoor.Linux.BPFDOOR|Backdoor.Solaris.BPFDOOR.ZAJE,Linux
+S1162,Playcrypt,malware,Play,Windows
+S1163,SnappyTCP,malware,,Linux
+S1164,UPSTYLE,malware,,Network Devices|Linux
+S1166,Solar,malware,,Windows
+S1167,AcidPour,malware,,Linux
+S1168,SampleCheck5000,malware,SC5k,Windows
+S1169,Mango,malware,,Windows
+S1170,ODAgent,malware,,Windows
+S1171,OilCheck,malware,,Windows
+S1172,OilBooster,malware,,Windows
+S1173,PowerExchange,malware,,Windows
+S1176,attrib,tool,attrib.exe,Windows
+S1178,ShrinkLocker,malware,,Windows
+S1179,Exbyte,malware,,Windows
+S1180,BlackByte Ransomware,malware,,Windows
+S1181,BlackByte 2.0 Ransomware,malware,,Windows
+S1182,MagicRAT,malware,,Windows
+S1183,StrelaStealer,malware,,Windows
+S1184,BOLDMOVE,malware,,Linux|Network Devices
+S1185,LightSpy,malware,,Android|Windows|iOS|macOS
+S1186,Line Dancer,malware,,Network Devices
+S1187,reGeorg,malware,,Network Devices|Windows|macOS|Linux
+S1188,Line Runner,malware,,Network Devices
+S1189,Neo-reGeorg,malware,,Network Devices|Windows|macOS|Linux
+S1190,Kapeka,malware,KnuckleTouch,Windows
+S1191,Megazord,malware,,Windows
+S1192,NICECURL,malware,,Windows
+S1193,TAMECAT,malware,,Windows
+S1194,Akira _v2,malware,,
+S1196,Troll Stealer,malware,,Windows
+S1197,GoBear,malware,,Windows
+S1198,Gomir,malware,,Linux
+S1199,LockBit 2.0,malware,,Windows
+S1200,StealBit,malware,,Windows
+S1201,TRANSLATEXT,malware,,Windows
+S1202,LockBit 3.0,malware,LockBit Black,Windows
+S1203,J-magic,malware,,Network Devices
+S1204,cd00r,malware,,Network Devices
+S1205,cipher.exe,tool,,Windows
+S1206,JumbledPath,malware,,Network Devices
+S1207,XLoader,malware,Formbook,Windows
+S1209,Quick Assist,tool,,Windows|macOS
+S1210,Sagerunex,malware,,Windows
+S1211,Hannotog,malware,,Windows
+S1212,RansomHub,malware,,Linux|Windows
+S1213,Lumma Stealer,malware,LummaStealer,Windows
+S1217,VIRTUALPITA,malware,,ESXi|Linux
+S1218,VIRTUALPIE,malware,,ESXi
+S1219,REPTILE,malware,,Linux
+S1220,MEDUSA,malware,,Linux
+S1221,MOPSLED,malware,,Linux
+S1222,RIFLESPINE,malware,,Linux
+S1223,THINCRUST,malware,,Network Devices
+S1224,CASTLETAP,malware,,Network Devices
+S1226,BOOKWORM,malware,,Windows
+S1227,StarProxy,malware,,Windows
+S1228,PUBLOAD,malware,,Windows
+S1229,Havoc,malware,,Linux|macOS|Windows
+S1230,HIUPAN,malware,,Windows
+S1232,SplatDropper,malware,,Windows
+S1233,PAKLOG,malware,,Windows
+S1234,SplatCloak,malware,,Windows
+S1235,CorKLOG,malware,,Windows
+S1236,CLAIMLOADER,malware,,Windows
+S1237,CANONSTAGER,malware,,Windows
+S1238,STATICPLUGIN,malware,,Windows
+S1239,TONESHELL,malware,,Windows
+S1240,RedLine Stealer,malware,,Windows
+S1242,Qilin,malware,Agenda,ESXi|Windows|Linux
+S1244,Medusa Ransomware,malware,,
+S1245,InvisibleFerret,malware,,Linux|macOS|Windows
+S1246,BeaverTail,malware,,Linux|macOS|Windows
+S1247,Embargo,malware,,ESXi|Linux|Windows
+S1248,XORIndex Loader,malware,,Windows
+S1249,HexEval Loader,malware,,Linux|macOS|Windows
+S9001,SystemBC,malware,Coroxy,Linux|Windows
+S9002,Diskpart,tool,,Windows
+S9003,evilginx2,tool,,IaaS|Identity Provider|Office Suite|SaaS
+S9004,Crocodilus,malware,,Android
+S9007,HTTPTroy,malware,,Windows
+S9008,Shai-Hulud,malware,,Linux|SaaS|Windows
+S9009,TruffleHog,tool,Trufflehog,IaaS|Linux|SaaS|Windows
+S9010,GlassWorm,malware,,macOS|Windows
+S9011,BRUSHFIRE,malware,,Linux|Network Devices
+S9012,TRAILBLAZE,malware,,Linux|Network Devices
+S9013,DRYHOOK,malware,,Linux|Network Devices
+S9014,PHASEJAM,malware,,Linux|Network Devices
+S9015,BRICKSTORM,malware,,ESXi|Linux|Network Devices|Windows
+S9016,Caminho,malware,VMDetectLoader,Windows
+S9017,DCRAT,tool,,Windows
+S9018,HeartCrypt,malware,,Linux|Windows
+S9019,PureCrypter,malware,,Windows
+S9020,LODEINFO,malware,,Windows
+S9021,DOWNIISSA,malware,,Windows
+S9022,MirrorStealer,malware,,Windows
+S9023,HiddenFace,malware,NOOPDOOR,Windows
+S9024,SPAWNCHIMERA,malware,,Linux|Network Devices
+S9025,NOOPLDR,malware,,Windows
+S9026,ROAMINGHOUSE,malware,,Windows
+S9027,ANELLDR,malware,,Windows
+S9028,PHPsert,malware,,Network Devices
+S9029,IronWind,malware,,Windows
+S9030,SameCoin,malware,,Windows|Android
+S9031,AshTag,malware,,Windows
+S9032,MuddyViper,malware,,Windows
+S9033,Fooder,malware,,Windows
+S9034,Tsundere Botnet,malware,DinDoor,Linux|macOS|Windows
+S9035,LAMEHUG,malware,PROMPTSTEAL,Windows
+S9036,LP-Notes,malware,,Windows
+S9037,RustyWater,malware,Archer RAT / RUSTRIC,Windows
+S9038,DynoWiper,malware,,Windows
+S9039,LazyWiper,malware,,Windows
+S9041,TeamPCP Cloud Stealer,malware,SANDCLOCK,Containers|Linux|macOS|SaaS|Windows
+S9042,CanisterWorm,malware,,Containers|Linux
+S9043,Mini Shai-Hulud,malware,,Containers|IaaS|Linux|macOS|SaaS|Windows
+S9044,Kali365,malware,,IaaS|macOS|Windows
+S9045,BACKUPOSINT v9.0 APEX PREDATOR,malware,,Linux|Windows|IaaS|Containers
+S9046,IOControl,malware,,
+S9050,Vidar,malware,,Windows
+S9051,The Gentlemen Ransomware,malware,,macOS|Linux|Windows|IaaS|ESXi|Network Devices
+S9052,MiniFast,malware,,Windows
+S9053,MiniJunk,malware,,Windows
+S9057,CRASHPAD,malware,,Windows
+S9058,SIGHTGRAB,malware,,Windows
+S9059,MiniBike,malware,,Windows
+S9060,MiniBus,malware,,Windows
+S9061,LIGHTRAIL,malware,,Windows
+S9062,MiniBrowse,malware,,Windows
+S9063,DEEPROOT,malware,,Linux
+S9064,TRUSTTRAP,malware,,Windows
+S9065,DCSYNCER.SLICK,malware,,Windows
+S9066,POLLBLEND,malware,,Windows
+S9067,TWOSTROKE,malware,,Windows

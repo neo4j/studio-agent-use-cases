@@ -128,7 +128,7 @@ Ask for whatever is missing, but don't block — draft and flag instead:
 
 1. **Industry links** — pages explaining the industry and use cases (neo4j.com/developer/industry-use-cases/ pages are ideal). Fetch and read them; they drive the use cases, terminology, and caveats.
 2. **Reference ontology** — ideally ontology graph spec JSON; the user may call it a model or graph model. From a description or diagram, build it yourself and mark it `TODO(review)`.
-3. **Sample Cypher** — proven queries. If none provided, draft a small set from the use cases.
+3. **Sample Cypher** — proven queries. If none provided, draft a small set from the use cases, including the questions about how things connect that the domain asks (step 3, "Graph-shaped queries").
 
 Also confirm: package name (kebab-case), a one-line industry qualifier, and the primary use cases (3–5).
 
@@ -164,6 +164,8 @@ One CSV per table in the spec. The header row must match the table's `columns` n
 **Scale the entities with the activity.** Density, not row count, decides whether path and cycle queries stay usable: five thousand transactions over forty accounts puts every account in thousands of rings, and the queries stop meaning anything. Size the node counts so the broad queries return a result a person could review. Once QUERIES.cypher and TESTS.md exist (steps 3 and 4), run test mode on the draft ([TESTING.md](TESTING.md)), use what it reports — row counts, run times, which seeded entities each query returns and which background ones leak in — to tune density and thresholds, and repeat until the queries pass. Regenerate the CSVs with the generator script, never by hand, and update TESTS.md from the new data before each re-run. Generate with a seeded, deterministic script kept outside the package, and say in TESTS.md how the data was designed.
 
 The data must also satisfy the reference ontology's annotations: every value conforms to its property's confirmed `description` (unit, encoding, scope) and to its `one_of` or `pattern`, and every relationship's counts and prose multiplicity hold. Once the CSVs exist, backfill each property description's trailing `` e.g. `...` `` with a real value taken verbatim from the mapped column — from an unremarkable background row, never a seeded ring member or anchor, because the sample is there to show a value's shape and should carry no signal.
+
+**Seed the structure the graph queries walk.** Path questions need a topology with texture, not just enough rows. Where the domain is a network, give the sample alternative routes and single points of failure, a loop where loops matter, a part that is cut off or nearly so, and parallel relationships where the domain has them. Then routes differ, removing a link cuts something off, and a near miss (a site fed by two parallel links rather than one) shows the test working. A tree where a mesh is realistic, or a mesh with no weak point, leaves the graph queries trivially true or empty.
 
 Keep a working note of what you seeded as you go — ring composition, deliberate background noise, the counts each pattern produces. That note becomes TESTS.md at step 4. Do not put it in QUERIES.cypher.
 
@@ -226,6 +228,44 @@ The agent runs these as-is when the database matches the reference ontology and 
 - **Design rationale is not query material.** Why the reference ontology diverges from a published source page, why a query differs from the one on that page — that is a line or two in SKILL.md's Reference ontology section, or a supporting rationale file if it genuinely needs more. It does not belong between the queries.
 - End with the node-key constraints implied by ONTOLOGY.json (`key: true` properties and any composite `KEY` constraints), framed as a reference for checking the live database. Import creates them from ONTOLOGY.json, so they are there to verify the expected constraints, not to build them. Section prose introduces them; the individual statements need no annotation blocks.
 
+#### Graph-shaped queries
+
+A graph earns its place on questions about how things connect, and the queries should show that. Alongside the lookups and aggregations, include the queries whose answer is a route, a chain or a connected structure, and return that structure: the path or subgraph itself (`RETURN … p`), next to the columns that summarise it, so a client can draw it and a person can see why the answer is what it is. Several recent packages have none: every query a lookup or a count, even where the domain is a network. So look for these deliberately, once the use cases are settled and before writing Cypher.
+
+**Where to look.** Find the relationships in the reference ontology that chain: those that join one thing to another of the same kind, directly or through an intermediate (a transaction joining two accounts, a component used in an assembly, a terminal joining equipment to a network node). Then ask which of these questions the domain's practitioners ask of that chain:
+
+| Question shape | What the query returns | Examples |
+| -------------- | ---------------------- | -------- |
+| How are these two connected? | The shortest route, and the next few distinct ones | The ownership link between two companies; the electrical route between two substations |
+| What does this depend on, or what depends on it? | The paths upstream to the sources, or downstream to the dependants | Where a bus's power comes from; every product a recalled part ends up in |
+| What does one failure cut off, and which single links does everything rely on? | What loses its connection; the links whose removal splits the network | What a line trip leaves unsupplied; a component with a single supplier |
+| Does it loop back on itself? | The cycles | Circular ownership; money returning to the account it left |
+| What surrounds this, so I can explain it? | The bounded subgraph around one entity, filtered to what matters | A fraud ring's shared identifiers; a patient's care pathway |
+
+Not every shape fits every domain; a reference ontology with chaining relationships usually supports two to four of them.
+
+**What earns a place.** Keep a graph query only when all four hold. This is the test that keeps one from being contrived or pointless:
+
+- **A practitioner would ask it.** It answers a question from the source material or the domain's daily work, not one invented to produce a path. If you cannot say who asks it and what they do with the answer, drop it.
+- **The answer depends on the structure in between.** It would change if an intermediate node or relationship changed, and the path shows something a table of endpoints would hide: the route taken, the intermediaries, where it breaks. A one-hop star, or a fixed walk up a containment hierarchy returned as `p` only to have something to draw, fails this test; it is a lookup with extra steps.
+- **The data produces it, with a contrast.** The sample holds a case that matches and one that nearly does (step 2), so the result separates something.
+- **The result stays reviewable** on the user's data, not just the sample: bounded, deduplicated, and small enough to read.
+
+If the reference ontology has no chaining relationships, as with facts arranged around a single entity, say so in the handoff rather than forcing a path query. Never add a relationship or property to the reference ontology only to make a path possible.
+
+**How to write them.**
+
+- **Return the path itself**, `RETURN …, p`, and say so in `@returns` ("and p, the route itself, for display"). A query that builds a path only to unpack it into lists of names leaves the client nothing to draw. Keep the summary columns too: hop count, the names along the way, a total.
+- **Walk the relationships that carry the connection, not the containment around them.** A path may not use the same relationship twice, so a quantified pattern that climbs from an entity into its container and back down to the next loses every route through a container it has already used, silently. Walk entity to entity (network node → terminal → equipment → terminal → network node) and reach the containers only at the two ends.
+- **Pick the selector for the question.**
+  - `SHORTEST 1` gives one best route.
+  - `SHORTEST k` gives alternatives. Collapse results that differ only by parallel relationships, and drop any that revisit a node.
+  - `SHORTEST 1` from one anchor to an unbound end answers "everything reachable", finding each end once instead of enumerating every path to it.
+  - Enumerate all paths only where their number stays small: a hierarchy, or a walk that must follow a direction of flow.
+- **Express "without this link" as a predicate, never as a change to the data.** Exclude the removed relationship or intermediary inside the pattern, by comparing against a variable bound earlier. That keeps failure and single-point-of-failure questions read-only. Relate 1.0.1 drops the row when such a `NOT EXISTS { … }` sits in the `WHERE` of the `MATCH` that binds the excluded variable; put a `WITH` between them, which is equally valid on Neo4j (fixed in Relate 1.6.0).
+- **Bound every walk** (see above), and say in `@usage` what the bound means and what a bound that is too small looks like in the result: a reachability check with too small a bound reports reachable things as cut off.
+- **Say what the path means and what it does not.** A route by fewest hops is not the shortest distance, and a path that follows a flow shows its direction, not how much of a source reaches the end.
+
 #### The "Adapting these queries" section
 
 A dozen lines or so near the top of QUERIES.cypher, stating the procedure once for the whole package rather than repeating it per query:
@@ -277,6 +317,8 @@ Each query section carries:
 | Invariant | What must hold whatever the generator produces, in terms of the seeded design: "returns the twelve Ring A claimants and no unseeded claimant". |
 | Expected | Optional. Concrete expectations derivable from the CSVs — the seeded entities and counts the query should return. |
 | Sensitivity | Optional. What other threshold values should do, and where the signal stops separating from the noise. |
+
+For a query that returns paths, state the invariant as the route or the set of ends the seeded design dictates ("every route ends through the one line into the radial site"), and give the node sequence under Expected. Where several paths tie and the query leaves the choice to the engine, say that the choice is not fixed, and make the invariant what does not depend on it: the length, the ends, the branches every route shares. TESTING.md's parity check falls back to comparing each path's end nodes in that case.
 
 **Distinguishing invariant from expected counts is the point of the file.** An oracle made only of row counts breaks the first time anyone regenerates the CSVs, and the breakage looks like a query fault rather than a stale expectation. The invariant is the contract; the counts are a convenience for the tester.
 
@@ -417,6 +459,9 @@ Never list TESTS.md or human_description.md.>
   treat a result that differs from it as a sign the import went wrong.
   Otherwise ignore it: never present it, or anything derived from it, as
   an expectation of the user's own data.
+- <Where queries return paths: "Several queries return `p`, the path
+  itself. Show it as a graph where the client can draw one, alongside
+  the table of names.">
 - <Package-specific gotchas: version needs, APOC/GDS dependencies,
   traversal rules, threshold tuning.>
 
@@ -520,6 +565,6 @@ Aim for something a reader gets through in two or three minutes — roughly 400 
 
 Run [VALIDATION.md](VALIDATION.md) in full. Inconsistency between reference ontology, data, and queries is the most common failure — and annotations widen that check: descriptions, sample values, allowed values, counts, query annotations, and CSVs must all tell the same story. The second most common failure is now sample-data detail leaking into a file the consuming agent reads; check QUERIES.cypher and SKILL.md for it specifically.
 
-Your handoff summary must give the final test-mode summary — the run folder, the per-package table, one line for every FAIL, ENGINE-GAP, UNSURE and IMPORT-FAIL, every SKIPPED query that still needs manual testing on Aura, and the Relate version; or, without Relate, the statement that no query was executed and the list of every query needing manual testing on Aura — and must list every remaining `TODO(review):` with its path (including `inferred description` items the user hasn't confirmed), whether the reference ontology validated against the bundled schema, passed the spec-library check (and with which npm release), and was accepted by the destination runtime — registration and Import conversion both — the ontology graph spec version its `schema` field declares, the layout metrics `check_layout.py` reported, any agent-loadable file near the 50,000-character limit, whether `human_description.md` covers every node, relationship and property in the reference ontology, and any assumption that needs domain-owner review. In `neo4j/studio-agent-use-cases`, also run `scripts/validate-new-packages.py` and the unit tests, which CI runs on the pull request.
+Your handoff summary must give the final test-mode summary — the run folder, the per-package table, one line for every FAIL, ENGINE-GAP, UNSURE and IMPORT-FAIL, every SKIPPED query that still needs manual testing on Aura, and the Relate version; or, without Relate, the statement that no query was executed and the list of every query needing manual testing on Aura — and must list every remaining `TODO(review):` with its path (including `inferred description` items the user hasn't confirmed), whether the reference ontology validated against the bundled schema, passed the spec-library check (and with which npm release), and was accepted by the destination runtime — registration and Import conversion both — the ontology graph spec version its `schema` field declares, the layout metrics `check_layout.py` reported, any agent-loadable file near the 50,000-character limit, whether `human_description.md` covers every node, relationship and property in the reference ontology, the graph-shaped queries and the question each answers (or, where there are none, why the reference ontology offers none), and any assumption that needs domain-owner review. In `neo4j/studio-agent-use-cases`, also run `scripts/validate-new-packages.py` and the unit tests, which CI runs on the pull request.
 
 `human_description.md` is the one part of the package nothing downstream verifies — no schema rejects it, no query fails against it, and no agent ever reads it back. Say plainly in the handoff that it needs a human read before the package ships.
