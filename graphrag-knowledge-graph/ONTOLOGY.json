@@ -1,0 +1,1213 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "graphrag-knowledge-graph",
+  "version": "1",
+  "name": "Knowledge Graph for GraphRAG",
+  "description": "Reference ontology for a knowledge graph built for retrieval-augmented generation (GraphRAG). A lexical graph — source documents split into chunks that are chained in reading order, using the default labels, relationship types and property names of the neo4j-graphrag Python library — is joined to the people, organisations, products and topics extracted from the chunks and to the relationships extracted between them. Every extracted relationship records the chunk it came from in `sourceChunk`, so an answer assembled by walking the graph can cite the passages and documents behind each step. Embeddings are not part of it: a vector index over chunk text is an optional addition on the user's own data.",
+  "nodes": {
+    "Document": {
+      "label": "Document",
+      "description": "A source document ingested into the knowledge graph: a file, or a block of text passed in directly, that was split into chunks. Its properties are the document's path, how its text was produced, when it was ingested, and any metadata supplied with it. The root of the lexical graph: every chunk points to exactly one document.",
+      "aliases": [
+        "Source document"
+      ],
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#lexical-graph-builder",
+      "properties": {
+        "path": {
+          "type": "STRING",
+          "description": "Where the source document came from, as given at ingestion: a file path or URI. It identifies the document; ingest the same path twice and you have the same document. e.g. `orlenvale/asset-software/2025-08-09-meeting-notes-112.md`.",
+          "key": true,
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/types.html#neo4j_graphrag.components.types.DocumentInfo.path"
+        },
+        "title": {
+          "type": "STRING",
+          "description": "The document's title, supplied as document metadata. e.g. `Orlenvale Asset Software meeting notes, August 2025`."
+        },
+        "category": {
+          "type": "STRING",
+          "description": "The kind of document within the organisation's corpus — board minutes, a press release, a product brief, meeting notes and the like — supplied as document metadata. An open list that each corpus defines for itself. e.g. `meeting notes`."
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Where the document stands in its approval lifecycle, supplied as document metadata: `draft` (not yet approved), `final` (approved and current) or `superseded` (replaced by a later document). Answers that must be grounded in approved sources cite `final` documents only. e.g. `final`.",
+          "one_of": [
+            "draft",
+            "final",
+            "superseded"
+          ]
+        },
+        "publishedDate": {
+          "type": "ZONED DATETIME",
+          "description": "The date the document was issued, supplied as document metadata and held as midnight UTC on that day. Not the ingestion time, which is `createdAt`. e.g. `2025-08-09T00:00:00Z`."
+        },
+        "document_type": {
+          "type": "STRING",
+          "description": "How the document's text was obtained: `pdf` (read from a PDF file), `markdown` (read from a Markdown file) or `inline_text` (passed in as text). Snake case, as the library writes it. e.g. `markdown`.",
+          "one_of": [
+            "pdf",
+            "markdown",
+            "inline_text"
+          ],
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/types.html#neo4j_graphrag.components.types.DocumentInfo.document_type"
+        },
+        "createdAt": {
+          "type": "ZONED DATETIME",
+          "description": "When the ingestion pipeline wrote the document to the graph, as an ISO 8601 timestamp in UTC. An ingestion time, not the document's own date. e.g. `2026-11-02T10:08:54Z`.",
+          "reference": "https://github.com/neo4j/neo4j-graphrag-python/blob/1.24.0/src/neo4j_graphrag/components/lexical_graph.py"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": -130
+        }
+      }
+    },
+    "Chunk": {
+      "label": "Chunk",
+      "description": "A contiguous passage of one document's text: the unit a retrieval-augmented generation system embeds, retrieves and hands to the language model, and the unit entities and relationships are extracted from. Chunks of one document form a chain in reading order.",
+      "aliases": [
+        "Passage",
+        "Text unit",
+        "Text segment"
+      ],
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#lexical-graph-builder",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the chunk, in the property the library reads chunk identifiers from. Extracted relationships name the chunk they came from by this value, in `sourceChunk`. e.g. `1c55766d-3f34-4847-a5ce-702ded9c0dd3`.",
+          "key": true,
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/types.html#lexicalgraphconfig"
+        },
+        "index": {
+          "type": "INTEGER",
+          "description": "Zero-based position of the chunk within its document: the first chunk is 0 and the chunk after index n is n + 1, so `NEXT_CHUNK` and `index` agree. e.g. `7`.",
+          "must_exist": true,
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/types.html#neo4j_graphrag.components.types.TextChunk.index"
+        },
+        "text": {
+          "type": "STRING",
+          "description": "The chunk's text, verbatim as split from the document: what a retriever returns and a language model reads. e.g. `Jakub Ostence attended the meeting with Kofi Brelence.`.",
+          "must_exist": true,
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/types.html#neo4j_graphrag.components.types.TextChunk.text"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Person": {
+      "label": "Person",
+      "description": "A person named in the documents and extracted from them as an entity: an employee, a supplier's or partner's contact, anyone the text names. One node per distinct name once entity resolution has run.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "properties": {
+        "name": {
+          "type": "STRING",
+          "description": "The person's name as extracted from the text. It identifies the entity within its label: entity resolution merges same-labelled entities with the same name into one node, as the library's default resolver does, so a name is unique per label. e.g. `Aiko Fennstad`.",
+          "key": true,
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-resolver"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 65
+        }
+      }
+    },
+    "Organization": {
+      "label": "Organization",
+      "description": "An organisation named in the documents and extracted as an entity: a business unit, a supplier, a partner, a customer, or the corporate group itself. One node per distinct name once entity resolution has run.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "properties": {
+        "name": {
+          "type": "STRING",
+          "description": "The organization's name as extracted from the text. It identifies the entity within its label: entity resolution merges same-labelled entities with the same name into one node, as the library's default resolver does, so a name is unique per label. e.g. `Belkon Batteries`.",
+          "key": true,
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-resolver"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 65
+        }
+      }
+    },
+    "Product": {
+      "label": "Product",
+      "description": "A product named in the documents and extracted as an entity: a finished product, or a component, module or part built into one. One node per distinct name once entity resolution has run.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "properties": {
+        "name": {
+          "type": "STRING",
+          "description": "The product's name as extracted from the text. It identifies the entity within its label: entity resolution merges same-labelled entities with the same name into one node, as the library's default resolver does, so a name is unique per label. e.g. `AB-730 filter cartridge`.",
+          "key": true,
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-resolver"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 195
+        }
+      }
+    },
+    "Topic": {
+      "label": "Topic",
+      "description": "A subject the documents discuss that was extracted as an entity: a programme, an issue, an investigation, an audit or a regulation. One node per distinct name once entity resolution has run.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "properties": {
+        "name": {
+          "type": "STRING",
+          "description": "The topic's name as extracted from the text. It identifies the entity within its label: entity resolution merges same-labelled entities with the same name into one node, as the library's default resolver does, so a name is unique per label. e.g. `Aster design refresh`.",
+          "key": true,
+          "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-resolver"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 195
+        }
+      },
+      "aliases": [
+        "Subject",
+        "Concept"
+      ]
+    }
+  },
+  "relationships": {
+    "fromDocument": {
+      "type": "FROM_DOCUMENT",
+      "description": "Links a chunk to the document it was split from. Every chunk has exactly one `FROM_DOCUMENT`; a document has one for each of its chunks.",
+      "aliases": [
+        "PART_OF"
+      ],
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#lexical-graph-builder",
+      "from": {
+        "node": "Chunk",
+        "count": 1
+      },
+      "to": {
+        "node": "Document"
+      }
+    },
+    "nextChunk": {
+      "type": "NEXT_CHUNK",
+      "description": "Links a chunk to the chunk that immediately follows it in the same document, so each document's chunks form one chain in reading order. A chunk has at most one next and at most one previous chunk: a document's last chunk has no next and its first no previous. Never crosses from one document to another.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#lexical-graph-builder",
+      "from": {
+        "node": "Chunk",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Chunk",
+        "max_count": 1
+      }
+    },
+    "personFromChunk": {
+      "type": "FROM_CHUNK",
+      "description": "Links an extracted person to a chunk it was extracted from: the chunk mentions it. Every extracted person comes from at least one chunk and has one `FROM_CHUNK` per chunk that mentions it; a chunk may mention any number of entities, or none. Some tools draw the same link the other way, from chunk to entity.",
+      "aliases": [
+        "MENTIONS"
+      ],
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#lexical-graph",
+      "from": {
+        "node": "Person",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Chunk"
+      }
+    },
+    "organizationFromChunk": {
+      "type": "FROM_CHUNK",
+      "description": "Links an extracted organisation to a chunk it was extracted from: the chunk mentions it. Every extracted organisation comes from at least one chunk and has one `FROM_CHUNK` per chunk that mentions it; a chunk may mention any number of entities, or none. Some tools draw the same link the other way, from chunk to entity.",
+      "aliases": [
+        "MENTIONS"
+      ],
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#lexical-graph",
+      "from": {
+        "node": "Organization",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Chunk"
+      }
+    },
+    "productFromChunk": {
+      "type": "FROM_CHUNK",
+      "description": "Links an extracted product to a chunk it was extracted from: the chunk mentions it. Every extracted product comes from at least one chunk and has one `FROM_CHUNK` per chunk that mentions it; a chunk may mention any number of entities, or none. Some tools draw the same link the other way, from chunk to entity.",
+      "aliases": [
+        "MENTIONS"
+      ],
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#lexical-graph",
+      "from": {
+        "node": "Product",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Chunk"
+      }
+    },
+    "topicFromChunk": {
+      "type": "FROM_CHUNK",
+      "description": "Links an extracted topic to a chunk it was extracted from: the chunk mentions it. Every extracted topic comes from at least one chunk and has one `FROM_CHUNK` per chunk that mentions it; a chunk may mention any number of entities, or none. Some tools draw the same link the other way, from chunk to entity.",
+      "aliases": [
+        "MENTIONS"
+      ],
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#lexical-graph",
+      "from": {
+        "node": "Topic",
+        "min_count": 1
+      },
+      "to": {
+        "node": "Chunk"
+      }
+    },
+    "worksFor": {
+      "type": "WORKS_FOR",
+      "description": "States, as extracted from one chunk, that the person works for or represents the organisation. One relationship per chunk that states it, told apart by `sourceChunk`, so a fact stated in three passages is three relationships between the same two nodes. A person may work for several organisations over time, and an organisation may have any number of people, or none.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "from": {
+        "node": "Person"
+      },
+      "to": {
+        "node": "Organization"
+      },
+      "properties": {
+        "sourceChunk": {
+          "type": "STRING",
+          "description": "The `id` of the `Chunk` this relationship was extracted from; that chunk mentions both ends. It is a property, not a relationship: match it to `Chunk.id` to reach the passage and, through `FROM_DOCUMENT`, its document. Each statement of a fact in a different chunk is its own relationship, told apart by this value. e.g. `a8200dfb-69a0-4288-b850-23d89b743b93`.",
+          "must_exist": true
+        }
+      }
+    },
+    "worksOn": {
+      "type": "WORKS_ON",
+      "description": "States, as extracted from one chunk, that the person works on the product: designs, builds, tests or manages it. One relationship per chunk that states it, told apart by `sourceChunk`, so a fact stated in three passages is three relationships between the same two nodes. A person may work on any number of products, and a product may have any number of people, or none.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "from": {
+        "node": "Person"
+      },
+      "to": {
+        "node": "Product"
+      },
+      "properties": {
+        "sourceChunk": {
+          "type": "STRING",
+          "description": "The `id` of the `Chunk` this relationship was extracted from; that chunk mentions both ends. It is a property, not a relationship: match it to `Chunk.id` to reach the passage and, through `FROM_DOCUMENT`, its document. Each statement of a fact in a different chunk is its own relationship, told apart by this value. e.g. `3e4c1b1d-2e31-4696-9c64-9f5ff5af143c`.",
+          "must_exist": true
+        }
+      }
+    },
+    "supplies": {
+      "type": "SUPPLIES",
+      "description": "States, as extracted from one chunk, that the organisation makes, sells or supplies the product, in house or under contract. One relationship per chunk that states it, told apart by `sourceChunk`, so a fact stated in three passages is three relationships between the same two nodes. An organisation may supply any number of products, and a product may have any number of suppliers.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "from": {
+        "node": "Organization"
+      },
+      "to": {
+        "node": "Product"
+      },
+      "properties": {
+        "sourceChunk": {
+          "type": "STRING",
+          "description": "The `id` of the `Chunk` this relationship was extracted from; that chunk mentions both ends. It is a property, not a relationship: match it to `Chunk.id` to reach the passage and, through `FROM_DOCUMENT`, its document. Each statement of a fact in a different chunk is its own relationship, told apart by this value. e.g. `a8583f77-4530-45d5-aff1-8ba1cc3f9bbc`.",
+          "must_exist": true
+        }
+      }
+    },
+    "componentOf": {
+      "type": "COMPONENT_OF",
+      "description": "States, as extracted from one chunk, that the from product is a component, module or part built into the to product. One relationship per chunk that states it, told apart by `sourceChunk`, so a fact stated in three passages is three relationships between the same two nodes. A component may go into several products, and a product may have any number of components.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "from": {
+        "node": "Product"
+      },
+      "to": {
+        "node": "Product"
+      },
+      "properties": {
+        "sourceChunk": {
+          "type": "STRING",
+          "description": "The `id` of the `Chunk` this relationship was extracted from; that chunk mentions both ends. It is a property, not a relationship: match it to `Chunk.id` to reach the passage and, through `FROM_DOCUMENT`, its document. Each statement of a fact in a different chunk is its own relationship, told apart by this value. e.g. `8a72a929-2a9d-49ca-90f3-afad3d739bc2`.",
+          "must_exist": true
+        }
+      }
+    },
+    "partnersWith": {
+      "type": "PARTNERS_WITH",
+      "description": "States, as extracted from one chunk, that the two organisations work together under a partnership. The direction follows the sentence it came from and carries no meaning. One relationship per chunk that states it, told apart by `sourceChunk`, so a fact stated in three passages is three relationships between the same two nodes. An organisation may have any number of partners.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "from": {
+        "node": "Organization"
+      },
+      "to": {
+        "node": "Organization"
+      },
+      "properties": {
+        "sourceChunk": {
+          "type": "STRING",
+          "description": "The `id` of the `Chunk` this relationship was extracted from; that chunk mentions both ends. It is a property, not a relationship: match it to `Chunk.id` to reach the passage and, through `FROM_DOCUMENT`, its document. Each statement of a fact in a different chunk is its own relationship, told apart by this value. e.g. `61eb3b65-5215-44f6-a5fb-3c8f282f128f`.",
+          "must_exist": true
+        }
+      }
+    },
+    "acquired": {
+      "type": "ACQUIRED",
+      "description": "States, as extracted from one chunk, that the from organisation acquired the to organisation. One relationship per chunk that states it, told apart by `sourceChunk`, so a fact stated in three passages is three relationships between the same two nodes. An organisation may acquire several others; two chunks may disagree on when an acquisition happened.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "from": {
+        "node": "Organization"
+      },
+      "to": {
+        "node": "Organization"
+      },
+      "properties": {
+        "sourceChunk": {
+          "type": "STRING",
+          "description": "The `id` of the `Chunk` this relationship was extracted from; that chunk mentions both ends. It is a property, not a relationship: match it to `Chunk.id` to reach the passage and, through `FROM_DOCUMENT`, its document. Each statement of a fact in a different chunk is its own relationship, told apart by this value. e.g. `cf93acc7-9ace-49e9-a830-e0d1c1756f5a`.",
+          "must_exist": true
+        },
+        "date": {
+          "type": "ZONED DATETIME",
+          "description": "The completion date of the acquisition as the source chunk states it, held as midnight UTC on that day; absent when that chunk gives no date. Each statement keeps its own date, so conflicting sources stay visible. e.g. `2023-06-01T00:00:00Z`."
+        }
+      }
+    },
+    "responsibleFor": {
+      "type": "RESPONSIBLE_FOR",
+      "description": "States, as extracted from one chunk, that the person is responsible for, owns or reports on the topic. One relationship per chunk that states it, told apart by `sourceChunk`, so a fact stated in three passages is three relationships between the same two nodes. A person may be responsible for any number of topics, and a topic may have any number of people.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "from": {
+        "node": "Person"
+      },
+      "to": {
+        "node": "Topic"
+      },
+      "properties": {
+        "sourceChunk": {
+          "type": "STRING",
+          "description": "The `id` of the `Chunk` this relationship was extracted from; that chunk mentions both ends. It is a property, not a relationship: match it to `Chunk.id` to reach the passage and, through `FROM_DOCUMENT`, its document. Each statement of a fact in a different chunk is its own relationship, told apart by this value. e.g. `ca65e935-59b7-4fde-9cf9-5d93d5da00d1`.",
+          "must_exist": true
+        }
+      }
+    },
+    "affectedBy": {
+      "type": "AFFECTED_BY",
+      "description": "States, as extracted from one chunk, that the product is affected by the topic: a recall, an audit, a regulation, a shortage. One relationship per chunk that states it, told apart by `sourceChunk`, so a fact stated in three passages is three relationships between the same two nodes. A product may be affected by any number of topics, and a topic may affect any number of products.",
+      "reference": "https://neo4j.com/docs/neo4j-graphrag-python/1.24.0/user_guide_kg_builder.html#entity-and-relation-extractor",
+      "from": {
+        "node": "Product"
+      },
+      "to": {
+        "node": "Topic"
+      },
+      "properties": {
+        "sourceChunk": {
+          "type": "STRING",
+          "description": "The `id` of the `Chunk` this relationship was extracted from; that chunk mentions both ends. It is a property, not a relationship: match it to `Chunk.id` to reach the passage and, through `FROM_DOCUMENT`, its document. Each statement of a fact in a different chunk is its own relationship, told apart by this value. e.g. `f22e81c4-5df9-4e14-a90d-31e73130b5db`.",
+          "must_exist": true
+        }
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "documents.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "path",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "publishedDate",
+            "type": "string"
+          },
+          {
+            "name": "document_type",
+            "type": "string"
+          },
+          {
+            "name": "createdAt",
+            "type": "string"
+          }
+        ]
+      },
+      "chunks.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "index",
+            "type": "string"
+          },
+          {
+            "name": "text",
+            "type": "string"
+          },
+          {
+            "name": "documentPath",
+            "type": "string"
+          }
+        ]
+      },
+      "next_chunks.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "chunkId",
+            "type": "string"
+          },
+          {
+            "name": "nextChunkId",
+            "type": "string"
+          }
+        ]
+      },
+      "persons.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "organizations.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "products.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "topics.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "person_mentions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "chunkId",
+            "type": "string"
+          }
+        ]
+      },
+      "organization_mentions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "chunkId",
+            "type": "string"
+          }
+        ]
+      },
+      "product_mentions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "chunkId",
+            "type": "string"
+          }
+        ]
+      },
+      "topic_mentions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "chunkId",
+            "type": "string"
+          }
+        ]
+      },
+      "works_for.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "person",
+            "type": "string"
+          },
+          {
+            "name": "organization",
+            "type": "string"
+          },
+          {
+            "name": "sourceChunk",
+            "type": "string"
+          }
+        ]
+      },
+      "works_on.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "person",
+            "type": "string"
+          },
+          {
+            "name": "product",
+            "type": "string"
+          },
+          {
+            "name": "sourceChunk",
+            "type": "string"
+          }
+        ]
+      },
+      "supplies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "organization",
+            "type": "string"
+          },
+          {
+            "name": "product",
+            "type": "string"
+          },
+          {
+            "name": "sourceChunk",
+            "type": "string"
+          }
+        ]
+      },
+      "component_of.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "component",
+            "type": "string"
+          },
+          {
+            "name": "product",
+            "type": "string"
+          },
+          {
+            "name": "sourceChunk",
+            "type": "string"
+          }
+        ]
+      },
+      "partners_with.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "organization",
+            "type": "string"
+          },
+          {
+            "name": "partner",
+            "type": "string"
+          },
+          {
+            "name": "sourceChunk",
+            "type": "string"
+          }
+        ]
+      },
+      "acquired.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "acquirer",
+            "type": "string"
+          },
+          {
+            "name": "acquired",
+            "type": "string"
+          },
+          {
+            "name": "date",
+            "type": "string"
+          },
+          {
+            "name": "sourceChunk",
+            "type": "string"
+          }
+        ]
+      },
+      "responsible_for.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "person",
+            "type": "string"
+          },
+          {
+            "name": "topic",
+            "type": "string"
+          },
+          {
+            "name": "sourceChunk",
+            "type": "string"
+          }
+        ]
+      },
+      "affected_by.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "product",
+            "type": "string"
+          },
+          {
+            "name": "topic",
+            "type": "string"
+          },
+          {
+            "name": "sourceChunk",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Document",
+          "table": "documents.csv",
+          "mode": "MERGE",
+          "key": [
+            "path"
+          ],
+          "properties": {
+            "path": {
+              "column": "path"
+            },
+            "title": {
+              "column": "title"
+            },
+            "category": {
+              "column": "category"
+            },
+            "status": {
+              "column": "status"
+            },
+            "publishedDate": {
+              "column": "publishedDate"
+            },
+            "document_type": {
+              "column": "document_type"
+            },
+            "createdAt": {
+              "column": "createdAt"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Chunk",
+          "table": "chunks.csv",
+          "mode": "MERGE",
+          "key": [
+            "id"
+          ],
+          "properties": {
+            "id": {
+              "column": "id"
+            },
+            "index": {
+              "column": "index"
+            },
+            "text": {
+              "column": "text"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Person",
+          "table": "persons.csv",
+          "mode": "MERGE",
+          "key": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Organization",
+          "table": "organizations.csv",
+          "mode": "MERGE",
+          "key": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Product",
+          "table": "products.csv",
+          "mode": "MERGE",
+          "key": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Topic",
+          "table": "topics.csv",
+          "mode": "MERGE",
+          "key": [
+            "name"
+          ],
+          "properties": {
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "fromDocument",
+          "table": "chunks.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Chunk",
+            "properties": {
+              "id": {
+                "column": "id"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Document",
+            "properties": {
+              "path": {
+                "column": "documentPath"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "nextChunk",
+          "table": "next_chunks.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Chunk",
+            "properties": {
+              "id": {
+                "column": "chunkId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Chunk",
+            "properties": {
+              "id": {
+                "column": "nextChunkId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "personFromChunk",
+          "table": "person_mentions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Person",
+            "properties": {
+              "name": {
+                "column": "name"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Chunk",
+            "properties": {
+              "id": {
+                "column": "chunkId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "organizationFromChunk",
+          "table": "organization_mentions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Organization",
+            "properties": {
+              "name": {
+                "column": "name"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Chunk",
+            "properties": {
+              "id": {
+                "column": "chunkId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "productFromChunk",
+          "table": "product_mentions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Product",
+            "properties": {
+              "name": {
+                "column": "name"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Chunk",
+            "properties": {
+              "id": {
+                "column": "chunkId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "topicFromChunk",
+          "table": "topic_mentions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Topic",
+            "properties": {
+              "name": {
+                "column": "name"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Chunk",
+            "properties": {
+              "id": {
+                "column": "chunkId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "worksFor",
+          "table": "works_for.csv",
+          "mode": "MERGE",
+          "key": [
+            "sourceChunk"
+          ],
+          "from_node": {
+            "label": "Person",
+            "properties": {
+              "name": {
+                "column": "person"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Organization",
+            "properties": {
+              "name": {
+                "column": "organization"
+              }
+            }
+          },
+          "properties": {
+            "sourceChunk": {
+              "column": "sourceChunk"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "worksOn",
+          "table": "works_on.csv",
+          "mode": "MERGE",
+          "key": [
+            "sourceChunk"
+          ],
+          "from_node": {
+            "label": "Person",
+            "properties": {
+              "name": {
+                "column": "person"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Product",
+            "properties": {
+              "name": {
+                "column": "product"
+              }
+            }
+          },
+          "properties": {
+            "sourceChunk": {
+              "column": "sourceChunk"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "supplies",
+          "table": "supplies.csv",
+          "mode": "MERGE",
+          "key": [
+            "sourceChunk"
+          ],
+          "from_node": {
+            "label": "Organization",
+            "properties": {
+              "name": {
+                "column": "organization"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Product",
+            "properties": {
+              "name": {
+                "column": "product"
+              }
+            }
+          },
+          "properties": {
+            "sourceChunk": {
+              "column": "sourceChunk"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "componentOf",
+          "table": "component_of.csv",
+          "mode": "MERGE",
+          "key": [
+            "sourceChunk"
+          ],
+          "from_node": {
+            "label": "Product",
+            "properties": {
+              "name": {
+                "column": "component"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Product",
+            "properties": {
+              "name": {
+                "column": "product"
+              }
+            }
+          },
+          "properties": {
+            "sourceChunk": {
+              "column": "sourceChunk"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "partnersWith",
+          "table": "partners_with.csv",
+          "mode": "MERGE",
+          "key": [
+            "sourceChunk"
+          ],
+          "from_node": {
+            "label": "Organization",
+            "properties": {
+              "name": {
+                "column": "organization"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Organization",
+            "properties": {
+              "name": {
+                "column": "partner"
+              }
+            }
+          },
+          "properties": {
+            "sourceChunk": {
+              "column": "sourceChunk"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "acquired",
+          "table": "acquired.csv",
+          "mode": "MERGE",
+          "key": [
+            "sourceChunk"
+          ],
+          "from_node": {
+            "label": "Organization",
+            "properties": {
+              "name": {
+                "column": "acquirer"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Organization",
+            "properties": {
+              "name": {
+                "column": "acquired"
+              }
+            }
+          },
+          "properties": {
+            "date": {
+              "column": "date"
+            },
+            "sourceChunk": {
+              "column": "sourceChunk"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "responsibleFor",
+          "table": "responsible_for.csv",
+          "mode": "MERGE",
+          "key": [
+            "sourceChunk"
+          ],
+          "from_node": {
+            "label": "Person",
+            "properties": {
+              "name": {
+                "column": "person"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Topic",
+            "properties": {
+              "name": {
+                "column": "topic"
+              }
+            }
+          },
+          "properties": {
+            "sourceChunk": {
+              "column": "sourceChunk"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "affectedBy",
+          "table": "affected_by.csv",
+          "mode": "MERGE",
+          "key": [
+            "sourceChunk"
+          ],
+          "from_node": {
+            "label": "Product",
+            "properties": {
+              "name": {
+                "column": "product"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Topic",
+            "properties": {
+              "name": {
+                "column": "topic"
+              }
+            }
+          },
+          "properties": {
+            "sourceChunk": {
+              "column": "sourceChunk"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
