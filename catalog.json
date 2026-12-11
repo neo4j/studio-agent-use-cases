@@ -443,6 +443,38 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "graphrag-knowledge-graph",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/acquired.csv",
+          "sample-data/affected_by.csv",
+          "sample-data/chunks.csv",
+          "sample-data/component_of.csv",
+          "sample-data/documents.csv",
+          "sample-data/next_chunks.csv",
+          "sample-data/organization_mentions.csv",
+          "sample-data/organizations.csv",
+          "sample-data/partners_with.csv",
+          "sample-data/person_mentions.csv",
+          "sample-data/persons.csv",
+          "sample-data/product_mentions.csv",
+          "sample-data/products.csv",
+          "sample-data/responsible_for.csv",
+          "sample-data/supplies.csv",
+          "sample-data/topic_mentions.csv",
+          "sample-data/topics.csv",
+          "sample-data/works_for.csv",
+          "sample-data/works_on.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }
