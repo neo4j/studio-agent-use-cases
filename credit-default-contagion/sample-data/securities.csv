@@ -1,0 +1,601 @@
+securityId,name,securityType,currency,faceAmountOutstanding,maturityDate,seniority,issuerId
+SEC-0001,Kerell K.K. 7.204% Sr Notes 2043,corporate bond,USD,1000000000,2043-04-15T00:00:00Z,senior unsecured,LE-0200
+SEC-0002,Prostova Chemicals S.A. 2.937% Sr Notes 2031,corporate bond,USD,850000000,2031-11-15T00:00:00Z,senior unsecured,LE-0159
+SEC-0003,Meivence Funding plc 3.503% Sr Notes 2041,corporate bond,USD,850000000,2041-05-01T00:00:00Z,senior unsecured,LE-0025
+SEC-0004,Miavane Logistics Ltd 3.282% Jr Sub Notes 2027,corporate bond,USD,1200000000,2027-01-15T00:00:00Z,junior subordinated,LE-0130
+SEC-0005,Greindent Holdings Inc. 4.556% Sr Notes 2046,corporate bond,USD,1250000000,2046-10-15T00:00:00Z,senior unsecured,LE-0005
+SEC-0006,Diross K.K. 3.381% Sr Notes 2030,corporate bond,USD,1300000000,2030-05-01T00:00:00Z,senior unsecured,LE-0176
+SEC-0007,Pialow Mudane Joint Venture LLC 2.280% Sr Notes 2041,corporate bond,EUR,1250000000,2041-11-15T00:00:00Z,senior unsecured,LE-0154
+SEC-0008,Zelere Holdings Inc. Ordinary Shares,common share,USD,,,,LE-0183
+SEC-0009,Kiandent Properties Ltd 4.173% Sr Notes 2043,corporate bond,EUR,1150000000,2043-06-01T00:00:00Z,senior unsecured,LE-0030
+SEC-0010,Pialow Finance B.V. 3.787% Sr Notes 2027,corporate bond,USD,1000000000,2027-11-15T00:00:00Z,senior unsecured,LE-0089
+SEC-0011,Wanast S.A. 2.779% Sr Notes 2029,corporate bond,USD,1450000000,2029-09-01T00:00:00Z,senior unsecured,LE-0162
+SEC-0012,Prirvund Networks Inc. 3.145% Sr Notes 2046,corporate bond,USD,350000000,2046-07-01T00:00:00Z,senior unsecured,LE-0131
+SEC-0013,Clevow Capital LLC 1.303% Sr Notes 2045,corporate bond,USD,1000000000,2045-03-01T00:00:00Z,senior unsecured,LE-0141
+SEC-0014,Prirvund Holdings plc 2.002% Sr Secured Notes 2028,corporate bond,EUR,1400000000,2028-02-15T00:00:00Z,senior secured,LE-0057
+SEC-0015,Senayne Ziaskoss Infrastructure S.A. 4.478% Sr Notes 2028,corporate bond,USD,800000000,2028-09-01T00:00:00Z,senior unsecured,LE-0126
+SEC-0016,Peimane Holdings Inc. 7.417% Sr Notes 2040,corporate bond,USD,650000000,2040-12-01T00:00:00Z,senior unsecured,LE-0171
+SEC-0017,Quumence Transit District 4.43% General Obligation Bonds 2040,municipal bond,USD,90000000,2040-01-15T00:00:00Z,senior unsecured,LE-0031
+SEC-0018,Zonence N.V. 4.446% Sr Notes 2031,corporate bond,USD,300000000,2031-02-01T00:00:00Z,senior unsecured,LE-0076
+SEC-0019,Proundane Group AG 5.151% Sr Notes 2043,corporate bond,EUR,650000000,2043-09-15T00:00:00Z,senior unsecured,LE-0074
+SEC-0020,Queistith Finance B.V. 7.038% Sr Notes 2041,corporate bond,USD,500000000,2041-09-01T00:00:00Z,senior unsecured,LE-0107
+SEC-0021,Zelere Holdings Inc. 5.960% Sr Notes 2045,corporate bond,USD,1500000000,2045-02-01T00:00:00Z,senior unsecured,LE-0183
+SEC-0022,Bamayne Chemicals S.A. 1.377% Sr Notes 2027,corporate bond,EUR,300000000,2027-10-15T00:00:00Z,senior unsecured,LE-0149
+SEC-0023,Meivence SE 2.912% Sr Notes 2032,corporate bond,EUR,1350000000,2032-01-15T00:00:00Z,senior unsecured,LE-0042
+SEC-0024,Zonence Finance B.V. 7.185% Sr Notes 2042,corporate bond,USD,1350000000,2042-12-01T00:00:00Z,senior unsecured,LE-0084
+SEC-0025,Zialvoss Power Authority 3.98% General Obligation Bonds 2028,municipal bond,USD,50000000,2028-07-15T00:00:00Z,senior unsecured,LE-0090
+SEC-0026,Kiandent Properties Ltd 4.188% Sr Notes 2036,corporate bond,USD,1150000000,2036-10-01T00:00:00Z,senior unsecured,LE-0030
+SEC-0027,Skusture Capital LLC 7.527% Sub Notes 2036,corporate bond,USD,500000000,2036-01-01T00:00:00Z,subordinated,LE-0061
+SEC-0028,Praenith Bancorp Inc. 7.195% Sr Notes 2038,corporate bond,USD,1150000000,2038-06-01T00:00:00Z,senior unsecured,LE-0048
+SEC-0029,Prathund Funding plc 4.574% Sr Notes 2037,corporate bond,USD,1000000000,2037-07-01T00:00:00Z,senior unsecured,LE-0020
+SEC-0030,Prostova Corp. Ordinary Shares,common share,USD,,,,LE-0034
+SEC-0031,Thaestoss Bancorp Inc. 3.262% Sr Notes 2028,corporate bond,USD,1100000000,2028-05-01T00:00:00Z,senior unsecured,LE-0177
+SEC-0032,Tivere Bancorp Inc. 7.163% Sr Notes 2043,corporate bond,USD,750000000,2043-06-01T00:00:00Z,senior unsecured,LE-0103
+SEC-0033,Miavane Funding plc 2.857% Sr Notes 2035,corporate bond,USD,1400000000,2035-06-15T00:00:00Z,senior unsecured,LE-0014
+SEC-0034,Prirvund Finance B.V. 3.604% Sr Notes 2030,corporate bond,USD,500000000,2030-10-15T00:00:00Z,senior unsecured,LE-0035
+SEC-0035,Diavell Chemicals S.A. 3.766% Sr Notes 2039,corporate bond,EUR,1450000000,2039-05-01T00:00:00Z,senior unsecured,LE-0113
+SEC-0036,Prathund Corp. 7.631% Sr Notes 2030,corporate bond,USD,750000000,2030-07-01T00:00:00Z,senior unsecured,LE-0178
+SEC-0037,Niandund School District 2.02% General Obligation Bonds 2028,municipal bond,USD,295000000,2028-03-01T00:00:00Z,senior unsecured,LE-0060
+SEC-0038,Bravure Energy GmbH 5.456% Sr Notes 2035,corporate bond,USD,350000000,2035-10-15T00:00:00Z,senior unsecured,LE-0068
+SEC-0039,Relund Manufacturing LLC 3.139% Sr Notes 2035,corporate bond,EUR,950000000,2035-09-01T00:00:00Z,senior unsecured,LE-0072
+SEC-0040,Hilvell Holdings Inc. 6.927% Sr Notes 2029,corporate bond,USD,850000000,2029-04-15T00:00:00Z,senior unsecured,LE-0120
+SEC-0041,Goskent Guaranty Insurance Co. 1.662% Sr Notes 2029,corporate bond,USD,300000000,2029-05-01T00:00:00Z,senior unsecured,LE-0026
+SEC-0042,Baesketh Industries Inc. 5.514% Sr Notes 2046,corporate bond,USD,1250000000,2046-11-15T00:00:00Z,senior unsecured,LE-0160
+SEC-0043,Baesketh Infrastructure S.A. 6.076% Sub Notes 2040,corporate bond,USD,900000000,2040-06-01T00:00:00Z,subordinated,LE-0187
+SEC-0044,Miavane Networks Inc. 5.657% Sr Notes 2045,corporate bond,USD,1350000000,2045-10-15T00:00:00Z,senior unsecured,LE-0124
+SEC-0045,Baesketh Infrastructure S.A. 3.958% Sr Notes 2039,corporate bond,USD,750000000,2039-11-15T00:00:00Z,senior unsecured,LE-0187
+SEC-0046,Pialow Energy GmbH 7.706% Sr Notes 2040,corporate bond,USD,650000000,2040-10-15T00:00:00Z,senior unsecured,LE-0079
+SEC-0047,Senayne Finance B.V. 5.710% Sr Notes 2043,corporate bond,USD,550000000,2043-02-01T00:00:00Z,senior unsecured,LE-0109
+SEC-0048,Bravure N.V. 3.455% Sr Notes 2029,corporate bond,USD,700000000,2029-11-01T00:00:00Z,senior unsecured,LE-0094
+SEC-0049,Treimell Services B.V. 5.001% Sub Notes 2031,corporate bond,EUR,750000000,2031-03-01T00:00:00Z,subordinated,LE-0098
+SEC-0050,Prirvund Networks Inc. 5.887% Sub Notes 2031,corporate bond,USD,1350000000,2031-03-15T00:00:00Z,subordinated,LE-0131
+SEC-0051,Stulvane Corp. 4.766% Sr Notes 2043,corporate bond,USD,350000000,2043-02-01T00:00:00Z,senior unsecured,LE-0023
+SEC-0052,Diavell Infrastructure S.A. 6.817% Jr Sub Notes 2046,corporate bond,EUR,1100000000,2046-02-15T00:00:00Z,junior subordinated,LE-0146
+SEC-0053,Baesketh Energy GmbH 4.161% Sub Notes 2040,corporate bond,USD,650000000,2040-08-01T00:00:00Z,subordinated,LE-0153
+SEC-0054,Grurvard Bancorp Inc. Ordinary Shares,common share,USD,,,,LE-0137
+SEC-0055,Rastow Manufacturing LLC 3.737% Sr Notes 2038,corporate bond,USD,500000000,2038-07-01T00:00:00Z,senior unsecured,LE-0065
+SEC-0056,Panore Finance B.V. 7.122% Sub Notes 2036,corporate bond,USD,300000000,2036-03-01T00:00:00Z,subordinated,LE-0118
+SEC-0057,Treimell Manufacturing LLC 4.748% Sr Notes 2037,corporate bond,EUR,1350000000,2037-09-01T00:00:00Z,senior unsecured,LE-0184
+SEC-0058,Panore Finance B.V. 4.449% Sr Notes 2033,corporate bond,USD,1400000000,2033-01-15T00:00:00Z,senior unsecured,LE-0118
+SEC-0059,Mimell Holdings plc 8.025% Jr Sub Notes 2040,corporate bond,USD,650000000,2040-12-15T00:00:00Z,junior subordinated,LE-0128
+SEC-0060,Wanast Services B.V. 2.411% Sr Notes 2032,corporate bond,USD,800000000,2032-02-15T00:00:00Z,senior unsecured,LE-0044
+SEC-0061,Prathund Prostova Joint Venture LLC 7.359% Sr Notes 2029,corporate bond,USD,1500000000,2029-02-15T00:00:00Z,senior unsecured,LE-0099
+SEC-0062,Meivence SE 5.579% Sr Notes 2029,corporate bond,EUR,1100000000,2029-03-01T00:00:00Z,senior unsecured,LE-0042
+SEC-0063,Skorore Water Authority 3.81% Revenue Bonds 2029,municipal bond,USD,215000000,2029-04-01T00:00:00Z,senior secured,LE-0138
+SEC-0064,Pialow Holdings Inc. 4.057% Sr Notes 2040,corporate bond,USD,1250000000,2040-03-01T00:00:00Z,senior unsecured,LE-0121
+SEC-0065,Peimane Properties Ltd 2.728% Sub Notes 2040,corporate bond,USD,1500000000,2040-06-01T00:00:00Z,subordinated,LE-0188
+SEC-0066,Tivere Bank AG 2.532% Sr Notes 2038,corporate bond,EUR,400000000,2038-06-15T00:00:00Z,senior unsecured,LE-0069
+SEC-0067,Saevell Holdings plc 2.232% Sr Notes 2027,corporate bond,USD,1300000000,2027-11-15T00:00:00Z,senior unsecured,LE-0166
+SEC-0068,Wament S.A. 5.939% Sr Notes 2039,corporate bond,USD,800000000,2039-10-15T00:00:00Z,senior unsecured,LE-0075
+SEC-0069,Quendell Energy GmbH 2.298% Sr Secured Notes 2029,corporate bond,USD,550000000,2029-03-01T00:00:00Z,senior secured,LE-0157
+SEC-0070,Zonence N.V. 2.087% Sr Secured Notes 2043,corporate bond,USD,1000000000,2043-08-01T00:00:00Z,senior secured,LE-0076
+SEC-0071,Meivence Funding plc 6.780% Sr Notes 2041,corporate bond,USD,250000000,2041-05-01T00:00:00Z,senior unsecured,LE-0025
+SEC-0072,Nourrane Properties Ltd 5.960% Sr Notes 2029,corporate bond,USD,550000000,2029-09-15T00:00:00Z,senior unsecured,LE-0085
+SEC-0073,Nourrane Infrastructure S.A. 7.199% Sr Notes 2033,corporate bond,USD,800000000,2033-03-01T00:00:00Z,senior unsecured,LE-0018
+SEC-0074,Goskent Guaranty Insurance Co. Ordinary Shares,common share,USD,,,,LE-0026
+SEC-0075,Vaervayne K.K. 6.998% Sr Notes 2043,corporate bond,USD,500000000,2043-07-15T00:00:00Z,senior unsecured,LE-0195
+SEC-0076,Flithent Group AG 6.636% Sr Notes 2037,corporate bond,USD,850000000,2037-12-15T00:00:00Z,senior unsecured,LE-0198
+SEC-0077,Miavane N.V. 6.386% Sr Notes 2030,corporate bond,USD,1200000000,2030-12-01T00:00:00Z,senior unsecured,LE-0036
+SEC-0078,Lirvent Holdings plc Ordinary Shares,common share,USD,,,,LE-0147
+SEC-0079,Quendell Retail Ltd 3.678% Sr Notes 2032,corporate bond,USD,1450000000,2032-10-15T00:00:00Z,senior unsecured,LE-0158
+SEC-0080,Mimell Services B.V. 7.602% Jr Sub Notes 2037,corporate bond,USD,1500000000,2037-08-15T00:00:00Z,junior subordinated,LE-0007
+SEC-0081,Nidova Corp. 9.572% Sr Notes 2046,corporate bond,USD,950000000,2046-11-15T00:00:00Z,senior unsecured,LE-0009
+SEC-0082,Miavane Networks Inc. 2.692% Sr Notes 2029,corporate bond,EUR,950000000,2029-01-01T00:00:00Z,senior unsecured,LE-0124
+SEC-0083,Skusture Holdings Inc. 5.272% Sr Notes 2031,corporate bond,USD,450000000,2031-01-15T00:00:00Z,senior unsecured,LE-0063
+SEC-0084,Rastow Manufacturing LLC 6.949% Sr Secured Notes 2043,corporate bond,EUR,1400000000,2043-05-15T00:00:00Z,senior secured,LE-0065
+SEC-0085,Didine Group plc Ordinary Shares,common share,USD,,,,LE-0194
+SEC-0086,Quendell Services B.V. 6.090% Sr Notes 2028,corporate bond,USD,1300000000,2028-02-15T00:00:00Z,senior unsecured,LE-0058
+SEC-0087,Relund K.K. Ordinary Shares,common share,GBP,,,,LE-0003
+SEC-0088,Mudane Industries Inc. 2.229% Sr Notes 2040,corporate bond,USD,500000000,2040-03-01T00:00:00Z,senior unsecured,LE-0056
+SEC-0089,Flithent Group AG 1.424% Sr Notes 2028,corporate bond,GBP,550000000,2028-12-01T00:00:00Z,senior unsecured,LE-0198
+SEC-0090,Peimane Finance B.V. 2.578% Sub Notes 2034,corporate bond,USD,750000000,2034-09-01T00:00:00Z,subordinated,LE-0156
+SEC-0091,Pomock K.K. 4.173% Sr Notes 2045,corporate bond,USD,650000000,2045-07-01T00:00:00Z,senior unsecured,LE-0059
+SEC-0092,Nourrane Retail Ltd 3.171% Sub Notes 2027,corporate bond,USD,400000000,2027-11-01T00:00:00Z,subordinated,LE-0043
+SEC-0093,Treimell Networks Inc. 6.983% Sr Notes 2039,corporate bond,USD,900000000,2039-09-01T00:00:00Z,senior unsecured,LE-0136
+SEC-0094,Relund Manufacturing LLC 5.545% Sub Notes 2045,corporate bond,USD,1450000000,2045-03-15T00:00:00Z,subordinated,LE-0072
+SEC-0095,Zialvoss Power Authority 4.11% Revenue Bonds 2044,municipal bond,USD,195000000,2044-12-01T00:00:00Z,senior secured,LE-0090
+SEC-0096,Relund Manufacturing LLC 6.959% Sr Notes 2045,corporate bond,USD,1250000000,2045-07-01T00:00:00Z,senior unsecured,LE-0072
+SEC-0097,Treimell Industries Inc. 5.886% Jr Sub Notes 2032,corporate bond,USD,750000000,2032-05-01T00:00:00Z,junior subordinated,LE-0032
+SEC-0098,Prathund Funding plc 3.479% Sr Notes 2035,corporate bond,USD,1400000000,2035-04-15T00:00:00Z,senior unsecured,LE-0020
+SEC-0099,Kerell Networks Inc. 1.644% Sr Notes 2031,corporate bond,USD,700000000,2031-03-15T00:00:00Z,senior unsecured,LE-0151
+SEC-0100,Leirence SE 6.602% Sr Notes 2030,corporate bond,USD,750000000,2030-10-15T00:00:00Z,senior unsecured,LE-0191
+SEC-0101,Troskell Power Authority 3.46% General Obligation Bonds 2027,municipal bond,USD,220000000,2027-08-01T00:00:00Z,senior unsecured,LE-0182
+SEC-0102,Diavell Funding plc 4.746% Sr Notes 2043,corporate bond,USD,750000000,2043-07-15T00:00:00Z,senior unsecured,LE-0062
+SEC-0103,Brolix Finance B.V. 8.495% Sr Notes 2034,corporate bond,USD,400000000,2034-10-15T00:00:00Z,senior unsecured,LE-0106
+SEC-0104,Didine Group plc 2.565% Sr Notes 2035,corporate bond,USD,700000000,2035-05-01T00:00:00Z,senior unsecured,LE-0194
+SEC-0105,Bravure N.V. 5.467% Sub Notes 2033,corporate bond,USD,1150000000,2033-08-15T00:00:00Z,subordinated,LE-0094
+SEC-0106,Treimell Services B.V. 4.271% Sr Notes 2031,corporate bond,USD,850000000,2031-05-15T00:00:00Z,senior unsecured,LE-0098
+SEC-0107,Relund Finance B.V. 5.106% Sr Notes 2030,corporate bond,EUR,500000000,2030-02-01T00:00:00Z,senior unsecured,LE-0114
+SEC-0108,Praenith Bank AG 6.297% Sub Notes 2038,corporate bond,GBP,400000000,2038-05-15T00:00:00Z,subordinated,LE-0088
+SEC-0109,Miavane Capital LLC 4.741% Sr Notes 2040,corporate bond,USD,850000000,2040-10-15T00:00:00Z,senior unsecured,LE-0123
+SEC-0110,Nourrane Networks Inc. 1.479% Sr Notes 2028,corporate bond,EUR,500000000,2028-12-01T00:00:00Z,senior unsecured,LE-0161
+SEC-0111,Rastow Infrastructure S.A. 5.269% Sr Notes 2040,corporate bond,USD,450000000,2040-07-01T00:00:00Z,senior unsecured,LE-0150
+SEC-0112,Prirvund Holdings plc Ordinary Shares,common share,GBP,,,,LE-0057
+SEC-0113,Peimane Energy GmbH 1.783% Sr Notes 2038,corporate bond,USD,800000000,2038-06-15T00:00:00Z,senior unsecured,LE-0024
+SEC-0114,Diavell Capital LLC 6.433% Sub Notes 2045,corporate bond,USD,1450000000,2045-08-01T00:00:00Z,subordinated,LE-0013
+SEC-0115,Grurvard Bank AG 4.331% Sr Notes 2036,corporate bond,EUR,700000000,2036-05-01T00:00:00Z,senior unsecured,LE-0086
+SEC-0116,Praenith Bank AG 6.764% Sub Notes 2038,corporate bond,USD,900000000,2038-03-01T00:00:00Z,subordinated,LE-0088
+SEC-0117,Quendell Services B.V. 5.806% Jr Sub Notes 2029,corporate bond,USD,550000000,2029-08-01T00:00:00Z,junior subordinated,LE-0058
+SEC-0118,Brolix Finance B.V. 9.493% Sr Notes 2032,corporate bond,USD,1500000000,2032-07-15T00:00:00Z,senior unsecured,LE-0106
+SEC-0119,Prathund Energy GmbH 6.192% Sr Notes 2031,corporate bond,USD,400000000,2031-03-15T00:00:00Z,senior unsecured,LE-0190
+SEC-0120,Miavane Logistics Ltd 3.530% Sr Notes 2034,corporate bond,USD,850000000,2034-05-15T00:00:00Z,senior unsecured,LE-0130
+SEC-0121,Prathund Corp. 6.946% Sub Notes 2027,corporate bond,USD,600000000,2027-11-01T00:00:00Z,subordinated,LE-0178
+SEC-0122,Prirvund Chemicals S.A. 4.764% Sub Notes 2038,corporate bond,USD,1350000000,2038-05-01T00:00:00Z,subordinated,LE-0093
+SEC-0123,Rastow Corp. 2.905% Sr Notes 2042,corporate bond,USD,950000000,2042-08-01T00:00:00Z,senior unsecured,LE-0064
+SEC-0124,Clevow Retail Ltd 4.078% Sr Notes 2041,corporate bond,EUR,500000000,2041-11-15T00:00:00Z,senior unsecured,LE-0140
+SEC-0125,Proundane Group AG Ordinary Shares,common share,EUR,,,,LE-0074
+SEC-0126,Rastow Corp. 3.393% Sr Notes 2032,corporate bond,USD,600000000,2032-05-15T00:00:00Z,senior unsecured,LE-0064
+SEC-0127,Nourrane Properties Ltd 2.789% Sr Secured Notes 2029,corporate bond,USD,650000000,2029-04-15T00:00:00Z,senior secured,LE-0085
+SEC-0128,Tanence School District 3.14% General Obligation Bonds 2044,municipal bond,USD,215000000,2044-07-01T00:00:00Z,senior unsecured,LE-0002
+SEC-0129,Nourrane Infrastructure S.A. 6.386% Sr Secured Notes 2045,corporate bond,USD,1150000000,2045-10-01T00:00:00Z,senior secured,LE-0018
+SEC-0130,Bounence Chemicals S.A. 6.315% Sr Notes 2039,corporate bond,EUR,1300000000,2039-07-01T00:00:00Z,senior unsecured,LE-0143
+SEC-0131,Tivere Bank AG 3.521% Sr Notes 2038,corporate bond,EUR,1350000000,2038-05-15T00:00:00Z,senior unsecured,LE-0069
+SEC-0132,Fulere K.K. 5.458% Sr Notes 2033,corporate bond,EUR,1250000000,2033-02-01T00:00:00Z,senior unsecured,LE-0102
+SEC-0133,Rastow Corp. 6.806% Sr Notes 2038,corporate bond,USD,500000000,2038-05-01T00:00:00Z,senior unsecured,LE-0064
+SEC-0134,Miavane N.V. Ordinary Shares,common share,USD,,,,LE-0036
+SEC-0135,Proundane Networks Inc. 3.452% Sr Notes 2042,corporate bond,EUR,300000000,2042-11-15T00:00:00Z,senior unsecured,LE-0012
+SEC-0136,Skuross Housing Finance Agency 5.28% General Obligation Bonds 2041,municipal bond,USD,60000000,2041-02-01T00:00:00Z,senior unsecured,LE-0110
+SEC-0137,Rastow Manufacturing LLC 6.058% Sr Notes 2043,corporate bond,USD,750000000,2043-01-15T00:00:00Z,senior unsecured,LE-0065
+SEC-0138,Kiandent K.K. Ordinary Shares,common share,USD,,,,LE-0021
+SEC-0139,Gronence Funding plc 7.338% Sr Notes 2030,corporate bond,USD,1100000000,2030-08-01T00:00:00Z,senior unsecured,LE-0181
+SEC-0140,Saevell Holdings plc 5.844% Sr Notes 2032,corporate bond,USD,350000000,2032-03-01T00:00:00Z,senior unsecured,LE-0166
+SEC-0141,Quumence Transit District 3.90% Revenue Bonds 2029,municipal bond,USD,155000000,2029-08-01T00:00:00Z,senior secured,LE-0031
+SEC-0142,Bravure Chemicals S.A. 5.301% Sr Notes 2033,corporate bond,USD,1200000000,2033-02-15T00:00:00Z,senior unsecured,LE-0133
+SEC-0143,Prathund Funding plc 5.761% Sr Secured Notes 2030,corporate bond,USD,700000000,2030-12-15T00:00:00Z,senior secured,LE-0020
+SEC-0144,Quumence Transit District 2.39% Revenue Bonds 2037,municipal bond,USD,130000000,2037-08-15T00:00:00Z,senior secured,LE-0031
+SEC-0145,Diavell S.A. Ordinary Shares,common share,USD,,,,LE-0050
+SEC-0146,Greindent Holdings Inc. 4.668% Sr Notes 2045,corporate bond,USD,350000000,2045-06-15T00:00:00Z,senior unsecured,LE-0005
+SEC-0147,Miavane Funding plc 1.374% Sr Notes 2032,corporate bond,EUR,900000000,2032-10-01T00:00:00Z,senior unsecured,LE-0014
+SEC-0148,Kiskova Corp. 6.596% Sr Secured Notes 2039,corporate bond,USD,1100000000,2039-01-15T00:00:00Z,senior secured,LE-0192
+SEC-0149,Flithent Group AG 6.332% Sr Notes 2030,corporate bond,USD,400000000,2030-02-01T00:00:00Z,senior unsecured,LE-0198
+SEC-0150,Rondard K.K. 2.678% Sr Notes 2032,corporate bond,EUR,600000000,2032-02-01T00:00:00Z,senior unsecured,LE-0174
+SEC-0151,Thumore Water Authority 5.41% Revenue Bonds 2043,municipal bond,USD,150000000,2043-03-01T00:00:00Z,senior secured,LE-0155
+SEC-0152,Kiskova Funding plc 2.576% Jr Sub Notes 2046,corporate bond,USD,1400000000,2046-12-15T00:00:00Z,junior subordinated,LE-0010
+SEC-0153,Senayne Group AG 3.931% Sr Notes 2031,corporate bond,USD,1000000000,2031-10-01T00:00:00Z,senior unsecured,LE-0055
+SEC-0154,Brolix Finance B.V. 10.709% Sr Notes 2036,corporate bond,USD,1450000000,2036-10-01T00:00:00Z,senior unsecured,LE-0106
+SEC-0155,Queistith Finance B.V. 2.204% Sr Notes 2046,corporate bond,USD,1400000000,2046-02-15T00:00:00Z,senior unsecured,LE-0107
+SEC-0156,Rondard K.K. 7.303% Sr Notes 2043,corporate bond,USD,850000000,2043-08-15T00:00:00Z,senior unsecured,LE-0174
+SEC-0157,Thosketh Bancorp Inc. Ordinary Shares,common share,EUR,,,,LE-0108
+SEC-0158,Kiandent Properties Ltd 3.947% Sub Notes 2042,corporate bond,USD,1050000000,2042-02-15T00:00:00Z,subordinated,LE-0030
+SEC-0159,Rastow Capital LLC 3.981% Sr Notes 2046,corporate bond,GBP,800000000,2046-04-15T00:00:00Z,senior unsecured,LE-0179
+SEC-0160,Stoudere Transit District 5.16% Revenue Bonds 2031,municipal bond,USD,265000000,2031-03-15T00:00:00Z,senior secured,LE-0082
+SEC-0161,Rastow Infrastructure S.A. 7.070% Sr Notes 2042,corporate bond,USD,1400000000,2042-04-01T00:00:00Z,senior unsecured,LE-0150
+SEC-0162,Panore Finance B.V. 2.240% Sr Notes 2034,corporate bond,EUR,850000000,2034-04-15T00:00:00Z,senior unsecured,LE-0118
+SEC-0163,Grurvard Bank AG 1.323% Sr Notes 2046,corporate bond,USD,1050000000,2046-10-01T00:00:00Z,senior unsecured,LE-0086
+SEC-0164,Queistith Group plc 3.702% Sr Secured Notes 2029,corporate bond,USD,800000000,2029-02-01T00:00:00Z,senior secured,LE-0067
+SEC-0165,Braelvoss Group AG 3.369% Sr Notes 2043,corporate bond,USD,750000000,2043-12-01T00:00:00Z,senior unsecured,LE-0054
+SEC-0166,Clevow Holdings Inc. 5.181% Sr Secured Notes 2032,corporate bond,USD,450000000,2032-10-01T00:00:00Z,senior secured,LE-0172
+SEC-0167,Peimane Finance B.V. 1.907% Sr Notes 2045,corporate bond,USD,400000000,2045-02-15T00:00:00Z,senior unsecured,LE-0156
+SEC-0168,Kiandent K.K. 5.056% Sr Notes 2043,corporate bond,USD,1300000000,2043-01-01T00:00:00Z,senior unsecured,LE-0021
+SEC-0169,Griastane Retail Ltd 10.194% Sr Notes 2040,corporate bond,USD,250000000,2040-04-15T00:00:00Z,senior unsecured,LE-0077
+SEC-0170,Wanast Services B.V. 4.115% Sr Notes 2038,corporate bond,EUR,800000000,2038-11-01T00:00:00Z,senior unsecured,LE-0044
+SEC-0171,Lirvent Holdings plc 5.233% Sr Notes 2039,corporate bond,EUR,1450000000,2039-06-15T00:00:00Z,senior unsecured,LE-0147
+SEC-0172,Mudane Networks Inc. 5.333% Sr Notes 2030,corporate bond,USD,850000000,2030-10-15T00:00:00Z,senior unsecured,LE-0186
+SEC-0173,Kiandent Manufacturing LLC 1.256% Sr Notes 2037,corporate bond,USD,1150000000,2037-10-15T00:00:00Z,senior unsecured,LE-0028
+SEC-0174,Skusture Manufacturing LLC 4.635% Sub Notes 2029,corporate bond,USD,400000000,2029-02-15T00:00:00Z,subordinated,LE-0041
+SEC-0175,Pialow Logistics Ltd 3.181% Sr Secured Notes 2027,corporate bond,USD,1100000000,2027-01-15T00:00:00Z,senior secured,LE-0163
+SEC-0176,Thumore Water Authority 4.75% Revenue Bonds 2036,municipal bond,USD,235000000,2036-03-01T00:00:00Z,senior secured,LE-0155
+SEC-0177,Treimell Infrastructure S.A. 2.129% Sr Notes 2038,corporate bond,USD,750000000,2038-05-15T00:00:00Z,senior unsecured,LE-0011
+SEC-0178,Thumore Water Authority 3.56% Revenue Bonds 2043,municipal bond,USD,295000000,2043-03-15T00:00:00Z,senior secured,LE-0155
+SEC-0179,Prirvund Finance B.V. 1.346% Sr Notes 2038,corporate bond,USD,1500000000,2038-10-15T00:00:00Z,senior unsecured,LE-0035
+SEC-0180,Prathund Chemicals S.A. 3.781% Sr Notes 2030,corporate bond,USD,400000000,2030-05-01T00:00:00Z,senior unsecured,LE-0167
+SEC-0181,Niasketh Assurance Corp. 3.233% Sr Notes 2037,corporate bond,USD,900000000,2037-08-15T00:00:00Z,senior unsecured,LE-0173
+SEC-0182,Brolix Finance B.V. 7.914% Sr Notes 2038,corporate bond,USD,500000000,2038-12-01T00:00:00Z,senior unsecured,LE-0106
+SEC-0183,Greindent Retail Ltd 4.601% Sr Notes 2028,corporate bond,EUR,1100000000,2028-03-01T00:00:00Z,senior unsecured,LE-0164
+SEC-0184,Mimell Holdings plc 10.852% Sr Notes 2043,corporate bond,USD,1400000000,2043-01-01T00:00:00Z,senior unsecured,LE-0128
+SEC-0185,Gronence Logistics Ltd 1.968% Sr Notes 2046,corporate bond,USD,450000000,2046-08-01T00:00:00Z,senior unsecured,LE-0045
+SEC-0186,Miavane N.V. 3.684% Sr Secured Notes 2031,corporate bond,USD,1500000000,2031-05-15T00:00:00Z,senior secured,LE-0036
+SEC-0187,Diavell S.A. 2.081% Sr Notes 2029,corporate bond,USD,1300000000,2029-05-01T00:00:00Z,senior unsecured,LE-0050
+SEC-0188,Panore Finance B.V. 1.541% Sr Notes 2043,corporate bond,USD,1450000000,2043-11-01T00:00:00Z,senior unsecured,LE-0118
+SEC-0189,Wament S.A. Ordinary Shares,common share,USD,,,,LE-0075
+SEC-0190,Meivence Energy GmbH 3.988% Sr Notes 2029,corporate bond,USD,1150000000,2029-09-01T00:00:00Z,senior unsecured,LE-0070
+SEC-0191,Mimell Chemicals S.A. 10.820% Sr Notes 2027,corporate bond,USD,750000000,2027-07-01T00:00:00Z,senior unsecured,LE-0169
+SEC-0192,Thosketh Bank AG 4.156% Sr Notes 2045,corporate bond,USD,1050000000,2045-07-01T00:00:00Z,senior unsecured,LE-0071
+SEC-0193,Clevow Capital LLC 1.467% Sr Notes 2035,corporate bond,EUR,350000000,2035-02-01T00:00:00Z,senior unsecured,LE-0141
+SEC-0194,Rastow Corp. 5.605% Sr Notes 2030,corporate bond,USD,400000000,2030-04-01T00:00:00Z,senior unsecured,LE-0064
+SEC-0195,Diavell Properties Ltd 2.849% Sub Notes 2029,corporate bond,GBP,600000000,2029-12-15T00:00:00Z,subordinated,LE-0029
+SEC-0196,Troskell Power Authority 3.74% Revenue Bonds 2031,municipal bond,USD,130000000,2031-01-01T00:00:00Z,senior secured,LE-0182
+SEC-0197,Diavell Funding plc 4.312% Sr Notes 2034,corporate bond,USD,600000000,2034-12-15T00:00:00Z,senior unsecured,LE-0062
+SEC-0198,Pomane Hospital District 4.14% General Obligation Bonds 2036,municipal bond,USD,80000000,2036-03-01T00:00:00Z,senior unsecured,LE-0111
+SEC-0199,Baesketh Capital LLC 4.336% Sr Notes 2031,corporate bond,USD,650000000,2031-04-01T00:00:00Z,senior unsecured,LE-0134
+SEC-0200,Peimane Manufacturing LLC 3.653% Sr Notes 2040,corporate bond,USD,350000000,2040-08-01T00:00:00Z,senior unsecured,LE-0087
+SEC-0201,Treimell Industries Inc. 1.495% Sr Secured Notes 2030,corporate bond,USD,900000000,2030-04-01T00:00:00Z,senior secured,LE-0032
+SEC-0202,Tivere Bancorp Inc. 6.634% Sr Notes 2039,corporate bond,EUR,500000000,2039-08-15T00:00:00Z,senior unsecured,LE-0103
+SEC-0203,Meivence Infrastructure S.A. 2.804% Sr Secured Notes 2041,corporate bond,EUR,950000000,2041-11-15T00:00:00Z,senior secured,LE-0038
+SEC-0204,Zelere Chemicals S.A. 2.120% Sr Notes 2041,corporate bond,USD,1250000000,2041-09-01T00:00:00Z,senior unsecured,LE-0148
+SEC-0205,Mimell Holdings plc 9.606% Sr Notes 2036,corporate bond,USD,1250000000,2036-06-15T00:00:00Z,senior unsecured,LE-0128
+SEC-0206,Nourrane Logistics Ltd 6.315% Sr Notes 2038,corporate bond,USD,1250000000,2038-11-15T00:00:00Z,senior unsecured,LE-0004
+SEC-0207,Quumence Transit District 5.45% General Obligation Bonds 2037,municipal bond,USD,175000000,2037-01-15T00:00:00Z,senior unsecured,LE-0031
+SEC-0208,Tanence School District 3.62% General Obligation Bonds 2046,municipal bond,USD,260000000,2046-08-01T00:00:00Z,senior unsecured,LE-0002
+SEC-0209,Prostova Corp. 4.677% Sr Notes 2035,corporate bond,USD,1450000000,2035-10-01T00:00:00Z,senior unsecured,LE-0034
+SEC-0210,Brolix Corp. 7.663% Sr Notes 2027,corporate bond,EUR,1400000000,2027-08-15T00:00:00Z,senior unsecured,LE-0051
+SEC-0211,Bounence S.A. 2.289% Sr Notes 2043,corporate bond,USD,1500000000,2043-07-01T00:00:00Z,senior unsecured,LE-0006
+SEC-0212,Mimell Holdings plc Ordinary Shares,common share,USD,,,,LE-0128
+SEC-0213,Prathund Finance B.V. 7.654% Sr Notes 2031,corporate bond,EUR,1400000000,2031-07-15T00:00:00Z,senior unsecured,LE-0116
+SEC-0214,Fulere K.K. 5.547% Sr Secured Notes 2037,corporate bond,USD,850000000,2037-06-15T00:00:00Z,senior secured,LE-0102
+SEC-0215,Steistoss Power Authority 3.70% General Obligation Bonds 2039,municipal bond,USD,120000000,2039-03-01T00:00:00Z,senior unsecured,LE-0115
+SEC-0216,Prirvund Capital LLC 5.021% Sr Notes 2027,corporate bond,USD,1450000000,2027-07-15T00:00:00Z,senior unsecured,LE-0052
+SEC-0217,Greindent Holdings Inc. Ordinary Shares,common share,USD,,,,LE-0005
+SEC-0218,Prirvund Capital LLC 2.846% Sr Notes 2036,corporate bond,USD,800000000,2036-11-15T00:00:00Z,senior unsecured,LE-0052
+SEC-0219,Leirence SE 5.504% Sr Notes 2034,corporate bond,USD,850000000,2034-08-01T00:00:00Z,senior unsecured,LE-0191
+SEC-0220,Tanence School District 5.34% Revenue Bonds 2033,municipal bond,USD,20000000,2033-10-15T00:00:00Z,senior secured,LE-0002
+SEC-0221,Senayne Energy GmbH 2.653% Sr Notes 2028,corporate bond,USD,600000000,2028-03-01T00:00:00Z,senior unsecured,LE-0022
+SEC-0222,Diavell Infrastructure S.A. 3.275% Sr Secured Notes 2043,corporate bond,EUR,850000000,2043-05-15T00:00:00Z,senior secured,LE-0146
+SEC-0223,Gronence Corp. 3.889% Sr Secured Notes 2028,corporate bond,USD,1400000000,2028-03-15T00:00:00Z,senior secured,LE-0008
+SEC-0224,Brolix Corp. 11.173% Sr Notes 2028,corporate bond,USD,1200000000,2028-11-01T00:00:00Z,senior unsecured,LE-0051
+SEC-0225,Steistoss Power Authority 2.04% General Obligation Bonds 2036,municipal bond,USD,170000000,2036-05-15T00:00:00Z,senior unsecured,LE-0115
+SEC-0226,Prostova Retail Ltd 1.741% Sr Notes 2040,corporate bond,USD,1000000000,2040-05-01T00:00:00Z,senior unsecured,LE-0193
+SEC-0227,Rastow Properties Ltd 3.387% Sr Notes 2043,corporate bond,USD,300000000,2043-05-15T00:00:00Z,senior unsecured,LE-0017
+SEC-0228,Peimane Energy GmbH 2.212% Sr Secured Notes 2035,corporate bond,USD,1100000000,2035-09-01T00:00:00Z,senior secured,LE-0024
+SEC-0229,Niandund School District 3.14% General Obligation Bonds 2037,municipal bond,USD,220000000,2037-08-01T00:00:00Z,senior unsecured,LE-0060
+SEC-0230,Griastane SE Ordinary Shares,common share,USD,,,,LE-0180
+SEC-0231,Treimell Infrastructure S.A. 5.475% Sr Notes 2032,corporate bond,EUR,700000000,2032-08-15T00:00:00Z,senior unsecured,LE-0011
+SEC-0232,Diross K.K. 7.631% Sr Notes 2044,corporate bond,USD,800000000,2044-05-01T00:00:00Z,senior unsecured,LE-0176
+SEC-0233,Peimane Finance B.V. 5.938% Sr Notes 2036,corporate bond,USD,350000000,2036-10-01T00:00:00Z,senior unsecured,LE-0156
+SEC-0234,Pomock Infrastructure S.A. 3.213% Sr Notes 2041,corporate bond,USD,1100000000,2041-01-01T00:00:00Z,senior unsecured,LE-0105
+SEC-0235,Pialow Logistics Ltd 5.395% Sr Notes 2045,corporate bond,USD,650000000,2045-04-15T00:00:00Z,senior unsecured,LE-0163
+SEC-0236,Skorore Water Authority 2.39% Revenue Bonds 2030,municipal bond,USD,195000000,2030-08-15T00:00:00Z,senior secured,LE-0138
+SEC-0237,Bamayne Chemicals S.A. 1.721% Sr Notes 2028,corporate bond,USD,400000000,2028-08-15T00:00:00Z,senior unsecured,LE-0149
+SEC-0238,Zonence Properties Ltd 5.662% Sr Notes 2040,corporate bond,USD,650000000,2040-11-01T00:00:00Z,senior unsecured,LE-0175
+SEC-0239,Nourrane Retail Ltd 6.478% Jr Sub Notes 2032,corporate bond,USD,850000000,2032-07-15T00:00:00Z,junior subordinated,LE-0043
+SEC-0240,Peimane Holdings Inc. Ordinary Shares,common share,USD,,,,LE-0171
+SEC-0241,Skuross Housing Finance Agency 5.31% General Obligation Bonds 2028,municipal bond,USD,55000000,2028-01-15T00:00:00Z,senior unsecured,LE-0110
+SEC-0242,Griastane SE 9.817% Sr Notes 2035,corporate bond,GBP,850000000,2035-06-15T00:00:00Z,senior unsecured,LE-0180
+SEC-0243,Pomane Hospital District 5.38% Revenue Bonds 2038,municipal bond,USD,65000000,2038-01-15T00:00:00Z,senior secured,LE-0111
+SEC-0244,Nourrane K.K. 3.027% Sr Notes 2039,corporate bond,EUR,1200000000,2039-11-01T00:00:00Z,senior unsecured,LE-0015
+SEC-0245,Queistith Group plc 2.979% Sr Notes 2042,corporate bond,USD,750000000,2042-03-01T00:00:00Z,senior unsecured,LE-0067
+SEC-0246,Clevow Capital LLC 5.816% Sr Notes 2042,corporate bond,USD,650000000,2042-03-15T00:00:00Z,senior unsecured,LE-0141
+SEC-0247,Waethane Port Authority 3.37% Revenue Bonds 2035,municipal bond,USD,140000000,2035-06-01T00:00:00Z,senior secured,LE-0096
+SEC-0248,Diavell Funding plc 6.153% Sr Notes 2027,corporate bond,GBP,1000000000,2027-10-01T00:00:00Z,senior unsecured,LE-0062
+SEC-0249,Steistoss Power Authority 3.51% Revenue Bonds 2032,municipal bond,USD,210000000,2032-05-15T00:00:00Z,senior secured,LE-0115
+SEC-0250,Fulere K.K. 4.372% Sr Notes 2045,corporate bond,USD,750000000,2045-03-15T00:00:00Z,senior unsecured,LE-0102
+SEC-0251,Prirvund Finance B.V. 1.564% Sr Notes 2041,corporate bond,USD,750000000,2041-10-01T00:00:00Z,senior unsecured,LE-0035
+SEC-0252,Meivence SE Ordinary Shares,common share,USD,,,,LE-0042
+SEC-0253,Praenith Bank AG 2.849% Sr Notes 2038,corporate bond,USD,1500000000,2038-07-15T00:00:00Z,senior unsecured,LE-0088
+SEC-0254,Treimell Networks Inc. 3.930% Sr Notes 2046,corporate bond,EUR,1400000000,2046-12-01T00:00:00Z,senior unsecured,LE-0136
+SEC-0255,Miavane N.V. 7.394% Sr Notes 2039,corporate bond,USD,1150000000,2039-03-15T00:00:00Z,senior unsecured,LE-0036
+SEC-0256,Kiskova Corp. 7.431% Sr Secured Notes 2046,corporate bond,USD,1150000000,2046-09-15T00:00:00Z,senior secured,LE-0192
+SEC-0257,Thaestoss Bancorp Inc. 6.695% Sr Notes 2032,corporate bond,USD,400000000,2032-06-15T00:00:00Z,senior unsecured,LE-0177
+SEC-0258,Zelere Chemicals S.A. 7.136% Sr Notes 2030,corporate bond,EUR,350000000,2030-01-15T00:00:00Z,senior unsecured,LE-0148
+SEC-0259,Waethane Port Authority 3.48% General Obligation Bonds 2045,municipal bond,USD,215000000,2045-04-01T00:00:00Z,senior unsecured,LE-0096
+SEC-0260,Pialow Logistics Ltd 2.450% Sub Notes 2042,corporate bond,USD,1050000000,2042-02-01T00:00:00Z,subordinated,LE-0163
+SEC-0261,Nostell Holdings plc 5.462% Sr Secured Notes 2039,corporate bond,GBP,1300000000,2039-06-01T00:00:00Z,senior secured,LE-0100
+SEC-0262,Diavell Properties Ltd 1.950% Sr Notes 2045,corporate bond,EUR,950000000,2045-08-15T00:00:00Z,senior unsecured,LE-0029
+SEC-0263,Prirvund Capital LLC 7.415% Sr Notes 2043,corporate bond,USD,1300000000,2043-06-15T00:00:00Z,senior unsecured,LE-0052
+SEC-0264,Gronence Corp. 5.682% Sr Notes 2031,corporate bond,USD,450000000,2031-09-01T00:00:00Z,senior unsecured,LE-0008
+SEC-0265,Nourrane Properties Ltd 7.743% Jr Sub Notes 2028,corporate bond,EUR,400000000,2028-11-15T00:00:00Z,junior subordinated,LE-0085
+SEC-0266,Meivence Chemicals S.A. 5.376% Sr Notes 2036,corporate bond,USD,1200000000,2036-09-01T00:00:00Z,senior unsecured,LE-0053
+SEC-0267,Leirence Properties Ltd 2.523% Sub Notes 2044,corporate bond,USD,850000000,2044-08-15T00:00:00Z,subordinated,LE-0040
+SEC-0268,Nourrane Logistics Ltd 5.926% Sr Notes 2036,corporate bond,USD,600000000,2036-06-01T00:00:00Z,senior unsecured,LE-0004
+SEC-0269,Treimell Industries Inc. 5.415% Sr Notes 2034,corporate bond,USD,900000000,2034-09-15T00:00:00Z,senior unsecured,LE-0032
+SEC-0270,Skusture Finance B.V. 6.545% Sr Notes 2046,corporate bond,USD,850000000,2046-01-01T00:00:00Z,senior unsecured,LE-0039
+SEC-0271,Didine Properties Ltd 3.462% Sr Notes 2046,corporate bond,USD,1200000000,2046-08-01T00:00:00Z,senior unsecured,LE-0037
+SEC-0272,Gronence Energy GmbH 4.385% Sr Notes 2044,corporate bond,USD,1500000000,2044-01-01T00:00:00Z,senior unsecured,LE-0144
+SEC-0273,Peimane Holdings Inc. 4.757% Sr Notes 2042,corporate bond,USD,1200000000,2042-08-01T00:00:00Z,senior unsecured,LE-0171
+SEC-0274,Stoudere Transit District 4.86% General Obligation Bonds 2040,municipal bond,USD,255000000,2040-03-15T00:00:00Z,senior unsecured,LE-0082
+SEC-0275,Bravure N.V. 5.633% Sr Notes 2043,corporate bond,EUR,1200000000,2043-05-15T00:00:00Z,senior unsecured,LE-0094
+SEC-0276,Diavell Capital LLC 1.955% Sr Notes 2031,corporate bond,EUR,300000000,2031-06-15T00:00:00Z,senior unsecured,LE-0013
+SEC-0277,Tevoss Port Authority 4.35% General Obligation Bonds 2042,municipal bond,USD,205000000,2042-12-15T00:00:00Z,senior unsecured,LE-0197
+SEC-0278,Diavell Capital LLC 5.126% Sr Notes 2031,corporate bond,USD,1500000000,2031-09-15T00:00:00Z,senior unsecured,LE-0013
+SEC-0279,Leirence SE 2.824% Sr Notes 2029,corporate bond,EUR,1250000000,2029-10-15T00:00:00Z,senior unsecured,LE-0191
+SEC-0280,Rastow Manufacturing LLC 4.032% Sr Notes 2038,corporate bond,USD,1350000000,2038-10-01T00:00:00Z,senior unsecured,LE-0065
+SEC-0281,Skusture Properties Ltd 7.408% Sr Notes 2035,corporate bond,EUR,1300000000,2035-06-01T00:00:00Z,senior unsecured,LE-0001
+SEC-0282,Thaestoss Bank AG 6.408% Sr Notes 2040,corporate bond,USD,1400000000,2040-05-01T00:00:00Z,senior unsecured,LE-0095
+SEC-0283,Pomock Infrastructure S.A. 1.721% Sr Secured Notes 2033,corporate bond,EUR,1000000000,2033-10-01T00:00:00Z,senior secured,LE-0105
+SEC-0284,Braelvoss Capital LLC 4.892% Sr Notes 2041,corporate bond,USD,950000000,2041-09-01T00:00:00Z,senior unsecured,LE-0119
+SEC-0285,Skuross Housing Finance Agency 2.61% General Obligation Bonds 2039,municipal bond,USD,135000000,2039-10-01T00:00:00Z,senior unsecured,LE-0110
+SEC-0286,Bounence Chemicals S.A. 2.008% Sub Notes 2029,corporate bond,USD,700000000,2029-05-01T00:00:00Z,subordinated,LE-0143
+SEC-0287,Miavane Capital LLC 3.872% Sr Notes 2046,corporate bond,EUR,550000000,2046-12-01T00:00:00Z,senior unsecured,LE-0123
+SEC-0288,Tevoss Port Authority 3.07% General Obligation Bonds 2036,municipal bond,USD,250000000,2036-11-01T00:00:00Z,senior unsecured,LE-0197
+SEC-0289,Kiandent Manufacturing LLC 7.410% Sr Notes 2044,corporate bond,EUR,800000000,2044-03-01T00:00:00Z,senior unsecured,LE-0028
+SEC-0290,Prathund Properties Ltd 6.526% Sr Notes 2041,corporate bond,USD,350000000,2041-06-15T00:00:00Z,senior unsecured,LE-0046
+SEC-0291,Tivere Bank AG 1.952% Sr Notes 2027,corporate bond,USD,450000000,2027-04-15T00:00:00Z,senior unsecured,LE-0069
+SEC-0292,Prostova Corp. 2.304% Sr Notes 2032,corporate bond,USD,600000000,2032-11-15T00:00:00Z,senior unsecured,LE-0034
+SEC-0293,Waethane Port Authority 4.73% General Obligation Bonds 2027,municipal bond,USD,285000000,2027-04-01T00:00:00Z,senior unsecured,LE-0096
+SEC-0294,Baesketh Capital LLC 6.187% Sr Notes 2040,corporate bond,EUR,1300000000,2040-07-15T00:00:00Z,senior unsecured,LE-0134
+SEC-0295,Meivence Funding plc 7.486% Sr Notes 2037,corporate bond,USD,1250000000,2037-02-01T00:00:00Z,senior unsecured,LE-0025
+SEC-0296,Troskell Power Authority 5.14% Revenue Bonds 2028,municipal bond,USD,50000000,2028-04-15T00:00:00Z,senior secured,LE-0182
+SEC-0297,Pialow Finance B.V. 1.549% Sr Notes 2044,corporate bond,EUR,1150000000,2044-09-01T00:00:00Z,senior unsecured,LE-0089
+SEC-0298,Wament Capital LLC 8.626% Sr Notes 2044,corporate bond,USD,1250000000,2044-03-15T00:00:00Z,senior unsecured,LE-0165
+SEC-0299,Didine Properties Ltd 3.758% Sr Notes 2039,corporate bond,USD,700000000,2039-09-15T00:00:00Z,senior unsecured,LE-0037
+SEC-0300,Miavane Funding plc 7.048% Sr Notes 2037,corporate bond,USD,1100000000,2037-02-01T00:00:00Z,senior unsecured,LE-0014
+SEC-0301,Gronence Corp. 6.257% Sr Notes 2046,corporate bond,USD,850000000,2046-04-01T00:00:00Z,senior unsecured,LE-0008
+SEC-0302,Bravure Energy GmbH 7.291% Sr Notes 2037,corporate bond,USD,1150000000,2037-05-01T00:00:00Z,senior unsecured,LE-0068
+SEC-0303,Baesketh Manufacturing LLC 3.605% Sr Notes 2034,corporate bond,USD,1100000000,2034-12-15T00:00:00Z,senior unsecured,LE-0019
+SEC-0304,Zialvoss Power Authority 5.18% Revenue Bonds 2036,municipal bond,USD,115000000,2036-04-01T00:00:00Z,senior secured,LE-0090
+SEC-0305,Panore Corp. Ordinary Shares,common share,GBP,,,,LE-0196
+SEC-0306,Nostell Holdings plc 2.041% Sub Notes 2045,corporate bond,USD,550000000,2045-02-01T00:00:00Z,subordinated,LE-0100
+SEC-0307,Wament S.A. 3.249% Sr Secured Notes 2029,corporate bond,USD,1300000000,2029-01-15T00:00:00Z,senior secured,LE-0075
+SEC-0308,Skuross Housing Finance Agency 4.46% General Obligation Bonds 2034,municipal bond,USD,280000000,2034-09-01T00:00:00Z,senior unsecured,LE-0110
+SEC-0309,Thosketh Bank AG 4.053% Sr Secured Notes 2035,corporate bond,USD,650000000,2035-04-15T00:00:00Z,senior secured,LE-0071
+SEC-0310,Skusture Capital LLC 7.172% Sub Notes 2031,corporate bond,EUR,550000000,2031-07-15T00:00:00Z,subordinated,LE-0061
+SEC-0311,Bounence Chemicals S.A. 7.273% Sr Notes 2034,corporate bond,USD,700000000,2034-12-01T00:00:00Z,senior unsecured,LE-0143
+SEC-0312,Thaestoss Bancorp Inc. Ordinary Shares,common share,USD,,,,LE-0177
+SEC-0313,Wanast Services B.V. 3.305% Sr Notes 2037,corporate bond,USD,450000000,2037-07-01T00:00:00Z,senior unsecured,LE-0044
+SEC-0314,Senayne Energy GmbH 6.608% Sr Notes 2028,corporate bond,USD,900000000,2028-08-15T00:00:00Z,senior unsecured,LE-0022
+SEC-0315,Nidova Corp. 9.997% Sr Notes 2028,corporate bond,EUR,550000000,2028-04-01T00:00:00Z,senior unsecured,LE-0009
+SEC-0316,Zonence Finance B.V. 4.003% Sr Notes 2027,corporate bond,USD,500000000,2027-08-15T00:00:00Z,senior unsecured,LE-0084
+SEC-0317,Senayne Finance B.V. 7.346% Sr Notes 2040,corporate bond,USD,700000000,2040-12-01T00:00:00Z,senior unsecured,LE-0109
+SEC-0318,Tevoss Port Authority 4.51% Revenue Bonds 2042,municipal bond,USD,110000000,2042-06-01T00:00:00Z,senior secured,LE-0197
+SEC-0319,Meivence Funding plc 3.078% Sub Notes 2042,corporate bond,USD,300000000,2042-11-01T00:00:00Z,subordinated,LE-0025
+SEC-0320,Nourrane Retail Ltd 5.359% Sr Notes 2041,corporate bond,USD,550000000,2041-02-15T00:00:00Z,senior unsecured,LE-0043
+SEC-0321,Quendell Holdings plc Ordinary Shares,common share,USD,,,,LE-0066
+SEC-0322,Meivence Funding plc 7.535% Sr Notes 2042,corporate bond,USD,1350000000,2042-04-01T00:00:00Z,senior unsecured,LE-0025
+SEC-0323,Gronence Corp. 1.702% Sub Notes 2038,corporate bond,USD,400000000,2038-04-01T00:00:00Z,subordinated,LE-0008
+SEC-0324,Prostova Manufacturing LLC 4.794% Sr Notes 2038,corporate bond,USD,950000000,2038-06-15T00:00:00Z,senior unsecured,LE-0139
+SEC-0325,Prirvund Capital LLC 5.447% Sr Notes 2038,corporate bond,EUR,900000000,2038-09-01T00:00:00Z,senior unsecured,LE-0052
+SEC-0326,Prostova Corp. 7.458% Sr Notes 2044,corporate bond,EUR,1100000000,2044-09-15T00:00:00Z,senior unsecured,LE-0034
+SEC-0327,Thosketh Bancorp Inc. 4.741% Sr Notes 2035,corporate bond,USD,450000000,2035-04-01T00:00:00Z,senior unsecured,LE-0108
+SEC-0328,Kiskova Funding plc 5.182% Sr Notes 2044,corporate bond,GBP,1250000000,2044-06-15T00:00:00Z,senior unsecured,LE-0010
+SEC-0329,Pialow Mudane Joint Venture LLC 5.445% Sr Notes 2046,corporate bond,EUR,1350000000,2046-06-01T00:00:00Z,senior unsecured,LE-0154
+SEC-0330,Didine Group plc 2.100% Sr Notes 2029,corporate bond,USD,700000000,2029-06-15T00:00:00Z,senior unsecured,LE-0194
+SEC-0331,Treimell Industries Inc. 2.598% Sr Notes 2035,corporate bond,USD,1300000000,2035-08-15T00:00:00Z,senior unsecured,LE-0032
+SEC-0332,Leirence SE 6.774% Jr Sub Notes 2043,corporate bond,USD,1200000000,2043-02-01T00:00:00Z,junior subordinated,LE-0191
+SEC-0333,Troskell Power Authority 2.05% Revenue Bonds 2040,municipal bond,USD,190000000,2040-12-01T00:00:00Z,senior secured,LE-0182
+SEC-0334,Nourrane Logistics Ltd 4.289% Sr Notes 2031,corporate bond,USD,1250000000,2031-12-01T00:00:00Z,senior unsecured,LE-0004
+SEC-0335,Diavell S.A. 3.622% Sr Notes 2034,corporate bond,USD,650000000,2034-06-15T00:00:00Z,senior unsecured,LE-0050
+SEC-0336,Clevow Capital LLC 5.759% Sr Notes 2037,corporate bond,USD,1450000000,2037-08-15T00:00:00Z,senior unsecured,LE-0141
+SEC-0337,Skusture Properties Ltd 1.386% Jr Sub Notes 2027,corporate bond,USD,450000000,2027-09-15T00:00:00Z,junior subordinated,LE-0001
+SEC-0338,Braelvoss Group AG 3.979% Sr Notes 2037,corporate bond,USD,850000000,2037-03-15T00:00:00Z,senior unsecured,LE-0054
+SEC-0339,Steistoss Power Authority 3.26% General Obligation Bonds 2044,municipal bond,USD,35000000,2044-10-01T00:00:00Z,senior unsecured,LE-0115
+SEC-0340,Skusture Manufacturing LLC 4.148% Sub Notes 2044,corporate bond,USD,1200000000,2044-10-01T00:00:00Z,subordinated,LE-0041
+SEC-0341,Niandund School District 3.33% General Obligation Bonds 2041,municipal bond,USD,95000000,2041-02-01T00:00:00Z,senior unsecured,LE-0060
+SEC-0342,Gronence Funding plc 7.546% Sr Notes 2033,corporate bond,USD,1100000000,2033-04-01T00:00:00Z,senior unsecured,LE-0181
+SEC-0343,Steistoss Power Authority 5.25% Revenue Bonds 2039,municipal bond,USD,120000000,2039-04-15T00:00:00Z,senior secured,LE-0115
+SEC-0344,Kiandent K.K. 3.044% Sub Notes 2046,corporate bond,EUR,900000000,2046-06-01T00:00:00Z,subordinated,LE-0021
+SEC-0345,Miavane Funding plc 4.835% Sr Notes 2038,corporate bond,USD,250000000,2038-09-15T00:00:00Z,senior unsecured,LE-0014
+SEC-0346,Proundane Infrastructure S.A. 6.658% Sr Notes 2035,corporate bond,USD,650000000,2035-12-15T00:00:00Z,senior unsecured,LE-0125
+SEC-0347,Miavane Finance B.V. 3.997% Sr Notes 2046,corporate bond,USD,350000000,2046-10-15T00:00:00Z,senior unsecured,LE-0081
+SEC-0348,Diavell Chemicals S.A. 6.515% Sr Secured Notes 2032,corporate bond,USD,250000000,2032-11-15T00:00:00Z,senior secured,LE-0113
+SEC-0349,Pomock Infrastructure S.A. 7.240% Sr Notes 2046,corporate bond,USD,800000000,2046-04-01T00:00:00Z,senior unsecured,LE-0105
+SEC-0350,Zonence Finance B.V. 7.197% Sr Notes 2033,corporate bond,EUR,850000000,2033-11-01T00:00:00Z,senior unsecured,LE-0084
+SEC-0351,Wanast S.A. 3.497% Sr Notes 2035,corporate bond,USD,700000000,2035-05-15T00:00:00Z,senior unsecured,LE-0162
+SEC-0352,Thosketh Bancorp Inc. 5.051% Sr Notes 2036,corporate bond,USD,750000000,2036-09-01T00:00:00Z,senior unsecured,LE-0108
+SEC-0353,Miavane N.V. 2.235% Sr Notes 2037,corporate bond,USD,550000000,2037-04-01T00:00:00Z,senior unsecured,LE-0036
+SEC-0354,Gronence Corp. Ordinary Shares,common share,USD,,,,LE-0008
+SEC-0355,Diavell Properties Ltd 3.872% Sr Notes 2044,corporate bond,USD,1050000000,2044-02-15T00:00:00Z,senior unsecured,LE-0029
+SEC-0356,Miavane N.V. 2.510% Sr Notes 2031,corporate bond,USD,1100000000,2031-02-15T00:00:00Z,senior unsecured,LE-0036
+SEC-0357,Pomock K.K. 1.923% Sub Notes 2040,corporate bond,USD,550000000,2040-04-01T00:00:00Z,subordinated,LE-0059
+SEC-0358,Zialvoss Power Authority 3.44% General Obligation Bonds 2040,municipal bond,USD,100000000,2040-02-01T00:00:00Z,senior unsecured,LE-0090
+SEC-0359,Niandund School District 2.90% General Obligation Bonds 2034,municipal bond,USD,250000000,2034-02-01T00:00:00Z,senior unsecured,LE-0060
+SEC-0360,Mimell Services B.V. 11.373% Sub Notes 2030,corporate bond,GBP,1150000000,2030-01-01T00:00:00Z,subordinated,LE-0007
+SEC-0361,Niandund School District 2.32% Revenue Bonds 2035,municipal bond,USD,70000000,2035-08-01T00:00:00Z,senior secured,LE-0060
+SEC-0362,Miavane N.V. 6.741% Sub Notes 2036,corporate bond,USD,1050000000,2036-10-01T00:00:00Z,subordinated,LE-0036
+SEC-0363,Diavell Capital LLC 4.011% Sr Notes 2032,corporate bond,USD,550000000,2032-08-15T00:00:00Z,senior unsecured,LE-0013
+SEC-0364,Prathund Corp. 5.078% Sr Notes 2042,corporate bond,USD,1200000000,2042-06-15T00:00:00Z,senior unsecured,LE-0178
+SEC-0365,Tanence School District 4.77% Revenue Bonds 2044,municipal bond,USD,30000000,2044-01-15T00:00:00Z,senior secured,LE-0002
+SEC-0366,Peimane Properties Ltd 3.088% Sr Secured Notes 2031,corporate bond,USD,1300000000,2031-03-15T00:00:00Z,senior secured,LE-0188
+SEC-0367,Rondard K.K. Ordinary Shares,common share,USD,,,,LE-0174
+SEC-0368,Clevow Energy GmbH 7.674% Jr Sub Notes 2033,corporate bond,USD,1250000000,2033-09-15T00:00:00Z,junior subordinated,LE-0092
+SEC-0369,Waethane Port Authority 2.82% General Obligation Bonds 2042,municipal bond,USD,290000000,2042-12-01T00:00:00Z,senior unsecured,LE-0096
+SEC-0370,Troskell Power Authority 3.54% Revenue Bonds 2039,municipal bond,USD,80000000,2039-12-15T00:00:00Z,senior secured,LE-0182
+SEC-0371,Diavell S.A. 6.752% Sub Notes 2030,corporate bond,USD,1300000000,2030-08-01T00:00:00Z,subordinated,LE-0050
+SEC-0372,Prirvund Holdings plc 5.339% Sr Notes 2034,corporate bond,EUR,500000000,2034-11-01T00:00:00Z,senior unsecured,LE-0057
+SEC-0373,Baesketh Capital LLC 4.459% Sr Notes 2031,corporate bond,USD,1050000000,2031-04-15T00:00:00Z,senior unsecured,LE-0134
+SEC-0374,Quumence Transit District 3.52% Revenue Bonds 2036,municipal bond,USD,275000000,2036-09-01T00:00:00Z,senior secured,LE-0031
+SEC-0375,Senayne Networks Inc. 4.258% Sr Secured Notes 2045,corporate bond,USD,550000000,2045-07-15T00:00:00Z,senior secured,LE-0189
+SEC-0376,Braelvoss Capital LLC 1.402% Sr Notes 2046,corporate bond,USD,1300000000,2046-12-15T00:00:00Z,senior unsecured,LE-0119
+SEC-0377,Prirvund Chemicals S.A. 2.667% Sr Notes 2027,corporate bond,GBP,950000000,2027-10-15T00:00:00Z,senior unsecured,LE-0093
+SEC-0378,Braelvoss Group AG 4.317% Sr Secured Notes 2044,corporate bond,USD,500000000,2044-05-15T00:00:00Z,senior secured,LE-0054
+SEC-0379,Clevow Holdings Inc. 5.774% Sr Notes 2036,corporate bond,USD,1450000000,2036-02-15T00:00:00Z,senior unsecured,LE-0172
+SEC-0380,Hilvell Holdings Inc. 2.631% Sr Notes 2044,corporate bond,USD,300000000,2044-04-15T00:00:00Z,senior unsecured,LE-0120
+SEC-0381,Bravure N.V. Ordinary Shares,common share,USD,,,,LE-0094
+SEC-0382,Prathund Finance B.V. 1.629% Sr Notes 2039,corporate bond,GBP,850000000,2039-05-15T00:00:00Z,senior unsecured,LE-0116
+SEC-0383,Diavell S.A. 4.020% Sr Notes 2042,corporate bond,USD,900000000,2042-11-15T00:00:00Z,senior unsecured,LE-0050
+SEC-0384,Queistith Group plc 2.909% Sr Notes 2037,corporate bond,USD,1400000000,2037-11-15T00:00:00Z,senior unsecured,LE-0067
+SEC-0385,Pialow Holdings Inc. 1.670% Sr Notes 2028,corporate bond,USD,1450000000,2028-03-15T00:00:00Z,senior unsecured,LE-0121
+SEC-0386,Skusture Finance B.V. 4.057% Sr Notes 2035,corporate bond,USD,1200000000,2035-10-01T00:00:00Z,senior unsecured,LE-0039
+SEC-0387,Praenith Bancorp Inc. 3.875% Sr Notes 2030,corporate bond,EUR,1450000000,2030-09-01T00:00:00Z,senior unsecured,LE-0048
+SEC-0388,Kiskova Corp. 6.089% Sr Notes 2038,corporate bond,USD,1400000000,2038-10-01T00:00:00Z,senior unsecured,LE-0192
+SEC-0389,Kiskova Corp. Ordinary Shares,common share,USD,,,,LE-0192
+SEC-0390,Peimane Energy GmbH 1.271% Sr Notes 2039,corporate bond,USD,1050000000,2039-03-01T00:00:00Z,senior unsecured,LE-0024
+SEC-0391,Miavane Logistics Ltd 7.316% Sub Notes 2030,corporate bond,USD,1050000000,2030-09-15T00:00:00Z,subordinated,LE-0130
+SEC-0392,Skusture Manufacturing LLC 3.928% Sr Notes 2031,corporate bond,USD,900000000,2031-09-15T00:00:00Z,senior unsecured,LE-0041
+SEC-0393,Prostova Retail Ltd 7.698% Sr Notes 2031,corporate bond,USD,750000000,2031-02-01T00:00:00Z,senior unsecured,LE-0193
+SEC-0394,Kerross Assurance Corp. 3.886% Sr Notes 2032,corporate bond,USD,1250000000,2032-12-15T00:00:00Z,senior unsecured,LE-0080
+SEC-0395,Diavell Funding plc 2.842% Sr Notes 2027,corporate bond,USD,1200000000,2027-10-15T00:00:00Z,senior unsecured,LE-0062
+SEC-0396,Miavane Logistics Ltd 6.097% Sr Notes 2043,corporate bond,USD,650000000,2043-09-01T00:00:00Z,senior unsecured,LE-0130
+SEC-0397,Skusture Capital LLC 1.879% Sr Notes 2029,corporate bond,USD,550000000,2029-05-01T00:00:00Z,senior unsecured,LE-0061
+SEC-0398,Prathund Chemicals S.A. 5.092% Sr Secured Notes 2039,corporate bond,USD,800000000,2039-10-15T00:00:00Z,senior secured,LE-0167
+SEC-0399,Prostova Corp. 2.622% Sr Notes 2039,corporate bond,USD,1150000000,2039-04-15T00:00:00Z,senior unsecured,LE-0034
+SEC-0400,Tevoss Port Authority 3.41% General Obligation Bonds 2031,municipal bond,USD,70000000,2031-08-15T00:00:00Z,senior unsecured,LE-0197
+SEC-0401,Leirence SE 6.542% Sr Notes 2042,corporate bond,USD,400000000,2042-05-01T00:00:00Z,senior unsecured,LE-0191
+SEC-0402,Prathund Corp. Ordinary Shares,common share,USD,,,,LE-0178
+SEC-0403,Prathund Funding plc 1.420% Sr Notes 2027,corporate bond,USD,750000000,2027-05-01T00:00:00Z,senior unsecured,LE-0020
+SEC-0404,Nourrane Logistics Ltd 4.799% Sr Notes 2028,corporate bond,USD,600000000,2028-08-01T00:00:00Z,senior unsecured,LE-0004
+SEC-0405,Tivere Bancorp Inc. Ordinary Shares,common share,USD,,,,LE-0103
+SEC-0406,Wament Capital LLC 10.620% Sr Notes 2043,corporate bond,USD,550000000,2043-09-15T00:00:00Z,senior unsecured,LE-0165
+SEC-0407,Meivence Chemicals S.A. 2.053% Sr Notes 2037,corporate bond,USD,900000000,2037-12-15T00:00:00Z,senior unsecured,LE-0053
+SEC-0408,Neirvere Group AG 6.552% Sr Notes 2036,corporate bond,USD,900000000,2036-09-15T00:00:00Z,senior unsecured,LE-0127
+SEC-0409,Thaestoss Bank AG 6.462% Sub Notes 2038,corporate bond,EUR,1200000000,2038-07-15T00:00:00Z,subordinated,LE-0095
+SEC-0410,Baesketh Networks Inc. 5.454% Sr Notes 2037,corporate bond,USD,700000000,2037-10-01T00:00:00Z,senior unsecured,LE-0027
+SEC-0411,Mudane Networks Inc. 4.228% Sr Notes 2037,corporate bond,USD,950000000,2037-05-15T00:00:00Z,senior unsecured,LE-0186
+SEC-0412,Nourrane K.K. Ordinary Shares,common share,USD,,,,LE-0015
+SEC-0413,Miavane Finance B.V. 1.260% Sr Notes 2038,corporate bond,USD,600000000,2038-01-01T00:00:00Z,senior unsecured,LE-0081
+SEC-0414,Quendell Holdings plc 6.074% Sr Notes 2042,corporate bond,USD,1400000000,2042-08-15T00:00:00Z,senior unsecured,LE-0066
+SEC-0415,Meivence Infrastructure S.A. 6.602% Sr Notes 2040,corporate bond,USD,900000000,2040-08-15T00:00:00Z,senior unsecured,LE-0038
+SEC-0416,Skusture Finance B.V. 3.811% Sr Notes 2034,corporate bond,EUR,1350000000,2034-02-15T00:00:00Z,senior unsecured,LE-0039
+SEC-0417,Greindent Manufacturing LLC 8.203% Sr Notes 2028,corporate bond,USD,1050000000,2028-08-15T00:00:00Z,senior unsecured,LE-0199
+SEC-0418,Lirvent Holdings plc 4.227% Sr Notes 2044,corporate bond,USD,1350000000,2044-10-01T00:00:00Z,senior unsecured,LE-0147
+SEC-0419,Kiandent Properties Ltd 6.348% Sr Notes 2044,corporate bond,USD,1150000000,2044-05-15T00:00:00Z,senior unsecured,LE-0030
+SEC-0420,Wament Services B.V. 8.772% Sr Secured Notes 2038,corporate bond,USD,1000000000,2038-05-01T00:00:00Z,senior secured,LE-0132
+SEC-0421,Wament Capital LLC 8.894% Sr Notes 2033,corporate bond,USD,950000000,2033-12-01T00:00:00Z,senior unsecured,LE-0165
+SEC-0422,Griastane SE 9.724% Sr Notes 2043,corporate bond,USD,1250000000,2043-10-01T00:00:00Z,senior unsecured,LE-0180
+SEC-0423,Baesketh Industries Inc. Ordinary Shares,common share,USD,,,,LE-0160
+SEC-0424,Saevell Holdings plc 5.031% Sr Notes 2045,corporate bond,GBP,800000000,2045-03-15T00:00:00Z,senior unsecured,LE-0166
+SEC-0425,Pialow Logistics Ltd 6.126% Sr Secured Notes 2028,corporate bond,USD,550000000,2028-09-01T00:00:00Z,senior secured,LE-0163
+SEC-0426,Treimell Networks Inc. 3.569% Sr Notes 2039,corporate bond,GBP,1250000000,2039-05-15T00:00:00Z,senior unsecured,LE-0136
+SEC-0427,Zonence N.V. 2.429% Sub Notes 2027,corporate bond,USD,1150000000,2027-05-15T00:00:00Z,subordinated,LE-0076
+SEC-0428,Peimane Finance B.V. 3.382% Sr Notes 2036,corporate bond,GBP,1300000000,2036-05-15T00:00:00Z,senior unsecured,LE-0156
+SEC-0429,Skuross Housing Finance Agency 4.33% Revenue Bonds 2030,municipal bond,USD,160000000,2030-04-15T00:00:00Z,senior secured,LE-0110
+SEC-0430,Pialow Holdings Inc. 6.315% Sr Notes 2037,corporate bond,USD,1250000000,2037-02-15T00:00:00Z,senior unsecured,LE-0121
+SEC-0431,Pialow Holdings Inc. Ordinary Shares,common share,EUR,,,,LE-0121
+SEC-0432,Peimane Holdings Inc. 5.661% Sr Notes 2037,corporate bond,USD,800000000,2037-02-01T00:00:00Z,senior unsecured,LE-0171
+SEC-0433,Treimell Properties Ltd 2.763% Jr Sub Notes 2040,corporate bond,USD,1250000000,2040-02-15T00:00:00Z,junior subordinated,LE-0047
+SEC-0434,Senayne Group AG 5.239% Sr Notes 2040,corporate bond,USD,850000000,2040-05-15T00:00:00Z,senior unsecured,LE-0055
+SEC-0435,Grurvard Bank AG 3.028% Sub Notes 2037,corporate bond,EUR,350000000,2037-05-15T00:00:00Z,subordinated,LE-0086
+SEC-0436,Nourrane Networks Inc. 2.788% Sr Notes 2029,corporate bond,USD,300000000,2029-05-01T00:00:00Z,senior unsecured,LE-0161
+SEC-0437,Peimane Finance B.V. 6.258% Sr Notes 2034,corporate bond,USD,950000000,2034-06-15T00:00:00Z,senior unsecured,LE-0156
+SEC-0438,Gronence Corp. 3.480% Sr Notes 2030,corporate bond,USD,400000000,2030-08-01T00:00:00Z,senior unsecured,LE-0008
+SEC-0439,Relund K.K. 5.396% Sr Notes 2028,corporate bond,USD,1400000000,2028-04-01T00:00:00Z,senior unsecured,LE-0003
+SEC-0440,Bravure Chemicals S.A. 2.686% Sr Secured Notes 2046,corporate bond,USD,950000000,2046-11-15T00:00:00Z,senior secured,LE-0133
+SEC-0441,Meivence Energy GmbH 6.894% Sr Notes 2038,corporate bond,USD,550000000,2038-09-15T00:00:00Z,senior unsecured,LE-0070
+SEC-0442,Prirvund Finance B.V. 1.835% Sr Notes 2039,corporate bond,USD,1300000000,2039-10-15T00:00:00Z,senior unsecured,LE-0035
+SEC-0443,Treimell Services B.V. 4.235% Sr Notes 2036,corporate bond,USD,550000000,2036-10-01T00:00:00Z,senior unsecured,LE-0098
+SEC-0444,Meivence Chemicals S.A. 3.507% Sr Notes 2036,corporate bond,USD,650000000,2036-03-15T00:00:00Z,senior unsecured,LE-0053
+SEC-0445,Braelvoss Group AG 3.199% Sr Notes 2036,corporate bond,USD,1050000000,2036-12-01T00:00:00Z,senior unsecured,LE-0054
+SEC-0446,Rastow Properties Ltd 7.687% Sr Notes 2041,corporate bond,USD,450000000,2041-06-15T00:00:00Z,senior unsecured,LE-0017
+SEC-0447,Brolix Finance B.V. 8.949% Sr Notes 2038,corporate bond,EUR,1000000000,2038-04-01T00:00:00Z,senior unsecured,LE-0106
+SEC-0448,Zelere Holdings Inc. 5.840% Sr Notes 2037,corporate bond,USD,650000000,2037-06-15T00:00:00Z,senior unsecured,LE-0183
+SEC-0449,Treimell Manufacturing LLC 4.846% Sr Notes 2041,corporate bond,GBP,650000000,2041-04-15T00:00:00Z,senior unsecured,LE-0184
+SEC-0450,Stoudere Transit District 5.19% Revenue Bonds 2038,municipal bond,USD,20000000,2038-10-01T00:00:00Z,senior secured,LE-0082
+SEC-0451,Saevell Holdings plc 7.516% Sr Notes 2028,corporate bond,USD,1450000000,2028-09-15T00:00:00Z,senior unsecured,LE-0166
+SEC-0452,Meivence Chemicals S.A. 6.313% Sr Notes 2043,corporate bond,USD,800000000,2043-10-15T00:00:00Z,senior unsecured,LE-0053
+SEC-0453,Zelere Retail Ltd 6.717% Sr Notes 2030,corporate bond,USD,1500000000,2030-04-15T00:00:00Z,senior unsecured,LE-0016
+SEC-0454,Fulere K.K. 4.660% Sub Notes 2033,corporate bond,USD,850000000,2033-05-01T00:00:00Z,subordinated,LE-0102
+SEC-0455,Skusture Holdings Inc. Ordinary Shares,common share,USD,,,,LE-0063
+SEC-0456,Gronence Retail Ltd 4.685% Jr Sub Notes 2037,corporate bond,USD,1300000000,2037-09-15T00:00:00Z,junior subordinated,LE-0091
+SEC-0457,Mimell Chemicals S.A. 8.924% Sub Notes 2039,corporate bond,USD,1500000000,2039-11-01T00:00:00Z,subordinated,LE-0169
+SEC-0458,Prirvund Chemicals S.A. 6.282% Sub Notes 2042,corporate bond,USD,600000000,2042-04-15T00:00:00Z,subordinated,LE-0093
+SEC-0459,Pomock K.K. 6.474% Sr Notes 2029,corporate bond,USD,950000000,2029-12-15T00:00:00Z,senior unsecured,LE-0059
+SEC-0460,Braelvoss Capital LLC 3.629% Sr Notes 2045,corporate bond,EUR,1400000000,2045-02-01T00:00:00Z,senior unsecured,LE-0119
+SEC-0461,Gronence Retail Ltd 2.947% Sr Secured Notes 2033,corporate bond,USD,550000000,2033-09-01T00:00:00Z,senior secured,LE-0091
+SEC-0462,Saevell Funding plc 3.173% Sr Notes 2039,corporate bond,USD,300000000,2039-05-01T00:00:00Z,senior unsecured,LE-0112
+SEC-0463,Bravure N.V. 7.204% Sr Notes 2032,corporate bond,USD,300000000,2032-06-01T00:00:00Z,senior unsecured,LE-0094
+SEC-0464,Bravure Retail Ltd 7.080% Sr Notes 2037,corporate bond,USD,1050000000,2037-06-01T00:00:00Z,senior unsecured,LE-0104
+SEC-0465,Skusture Capital LLC 6.465% Sr Notes 2027,corporate bond,USD,1300000000,2027-04-01T00:00:00Z,senior unsecured,LE-0061
+SEC-0466,Kiandent Properties Ltd 4.995% Sr Notes 2042,corporate bond,USD,250000000,2042-02-01T00:00:00Z,senior unsecured,LE-0030
+SEC-0467,Zonence Properties Ltd 1.800% Sr Notes 2033,corporate bond,USD,1200000000,2033-05-15T00:00:00Z,senior unsecured,LE-0175
+SEC-0468,Gronence Retail Ltd 5.836% Sr Notes 2037,corporate bond,EUR,400000000,2037-06-15T00:00:00Z,senior unsecured,LE-0091
+SEC-0469,Rondard K.K. 3.806% Sr Notes 2041,corporate bond,USD,550000000,2041-08-01T00:00:00Z,senior unsecured,LE-0174
+SEC-0470,Proundane Networks Inc. 7.544% Sub Notes 2044,corporate bond,USD,1400000000,2044-06-15T00:00:00Z,subordinated,LE-0012
+SEC-0471,Wament S.A. 4.931% Sr Notes 2034,corporate bond,EUR,1300000000,2034-03-15T00:00:00Z,senior unsecured,LE-0075
+SEC-0472,Bounence S.A. 2.195% Sr Notes 2032,corporate bond,USD,250000000,2032-11-15T00:00:00Z,senior unsecured,LE-0006
+SEC-0473,Quumence Transit District 4.18% General Obligation Bonds 2032,municipal bond,USD,260000000,2032-02-15T00:00:00Z,senior unsecured,LE-0031
+SEC-0474,Senayne Group AG Ordinary Shares,common share,EUR,,,,LE-0055
+SEC-0475,Zelere Holdings Inc. 5.863% Sr Notes 2045,corporate bond,USD,700000000,2045-07-01T00:00:00Z,senior unsecured,LE-0183
+SEC-0476,Prathund Funding plc 4.936% Sr Notes 2035,corporate bond,EUR,1100000000,2035-10-01T00:00:00Z,senior unsecured,LE-0020
+SEC-0477,Gronence Funding plc 7.485% Sr Notes 2044,corporate bond,USD,1400000000,2044-01-01T00:00:00Z,senior unsecured,LE-0181
+SEC-0478,Prirvund Chemicals S.A. 7.282% Jr Sub Notes 2040,corporate bond,USD,400000000,2040-05-01T00:00:00Z,junior subordinated,LE-0093
+SEC-0479,Zonence Properties Ltd 6.542% Sr Notes 2030,corporate bond,USD,950000000,2030-11-15T00:00:00Z,senior unsecured,LE-0175
+SEC-0480,Grurvard Bancorp Inc. 7.397% Sr Notes 2044,corporate bond,USD,250000000,2044-06-01T00:00:00Z,senior unsecured,LE-0137
+SEC-0481,Proundane Group AG 5.152% Sr Notes 2044,corporate bond,EUR,1500000000,2044-10-01T00:00:00Z,senior unsecured,LE-0074
+SEC-0482,Prathund Funding plc 5.533% Sr Notes 2043,corporate bond,USD,450000000,2043-06-15T00:00:00Z,senior unsecured,LE-0020
+SEC-0483,Griastane Retail Ltd 8.830% Sr Notes 2041,corporate bond,USD,1500000000,2041-02-01T00:00:00Z,senior unsecured,LE-0077
+SEC-0484,Flithent Group AG 5.715% Sr Notes 2033,corporate bond,USD,550000000,2033-04-15T00:00:00Z,senior unsecured,LE-0198
+SEC-0485,Prathund Energy GmbH 2.672% Sr Notes 2028,corporate bond,EUR,950000000,2028-07-01T00:00:00Z,senior unsecured,LE-0190
+SEC-0486,Baesketh Energy GmbH 2.684% Sr Notes 2043,corporate bond,USD,350000000,2043-03-15T00:00:00Z,senior unsecured,LE-0153
+SEC-0487,Peimane Finance B.V. 2.626% Sr Notes 2029,corporate bond,EUR,950000000,2029-06-01T00:00:00Z,senior unsecured,LE-0156
+SEC-0488,Treimell Services B.V. 7.389% Sr Secured Notes 2041,corporate bond,EUR,250000000,2041-07-15T00:00:00Z,senior secured,LE-0098
+SEC-0489,Prirvund Finance B.V. 5.483% Sub Notes 2033,corporate bond,USD,1350000000,2033-03-01T00:00:00Z,subordinated,LE-0035
+SEC-0490,Prirvund Holdings plc 1.328% Sr Notes 2029,corporate bond,USD,1500000000,2029-07-15T00:00:00Z,senior unsecured,LE-0057
+SEC-0491,Niandund School District 2.33% Revenue Bonds 2041,municipal bond,USD,220000000,2041-11-01T00:00:00Z,senior secured,LE-0060
+SEC-0492,Diavell Properties Ltd 5.145% Sr Notes 2033,corporate bond,EUR,1350000000,2033-07-15T00:00:00Z,senior unsecured,LE-0029
+SEC-0493,Flithent Group AG Ordinary Shares,common share,EUR,,,,LE-0198
+SEC-0494,Saevell Funding plc 5.889% Sr Notes 2045,corporate bond,USD,250000000,2045-08-01T00:00:00Z,senior unsecured,LE-0112
+SEC-0495,Prirvund Finance B.V. 6.230% Sr Notes 2038,corporate bond,USD,1500000000,2038-07-15T00:00:00Z,senior unsecured,LE-0035
+SEC-0496,Senayne Finance B.V. 5.728% Sr Notes 2036,corporate bond,USD,1500000000,2036-08-15T00:00:00Z,senior unsecured,LE-0109
+SEC-0497,Kiandent Manufacturing LLC 5.597% Sub Notes 2034,corporate bond,EUR,450000000,2034-05-15T00:00:00Z,subordinated,LE-0028
+SEC-0498,Prathund Finance B.V. 2.145% Sr Notes 2030,corporate bond,USD,1450000000,2030-06-01T00:00:00Z,senior unsecured,LE-0116
+SEC-0499,Rastow Corp. 7.083% Sub Notes 2030,corporate bond,USD,900000000,2030-01-15T00:00:00Z,subordinated,LE-0064
+SEC-0500,Zonence N.V. 4.420% Sr Notes 2043,corporate bond,EUR,650000000,2043-07-15T00:00:00Z,senior unsecured,LE-0076
+SEC-0501,Proundane Networks Inc. 4.420% Sr Notes 2037,corporate bond,USD,1450000000,2037-05-15T00:00:00Z,senior unsecured,LE-0012
+SEC-0502,Meivence Chemicals S.A. 5.150% Sr Secured Notes 2041,corporate bond,USD,550000000,2041-08-01T00:00:00Z,senior secured,LE-0053
+SEC-0503,Brolix Corp. Ordinary Shares,common share,USD,,,,LE-0051
+SEC-0504,Prostova Retail Ltd 2.137% Sr Notes 2042,corporate bond,GBP,600000000,2042-09-01T00:00:00Z,senior unsecured,LE-0193
+SEC-0505,Kiandent K.K. 3.611% Sr Notes 2042,corporate bond,USD,1500000000,2042-03-15T00:00:00Z,senior unsecured,LE-0021
+SEC-0506,Treimell Properties Ltd 3.916% Sr Notes 2033,corporate bond,USD,800000000,2033-06-01T00:00:00Z,senior unsecured,LE-0047
+SEC-0507,Kiskova Funding plc 2.725% Sr Notes 2037,corporate bond,USD,750000000,2037-12-15T00:00:00Z,senior unsecured,LE-0010
+SEC-0508,Kiskova Funding plc 7.171% Sr Secured Notes 2028,corporate bond,USD,450000000,2028-03-15T00:00:00Z,senior secured,LE-0010
+SEC-0509,Zelere Chemicals S.A. 3.121% Sub Notes 2043,corporate bond,EUR,1500000000,2043-06-01T00:00:00Z,subordinated,LE-0148
+SEC-0510,Queistith Group plc Ordinary Shares,common share,EUR,,,,LE-0067
+SEC-0511,Nourrane Retail Ltd 5.738% Sub Notes 2032,corporate bond,USD,750000000,2032-11-15T00:00:00Z,subordinated,LE-0043
+SEC-0512,Prathund Corp. 5.242% Sr Notes 2027,corporate bond,EUR,750000000,2027-09-01T00:00:00Z,senior unsecured,LE-0178
+SEC-0513,Nostell Holdings plc Ordinary Shares,common share,USD,,,,LE-0100
+SEC-0514,Stulvane Corp. 3.865% Sr Notes 2041,corporate bond,EUR,400000000,2041-12-15T00:00:00Z,senior unsecured,LE-0023
+SEC-0515,Quendell Holdings plc 1.985% Jr Sub Notes 2034,corporate bond,GBP,350000000,2034-03-15T00:00:00Z,junior subordinated,LE-0066
+SEC-0516,Didine Group plc 7.231% Jr Sub Notes 2041,corporate bond,USD,250000000,2041-11-15T00:00:00Z,junior subordinated,LE-0194
+SEC-0517,Peimane Properties Ltd 4.867% Sr Notes 2034,corporate bond,USD,950000000,2034-10-15T00:00:00Z,senior unsecured,LE-0188
+SEC-0518,Queistith Group plc 6.205% Sr Notes 2037,corporate bond,EUR,800000000,2037-11-15T00:00:00Z,senior unsecured,LE-0067
+SEC-0519,Zonence Properties Ltd 2.834% Sr Secured Notes 2045,corporate bond,USD,1000000000,2045-08-15T00:00:00Z,senior secured,LE-0175
+SEC-0520,Griastane Energy GmbH 8.150% Sr Notes 2046,corporate bond,USD,950000000,2046-05-01T00:00:00Z,senior unsecured,LE-0135
+SEC-0521,Zonence Finance B.V. 3.577% Sub Notes 2044,corporate bond,USD,650000000,2044-09-01T00:00:00Z,subordinated,LE-0084
+SEC-0522,Praenith Bancorp Inc. Ordinary Shares,common share,EUR,,,,LE-0048
+SEC-0523,Meivence Energy GmbH 2.340% Sr Notes 2033,corporate bond,EUR,750000000,2033-04-01T00:00:00Z,senior unsecured,LE-0070
+SEC-0524,Steistoss Power Authority 2.46% Revenue Bonds 2039,municipal bond,USD,215000000,2039-03-15T00:00:00Z,senior secured,LE-0115
+SEC-0525,Gronence Corp. 7.331% Sr Notes 2046,corporate bond,USD,450000000,2046-12-15T00:00:00Z,senior unsecured,LE-0008
+SEC-0526,Tevoss Port Authority 3.61% Revenue Bonds 2034,municipal bond,USD,170000000,2034-10-15T00:00:00Z,senior secured,LE-0197
+SEC-0527,Houlvere S.A. 2.987% Sr Notes 2033,corporate bond,USD,600000000,2033-05-01T00:00:00Z,senior unsecured,LE-0083
+SEC-0528,Skuross Housing Finance Agency 4.88% Revenue Bonds 2042,municipal bond,USD,110000000,2042-10-01T00:00:00Z,senior secured,LE-0110
+SEC-0529,Skusture Finance B.V. 4.370% Sr Notes 2034,corporate bond,USD,450000000,2034-02-15T00:00:00Z,senior unsecured,LE-0039
+SEC-0530,Kiskova Corp. 6.456% Jr Sub Notes 2029,corporate bond,USD,950000000,2029-02-01T00:00:00Z,junior subordinated,LE-0192
+SEC-0531,Clevow Capital LLC 2.551% Sr Notes 2038,corporate bond,USD,450000000,2038-06-01T00:00:00Z,senior unsecured,LE-0141
+SEC-0532,Skusture Capital LLC 3.918% Sr Notes 2033,corporate bond,USD,1000000000,2033-07-15T00:00:00Z,senior unsecured,LE-0061
+SEC-0533,Kerell Networks Inc. 5.590% Sr Notes 2042,corporate bond,USD,1050000000,2042-07-15T00:00:00Z,senior unsecured,LE-0151
+SEC-0534,Rastow Manufacturing LLC 7.452% Sr Secured Notes 2038,corporate bond,EUR,1400000000,2038-09-15T00:00:00Z,senior secured,LE-0065
+SEC-0535,Thumore Water Authority 3.51% Revenue Bonds 2040,municipal bond,USD,80000000,2040-03-15T00:00:00Z,senior secured,LE-0155
+SEC-0536,Rastow Properties Ltd 4.128% Sr Notes 2031,corporate bond,GBP,500000000,2031-10-01T00:00:00Z,senior unsecured,LE-0017
+SEC-0537,Zonence Finance B.V. 1.302% Sub Notes 2045,corporate bond,USD,600000000,2045-04-15T00:00:00Z,subordinated,LE-0084
+SEC-0538,Prostova Corp. 7.316% Sr Notes 2042,corporate bond,USD,350000000,2042-06-01T00:00:00Z,senior unsecured,LE-0034
+SEC-0539,Waethane Port Authority 4.09% Revenue Bonds 2029,municipal bond,USD,50000000,2029-09-01T00:00:00Z,senior secured,LE-0096
+SEC-0540,Fulere K.K. 1.298% Sr Notes 2036,corporate bond,EUR,850000000,2036-11-15T00:00:00Z,senior unsecured,LE-0102
+SEC-0541,Flithent Gronence Joint Venture LLC 1.361% Sr Notes 2031,corporate bond,USD,700000000,2031-08-01T00:00:00Z,senior unsecured,LE-0117
+SEC-0542,Leirence SE Ordinary Shares,common share,GBP,,,,LE-0191
+SEC-0543,Pialow Holdings Inc. 6.396% Sr Notes 2043,corporate bond,USD,1250000000,2043-05-01T00:00:00Z,senior unsecured,LE-0121
+SEC-0544,Kerell K.K. 2.832% Sr Notes 2036,corporate bond,USD,700000000,2036-11-01T00:00:00Z,senior unsecured,LE-0200
+SEC-0545,Thaestoss Bank AG 2.371% Sr Notes 2031,corporate bond,USD,1200000000,2031-09-15T00:00:00Z,senior unsecured,LE-0095
+SEC-0546,Mudane Industries Inc. Ordinary Shares,common share,USD,,,,LE-0056
+SEC-0547,Braelvoss Capital LLC 1.365% Sr Notes 2041,corporate bond,EUR,950000000,2041-11-01T00:00:00Z,senior unsecured,LE-0119
+SEC-0548,Mimell Logistics Ltd 9.186% Sub Notes 2027,corporate bond,USD,300000000,2027-11-01T00:00:00Z,subordinated,LE-0073
+SEC-0549,Griastane SE 8.839% Sr Notes 2036,corporate bond,USD,1100000000,2036-09-01T00:00:00Z,senior unsecured,LE-0180
+SEC-0550,Relund Finance B.V. 6.421% Sr Notes 2033,corporate bond,EUR,1200000000,2033-11-01T00:00:00Z,senior unsecured,LE-0114
+SEC-0551,Kerross Assurance Corp. Ordinary Shares,common share,USD,,,,LE-0080
+SEC-0552,Niasketh Assurance Corp. Ordinary Shares,common share,USD,,,,LE-0173
+SEC-0553,Stoudere Transit District 3.94% Revenue Bonds 2031,municipal bond,USD,225000000,2031-01-15T00:00:00Z,senior secured,LE-0082
+SEC-0554,Relund K.K. 2.130% Sr Notes 2046,corporate bond,USD,250000000,2046-12-01T00:00:00Z,senior unsecured,LE-0003
+SEC-0555,Flithent Gronence Joint Venture LLC 5.504% Sr Notes 2032,corporate bond,USD,1150000000,2032-01-01T00:00:00Z,senior unsecured,LE-0117
+SEC-0556,Stoudere Transit District 4.08% Revenue Bonds 2034,municipal bond,USD,290000000,2034-12-15T00:00:00Z,senior secured,LE-0082
+SEC-0557,Rastow Retail Ltd 7.585% Sr Notes 2029,corporate bond,USD,1100000000,2029-12-01T00:00:00Z,senior unsecured,LE-0145
+SEC-0558,Rastow Capital LLC 7.723% Sr Notes 2029,corporate bond,USD,250000000,2029-06-01T00:00:00Z,senior unsecured,LE-0179
+SEC-0559,Houlvere S.A. 1.979% Sr Notes 2044,corporate bond,USD,1500000000,2044-06-01T00:00:00Z,senior unsecured,LE-0083
+SEC-0560,Prathund Energy GmbH 2.994% Sr Notes 2038,corporate bond,USD,1400000000,2038-06-01T00:00:00Z,senior unsecured,LE-0190
+SEC-0561,Treimell Industries Inc. 4.368% Sr Notes 2039,corporate bond,USD,550000000,2039-04-01T00:00:00Z,senior unsecured,LE-0032
+SEC-0562,Baesketh Capital LLC 3.379% Sr Notes 2039,corporate bond,USD,400000000,2039-09-15T00:00:00Z,senior unsecured,LE-0134
+SEC-0563,Brolix Finance B.V. 10.487% Sr Notes 2037,corporate bond,USD,250000000,2037-01-15T00:00:00Z,senior unsecured,LE-0106
+SEC-0564,Tanence School District 2.33% General Obligation Bonds 2036,municipal bond,USD,125000000,2036-10-01T00:00:00Z,senior unsecured,LE-0002
+SEC-0565,Baesketh Capital LLC 1.833% Sr Notes 2045,corporate bond,USD,600000000,2045-01-15T00:00:00Z,senior unsecured,LE-0134
+SEC-0566,Brolix Finance B.V. 10.898% Sr Notes 2043,corporate bond,EUR,650000000,2043-11-15T00:00:00Z,senior unsecured,LE-0106
+SEC-0567,Quendell Services B.V. 7.331% Sr Notes 2045,corporate bond,USD,1150000000,2045-04-01T00:00:00Z,senior unsecured,LE-0058
+SEC-0568,Prathund Funding plc 4.952% Sr Notes 2031,corporate bond,USD,550000000,2031-06-15T00:00:00Z,senior unsecured,LE-0020
+SEC-0569,Panore Corp. 3.203% Sr Notes 2035,corporate bond,USD,300000000,2035-07-15T00:00:00Z,senior unsecured,LE-0196
+SEC-0570,Grurvard Bancorp Inc. 1.454% Sr Notes 2031,corporate bond,USD,350000000,2031-12-01T00:00:00Z,senior unsecured,LE-0137
+SEC-0571,Nidova Corp. 7.853% Sr Notes 2030,corporate bond,USD,1300000000,2030-04-01T00:00:00Z,senior unsecured,LE-0009
+SEC-0572,Mimell Holdings plc 10.185% Sr Notes 2036,corporate bond,USD,1300000000,2036-05-01T00:00:00Z,senior unsecured,LE-0128
+SEC-0573,Rastow Infrastructure S.A. 5.287% Sr Notes 2046,corporate bond,USD,700000000,2046-07-15T00:00:00Z,senior unsecured,LE-0150
+SEC-0574,Mimell Holdings plc 9.135% Sr Notes 2035,corporate bond,USD,1500000000,2035-06-01T00:00:00Z,senior unsecured,LE-0128
+SEC-0575,Skusture Capital LLC 5.206% Sr Notes 2028,corporate bond,USD,900000000,2028-09-01T00:00:00Z,senior unsecured,LE-0061
+SEC-0576,Senayne Ziaskoss Infrastructure S.A. 3.505% Sr Notes 2031,corporate bond,EUR,400000000,2031-03-01T00:00:00Z,senior unsecured,LE-0126
+SEC-0577,Skorore Water Authority 3.91% Revenue Bonds 2040,municipal bond,USD,85000000,2040-11-15T00:00:00Z,senior secured,LE-0138
+SEC-0578,Bounence S.A. 3.659% Sr Notes 2044,corporate bond,EUR,1250000000,2044-05-15T00:00:00Z,senior unsecured,LE-0006
+SEC-0579,Vaervayne K.K. 4.820% Sr Notes 2029,corporate bond,USD,1300000000,2029-04-01T00:00:00Z,senior unsecured,LE-0195
+SEC-0580,Miavane Capital LLC 4.452% Sr Notes 2044,corporate bond,USD,1200000000,2044-06-01T00:00:00Z,senior unsecured,LE-0123
+SEC-0581,Skorore Water Authority 4.24% General Obligation Bonds 2046,municipal bond,USD,265000000,2046-04-01T00:00:00Z,senior unsecured,LE-0138
+SEC-0582,Miavane Infrastructure S.A. 2.241% Sr Notes 2029,corporate bond,USD,350000000,2029-07-01T00:00:00Z,senior unsecured,LE-0152
+SEC-0583,Panore Corp. 5.912% Sr Notes 2042,corporate bond,USD,500000000,2042-11-01T00:00:00Z,senior unsecured,LE-0196
+SEC-0584,Bounence S.A. Ordinary Shares,common share,USD,,,,LE-0006
+SEC-0585,Skusture Finance B.V. 7.523% Sr Notes 2043,corporate bond,EUR,600000000,2043-09-15T00:00:00Z,senior unsecured,LE-0039
+SEC-0586,Zelere Holdings Inc. 2.338% Sr Notes 2043,corporate bond,USD,400000000,2043-09-01T00:00:00Z,senior unsecured,LE-0183
+SEC-0587,Pialow Energy GmbH 4.376% Sr Notes 2028,corporate bond,USD,250000000,2028-09-01T00:00:00Z,senior unsecured,LE-0079
+SEC-0588,Prathund Chemicals S.A. 6.749% Sr Notes 2041,corporate bond,EUR,300000000,2041-05-01T00:00:00Z,senior unsecured,LE-0167
+SEC-0589,Neirvere Group AG 1.722% Sr Notes 2043,corporate bond,USD,700000000,2043-04-01T00:00:00Z,senior unsecured,LE-0127
+SEC-0590,Nourrane Manufacturing LLC 2.175% Sr Notes 2043,corporate bond,USD,500000000,2043-06-15T00:00:00Z,senior unsecured,LE-0101
+SEC-0591,Nostell Holdings plc 5.351% Sr Notes 2039,corporate bond,USD,950000000,2039-04-01T00:00:00Z,senior unsecured,LE-0100
+SEC-0592,Diavell S.A. 3.794% Sr Notes 2042,corporate bond,USD,1400000000,2042-09-15T00:00:00Z,senior unsecured,LE-0050
+SEC-0593,Kiskova Corp. 2.916% Sub Notes 2036,corporate bond,USD,500000000,2036-10-01T00:00:00Z,subordinated,LE-0192
+SEC-0594,Treimell Networks Inc. 3.764% Sr Notes 2045,corporate bond,USD,550000000,2045-12-01T00:00:00Z,senior unsecured,LE-0136
+SEC-0595,Leirence SE 1.898% Sr Notes 2038,corporate bond,USD,1150000000,2038-03-01T00:00:00Z,senior unsecured,LE-0191
+SEC-0596,Senayne Group AG 7.149% Sr Notes 2044,corporate bond,GBP,350000000,2044-04-15T00:00:00Z,senior unsecured,LE-0055
+SEC-0597,Kiskova Corp. 5.506% Sr Notes 2045,corporate bond,EUR,400000000,2045-06-01T00:00:00Z,senior unsecured,LE-0192
+SEC-0598,Prostova Manufacturing LLC 5.308% Sr Notes 2031,corporate bond,USD,800000000,2031-03-15T00:00:00Z,senior unsecured,LE-0139
+SEC-0599,Prathund Corp. 7.335% Sub Notes 2034,corporate bond,USD,1450000000,2034-02-01T00:00:00Z,subordinated,LE-0178
+SEC-0600,Peimane Holdings Inc. 7.725% Sr Notes 2036,corporate bond,USD,800000000,2036-10-01T00:00:00Z,senior unsecured,LE-0171

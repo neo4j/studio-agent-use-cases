@@ -1,0 +1,41 @@
+eventId,eventType,eventDate,entityId,securityId
+CE-0001,failure to pay interest,2023-02-01T00:00:00Z,,SEC-0059
+CE-0002,distressed ratings downgrade,2023-02-10T00:00:00Z,,SEC-0574
+CE-0003,downgrade,2023-02-28T00:00:00Z,LE-0097,
+CE-0004,write-down,2023-04-02T00:00:00Z,,SEC-0368
+CE-0005,downgrade,2023-06-28T00:00:00Z,LE-0188,
+CE-0006,failure to pay principal,2023-11-09T00:00:00Z,,SEC-0574
+CE-0007,downgrade,2023-11-23T00:00:00Z,LE-0145,
+CE-0008,obligation acceleration,2023-11-27T00:00:00Z,,SEC-0531
+CE-0009,filing for bankruptcy,2023-12-22T00:00:00Z,LE-0073,
+CE-0010,filing for bankruptcy,2024-03-24T00:00:00Z,LE-0172,
+CE-0011,downgrade,2024-05-13T00:00:00Z,LE-0169,
+CE-0012,downgrade,2024-06-26T00:00:00Z,LE-0061,
+CE-0013,filing for bankruptcy,2024-08-14T00:00:00Z,LE-0172,
+CE-0014,filing for bankruptcy,2024-08-17T00:00:00Z,LE-0075,
+CE-0015,failure to pay principal,2024-09-24T00:00:00Z,,SEC-0118
+CE-0016,failure to pay principal,2024-10-07T00:00:00Z,,SEC-0162
+CE-0017,distressed ratings downgrade,2025-01-10T00:00:00Z,,SEC-0246
+CE-0018,filing for bankruptcy,2025-04-08T00:00:00Z,LE-0132,
+CE-0019,downgrade,2025-04-15T00:00:00Z,LE-0196,
+CE-0020,downgrade,2025-04-17T00:00:00Z,LE-0044,
+CE-0021,moratorium,2025-05-24T00:00:00Z,LE-0132,
+CE-0022,filing for bankruptcy,2025-07-27T00:00:00Z,LE-0128,
+CE-0023,downgrade,2025-09-07T00:00:00Z,LE-0073,
+CE-0024,downgrade,2025-09-28T00:00:00Z,LE-0092,
+CE-0025,filing for bankruptcy,2025-12-14T00:00:00Z,LE-0172,
+CE-0026,failure to pay principal,2026-01-03T00:00:00Z,,SEC-0056
+CE-0027,downgrade,2026-01-08T00:00:00Z,LE-0141,
+CE-0028,failure to pay principal,2026-01-12T00:00:00Z,,SEC-0056
+CE-0029,failure to pay principal,2026-02-03T00:00:00Z,,SEC-0059
+CE-0030,failure to pay principal,2026-02-08T00:00:00Z,,SEC-0246
+CE-0031,downgrade,2026-03-09T00:00:00Z,LE-0026,
+CE-0032,distressed ratings downgrade,2026-04-26T00:00:00Z,,SEC-0360
+CE-0033,downgrade,2026-05-16T00:00:00Z,LE-0081,
+CE-0034,downgrade,2026-07-05T00:00:00Z,LE-0104,
+CE-0035,distressed ratings downgrade,2026-08-04T00:00:00Z,,SEC-0005
+CE-0036,failure to pay interest,2026-08-17T00:00:00Z,,SEC-0315
+CE-0037,filing for bankruptcy,2026-09-14T00:00:00Z,LE-0180,
+CE-0038,bankruptcy,2026-10-02T00:00:00Z,LE-0180,
+CE-0039,downgrade,2026-10-09T00:00:00Z,LE-0092,
+CE-0040,downgrade,2026-10-15T00:00:00Z,LE-0188,
