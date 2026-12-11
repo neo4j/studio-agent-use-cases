@@ -1,0 +1,901 @@
+testCaseId,title,method
+TC-0001,Steering rack noise emission analysis,analysis
+TC-0002,Telematics unit diagnostic coverage rig test,test
+TC-0003,Motor stator noise emission analysis,analysis
+TC-0004,Drive motor noise emission analysis,analysis
+TC-0005,Motor coolant pump fault reaction bench test,test
+TC-0006,Body and closures system mass budget demonstration,demonstration
+TC-0007,Steering rack service life rig test,test
+TC-0008,Front suspension functional performance rig test,test
+TC-0009,Cabin heater service life rig test,test
+TC-0010,Ride height sensor measurement accuracy bench test,test
+TC-0011,Charge port service life analysis,analysis
+TC-0012,Charge port actuator ingress protection bench test,test
+TC-0013,Front suspension operating temperature range analysis,analysis
+TC-0014,Steering system corrosion resistance analysis,analysis
+TC-0015,Tail lamp diagnostic coverage bench test,test
+TC-0016,Rear doors noise emission rig test,test
+TC-0017,Control arm functional performance bench test,test
+TC-0018,Front camera mass budget bench test,test
+TC-0019,Charge port actuator response time bench test,test
+TC-0020,Electric power steering vibration resistance rig test,test
+TC-0021,Charge port functional performance rig test,test
+TC-0022,Ride height control functional performance analysis,analysis
+TC-0023,HVAC control panel mass budget bench test,test
+TC-0024,Drive motor continuous power rig test,test
+TC-0025,Brake control unit power consumption analysis,analysis
+TC-0026,Air distribution flap noise emission bench test,test
+TC-0027,Cabin temperature sensor vibration resistance bench test,test
+TC-0028,HVAC module mass budget inspection,inspection
+TC-0029,On-board charger fault reaction inspection,inspection
+TC-0030,Battery system functional performance demonstration,demonstration
+TC-0031,Ride height sensor response time bench test,test
+TC-0032,High-voltage disconnect diagnostic coverage rig test,test
+TC-0033,Driver assistance controller functional performance bench test,test
+TC-0034,Air distribution flap corrosion resistance inspection,inspection
+TC-0035,Wheel speed sensor measurement accuracy inspection,inspection
+TC-0036,Leaf spring mass budget bench test,test
+TC-0037,Steering assist motor noise emission bench test,test
+TC-0038,Damper noise emission bench test,test
+TC-0039,Driver assistance system noise emission analysis,analysis
+TC-0040,Tie rod mass budget analysis,analysis
+TC-0041,Central locking corrosion resistance rig test,test
+TC-0042,Cabin climate system corrosion resistance analysis,analysis
+TC-0043,Cabin climate system noise emission demonstration,demonstration
+TC-0044,Hydraulic modulator vibration resistance inspection,inspection
+TC-0045,Defrost system operating temperature range inspection,inspection
+TC-0046,Anti-roll bar functional performance bench test,test
+TC-0047,Braking system vibration resistance vehicle test,test
+TC-0048,Rear doors mass budget rig test,test
+TC-0049,Hydraulic brake circuit service life rig test,test
+TC-0050,Coolant pump service life bench test,test
+TC-0051,Gateway electromagnetic compatibility analysis,analysis
+TC-0052,PTC heater ingress protection analysis,analysis
+TC-0053,Steering column lock service life analysis,analysis
+TC-0054,Central gateway functional performance bench test,test
+TC-0055,Steering system functional performance analysis,analysis
+TC-0056,Gateway ingress protection inspection,inspection
+TC-0057,Door check strap operating temperature range bench test,test
+TC-0058,Central locking functional performance analysis,analysis
+TC-0059,Suspension system service life vehicle test,test
+TC-0060,Rear doors vibration resistance rig test,test
+TC-0061,Control arm noise emission bench test,test
+TC-0062,Ride height sensor ingress protection inspection,inspection
+TC-0063,Brake caliper functional performance bench test,test
+TC-0064,Rack housing mass budget bench test,test
+TC-0065,Drive motor ingress protection analysis,analysis
+TC-0066,Driver assistance system diagnostic coverage analysis,analysis
+TC-0067,Cell temperature sensor calibration bench test,test
+TC-0068,Brake caliper functional performance analysis,analysis
+TC-0069,Expansion valve service life inspection,inspection
+TC-0070,Charge port actuator service life inspection,inspection
+TC-0071,Pedal travel sensor electromagnetic compatibility bench test,test
+TC-0072,Anti-roll bar mass budget bench test,test
+TC-0073,Charge port actuator fault reaction inspection,inspection
+TC-0074,Charging system vibration resistance analysis,analysis
+TC-0075,Driver assistance controller vibration resistance bench test,test
+TC-0076,Anti-roll bar corrosion resistance analysis,analysis
+TC-0077,Motor stator mass budget inspection,inspection
+TC-0078,HVAC control panel operating temperature range analysis,analysis
+TC-0079,Rear doors noise emission analysis,analysis
+TC-0080,Defrost system service life rig test,test
+TC-0081,Battery management controller mass budget bench test,test
+TC-0082,Cabin climate system noise emission vehicle test,test
+TC-0083,Suspension system diagnostic coverage demonstration,demonstration
+TC-0084,Steering torque sensor service life analysis,analysis
+TC-0085,Cargo area lamp power consumption bench test,test
+TC-0086,Telematics control unit vibration resistance bench test,test
+TC-0087,Brake pedal module response time analysis,analysis
+TC-0088,Cell module diagnostic coverage analysis,analysis
+TC-0089,Control arm service life bench test,test
+TC-0090,Headlamps ingress protection rig test,test
+TC-0091,Tie rod functional performance bench test,test
+TC-0092,Brake caliper vibration resistance bench test,test
+TC-0093,High-voltage disconnect ingress protection analysis,analysis
+TC-0094,Telematics unit service life rig test,test
+TC-0095,Reduction gearbox mass budget rig test,test
+TC-0096,Charging system corrosion resistance demonstration,demonstration
+TC-0097,Central locking service life rig test,test
+TC-0098,Rear suspension functional performance rig test,test
+TC-0099,Lamp control module fault reaction inspection,inspection
+TC-0100,Vehicle software system diagnostic coverage vehicle test,test
+TC-0101,Cabin temperature sensor response time analysis,analysis
+TC-0102,Body and closures system operating temperature range demonstration,demonstration
+TC-0103,Air distribution flap service life bench test,test
+TC-0104,Parking assistance operating temperature range analysis,analysis
+TC-0105,Brake pedal module mass budget rig test,test
+TC-0106,Coolant temperature sensor electromagnetic compatibility inspection,inspection
+TC-0107,Steering assist motor power consumption analysis,analysis
+TC-0108,Heat pump functional performance analysis,analysis
+TC-0109,Electric drive system corrosion resistance vehicle test,test
+TC-0110,Control arm vibration resistance bench test,test
+TC-0111,Brake control unit fault reaction rig test,test
+TC-0112,Door check strap service life bench test,test
+TC-0113,Ultrasonic sensor measurement accuracy analysis,analysis
+TC-0114,Brake caliper clamping force bench test,test
+TC-0115,Rotor position sensor power consumption bench test,test
+TC-0116,Leaf spring functional performance bench test,test
+TC-0117,Radiator corrosion resistance bench test,test
+TC-0118,Air distribution flap operating temperature range bench test,test
+TC-0119,Telematics unit fault reaction inspection,inspection
+TC-0120,Brake fluid reservoir noise emission inspection,inspection
+TC-0121,Pack enclosure corrosion resistance bench test,test
+TC-0122,Hydraulic modulator corrosion resistance bench test,test
+TC-0123,Diagnostic interface functional performance bench test,test
+TC-0124,Lock actuator service life analysis,analysis
+TC-0125,Suspension system fault reaction analysis,analysis
+TC-0126,Parking brake service life analysis,analysis
+TC-0127,Coil spring mass budget analysis,analysis
+TC-0128,Rear doors service life analysis,analysis
+TC-0129,Front radar power consumption inspection,inspection
+TC-0130,Brake pedal module operating temperature range rig test,test
+TC-0131,Diagnostic interface electromagnetic compatibility analysis,analysis
+TC-0132,Charge port actuator functional performance bench test,test
+TC-0133,Charging system power consumption vehicle test,test
+TC-0134,Side sliding door mass budget rig test,test
+TC-0135,Clear windscreen in winter demonstration,demonstration
+TC-0136,Body and closures system mass budget vehicle test,test
+TC-0137,Tie rod operating temperature range analysis,analysis
+TC-0138,Air distribution flap vibration resistance bench test,test
+TC-0139,Cell module diagnostic coverage analysis,analysis
+TC-0140,Charging system diagnostic coverage vehicle test,test
+TC-0141,Body and closures system mass budget vehicle test,test
+TC-0142,Electric drive system response time vehicle test,test
+TC-0143,Ride height sensor diagnostic coverage analysis,analysis
+TC-0144,Charging system ingress protection analysis,analysis
+TC-0145,Battery management controller service life bench test,test
+TC-0146,Headlamp module response time bench test,test
+TC-0147,Air distribution flap mass budget bench test,test
+TC-0148,Defrost system functional performance rig test,test
+TC-0149,PTC heater response time bench test,test
+TC-0150,Electric drive system functional performance vehicle test,test
+TC-0151,Steering column lock vibration resistance bench test,test
+TC-0152,Lighting system power consumption demonstration,demonstration
+TC-0153,Body and closures system diagnostic coverage vehicle test,test
+TC-0154,Body and closures system power consumption analysis,analysis
+TC-0155,Central locking noise emission rig test,test
+TC-0156,Cabin climate system noise emission vehicle test,test
+TC-0157,Coil spring operating temperature range analysis,analysis
+TC-0158,Anti-roll bar vibration resistance bench test,test
+TC-0159,Body and closures system corrosion resistance vehicle test,test
+TC-0160,On-board charger ingress protection rig test,test
+TC-0161,Brake pedal module mass budget rig test,test
+TC-0162,Braking system response time vehicle test,test
+TC-0163,Braking system diagnostic coverage analysis,analysis
+TC-0164,On-board charger fault reaction rig test,test
+TC-0165,Brake pedal module electromagnetic compatibility rig test,test
+TC-0166,Cellular antenna operating temperature range bench test,test
+TC-0167,Diagnostic interface electromagnetic compatibility bench test,test
+TC-0168,HVAC module diagnostic coverage analysis,analysis
+TC-0169,Rack housing functional performance bench test,test
+TC-0170,HVAC module ingress protection rig test,test
+TC-0171,Suspension system noise emission vehicle test,test
+TC-0172,Electric power steering power consumption rig test,test
+TC-0173,Steering torque sensor measurement accuracy bench test,test
+TC-0174,Defrost system noise emission inspection,inspection
+TC-0175,On-board charger module functional performance bench test,test
+TC-0176,Update manager software response time bench test,test
+TC-0177,HVAC module fault reaction analysis,analysis
+TC-0178,Coolant temperature sensor ingress protection bench test,test
+TC-0179,HVAC module power consumption analysis,analysis
+TC-0180,Cabin climate system operating temperature range vehicle test,test
+TC-0181,Steering system ingress protection analysis,analysis
+TC-0182,HVAC module response time rig test,test
+TC-0183,Motor coolant pump diagnostic coverage bench test,test
+TC-0184,Inverter power module diagnostic coverage bench test,test
+TC-0185,Charge port actuator functional performance bench test,test
+TC-0186,Steering rack noise emission inspection,inspection
+TC-0187,Brake control unit power consumption rig test,test
+TC-0188,Body and closures system mass budget vehicle test,test
+TC-0189,Drive shaft corrosion resistance bench test,test
+TC-0190,Motor coolant pump service life analysis,analysis
+TC-0191,Steering system noise emission vehicle test,test
+TC-0192,Parking assistance corrosion resistance rig test,test
+TC-0193,Blower motor fault reaction inspection,inspection
+TC-0194,Cabin temperature sensor functional performance bench test,test
+TC-0195,Radiator mass budget bench test,test
+TC-0196,Coolant circuit service life rig test,test
+TC-0197,Brake fluid reservoir noise emission bench test,test
+TC-0198,Radiator corrosion resistance bench test,test
+TC-0199,Front radar vibration resistance bench test,test
+TC-0200,Battery chiller functional performance rig test,test
+TC-0201,Lighting system response time analysis,analysis
+TC-0202,Battery charge acceptance vehicle test,test
+TC-0203,Rear doors mass budget rig test,test
+TC-0204,Brake control unit power consumption analysis,analysis
+TC-0205,Coolant pump electromagnetic compatibility bench test,test
+TC-0206,HVAC control panel functional performance bench test,test
+TC-0207,On-board charger module mass budget bench test,test
+TC-0208,Busbar power consumption bench test,test
+TC-0209,Suspension system response time vehicle test,test
+TC-0210,Electric power steering mass budget analysis,analysis
+TC-0211,Suspension system corrosion resistance vehicle test,test
+TC-0212,Suspension system electromagnetic compatibility analysis,analysis
+TC-0213,Hydraulic brake circuit mass budget rig test,test
+TC-0214,Door hinge vibration resistance bench test,test
+TC-0215,Front radar functional performance bench test,test
+TC-0216,Update manager diagnostic coverage inspection,inspection
+TC-0217,Cabin heater fault reaction analysis,analysis
+TC-0218,Driver assistance system response time demonstration,demonstration
+TC-0219,Pack enclosure corrosion resistance bench test,test
+TC-0220,Blower motor fault reaction inspection,inspection
+TC-0221,Lighting system vibration resistance vehicle test,test
+TC-0222,Gateway power consumption analysis,analysis
+TC-0223,Drive shaft functional performance bench test,test
+TC-0224,Update manager software response time bench test,test
+TC-0225,HVAC module fault reaction rig test,test
+TC-0226,Rear-view camera measurement accuracy bench test,test
+TC-0227,Vehicle software system diagnostic coverage analysis,analysis
+TC-0228,Steering system mass budget vehicle test,test
+TC-0229,On-board charger power consumption analysis,analysis
+TC-0230,Lamp control module diagnostic coverage inspection,inspection
+TC-0231,Steering system functional performance vehicle test,test
+TC-0232,Braking system corrosion resistance demonstration,demonstration
+TC-0233,Thermal management system electromagnetic compatibility vehicle test,test
+TC-0234,Expansion valve functional performance inspection,inspection
+TC-0235,Tie rod vibration resistance bench test,test
+TC-0236,Defrost system corrosion resistance rig test,test
+TC-0237,Central locking corrosion resistance analysis,analysis
+TC-0238,Drive motor mass budget analysis,analysis
+TC-0239,Charge port actuator operating temperature range bench test,test
+TC-0240,Parking assistance corrosion resistance analysis,analysis
+TC-0241,Steering column vibration resistance inspection,inspection
+TC-0242,Ride height sensor response time analysis,analysis
+TC-0243,Door hinge service life bench test,test
+TC-0244,Protected charging in bad weather vehicle test,test
+TC-0245,Suspension system vibration resistance vehicle test,test
+TC-0246,Control arm operating temperature range bench test,test
+TC-0247,Air distribution flap operating temperature range bench test,test
+TC-0248,Tail lamp fault reaction bench test,test
+TC-0249,Wheel speed sensor electromagnetic compatibility analysis,analysis
+TC-0250,Driver assistance controller functional performance analysis,analysis
+TC-0251,Headlamp levelling motor response bench test,test
+TC-0252,Body and closures system corrosion resistance vehicle test,test
+TC-0253,Hydraulic brake circuit vibration resistance rig test,test
+TC-0254,Front suspension operating temperature range rig test,test
+TC-0255,Tail lamp fault reaction bench test,test
+TC-0256,Brake fluid reservoir corrosion resistance bench test,test
+TC-0257,Air distribution flap corrosion resistance bench test,test
+TC-0258,Door handle functional performance bench test,test
+TC-0259,Air distribution flap noise emission bench test,test
+TC-0260,Front suspension operating temperature range rig test,test
+TC-0261,Headlamp module fault reaction analysis,analysis
+TC-0262,Steering assist motor service life bench test,test
+TC-0263,Brake caliper vibration resistance inspection,inspection
+TC-0264,Cabin temperature sensor ingress protection bench test,test
+TC-0265,Leaf spring vibration resistance bench test,test
+TC-0266,Cabin climate system diagnostic coverage vehicle test,test
+TC-0267,Efficient heat recovery demonstration,demonstration
+TC-0268,Electric power steering fault reaction rig test,test
+TC-0269,Charge inlet functional performance bench test,test
+TC-0270,Air distribution flap functional performance bench test,test
+TC-0271,Cabin temperature sensor diagnostic coverage inspection,inspection
+TC-0272,Motor stator diagnostic coverage bench test,test
+TC-0273,Headlamps ingress protection rig test,test
+TC-0274,Door hinge vibration resistance analysis,analysis
+TC-0275,Control arm corrosion resistance inspection,inspection
+TC-0276,Ride height control noise emission analysis,analysis
+TC-0277,Front camera fault reaction analysis,analysis
+TC-0278,Ride height sensor functional performance bench test,test
+TC-0279,Door check strap corrosion resistance bench test,test
+TC-0280,Steering system response time vehicle test,test
+TC-0281,Coil spring noise emission bench test,test
+TC-0282,On-board charger module fault reaction bench test,test
+TC-0283,Vehicle software system fault reaction demonstration,demonstration
+TC-0284,Charge port actuator power consumption analysis,analysis
+TC-0285,Ride height control corrosion resistance inspection,inspection
+TC-0286,Battery chiller vibration resistance rig test,test
+TC-0287,Suspension system fault reaction vehicle test,test
+TC-0288,Brake pedal module operating temperature range rig test,test
+TC-0289,Brake pedal module operating temperature range rig test,test
+TC-0290,Update manager diagnostic coverage rig test,test
+TC-0291,Coolant temperature sensor accuracy bench test,test
+TC-0292,Electric drive system noise emission demonstration,demonstration
+TC-0293,PTC heater electromagnetic compatibility bench test,test
+TC-0294,Telematics control unit mass budget bench test,test
+TC-0295,Brake disc vibration resistance bench test,test
+TC-0296,Defrost system service life rig test,test
+TC-0297,Hydraulic modulator noise emission analysis,analysis
+TC-0298,Current sensor measurement accuracy analysis,analysis
+TC-0299,Parking assistance operating temperature range inspection,inspection
+TC-0300,Radiator vibration resistance bench test,test
+TC-0301,Steering rack noise emission rig test,test
+TC-0302,Thermal management system ingress protection vehicle test,test
+TC-0303,PTC heater functional performance bench test,test
+TC-0304,Defrost system noise emission analysis,analysis
+TC-0305,Steering system service life demonstration,demonstration
+TC-0306,On-board charger response time analysis,analysis
+TC-0307,Braking system service life demonstration,demonstration
+TC-0308,Charge port actuator response time bench test,test
+TC-0309,Air distribution flap noise emission inspection,inspection
+TC-0310,Front camera vibration resistance bench test,test
+TC-0311,HVAC control panel fault reaction analysis,analysis
+TC-0312,Ride height control vibration resistance analysis,analysis
+TC-0313,Body and closures system ingress protection vehicle test,test
+TC-0314,Door hinge service life analysis,analysis
+TC-0315,Steering rack corrosion resistance rig test,test
+TC-0316,Rear doors mass budget analysis,analysis
+TC-0317,HVAC module diagnostic coverage analysis,analysis
+TC-0318,Headlamp module response time bench test,test
+TC-0319,Charge inlet operating temperature range bench test,test
+TC-0320,Rear doors functional performance rig test,test
+TC-0321,DC fast-charge interface mass budget rig test,test
+TC-0322,Ride height control vibration resistance rig test,test
+TC-0323,Door handle corrosion resistance bench test,test
+TC-0324,Door hinge noise emission bench test,test
+TC-0325,Control arm vibration resistance bench test,test
+TC-0326,Coil spring vibration resistance analysis,analysis
+TC-0327,Driver assistance controller electromagnetic compatibility bench test,test
+TC-0328,Thermal management system ingress protection analysis,analysis
+TC-0329,Tie rod vibration resistance analysis,analysis
+TC-0330,Side sliding door corrosion resistance rig test,test
+TC-0331,Defrost system service life inspection,inspection
+TC-0332,Charging system ingress protection vehicle test,test
+TC-0333,Defrost system mass budget inspection,inspection
+TC-0334,Expansion valve service life bench test,test
+TC-0335,Battery chiller corrosion resistance inspection,inspection
+TC-0336,Charge communication controller ingress protection bench test,test
+TC-0337,Vehicle software system response time demonstration,demonstration
+TC-0338,Braking system response time vehicle test,test
+TC-0339,Braking system mass budget analysis,analysis
+TC-0340,Electric power steering ingress protection rig test,test
+TC-0341,Pedal travel sensor functional performance bench test,test
+TC-0342,Ride height sensor electromagnetic compatibility bench test,test
+TC-0343,Steering system power consumption vehicle test,test
+TC-0344,Coil spring service life bench test,test
+TC-0345,Driver assistance controller mass budget bench test,test
+TC-0346,Hydraulic brake circuit functional performance analysis,analysis
+TC-0347,Rear suspension operating temperature range analysis,analysis
+TC-0348,Brake fluid reservoir functional performance analysis,analysis
+TC-0349,Radiator mass budget bench test,test
+TC-0350,Drive motor vibration resistance rig test,test
+TC-0351,Coolant temperature sensor measurement accuracy bench test,test
+TC-0352,Fleet telematics reporting demonstration,demonstration
+TC-0353,Brake pad set fitment inspection,inspection
+TC-0354,Drive motor fault reaction analysis,analysis
+TC-0355,Steering system functional performance vehicle test,test
+TC-0356,Door check strap operating temperature range analysis,analysis
+TC-0357,Steering system corrosion resistance vehicle test,test
+TC-0358,Anti-roll bar corrosion resistance bench test,test
+TC-0359,Steering system ingress protection vehicle test,test
+TC-0360,Defrost system noise emission rig test,test
+TC-0361,Cabin climate system mass budget vehicle test,test
+TC-0362,Vehicle software system fault reaction analysis,analysis
+TC-0363,Air distribution flap functional performance bench test,test
+TC-0364,Drive motor functional performance rig test,test
+TC-0365,Control arm service life analysis,analysis
+TC-0366,Rear suspension corrosion resistance rig test,test
+TC-0367,Body and closures system functional performance vehicle test,test
+TC-0368,Parking assistance noise emission analysis,analysis
+TC-0369,Rotor position sensor ingress protection inspection,inspection
+TC-0370,Reduction gearbox mass budget rig test,test
+TC-0371,Update manager functional performance rig test,test
+TC-0372,Headlamps service life rig test,test
+TC-0373,Hydraulic brake circuit pressure rise rig test,test
+TC-0374,Driver assistance system mass budget vehicle test,test
+TC-0375,Charge port lid corrosion resistance inspection,inspection
+TC-0376,Door seal corrosion resistance bench test,test
+TC-0377,Electric power steering fault reaction rig test,test
+TC-0378,On-board charger module mass budget bench test,test
+TC-0379,HVAC control panel response time bench test,test
+TC-0380,Tail lamp electromagnetic compatibility analysis,analysis
+TC-0381,Coolant temperature sensor vehicle test,test
+TC-0382,Telematics unit ingress protection rig test,test
+TC-0383,Blower motor functional performance inspection,inspection
+TC-0384,Air distribution flap service life bench test,test
+TC-0385,Collision avoidance in city traffic demonstration,demonstration
+TC-0386,Leaf spring vibration resistance bench test,test
+TC-0387,Drive shaft mass budget bench test,test
+TC-0388,Steering angle sensor fault reaction bench test,test
+TC-0389,Driver assistance system response time demonstration,demonstration
+TC-0390,Brake pedal module ingress protection rig test,test
+TC-0391,Rear suspension corrosion resistance rig test,test
+TC-0392,Charging system fault reaction analysis,analysis
+TC-0393,Vehicle software system diagnostic coverage demonstration,demonstration
+TC-0394,Anti-roll bar operating temperature range bench test,test
+TC-0395,Door handle vibration resistance bench test,test
+TC-0396,Brake pedal module service life analysis,analysis
+TC-0397,Front camera operating temperature range bench test,test
+TC-0398,Ultrasonic sensor diagnostic coverage bench test,test
+TC-0399,Body and closures system power consumption demonstration,demonstration
+TC-0400,Anti-roll bar corrosion resistance inspection,inspection
+TC-0401,Rear doors corrosion resistance analysis,analysis
+TC-0402,Suspension system noise emission analysis,analysis
+TC-0403,Battery system service life demonstration,demonstration
+TC-0404,Charging system corrosion resistance vehicle test,test
+TC-0405,Door seal vibration resistance inspection,inspection
+TC-0406,Electric power steering electromagnetic compatibility analysis,analysis
+TC-0407,Reduction gearbox vibration resistance rig test,test
+TC-0408,Cabin heater electromagnetic compatibility rig test,test
+TC-0409,Drive shaft service life inspection,inspection
+TC-0410,Driver assistance controller vibration resistance inspection,inspection
+TC-0411,Steering column lock service life inspection,inspection
+TC-0412,Side sliding door noise emission rig test,test
+TC-0413,Electric power steering ingress protection rig test,test
+TC-0414,Rack housing mass budget bench test,test
+TC-0415,Brake controller software timing analysis,analysis
+TC-0416,HVAC module fault reaction rig test,test
+TC-0417,Door check strap vibration resistance bench test,test
+TC-0418,Charge port lid corrosion resistance bench test,test
+TC-0419,Ride comfort on cobbled streets demonstration,demonstration
+TC-0420,Battery chiller functional performance inspection,inspection
+TC-0421,Rear doors functional performance rig test,test
+TC-0422,Drive motor functional performance analysis,analysis
+TC-0423,Body and closures system operating temperature range vehicle test,test
+TC-0424,Braking system operating temperature range vehicle test,test
+TC-0425,Lock actuator service life bench test,test
+TC-0426,Steering rack mass budget analysis,analysis
+TC-0427,Charge port mass budget rig test,test
+TC-0428,Main contactor response time bench test,test
+TC-0429,Steering rack functional performance analysis,analysis
+TC-0430,Lighting system response time vehicle test,test
+TC-0431,Hydraulic brake circuit functional performance rig test,test
+TC-0432,Charging system electromagnetic compatibility demonstration,demonstration
+TC-0433,HVAC control panel response time inspection,inspection
+TC-0434,Parking assistance service life analysis,analysis
+TC-0435,Blower motor operating temperature range analysis,analysis
+TC-0436,Front suspension operating temperature range rig test,test
+TC-0437,Door hinge functional performance bench test,test
+TC-0438,Electric drive system response time vehicle test,test
+TC-0439,Radiator corrosion inspection,inspection
+TC-0440,Drive motor vibration resistance analysis,analysis
+TC-0441,Ride height sensor diagnostic coverage bench test,test
+TC-0442,Defrost system corrosion resistance rig test,test
+TC-0443,Telematics unit service life inspection,inspection
+TC-0444,Coolant pump power consumption bench test,test
+TC-0445,Steering assist motor fault injection bench test,test
+TC-0446,Parking brake vibration resistance inspection,inspection
+TC-0447,Thermal management system mass budget demonstration,demonstration
+TC-0448,Coil spring corrosion resistance bench test,test
+TC-0449,Body and closures system power consumption analysis,analysis
+TC-0450,Front camera power consumption inspection,inspection
+TC-0451,Ultrasonic sensor functional performance bench test,test
+TC-0452,Parking brake actuator operating temperature range bench test,test
+TC-0453,Door hinge mass budget bench test,test
+TC-0454,Parking brake service life rig test,test
+TC-0455,Gateway mass budget rig test,test
+TC-0456,Defrost system corrosion resistance rig test,test
+TC-0457,Thermal management system fault reaction vehicle test,test
+TC-0458,Heat pump functional performance inspection,inspection
+TC-0459,Driver assistance system vibration resistance analysis,analysis
+TC-0460,Control arm functional performance analysis,analysis
+TC-0461,Headlamp module electromagnetic compatibility bench test,test
+TC-0462,Defrost system corrosion resistance rig test,test
+TC-0463,Inverter response time rig test,test
+TC-0464,Coolant pump power consumption bench test,test
+TC-0465,Cabin temperature sensor power consumption bench test,test
+TC-0466,Defrost system service life rig test,test
+TC-0467,Forward camera functional performance rig test,test
+TC-0468,Diagnostic interface mass budget bench test,test
+TC-0469,Charge port actuator operating temperature range bench test,test
+TC-0470,Parking brake operating temperature range rig test,test
+TC-0471,Door hinge functional performance bench test,test
+TC-0472,Thermal management system electromagnetic compatibility vehicle test,test
+TC-0473,Electric drive system fault reaction demonstration,demonstration
+TC-0474,Regenerative blending vehicle test,test
+TC-0475,Central locking corrosion resistance rig test,test
+TC-0476,Lamp control module fault reaction bench test,test
+TC-0477,Brake fluid reservoir vibration resistance bench test,test
+TC-0478,Ultrasonic sensor response time bench test,test
+TC-0479,On-board charger response time rig test,test
+TC-0480,Parking brake noise emission analysis,analysis
+TC-0481,Electric power steering operating temperature range rig test,test
+TC-0482,Defrost system operating temperature range rig test,test
+TC-0483,Cabin climate system diagnostic coverage vehicle test,test
+TC-0484,Headlamp module electromagnetic compatibility inspection,inspection
+TC-0485,Front radar vibration resistance inspection,inspection
+TC-0486,Body and closures system operating temperature range vehicle test,test
+TC-0487,Ride height control noise emission rig test,test
+TC-0488,Body and closures system operating temperature range demonstration,demonstration
+TC-0489,Door check strap mass budget analysis,analysis
+TC-0490,Central gateway service life bench test,test
+TC-0491,Inverter power module power consumption analysis,analysis
+TC-0492,Electric power steering operating temperature range rig test,test
+TC-0493,Gearbox housing vibration resistance bench test,test
+TC-0494,On-board charger module ingress protection bench test,test
+TC-0495,Body and closures system response time vehicle test,test
+TC-0496,Expansion valve operating temperature range bench test,test
+TC-0497,Braking system ingress protection analysis,analysis
+TC-0498,Charge port actuator ingress protection bench test,test
+TC-0499,Cabin climate system operating temperature range vehicle test,test
+TC-0500,Ride height control vibration resistance rig test,test
+TC-0501,PTC heater mass budget analysis,analysis
+TC-0502,Charge port actuator fault reaction bench test,test
+TC-0503,Steering system diagnostic coverage analysis,analysis
+TC-0504,Parking assistance functional performance analysis,analysis
+TC-0505,Charge port vibration resistance rig test,test
+TC-0506,Current sensor accuracy bench test,test
+TC-0507,Ride height control noise emission analysis,analysis
+TC-0508,Body and closures system electromagnetic compatibility analysis,analysis
+TC-0509,Charge port service life rig test,test
+TC-0510,Coil spring corrosion resistance bench test,test
+TC-0511,Gateway mass budget rig test,test
+TC-0512,Rotor position sensor response time bench test,test
+TC-0513,Vehicle software system diagnostic coverage vehicle test,test
+TC-0514,Steering rack vibration resistance analysis,analysis
+TC-0515,Coil spring functional performance inspection,inspection
+TC-0516,Steering system fault reaction vehicle test,test
+TC-0517,Rear doors noise emission analysis,analysis
+TC-0518,Heat pump service life rig test,test
+TC-0519,Body and closures system fault reaction vehicle test,test
+TC-0520,Defrost system corrosion resistance rig test,test
+TC-0521,Telematics unit diagnostic coverage analysis,analysis
+TC-0522,Front suspension operating temperature range rig test,test
+TC-0523,Rotor position sensor functional performance bench test,test
+TC-0524,Battery chiller functional performance inspection,inspection
+TC-0525,HVAC module mass budget rig test,test
+TC-0526,Lighting system response time vehicle test,test
+TC-0527,Lock actuator response bench test,test
+TC-0528,Gearbox housing noise emission inspection,inspection
+TC-0529,Steering angle sensor functional performance analysis,analysis
+TC-0530,Electric drive system power consumption demonstration,demonstration
+TC-0531,Rear suspension functional performance analysis,analysis
+TC-0532,Drive shaft service life inspection,inspection
+TC-0533,Steering rack mass budget analysis,analysis
+TC-0534,Suspension system electromagnetic compatibility demonstration,demonstration
+TC-0535,Steering column functional performance rig test,test
+TC-0536,Side sliding door service life rig test,test
+TC-0537,Charge port mass budget analysis,analysis
+TC-0538,Front suspension vibration resistance rig test,test
+TC-0539,Door latch vibration resistance bench test,test
+TC-0540,Brake pedal module functional performance rig test,test
+TC-0541,Charge port corrosion resistance rig test,test
+TC-0542,Charge port lid noise emission inspection,inspection
+TC-0543,Drive shaft vibration resistance bench test,test
+TC-0544,HVAC module mass budget rig test,test
+TC-0545,Suspension system response time vehicle test,test
+TC-0546,Ride height sensor ingress protection analysis,analysis
+TC-0547,Full-payload stopping distance demonstration,demonstration
+TC-0548,Front suspension vibration resistance analysis,analysis
+TC-0549,Charge port actuator mass budget inspection,inspection
+TC-0550,Brake fluid reservoir operating temperature range inspection,inspection
+TC-0551,Air distribution flap operating temperature range bench test,test
+TC-0552,PTC heater functional performance bench test,test
+TC-0553,Driver assistance system functional performance vehicle test,test
+TC-0554,Door check strap noise emission bench test,test
+TC-0555,Anti-roll bar noise emission bench test,test
+TC-0556,Rear suspension vibration resistance rig test,test
+TC-0557,Cellular antenna electromagnetic compatibility bench test,test
+TC-0558,Brake disc mass budget analysis,analysis
+TC-0559,Battery thermal monitoring rig test,test
+TC-0560,On-board charger electromagnetic compatibility inspection,inspection
+TC-0561,Wheel speed sensor mass budget analysis,analysis
+TC-0562,Tie rod noise emission bench test,test
+TC-0563,Battery management controller service life analysis,analysis
+TC-0564,Steering system operating temperature range analysis,analysis
+TC-0565,Brake control unit response rig test,test
+TC-0566,HVAC module service life rig test,test
+TC-0567,Suspension system response time vehicle test,test
+TC-0568,Reduction gearbox corrosion resistance rig test,test
+TC-0569,HVAC module operating temperature range rig test,test
+TC-0570,Hill hold when pulling away demonstration,demonstration
+TC-0571,Brake pedal module response time rig test,test
+TC-0572,Door hinge corrosion resistance bench test,test
+TC-0573,Drive shaft mass budget bench test,test
+TC-0574,Thermal management system electromagnetic compatibility demonstration,demonstration
+TC-0575,Coolant pump noise vehicle test,test
+TC-0576,Coolant temperature sensor operating temperature range bench test,test
+TC-0577,Damper operating temperature range bench test,test
+TC-0578,Radar sensing functional performance analysis,analysis
+TC-0579,Brake control unit fault reaction rig test,test
+TC-0580,Rear suspension corrosion resistance rig test,test
+TC-0581,Gearbox housing service life bench test,test
+TC-0582,HVAC module service life analysis,analysis
+TC-0583,Ride height sensor electromagnetic compatibility bench test,test
+TC-0584,Rear-view camera mass budget inspection,inspection
+TC-0585,Motor stator fault reaction bench test,test
+TC-0586,Air distribution flap operating temperature range inspection,inspection
+TC-0587,Ride height sensor functional performance bench test,test
+TC-0588,Drive shaft noise emission inspection,inspection
+TC-0589,Coolant temperature sensor ingress protection inspection,inspection
+TC-0590,Steering assist motor response time analysis,analysis
+TC-0591,Rotor position sensor vibration resistance bench test,test
+TC-0592,Motor coolant pump electromagnetic compatibility bench test,test
+TC-0593,Charge port service life rig test,test
+TC-0594,Inverter power module response time bench test,test
+TC-0595,HVAC module service life analysis,analysis
+TC-0596,Charging system operating temperature range vehicle test,test
+TC-0597,Inverter diagnostic coverage analysis,analysis
+TC-0598,Body and closures system electromagnetic compatibility vehicle test,test
+TC-0599,Balancing circuit thermal analysis,analysis
+TC-0600,Hydraulic modulator corrosion resistance bench test,test
+TC-0601,Thermal management system ingress protection vehicle test,test
+TC-0602,Defrost system functional performance inspection,inspection
+TC-0603,Expansion valve corrosion resistance analysis,analysis
+TC-0604,Electric drive system functional performance vehicle test,test
+TC-0605,Front suspension service life inspection,inspection
+TC-0606,Brake pad set service life bench test,test
+TC-0607,Air distribution flap functional performance inspection,inspection
+TC-0608,Steering rack noise emission rig test,test
+TC-0609,Rear suspension functional performance rig test,test
+TC-0610,Front suspension mass budget rig test,test
+TC-0611,Brake control unit ingress protection rig test,test
+TC-0612,Body and closures system noise emission vehicle test,test
+TC-0613,Damper operating temperature range bench test,test
+TC-0614,Air distribution flap mass budget inspection,inspection
+TC-0615,Brake fluid reservoir mass budget analysis,analysis
+TC-0616,Braking system response time vehicle test,test
+TC-0617,Body and closures system ingress protection analysis,analysis
+TC-0618,Steering torque sensor operating temperature range analysis,analysis
+TC-0619,Damper noise emission bench test,test
+TC-0620,Electric power steering service life rig test,test
+TC-0621,Ride height sensor measurement accuracy bench test,test
+TC-0622,DC fast-charge interface electromagnetic compatibility rig test,test
+TC-0623,Gearbox housing vibration resistance bench test,test
+TC-0624,On-board charger service life rig test,test
+TC-0625,Inverter ingress protection rig test,test
+TC-0626,Braking system response time analysis,analysis
+TC-0627,Stable tracking at motorway speed vehicle test,test
+TC-0628,Braking system power consumption vehicle test,test
+TC-0629,Door seal mass budget analysis,analysis
+TC-0630,Tie rod mass budget analysis,analysis
+TC-0631,Steering angle sensor fault reaction bench test,test
+TC-0632,Body and closures system electromagnetic compatibility vehicle test,test
+TC-0633,Parking assistance noise emission rig test,test
+TC-0634,Suspension system noise emission vehicle test,test
+TC-0635,Body and closures system power consumption analysis,analysis
+TC-0636,Front suspension corrosion resistance rig test,test
+TC-0637,Anti-roll bar corrosion resistance inspection,inspection
+TC-0638,Central locking functional performance rig test,test
+TC-0639,Ride height sensor operating temperature range bench test,test
+TC-0640,Rear doors noise emission rig test,test
+TC-0641,Steering rack mass budget rig test,test
+TC-0642,Rear doors service life rig test,test
+TC-0643,Steering rack vibration resistance rig test,test
+TC-0644,Headlamps functional performance analysis,analysis
+TC-0645,Motor stator electromagnetic compatibility analysis,analysis
+TC-0646,Electric power steering diagnostic coverage rig test,test
+TC-0647,Door seal corrosion resistance bench test,test
+TC-0648,Radiator salt spray bench test,test
+TC-0649,Steering system response time vehicle test,test
+TC-0650,Leaf spring corrosion resistance analysis,analysis
+TC-0651,Update manager software diagnostic coverage bench test,test
+TC-0652,Easy loading through side and rear doors demonstration,demonstration
+TC-0653,Heat pump compressor ingress protection bench test,test
+TC-0654,Ride height control mass budget rig test,test
+TC-0655,Cell module diagnostic coverage inspection,inspection
+TC-0656,Rear suspension mass budget rig test,test
+TC-0657,Gearbox housing operating temperature range bench test,test
+TC-0658,Door seal mass budget bench test,test
+TC-0659,Central gateway fault reaction bench test,test
+TC-0660,Over-the-air software updates vehicle test,test
+TC-0661,Body and closures system electromagnetic compatibility analysis,analysis
+TC-0662,Battery chiller operating temperature range analysis,analysis
+TC-0663,Electric drive system corrosion resistance vehicle test,test
+TC-0664,Vehicle software system fault reaction vehicle test,test
+TC-0665,Charge inlet operating temperature range bench test,test
+TC-0666,Charge communication controller mass budget analysis,analysis
+TC-0667,Central locking service life analysis,analysis
+TC-0668,On-board charger response time analysis,analysis
+TC-0669,Body and closures system operating temperature range vehicle test,test
+TC-0670,Motor coolant pump electromagnetic compatibility bench test,test
+TC-0671,Cellular antenna operating temperature range analysis,analysis
+TC-0672,Defrost system vibration resistance inspection,inspection
+TC-0673,Door hinge vibration resistance analysis,analysis
+TC-0674,Rear doors mass budget analysis,analysis
+TC-0675,Charge at public fast chargers vehicle test,test
+TC-0676,HVAC module operating temperature range rig test,test
+TC-0677,HVAC module ingress protection rig test,test
+TC-0678,Wheel speed sensor fault reaction bench test,test
+TC-0679,Brake disc corrosion resistance bench test,test
+TC-0680,Steering rack corrosion resistance rig test,test
+TC-0681,Suspension system noise emission demonstration,demonstration
+TC-0682,Wheel speed sensor fault reaction bench test,test
+TC-0683,Drive shaft functional performance bench test,test
+TC-0684,High-voltage disconnect diagnostic coverage rig test,test
+TC-0685,Headlamps functional performance rig test,test
+TC-0686,Coolant pump noise bench test,test
+TC-0687,Defrost system corrosion resistance rig test,test
+TC-0688,Wheel speed sensor response time bench test,test
+TC-0689,Air distribution flap corrosion resistance bench test,test
+TC-0690,Central locking functional performance inspection,inspection
+TC-0691,Front camera electromagnetic compatibility bench test,test
+TC-0692,Brake pad set mass budget bench test,test
+TC-0693,Door hinge mass budget bench test,test
+TC-0694,Front suspension operating temperature range rig test,test
+TC-0695,Coil spring vibration resistance bench test,test
+TC-0696,Electric power steering assist rig test,test
+TC-0697,Headlamps ingress protection inspection,inspection
+TC-0698,Inverter power module power consumption bench test,test
+TC-0699,Forward camera measurement accuracy rig test,test
+TC-0700,Rotor position sensor mass budget bench test,test
+TC-0701,Damper corrosion resistance analysis,analysis
+TC-0702,Door hinge vibration resistance analysis,analysis
+TC-0703,HVAC control panel service life bench test,test
+TC-0704,Headlamp module thermal bench test,test
+TC-0705,HVAC module electromagnetic compatibility rig test,test
+TC-0706,Overnight depot charging demonstration,demonstration
+TC-0707,Central locking service life analysis,analysis
+TC-0708,Braking system fault reaction analysis,analysis
+TC-0709,Headlamps vibration resistance analysis,analysis
+TC-0710,Coolant temperature sensor functional performance bench test,test
+TC-0711,Coil spring noise emission bench test,test
+TC-0712,Motor coolant pump mass budget analysis,analysis
+TC-0713,Cabin climate system diagnostic coverage vehicle test,test
+TC-0714,Cabin temperature sensor mass budget bench test,test
+TC-0715,Front suspension operating temperature range analysis,analysis
+TC-0716,Rotor position sensor response time bench test,test
+TC-0717,Central locking vibration resistance rig test,test
+TC-0718,Steering torque sensor measurement accuracy bench test,test
+TC-0719,Coolant temperature sensor operating temperature range bench test,test
+TC-0720,Door seal functional performance bench test,test
+TC-0721,Blower motor vibration resistance inspection,inspection
+TC-0722,Braking system service life vehicle test,test
+TC-0723,Front camera measurement accuracy bench test,test
+TC-0724,Forward camera measurement accuracy rig test,test
+TC-0725,Cabin climate system diagnostic coverage demonstration,demonstration
+TC-0726,Rotor position sensor electromagnetic compatibility analysis,analysis
+TC-0727,Headlamps ingress protection rig test,test
+TC-0728,Heat pump compressor functional performance bench test,test
+TC-0729,Drive motor service life analysis,analysis
+TC-0730,Interior and cargo lighting power consumption rig test,test
+TC-0731,Brake disc corrosion resistance bench test,test
+TC-0732,Coolant temperature sensor functional performance bench test,test
+TC-0733,Brake disc mass budget analysis,analysis
+TC-0734,Electric power steering response time rig test,test
+TC-0735,Lighting system response time vehicle test,test
+TC-0736,Inverter service life rig test,test
+TC-0737,Central locking corrosion resistance rig test,test
+TC-0738,Suspension system response time vehicle test,test
+TC-0739,Suspension system electromagnetic compatibility vehicle test,test
+TC-0740,Coolant circuit flow rate rig test,test
+TC-0741,Inverter diagnostic coverage analysis,analysis
+TC-0742,Charge port service life rig test,test
+TC-0743,Charging system diagnostic coverage vehicle test,test
+TC-0744,HVAC control panel vibration resistance bench test,test
+TC-0745,Steering column operating temperature range analysis,analysis
+TC-0746,Brake fluid reservoir functional performance bench test,test
+TC-0747,Lighting system ingress protection vehicle test,test
+TC-0748,Cabin temperature sensor fault reaction bench test,test
+TC-0749,Central gateway functional performance bench test,test
+TC-0750,Lighting system fault reaction analysis,analysis
+TC-0751,Steering column mass budget analysis,analysis
+TC-0752,Motor coolant pump power consumption inspection,inspection
+TC-0753,Body and closures system functional performance analysis,analysis
+TC-0754,Braking system mass budget vehicle test,test
+TC-0755,Charge communication controller ingress protection bench test,test
+TC-0756,Electric drive system electromagnetic compatibility vehicle test,test
+TC-0757,Air distribution flap vibration resistance bench test,test
+TC-0758,Thermal management system noise emission vehicle test,test
+TC-0759,Door handle functional performance analysis,analysis
+TC-0760,Charge port functional performance rig test,test
+TC-0761,Brake caliper operating temperature range inspection,inspection
+TC-0762,Ultrasonic sensor vibration resistance bench test,test
+TC-0763,Electric drive system response time vehicle test,test
+TC-0764,HVAC control panel electromagnetic compatibility bench test,test
+TC-0765,On-board charger diagnostic coverage rig test,test
+TC-0766,Parking brake actuator operating temperature range bench test,test
+TC-0767,Gateway functional performance rig test,test
+TC-0768,Cabin temperature sensor service life bench test,test
+TC-0769,Wheel speed sensor response time bench test,test
+TC-0770,Brake pad set noise emission bench test,test
+TC-0771,Electric drive system diagnostic coverage vehicle test,test
+TC-0772,Driver assistance system service life vehicle test,test
+TC-0773,Lighting system vibration resistance vehicle test,test
+TC-0774,Charge port lid mass budget inspection,inspection
+TC-0775,Wheel speed sensor accuracy bench test,test
+TC-0776,Motor stator fault reaction inspection,inspection
+TC-0777,Central locking mass budget rig test,test
+TC-0778,Thermal management system functional performance vehicle test,test
+TC-0779,Hydraulic brake circuit functional performance rig test,test
+TC-0780,Parking brake corrosion resistance rig test,test
+TC-0781,Thermal management system power consumption vehicle test,test
+TC-0782,Brake control unit service life analysis,analysis
+TC-0783,Parking brake operating temperature range analysis,analysis
+TC-0784,Lighting system power consumption demonstration,demonstration
+TC-0785,Central locking service life inspection,inspection
+TC-0786,Brake pedal feel vehicle test,test
+TC-0787,Central gateway service life analysis,analysis
+TC-0788,Anti-roll bar service life analysis,analysis
+TC-0789,Radar sensing electromagnetic compatibility rig test,test
+TC-0790,Door latch noise emission bench test,test
+TC-0791,Gearbox housing corrosion resistance inspection,inspection
+TC-0792,Steering system corrosion resistance vehicle test,test
+TC-0793,Door check strap functional performance bench test,test
+TC-0794,Gateway electromagnetic compatibility rig test,test
+TC-0795,Front suspension vibration resistance rig test,test
+TC-0796,Headlamp levelling motor service life analysis,analysis
+TC-0797,Side sliding door vibration resistance analysis,analysis
+TC-0798,Lamp control module response time bench test,test
+TC-0799,Telematics control unit response time inspection,inspection
+TC-0800,Motor coolant pump noise emission analysis,analysis
+TC-0801,Brake control unit fault reaction analysis,analysis
+TC-0802,Inverter power module operating temperature range inspection,inspection
+TC-0803,HVAC module fault reaction rig test,test
+TC-0804,Door latch corrosion resistance bench test,test
+TC-0805,Cabin heater operating temperature range analysis,analysis
+TC-0806,Front camera measurement accuracy bench test,test
+TC-0807,Leaf spring noise emission analysis,analysis
+TC-0808,Motor coolant pump operating temperature range bench test,test
+TC-0809,HVAC module service life inspection,inspection
+TC-0810,Motor coolant pump fault reaction bench test,test
+TC-0811,Brake pedal module operating temperature range analysis,analysis
+TC-0812,Interior and cargo lighting power consumption rig test,test
+TC-0813,On-board charger service life inspection,inspection
+TC-0814,Steering rack corrosion resistance rig test,test
+TC-0815,Door hinge noise emission bench test,test
+TC-0816,Driver assistance system response time vehicle test,test
+TC-0817,Driver assistance system power consumption demonstration,demonstration
+TC-0818,Coolant temperature sensor measurement accuracy inspection,inspection
+TC-0819,Charging system power consumption vehicle test,test
+TC-0820,Drive motor noise emission analysis,analysis
+TC-0821,Parking assistance operating temperature range rig test,test
+TC-0822,Cabin heater operating temperature range analysis,analysis
+TC-0823,Ride height sensor mass budget inspection,inspection
+TC-0824,Interior and cargo lighting service life rig test,test
+TC-0825,HVAC module electromagnetic compatibility rig test,test
+TC-0826,Drive motor response time analysis,analysis
+TC-0827,Gearbox housing service life inspection,inspection
+TC-0828,Door latch noise emission inspection,inspection
+TC-0829,Telematics unit fault reaction rig test,test
+TC-0830,Pedal travel sensor functional performance bench test,test
+TC-0831,Rear doors noise emission rig test,test
+TC-0832,Air distribution flap functional performance inspection,inspection
+TC-0833,Damper mass budget bench test,test
+TC-0834,Side sliding door service life rig test,test
+TC-0835,Drive motor noise emission rig test,test
+TC-0836,Cabin temperature sensor fault reaction bench test,test
+TC-0837,Charge port vibration resistance rig test,test
+TC-0838,Brake pedal module vibration resistance rig test,test
+TC-0839,Front camera mass budget analysis,analysis
+TC-0840,Parking brake actuator power consumption bench test,test
+TC-0841,Electric drive system operating temperature range vehicle test,test
+TC-0842,Front camera vibration resistance analysis,analysis
+TC-0843,Interior and cargo lighting vibration resistance rig test,test
+TC-0844,Front suspension functional performance rig test,test
+TC-0845,Defrost system operating temperature range rig test,test
+TC-0846,Motor coolant pump diagnostic coverage bench test,test
+TC-0847,Charge communication controller electromagnetic compatibility bench test,test
+TC-0848,Hydraulic modulator functional performance bench test,test
+TC-0849,Hydraulic modulator functional performance bench test,test
+TC-0850,Control arm mass budget bench test,test
+TC-0851,Cabin temperature sensor operating temperature range bench test,test
+TC-0852,Telematics control unit response time bench test,test
+TC-0853,Coolant pump service life bench test,test
+TC-0854,Battery chiller mass budget analysis,analysis
+TC-0855,Rear lamps power consumption analysis,analysis
+TC-0856,High-voltage disconnect mass budget analysis,analysis
+TC-0857,Body and closures system functional performance demonstration,demonstration
+TC-0858,Steering torque sensor power consumption bench test,test
+TC-0859,Door hinge operating temperature range bench test,test
+TC-0860,Ride height sensor fault reaction inspection,inspection
+TC-0861,Battery chiller vibration resistance rig test,test
+TC-0862,Gateway power consumption rig test,test
+TC-0863,Leaf spring mass budget analysis,analysis
+TC-0864,Front suspension service life analysis,analysis
+TC-0865,Brake caliper corrosion resistance inspection,inspection
+TC-0866,Anti-roll bar operating temperature range bench test,test
+TC-0867,Driver assistance controller service life bench test,test
+TC-0868,Steering torque sensor power consumption inspection,inspection
+TC-0869,Cabin temperature sensor service life bench test,test
+TC-0870,On-board charger module power consumption analysis,analysis
+TC-0871,Control arm noise emission analysis,analysis
+TC-0872,Drive motor operating temperature range rig test,test
+TC-0873,Charge port service life inspection,inspection
+TC-0874,Air distribution flap corrosion resistance bench test,test
+TC-0875,Diagnostic interface fault reaction inspection,inspection
+TC-0876,Coolant temperature sensor fault reaction bench test,test
+TC-0877,HVAC module functional performance rig test,test
+TC-0878,Electric power steering functional performance rig test,test
+TC-0879,Main contactor response time bench test,test
+TC-0880,Driver assistance system functional performance demonstration,demonstration
+TC-0881,On-board charger functional performance analysis,analysis
+TC-0882,Door handle vibration resistance bench test,test
+TC-0883,Braking system electromagnetic compatibility vehicle test,test
+TC-0884,DC fast-charge interface operating temperature range analysis,analysis
+TC-0885,Parking brake noise emission analysis,analysis
+TC-0886,Coil spring mass budget bench test,test
+TC-0887,Steering column lock vibration resistance bench test,test
+TC-0888,Interior and cargo lighting power consumption inspection,inspection
+TC-0889,Brake fluid reservoir corrosion resistance analysis,analysis
+TC-0890,Ride height control operating temperature range analysis,analysis
+TC-0891,Air distribution flap vibration resistance analysis,analysis
+TC-0892,Rear doors functional performance analysis,analysis
+TC-0893,Parking brake mass budget rig test,test
+TC-0894,Drive motor functional performance rig test,test
+TC-0895,Electric power steering mass budget analysis,analysis
+TC-0896,Wheel speed sensor mass budget analysis,analysis
+TC-0897,Heat pump compressor ingress protection bench test,test
+TC-0898,Central locking service life analysis,analysis
+TC-0899,Headlamps power consumption analysis,analysis
+TC-0900,Central gateway response time bench test,test
