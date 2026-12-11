@@ -1,0 +1,1127 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "otc-derivatives-counterparty-exposure",
+  "version": "1",
+  "name": "OTC Derivatives: Counterparty Exposure and Documentation",
+  "description": "A pragmatic reading of the FIBO Derivatives (DER) domain for counterparty credit risk on bilateral and cleared OTC derivatives: trades (swaps, credit default swaps, options and forwards) with their swap legs, the master agreements that document them, the credit support agreements that collateralise those agreements, and the legal entities involved, from the user's own booking entities and the central counterparties to counterparties, their corporate groups and credit default swap reference entities. Answers how much a counterparty's whole group owes the user against its group limit, which trades have no master agreement covering both sides, where bought credit protection is sold by the reference entity's own group, which uncollateralised agreements carry large exposure, and which trades flagged as cleared do not face a clearing house.",
+  "nodes": {
+    "Trade": {
+      "label": "Trade",
+      "description": "One over-the-counter derivative transaction between one of the user's own booking entities and a counterparty: an interest rate or cross-currency swap, a credit default swap, an option or a forward. A bilateral trade is documented under a master agreement signed by both sides; a cleared trade faces a central counterparty (CCP) instead and has no master agreement with the original dealer. Its mark-to-market value is a snapshot as of one valuation date, from the user's side.",
+      "aliases": [
+        "Derivative trade",
+        "OTC derivative",
+        "Derivative contract",
+        "Transaction"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesBasics/OverTheCounterDerivativeInstrument",
+      "properties": {
+        "tradeId": {
+          "type": "STRING",
+          "description": "Internal trade reference from the booking system, unique within the dataset and stable across loads. e.g. `T-00021`.",
+          "key": true
+        },
+        "uti": {
+          "type": "STRING",
+          "description": "Unique transaction identifier reported to the trade repository: the LEI of the entity that generated it (the user's booking entity for a bilateral trade, the clearing house for a cleared one) followed by up to 32 alphanumeric characters. Successor to the US unique swap identifier (USI) for swaps. e.g. `TK7700PJ0TSGX8IK2843A112XPPPCQNUO0IIF94P`.",
+          "aliases": [
+            "UTI",
+            "Unique swap identifier",
+            "USI"
+          ],
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/UniqueTransactionIdentifier",
+          "pattern": "^[A-Z0-9]{18}[0-9]{2}[A-Z0-9]{1,32}$"
+        },
+        "productType": {
+          "type": "STRING",
+          "description": "Kind of derivative, using FIBO derivative class labels: interest rate swap, overnight index swap, cross-currency interest rate swap, single name credit default swap, index credit default swap, interest rate option, equity option, forward (here a currency forward), forward rate agreement or equity forward. Other FIBO labels can appear in the user's data. e.g. `interest rate swap`.",
+          "must_exist": true,
+          "aliases": [
+            "Product",
+            "Instrument type"
+          ]
+        },
+        "assetClass": {
+          "type": "STRING",
+          "description": "Asset class of the underlying, as used for trade reporting and limit setting: interest rate, credit, equity, foreign exchange or commodity. e.g. `interest rate`.",
+          "one_of": [
+            "interest rate",
+            "credit",
+            "equity",
+            "foreign exchange",
+            "commodity"
+          ]
+        },
+        "buySell": {
+          "type": "STRING",
+          "description": "Direction from the user's side for one-directional products: `buy` means the user bought the option, bought credit protection on a credit default swap, or agreed to buy forward; `sell` the reverse. Empty for swaps other than credit default swaps, whose direction sits on their legs. e.g. `buy`.",
+          "one_of": [
+            "buy",
+            "sell"
+          ],
+          "aliases": [
+            "Direction",
+            "Protection buyer or seller"
+          ]
+        },
+        "notional": {
+          "type": "FLOAT",
+          "description": "Notional amount of the trade in units of notionalCurrency (not thousands or millions): the amount on which payments are calculated. For a cross-currency swap, the notional of its first leg. e.g. `50000000`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasNotionalAmount"
+        },
+        "notionalCurrency": {
+          "type": "STRING",
+          "description": "Currency of the notional amount, as an ISO 4217 alphabetic code. e.g. `GBP`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "tradeDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the trade was executed. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2018-04-01T00:00:00Z`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasExecutionDate"
+        },
+        "maturityDate": {
+          "type": "ZONED DATETIME",
+          "description": "Scheduled termination date of the trade. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2040-03-26T00:00:00Z`.",
+          "aliases": [
+            "Termination date",
+            "Expiry date"
+          ]
+        },
+        "mtmValue": {
+          "type": "FLOAT",
+          "description": "Mark-to-market value of the trade as of valuationDate, in US dollars, from the user's side: positive when the counterparty would owe the user on close-out, negative when the user would owe. Current exposure to a netting set is the larger of zero and the sum of these values. e.g. `1642917.31`.",
+          "aliases": [
+            "MTM",
+            "Mark-to-market",
+            "Replacement cost"
+          ]
+        },
+        "valuationDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date of the snapshot that mtmValue describes; every trade in one load is expected to share it. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2026-11-30T00:00:00Z`.",
+          "aliases": [
+            "As-of date",
+            "MTM date"
+          ]
+        },
+        "isCleared": {
+          "type": "BOOLEAN",
+          "description": "Whether the trade is booked as centrally cleared. A cleared trade is expected to face a central counterparty clearing house and carries no bilateral exposure; a bilateral trade faces its original counterparty under a master agreement. The flag and the counterparty can disagree when a clearing step failed or was booked wrongly. e.g. `false`.",
+          "must_exist": true,
+          "aliases": [
+            "Cleared flag",
+            "Clearing status"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "SwapLeg": {
+      "label": "SwapLeg",
+      "description": "One stream of payments in a swap, paid or received by the user: a fixed leg at a stated rate, or a floating leg that resets against a reference rate. A swap has two or more legs; a forward, option or credit default swap carries none here. Each leg is its own node so a floating leg can be linked to the rate index it references.",
+      "aliases": [
+        "Leg",
+        "Payment stream",
+        "Fixed leg",
+        "Floating leg"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/SwapLeg",
+      "properties": {
+        "legId": {
+          "type": "STRING",
+          "description": "Identifier of the leg: its trade's tradeId followed by the leg number. Unique within the dataset and stable across loads. e.g. `T-00048-1`.",
+          "key": true
+        },
+        "legType": {
+          "type": "STRING",
+          "description": "Whether the leg pays a fixed rate (`fixed`) or a rate that resets against a reference index (`floating`). e.g. `fixed`.",
+          "one_of": [
+            "fixed",
+            "floating"
+          ],
+          "must_exist": true
+        },
+        "payReceive": {
+          "type": "STRING",
+          "description": "Whether the user pays (`pay`) or receives (`receive`) this leg's payments. The other legs of the same swap run the other way. e.g. `receive`.",
+          "one_of": [
+            "pay",
+            "receive"
+          ],
+          "must_exist": true
+        },
+        "notional": {
+          "type": "FLOAT",
+          "description": "Notional amount of the leg in units of its currency (not thousands or millions). Equal across the legs of a single-currency swap; differs by currency on a cross-currency swap. e.g. `195000000`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasNotionalAmount"
+        },
+        "currency": {
+          "type": "STRING",
+          "description": "Currency of the leg's notional and payments, as an ISO 4217 alphabetic code. e.g. `GBP`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/hasCurrency",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "fixedRate": {
+          "type": "FLOAT",
+          "description": "Annual fixed rate of a fixed leg, as a percentage (2.875 means 2.875% a year). Empty on floating legs. e.g. `2.875`.",
+          "aliases": [
+            "Fixed rate",
+            "Swap rate"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    },
+    "MasterAgreement": {
+      "label": "MasterAgreement",
+      "description": "A derivative master agreement (such as an ISDA Master Agreement) between one of the user's booking entities and a counterparty. Trades executed under it are governed by its terms, and on a default all of them can be terminated and closed out to a single net amount where netting is legally enforceable. It may name affiliates of the counterparty that may also trade under it, and it may be supported by credit support agreements.",
+      "aliases": [
+        "ISDA",
+        "ISDA Master Agreement",
+        "Master netting agreement",
+        "Trading agreement"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/DerivativeMasterAgreement",
+      "properties": {
+        "agreementId": {
+          "type": "STRING",
+          "description": "Identifier of the agreement in the documentation system, unique within the dataset and stable across loads. e.g. `MA-005`.",
+          "key": true
+        },
+        "agreementDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the agreement was signed. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2010-11-29T00:00:00Z`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasExecutionDate"
+        },
+        "isNettingEnforceable": {
+          "type": "BOOLEAN",
+          "description": "Whether a legal opinion supports close-out netting under this agreement in the counterparty's jurisdiction. When true, the agreement's trades with one counterparty form one netting set; when false, each trade is its own netting set and positive values cannot be offset by negative ones. e.g. `true`.",
+          "aliases": [
+            "Netting opinion",
+            "Enforceable netting"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 65,
+          "y": -115
+        }
+      }
+    },
+    "CreditSupportAgreement": {
+      "label": "CreditSupportAgreement",
+      "description": "A derivative credit support agreement (a CSA) under one master agreement, setting how collateral is posted against the exposure on that agreement's trades: variation margin against changes in mark-to-market value, or initial margin against potential future exposure. A master agreement with no credit support agreement is uncollateralised.",
+      "aliases": [
+        "CSA",
+        "Credit support annex",
+        "Collateral agreement",
+        "Margin agreement"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/DerivativesMasterAgreements/DerivativeCreditSupportAgreement",
+      "properties": {
+        "csaId": {
+          "type": "STRING",
+          "description": "Identifier of the credit support agreement, unique within the dataset and stable across loads. e.g. `CSA-004`.",
+          "key": true
+        },
+        "marginType": {
+          "type": "STRING",
+          "description": "What the agreement collateralises: `variation margin` (posted daily against mark-to-market moves) or `initial margin` (posted up front against potential future exposure). e.g. `variation margin`.",
+          "one_of": [
+            "variation margin",
+            "initial margin"
+          ],
+          "must_exist": true
+        },
+        "thresholdAmount": {
+          "type": "FLOAT",
+          "description": "Exposure in US dollars below which no collateral is called; 0 means every dollar of exposure is collateralised. e.g. `0`.",
+          "aliases": [
+            "Threshold",
+            "Unsecured threshold"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -65,
+          "y": -115
+        }
+      }
+    },
+    "LegalEntity": {
+      "label": "LegalEntity",
+      "description": "A legal entity that takes part in the OTC derivatives business: one of the user's own booking entities, a counterparty or one of its group companies, a central counterparty clearing house, or a credit default swap's reference entity. Roles are relationships, not labels, so one entity can be a counterparty, a covered affiliate and a reference entity at once. Corporate groups are trees of DIRECTLY_CONSOLIDATED_BY relationships.",
+      "aliases": [
+        "Company",
+        "Business entity",
+        "Legal person",
+        "Organisation"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/BusinessEntity",
+      "properties": {
+        "entityId": {
+          "type": "STRING",
+          "description": "Identifier of the legal entity, unique within the dataset and stable across loads. Distinct from the LEI, which not every entity has. e.g. `LE-059`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Registered legal name of the entity, including its legal-form suffix (Ltd, plc, GmbH, LLC, LP). e.g. `Brisbury Credit Opportunities Fund LP`."
+        },
+        "lei": {
+          "type": "STRING",
+          "description": "ISO 17442 Legal Entity Identifier: 18 alphanumeric characters and two check digits. Empty when the entity has no LEI; only LEI-registered entities report direct and ultimate parents. e.g. `BC7500XB5SOKRVHMZL51`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifier",
+          "pattern": "^[A-Z0-9]{18}[0-9]{2}$"
+        },
+        "entityType": {
+          "type": "STRING",
+          "description": "Kind of business the entity carries on, using FIBO functional-entity labels: commercial bank, investment bank, bank holding company, brokerage firm, central counterparty clearing house, insurance company, investment company (funds), holding company or finance company; `non-financial company` for any other business. Trades facing a central counterparty clearing house are cleared trades. e.g. `investment company`.",
+          "one_of": [
+            "commercial bank",
+            "investment bank",
+            "bank holding company",
+            "brokerage firm",
+            "central counterparty clearing house",
+            "insurance company",
+            "investment company",
+            "holding company",
+            "finance company",
+            "non-financial company"
+          ],
+          "aliases": [
+            "Sector",
+            "Counterparty type"
+          ]
+        },
+        "creditLimit": {
+          "type": "FLOAT",
+          "description": "Counterparty credit limit in US dollars, covering the current exposure to this entity and to every entity it consolidates, directly or through intermediate parents. Set on a group's top parent for the group as a whole and on entities the user trades with; empty for entities with no limit of their own. e.g. `40000000`.",
+          "aliases": [
+            "Credit line",
+            "Exposure limit",
+            "Group limit"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "Jurisdiction": {
+      "label": "Jurisdiction",
+      "description": "A legal jurisdiction under whose law entities are incorporated and trusts are governed: a country, or a state or territory with its own company law (Delaware, Jersey, the Cayman Islands).",
+      "aliases": [
+        "Country of incorporation",
+        "Legal jurisdiction"
+      ],
+      "properties": {
+        "jurisdictionId": {
+          "type": "STRING",
+          "description": "Code of the jurisdiction: an ISO 3166-1 alpha-2 country code, or an ISO 3166-2 subdivision code where company law is set below the national level. e.g. `US-DE`.",
+          "key": true,
+          "pattern": "^[A-Z]{2}(-[A-Z0-9]{1,3})?$"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the jurisdiction in English. e.g. `Delaware, United States`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 260,
+          "y": 0
+        }
+      }
+    }
+  },
+  "relationships": {
+    "withCounterparty": {
+      "type": "WITH_COUNTERPARTY",
+      "description": "The trade's counterparty: the legal entity on the other side from the user, a central counterparty clearing house for a cleared trade. Every trade has exactly one; an entity may face many trades, or none.",
+      "aliases": [
+        "Counterparty",
+        "Faces"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasCounterparty",
+      "from": {
+        "node": "Trade",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "bookedBy": {
+      "type": "BOOKED_BY",
+      "description": "The user's own legal entity that booked the trade and is a principal to it. Every trade has exactly one; a booking entity books many trades. A bilateral trade's booking entity is expected to be a party to the master agreement that governs it.",
+      "aliases": [
+        "Booking entity",
+        "Principal party",
+        "Our entity"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasPrincipalParty",
+      "from": {
+        "node": "Trade",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "governedBy": {
+      "type": "GOVERNED_BY",
+      "description": "The trade is documented under the master agreement and its confirmation incorporates that agreement's terms. A bilateral trade is expected to have exactly one; a cleared trade facing a clearing house has none, and a bilateral trade with none is undocumented. A master agreement governs many trades.",
+      "aliases": [
+        "Documented under",
+        "Under master agreement"
+      ],
+      "from": {
+        "node": "Trade",
+        "max_count": 1
+      },
+      "to": {
+        "node": "MasterAgreement"
+      }
+    },
+    "referencesEntity": {
+      "type": "REFERENCES_ENTITY",
+      "description": "The single name credit default swap's reference entity: the legal entity whose credit event triggers a protection payment. Exactly one for a single name credit default swap; none for every other trade. An entity may be referenced by many trades.",
+      "aliases": [
+        "Reference entity",
+        "Reference name",
+        "Underlying credit"
+      ],
+      "from": {
+        "node": "Trade",
+        "max_count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "hasLeg": {
+      "type": "HAS_LEG",
+      "description": "The swap has this leg. A swap has two or more legs; other products have none. Every leg belongs to exactly one trade.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/DER/DerivativesContracts/Swaps/hasLeg",
+      "from": {
+        "node": "Trade"
+      },
+      "to": {
+        "node": "SwapLeg",
+        "count": 1
+      }
+    },
+    "hasParty": {
+      "type": "HAS_PARTY",
+      "description": "The legal entity signed the master agreement: one of the user's booking entities on one side, the counterparty on the other. Every master agreement has exactly two parties; an entity may be party to many agreements, or none.",
+      "aliases": [
+        "Party",
+        "Signatory"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/hasContractParty",
+      "from": {
+        "node": "MasterAgreement",
+        "count": 2
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "covers": {
+      "type": "COVERS",
+      "description": "The master agreement names the legal entity, an affiliate of the counterparty that signed it, as also permitted to trade under it. An agreement may cover several affiliates, or none; an entity may be covered by several agreements.",
+      "aliases": [
+        "Covered affiliate",
+        "Additional party",
+        "Affiliate coverage"
+      ],
+      "from": {
+        "node": "MasterAgreement"
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "supportedBy": {
+      "type": "SUPPORTED_BY",
+      "description": "The master agreement is supported by the credit support agreement, which governs collateral for its trades. An agreement may have none (uncollateralised), one, or two (variation and initial margin); every credit support agreement sits under exactly one master agreement.",
+      "aliases": [
+        "Collateralised by",
+        "CSA"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/isPrimaryContractFor",
+      "from": {
+        "node": "MasterAgreement"
+      },
+      "to": {
+        "node": "CreditSupportAgreement",
+        "count": 1
+      }
+    },
+    "directlyConsolidatedBy": {
+      "type": "DIRECTLY_CONSOLIDATED_BY",
+      "description": "The entity reports this entity as its direct accounting consolidating parent — the closest entity that fully consolidates it — as in LEI Level 2 relationship records. A reported fact, not derived from ownership. An entity reports at most one; a parent may be reported by many.",
+      "aliases": [
+        "Direct parent"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/isDirectlyConsolidatedBy",
+      "from": {
+        "node": "LegalEntity",
+        "max_count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "incorporatedIn": {
+      "type": "INCORPORATED_IN",
+      "description": "The legal entity is incorporated or registered under the law of the jurisdiction. Every legal entity has exactly one; a jurisdiction has many entities.",
+      "aliases": [
+        "Jurisdiction of incorporation"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/isIncorporatedIn",
+      "from": {
+        "node": "LegalEntity",
+        "count": 1
+      },
+      "to": {
+        "node": "Jurisdiction"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "jurisdictions.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "jurisdictionId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "legal_entities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "lei",
+            "type": "string"
+          },
+          {
+            "name": "entityType",
+            "type": "string"
+          },
+          {
+            "name": "creditLimit",
+            "type": "string"
+          },
+          {
+            "name": "jurisdictionId",
+            "type": "string"
+          }
+        ]
+      },
+      "direct_parents.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "parentEntityId",
+            "type": "string"
+          }
+        ]
+      },
+      "master_agreements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "agreementId",
+            "type": "string"
+          },
+          {
+            "name": "agreementDate",
+            "type": "string"
+          },
+          {
+            "name": "isNettingEnforceable",
+            "type": "string"
+          }
+        ]
+      },
+      "agreement_parties.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "agreementId",
+            "type": "string"
+          },
+          {
+            "name": "entityId",
+            "type": "string"
+          }
+        ]
+      },
+      "covered_affiliates.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "agreementId",
+            "type": "string"
+          },
+          {
+            "name": "entityId",
+            "type": "string"
+          }
+        ]
+      },
+      "credit_support_agreements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "csaId",
+            "type": "string"
+          },
+          {
+            "name": "agreementId",
+            "type": "string"
+          },
+          {
+            "name": "marginType",
+            "type": "string"
+          },
+          {
+            "name": "thresholdAmount",
+            "type": "string"
+          }
+        ]
+      },
+      "trades.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "tradeId",
+            "type": "string"
+          },
+          {
+            "name": "uti",
+            "type": "string"
+          },
+          {
+            "name": "productType",
+            "type": "string"
+          },
+          {
+            "name": "assetClass",
+            "type": "string"
+          },
+          {
+            "name": "buySell",
+            "type": "string"
+          },
+          {
+            "name": "notional",
+            "type": "string"
+          },
+          {
+            "name": "notionalCurrency",
+            "type": "string"
+          },
+          {
+            "name": "tradeDate",
+            "type": "string"
+          },
+          {
+            "name": "maturityDate",
+            "type": "string"
+          },
+          {
+            "name": "mtmValue",
+            "type": "string"
+          },
+          {
+            "name": "valuationDate",
+            "type": "string"
+          },
+          {
+            "name": "isCleared",
+            "type": "string"
+          },
+          {
+            "name": "counterpartyId",
+            "type": "string"
+          },
+          {
+            "name": "bookingEntityId",
+            "type": "string"
+          },
+          {
+            "name": "agreementId",
+            "type": "string"
+          },
+          {
+            "name": "referenceEntityId",
+            "type": "string"
+          }
+        ]
+      },
+      "swap_legs.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "legId",
+            "type": "string"
+          },
+          {
+            "name": "tradeId",
+            "type": "string"
+          },
+          {
+            "name": "legType",
+            "type": "string"
+          },
+          {
+            "name": "payReceive",
+            "type": "string"
+          },
+          {
+            "name": "notional",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "fixedRate",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Trade",
+          "table": "trades.csv",
+          "mode": "MERGE",
+          "key": [
+            "tradeId"
+          ],
+          "properties": {
+            "tradeId": {
+              "column": "tradeId"
+            },
+            "uti": {
+              "column": "uti"
+            },
+            "productType": {
+              "column": "productType"
+            },
+            "assetClass": {
+              "column": "assetClass"
+            },
+            "buySell": {
+              "column": "buySell"
+            },
+            "notional": {
+              "column": "notional"
+            },
+            "notionalCurrency": {
+              "column": "notionalCurrency"
+            },
+            "tradeDate": {
+              "column": "tradeDate"
+            },
+            "maturityDate": {
+              "column": "maturityDate"
+            },
+            "mtmValue": {
+              "column": "mtmValue"
+            },
+            "valuationDate": {
+              "column": "valuationDate"
+            },
+            "isCleared": {
+              "column": "isCleared"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "SwapLeg",
+          "table": "swap_legs.csv",
+          "mode": "MERGE",
+          "key": [
+            "legId"
+          ],
+          "properties": {
+            "legId": {
+              "column": "legId"
+            },
+            "legType": {
+              "column": "legType"
+            },
+            "payReceive": {
+              "column": "payReceive"
+            },
+            "notional": {
+              "column": "notional"
+            },
+            "currency": {
+              "column": "currency"
+            },
+            "fixedRate": {
+              "column": "fixedRate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "MasterAgreement",
+          "table": "master_agreements.csv",
+          "mode": "MERGE",
+          "key": [
+            "agreementId"
+          ],
+          "properties": {
+            "agreementId": {
+              "column": "agreementId"
+            },
+            "agreementDate": {
+              "column": "agreementDate"
+            },
+            "isNettingEnforceable": {
+              "column": "isNettingEnforceable"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "CreditSupportAgreement",
+          "table": "credit_support_agreements.csv",
+          "mode": "MERGE",
+          "key": [
+            "csaId"
+          ],
+          "properties": {
+            "csaId": {
+              "column": "csaId"
+            },
+            "marginType": {
+              "column": "marginType"
+            },
+            "thresholdAmount": {
+              "column": "thresholdAmount"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "LegalEntity",
+          "table": "legal_entities.csv",
+          "mode": "MERGE",
+          "key": [
+            "entityId"
+          ],
+          "properties": {
+            "entityId": {
+              "column": "entityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "lei": {
+              "column": "lei"
+            },
+            "entityType": {
+              "column": "entityType"
+            },
+            "creditLimit": {
+              "column": "creditLimit"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Jurisdiction",
+          "table": "jurisdictions.csv",
+          "mode": "MERGE",
+          "key": [
+            "jurisdictionId"
+          ],
+          "properties": {
+            "jurisdictionId": {
+              "column": "jurisdictionId"
+            },
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "withCounterparty",
+          "table": "trades.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Trade",
+            "properties": {
+              "tradeId": {
+                "column": "tradeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "counterpartyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "bookedBy",
+          "table": "trades.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Trade",
+            "properties": {
+              "tradeId": {
+                "column": "tradeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "bookingEntityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "governedBy",
+          "table": "trades.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Trade",
+            "properties": {
+              "tradeId": {
+                "column": "tradeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "MasterAgreement",
+            "properties": {
+              "agreementId": {
+                "column": "agreementId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "referencesEntity",
+          "table": "trades.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Trade",
+            "properties": {
+              "tradeId": {
+                "column": "tradeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "referenceEntityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasLeg",
+          "table": "swap_legs.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Trade",
+            "properties": {
+              "tradeId": {
+                "column": "tradeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "SwapLeg",
+            "properties": {
+              "legId": {
+                "column": "legId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasParty",
+          "table": "agreement_parties.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "MasterAgreement",
+            "properties": {
+              "agreementId": {
+                "column": "agreementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "entityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "covers",
+          "table": "covered_affiliates.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "MasterAgreement",
+            "properties": {
+              "agreementId": {
+                "column": "agreementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "entityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "supportedBy",
+          "table": "credit_support_agreements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "MasterAgreement",
+            "properties": {
+              "agreementId": {
+                "column": "agreementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "CreditSupportAgreement",
+            "properties": {
+              "csaId": {
+                "column": "csaId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "directlyConsolidatedBy",
+          "table": "direct_parents.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "entityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "parentEntityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "incorporatedIn",
+          "table": "legal_entities.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "entityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Jurisdiction",
+            "properties": {
+              "jurisdictionId": {
+                "column": "jurisdictionId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
