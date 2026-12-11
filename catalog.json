@@ -443,6 +443,28 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "credit-default-contagion",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/credit_events.csv",
+          "sample-data/entity_parents.csv",
+          "sample-data/funds.csv",
+          "sample-data/guarantees.csv",
+          "sample-data/guarantors.csv",
+          "sample-data/holdings.csv",
+          "sample-data/legal_entities.csv",
+          "sample-data/ratings.csv",
+          "sample-data/securities.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

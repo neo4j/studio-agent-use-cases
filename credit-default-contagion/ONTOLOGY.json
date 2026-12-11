@@ -1,0 +1,1070 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "credit-default-contagion",
+  "version": "1",
+  "name": "Credit Risk: Guarantees, Ratings and Default Contagion",
+  "description": "A pragmatic reading of the FIBO Financial Business and Commerce (FBC) guaranty, credit event and credit rating ontologies for corporate credit: legal entities in consolidated groups, the bonds they issue, the guarantees, letters of credit and insurer wraps that tie one entity to another's debt, agency ratings with watch status, credit events from bankruptcy to missed payments, and the funds holding the debt. Answers how far a default reaches through groups and guarantees into portfolios, circular guarantees, connected counterparties, ratings resting on a weakened guarantor, and split ratings. Adapted from FIBO (Financial Industry Business Ontology), FBC, SEC and BE domains, https://github.com/edmcouncil/fibo, Copyright (c) 2013-2026 EDM Council, Inc. (also EDM Association dba EDM Council, Inc.) and Copyright (c) 2013-2025 Object Management Group, Inc., used under the MIT License (https://opensource.org/licenses/MIT). A simplification for demonstration, not FIBO itself, and not endorsed by the EDM Council.",
+  "nodes": {
+    "LegalEntity": {
+      "label": "LegalEntity",
+      "description": "An organisation in a chain of credit risk: the issuer and obligor of a security, a parent that consolidates it, a guarantor of another entity's debt, a bank that writes a letter of credit, a bond insurer, or a credit rating agency. Roles are relationships, not labels, so one entity can issue bonds, guarantee its subsidiaries' bonds and carry its own ratings at once. Corporate groups are trees of these nodes joined by DIRECTLY_CONSOLIDATED_BY; a connected-counterparty group is the wider set joined by consolidation and by guarantees.",
+      "aliases": [
+        "Company",
+        "Business entity",
+        "Legal person",
+        "Organisation",
+        "Obligor",
+        "Counterparty"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/BusinessEntity",
+      "properties": {
+        "entityId": {
+          "type": "STRING",
+          "description": "Identifier of the legal entity, unique within the dataset and stable across loads. Distinct from the LEI, which not every entity has. e.g. `LE-0001`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Registered legal name of the entity, including its legal-form suffix (Ltd, plc, GmbH, LLC, LP). e.g. `Skusture Properties Ltd`."
+        },
+        "lei": {
+          "type": "STRING",
+          "description": "ISO 17442 Legal Entity Identifier: 18 alphanumeric characters and two check digits. Empty when the entity has no LEI; only LEI-registered entities report direct and ultimate parents. e.g. `551900A4W1ATNZW8DE77`.",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/LegalEntityIdentifier",
+          "pattern": "^[A-Z0-9]{18}[0-9]{2}$"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Security": {
+      "label": "Security",
+      "description": "A tradable financial instrument issued by one legal entity: here corporate and municipal bonds, and the common shares of the groups that issue them. FIBO's security class hierarchy is carried as the securityType property. Its issuer, the guarantees that cover it, its instrument ratings, the credit events recorded against it and the funds that hold it are all reached through relationships.",
+      "aliases": [
+        "Financial instrument",
+        "Instrument",
+        "Issue"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Security",
+      "properties": {
+        "securityId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Internal identifier of the security, unique within the dataset and stable across loads. Market identifiers (ISIN, CUSIP, SEDOL, FIGI) are separate Identifier nodes, because they can be missing, change or collide. e.g. `SEC-0002`."
+        },
+        "name": {
+          "type": "STRING",
+          "must_exist": true,
+          "description": "Descriptive name of the security: issuer short name plus instrument description, in the spirit of an ISO 18774 financial instrument short name. e.g. `Prostova Chemicals S.A. 2.937% Sr Notes 2031`."
+        },
+        "securityType": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "common share",
+            "preferred share",
+            "depositary receipt",
+            "corporate bond",
+            "government bond",
+            "municipal bond",
+            "convertible bond",
+            "asset-backed security",
+            "mortgage-backed security",
+            "money market instrument",
+            "fund unit"
+          ],
+          "description": "Kind of security, using FIBO class labels: common share, preferred share, depositary receipt (evidence of deposited shares of another issuer), corporate, government or municipal bond, convertible bond (also exchangeable bonds that convert into another issuer's shares), asset-backed or mortgage-backed security, money market instrument (traded short-term debt), or fund unit (a share of a pooled fund). e.g. `corporate bond`."
+        },
+        "currency": {
+          "type": "STRING",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Currency of denomination: the currency of the face amount and coupon for debt, of the nominal value for shares. ISO 4217 alphabetic code. e.g. `USD`."
+        },
+        "faceAmountOutstanding": {
+          "type": "FLOAT",
+          "description": "Principal amount of the issue outstanding, in units of the security's currency (not thousands or millions). Debt only; empty for shares and fund units. e.g. `850000000`."
+        },
+        "maturityDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the principal falls due for repayment. Empty for shares, fund units and perpetual instruments. A security whose maturity date has passed is expected to be delisted. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2031-11-15T00:00:00Z`."
+        },
+        "seniority": {
+          "type": "STRING",
+          "one_of": [
+            "senior secured",
+            "senior unsecured",
+            "subordinated",
+            "junior subordinated"
+          ],
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Debt/DebtInstruments/isSubordinatedTo",
+          "description": "Rank of a debt security's claim in liquidation, highest first: senior secured (backed by collateral), senior unsecured, subordinated (paid after senior debt), junior subordinated (after other subordinated debt). Debt only; empty for shares and fund units. e.g. `senior unsecured`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 150,
+          "y": 0
+        }
+      }
+    },
+    "Fund": {
+      "label": "Fund",
+      "description": "A pooled investment vehicle with a portfolio of holdings: a mutual fund, exchange-traded fund, closed-end fund, hedge fund or pension fund, including the investment portfolios insurers and pension schemes run. Its HOLDS relationships are the positions through which a default, a downgrade or a weakened guarantor reaches a portfolio.",
+      "aliases": [
+        "Collective investment vehicle",
+        "Investment fund",
+        "Portfolio"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/SEC/Securities/Pools/CollectiveInvestmentVehicle",
+      "properties": {
+        "fundId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the fund, unique within the dataset and stable across loads. e.g. `FND-04`."
+        },
+        "name": {
+          "type": "STRING",
+          "must_exist": true,
+          "description": "Name of the fund. e.g. `Greitheth Municipal Income Fund`."
+        },
+        "fundType": {
+          "type": "STRING",
+          "one_of": [
+            "mutual fund",
+            "exchange-traded fund",
+            "closed-end investment",
+            "hedge fund",
+            "fund of funds",
+            "pension fund"
+          ],
+          "description": "Kind of fund, using FIBO fund class labels: mutual fund (open-end, units issued and redeemed on demand), exchange-traded fund (units traded on an exchange), closed-end investment (fixed number of units after its initial offering), hedge fund (total-return fund, usually for qualified investors), fund of funds (invests mainly in other funds' units) or pension fund. e.g. `mutual fund`."
+        },
+        "baseCurrency": {
+          "type": "STRING",
+          "pattern": "^[A-Z]{3}$",
+          "description": "Currency the fund reports its net assets and holding values in, as an ISO 4217 code. e.g. `USD`."
+        },
+        "reportingDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date of the holdings snapshot that the fund's HOLDS relationships describe. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2026-11-30T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 285,
+          "y": 0
+        }
+      }
+    },
+    "Guarantee": {
+      "label": "Guarantee",
+      "description": "An undertaking by one or more guarantors to meet a security's payment obligations, in full or in part, if its issuer does not. One node per guarantee, so a bank letter of credit standing behind a parent guarantee on the same bond is a second Guarantee with a lower priority. The guarantee type tells a corporate guaranty from a bank's letter of credit, a bond insurer's policy and a joint guaranty. Covers exactly one security; a security may carry several guarantees, or none.",
+      "aliases": [
+        "Guaranty",
+        "Credit enhancement",
+        "Financial guarantee"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/Guaranty",
+      "properties": {
+        "guaranteeId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the guarantee, unique within the dataset and stable across loads. e.g. `GTY-0001`."
+        },
+        "guaranteeType": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "guaranty",
+            "letter of credit guaranty",
+            "insurance-backed guaranty",
+            "joint guaranty"
+          ],
+          "description": "Kind of guarantee, using FIBO guaranty class labels: guaranty (a corporate guarantee, usually a parent guaranteeing a subsidiary's debt), letter of credit guaranty (a bank's standby letter of credit the bondholders' trustee can draw on), insurance-backed guaranty (a bond insurer's financial guarantee policy, often called a wrap) or joint guaranty (two or more guarantors, each liable for the whole amount). A joint guaranty has one GUARANTEED_BY per guarantor. e.g. `guaranty`."
+        },
+        "coveragePct": {
+          "type": "FLOAT",
+          "aliases": [
+            "Coverage"
+          ],
+          "description": "Share of the covered security's scheduled principal and interest the guarantee covers, as a percentage (0-100). 100 is a full and unconditional guarantee; below 100 the holder still bears the issuer's risk on the rest. e.g. `100.0`."
+        },
+        "priorityLevel": {
+          "type": "INTEGER",
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/PriorityLevel",
+          "description": "Order in which the guarantees on one security are called, 1 first: a guarantee at priority 2 pays only what the priority-1 guarantee does not. Ranks guarantees on the same security only; it says nothing across securities. e.g. `1`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 75,
+          "y": -120
+        }
+      }
+    },
+    "Rating": {
+      "label": "Rating",
+      "description": "A credit rating agency's current opinion of the creditworthiness of one obligor (an issuer or organisation rating) or of one debt security (an instrument rating), on that agency's scale. One node per agency per rated entity or security, holding the latest rating and any watch placement: the package keeps no rating history. Rates exactly one security or one legal entity, never both, and is assigned by exactly one agency.",
+      "aliases": [
+        "Credit rating",
+        "Credit assessment"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditRatings/CreditRating",
+      "properties": {
+        "ratingId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the rating, unique within the dataset and stable across loads. e.g. `RT-00391`."
+        },
+        "ratingValue": {
+          "type": "STRING",
+          "must_exist": true,
+          "aliases": [
+            "Rating symbol",
+            "Grade"
+          ],
+          "description": "Rating symbol on the assigning agency's scale: AAA down to D on letter scales, Aaa down to C on alphanumeric scales, with their modifiers (+/- or 1/2/3). Symbols from different scales do not sort or compare as text; use investmentGrade to compare across agencies, or map each scale to notches. e.g. `A`."
+        },
+        "investmentGrade": {
+          "type": "BOOLEAN",
+          "must_exist": true,
+          "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditRatings/InvestmentGradeQuality",
+          "description": "True when ratingValue falls in the agency's investment-grade band (BBB- or Baa3 and above), false when it is speculative grade or in default. The common yardstick across agency scales: split ratings and fallen angels are read from it. e.g. `true`."
+        },
+        "watchStatus": {
+          "type": "STRING",
+          "one_of": [
+            "none",
+            "credit watch downgrade",
+            "credit watch upgrade"
+          ],
+          "aliases": [
+            "Credit watch",
+            "Rating watch"
+          ],
+          "description": "Whether the agency has placed the rating under review: credit watch downgrade (review for a possible downgrade), credit watch upgrade (review for a possible upgrade) or none. A watch signals that the rating may soon change; it is not itself a change. e.g. `none`."
+        },
+        "ratingDate": {
+          "type": "ZONED DATETIME",
+          "description": "Date the agency last assigned, affirmed or placed the rating on watch. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2024-03-10T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 75,
+          "y": 120
+        }
+      }
+    },
+    "CreditEvent": {
+      "label": "CreditEvent",
+      "description": "A credit event: a sudden change in an obligor's credit standing recorded against the legal entity (entity-specific, such as a bankruptcy filing or a moratorium) or against one of its debt securities (obligation-specific, such as a missed coupon or a restructuring). Affects exactly one legal entity or one security, never both. Each event is a dated fact in the snapshot, not a series to be replayed.",
+      "aliases": [
+        "Default event",
+        "Credit event notice"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/CreditEvent",
+      "properties": {
+        "eventId": {
+          "type": "STRING",
+          "key": true,
+          "description": "Identifier of the credit event, unique within the dataset and stable across loads. e.g. `CE-0004`."
+        },
+        "eventType": {
+          "type": "STRING",
+          "must_exist": true,
+          "one_of": [
+            "bankruptcy",
+            "filing for bankruptcy",
+            "moratorium",
+            "downgrade",
+            "failure to pay",
+            "failure to pay interest",
+            "failure to pay principal",
+            "obligation default",
+            "obligation acceleration",
+            "obligation restructuring",
+            "repudiation",
+            "maturity extension",
+            "write-down",
+            "distressed ratings downgrade"
+          ],
+          "description": "Kind of credit event, using FIBO credit-event class labels. On an entity: bankruptcy, filing for bankruptcy, moratorium (a declared suspension of payments) or downgrade. On a security: failure to pay (or its interest and principal forms), obligation default, obligation acceleration, obligation restructuring, repudiation, maturity extension, write-down, or distressed ratings downgrade (a downgrade to a distressed level). Bankruptcy, filing, moratorium, failure to pay, default, acceleration and repudiation are defaults; the others are weaker signals. e.g. `write-down`."
+        },
+        "eventDate": {
+          "type": "ZONED DATETIME",
+          "must_exist": true,
+          "description": "Date the credit event occurred, as announced or determined. Only the calendar date carries meaning; the time is always midnight UTC. e.g. `2023-04-02T00:00:00Z`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -75,
+          "y": -120
+        }
+      }
+    }
+  },
+  "relationships": {
+    "issuedBy": {
+      "type": "ISSUED_BY",
+      "description": "The security was issued by this legal entity — for a bond the obligor, for a share the company, for a depositary receipt the depositary bank, for a fund unit the fund vehicle. Every security has exactly one issuer; an entity may issue many securities, or none.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/FinancialInstruments/FinancialInstruments/Issuer",
+      "from": {
+        "node": "Security",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "directlyConsolidatedBy": {
+      "type": "DIRECTLY_CONSOLIDATED_BY",
+      "description": "The entity reports this entity as its direct accounting consolidating parent — the closest entity that fully consolidates it — as in LEI Level 2 relationship records. A reported fact, not derived from ownership. An entity reports at most one; a parent may be reported by many.",
+      "aliases": [
+        "Direct parent"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LEIEntities/isDirectlyConsolidatedBy",
+      "from": {
+        "node": "LegalEntity",
+        "max_count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "guaranteedBy": {
+      "type": "GUARANTEED_BY",
+      "description": "The guarantee is given by this legal entity, the guarantor, which must pay the covered security's holders if the issuer does not. Every guarantee has at least one guarantor, two or more for a joint guaranty; an entity may guarantee many securities, or none. A guarantor may sit outside the issuer's corporate group, which is how a default crosses from one group into another.",
+      "aliases": [
+        "Guarantor",
+        "Guaranteed by"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Guaranty/isGuaranteedBy",
+      "from": {
+        "node": "Guarantee",
+        "min_count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "covers": {
+      "type": "COVERS",
+      "description": "The guarantee covers this security's payment obligations. Every guarantee covers exactly one security; a security may be covered by several guarantees, ranked by priorityLevel, or by none.",
+      "aliases": [
+        "Guarantees",
+        "Credit-enhances"
+      ],
+      "from": {
+        "node": "Guarantee",
+        "count": 1
+      },
+      "to": {
+        "node": "Security"
+      }
+    },
+    "ratesSecurity": {
+      "type": "RATES",
+      "description": "The rating is an instrument rating of this security: the agency's opinion of the likelihood that this particular issue is paid, which reflects its seniority and any guarantee that covers it. A rating rates at most one security, and then no entity; a security may carry a rating from each of several agencies, or none.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditRatings/InstrumentCreditRating",
+      "from": {
+        "node": "Rating",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Security"
+      }
+    },
+    "ratesEntity": {
+      "type": "RATES",
+      "description": "The rating is an issuer (organisation) rating of this legal entity: the agency's opinion of its overall capacity to meet its financial obligations, which is what a guarantor's strength is judged by. A rating rates at most one entity, and then no security; an entity may carry a rating from each of several agencies, or none.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditRatings/OrganizationCreditRating",
+      "from": {
+        "node": "Rating",
+        "max_count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "assignedBy": {
+      "type": "ASSIGNED_BY",
+      "description": "The rating was assigned by this legal entity, a credit rating agency, on its own rating scale. Every rating has exactly one agency; an agency assigns many ratings.",
+      "aliases": [
+        "Rating agency",
+        "Rated by"
+      ],
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditRatings/CreditRatingAgency",
+      "from": {
+        "node": "Rating",
+        "count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "affectsEntity": {
+      "type": "AFFECTS",
+      "description": "The credit event is entity-specific and concerns this legal entity as a whole, such as its bankruptcy filing: every security it issued and every guarantee it gave is affected. An event affects at most one entity, and then no security; an entity may have several events, or none.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/EntitySpecificCreditEvent",
+      "from": {
+        "node": "CreditEvent",
+        "max_count": 1
+      },
+      "to": {
+        "node": "LegalEntity"
+      }
+    },
+    "affectsSecurity": {
+      "type": "AFFECTS",
+      "description": "The credit event is obligation-specific and concerns this security, such as a missed coupon on it; the security's issuer is the obligor in difficulty. An event affects at most one security, and then no entity; a security may have several events, or none.",
+      "reference": "https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/CreditEvents/ObligationSpecificCreditEvent",
+      "from": {
+        "node": "CreditEvent",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Security"
+      }
+    },
+    "holds": {
+      "type": "HOLDS",
+      "description": "The fund holds a position in this security at its reporting date. Where the security is another fund's unit, the holding is a look-through link: the fund is exposed to that fund's holdings in proportion to its weight. A fund holds many securities; a security may be held by many funds, or none.",
+      "aliases": [
+        "Position",
+        "Portfolio holding"
+      ],
+      "from": {
+        "node": "Fund"
+      },
+      "to": {
+        "node": "Security"
+      },
+      "properties": {
+        "weightPct": {
+          "type": "FLOAT",
+          "must_exist": true,
+          "aliases": [
+            "Portfolio weight"
+          ],
+          "description": "Market value of the position as a percentage of the fund's total net assets (0-100), at the fund's reporting date. Weights of one fund sum to at most 100; the rest is cash and other assets. Look-through weight is the product of weights along a chain of fund units. e.g. `0.94`."
+        },
+        "marketValue": {
+          "type": "FLOAT",
+          "description": "Market value of the position at the fund's reporting date, in units of the fund's base currency. e.g. `13160000.00`."
+        }
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "legal_entities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "lei",
+            "type": "string"
+          }
+        ]
+      },
+      "entity_parents.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "parentId",
+            "type": "string"
+          }
+        ]
+      },
+      "securities.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "securityType",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "faceAmountOutstanding",
+            "type": "string"
+          },
+          {
+            "name": "maturityDate",
+            "type": "string"
+          },
+          {
+            "name": "seniority",
+            "type": "string"
+          },
+          {
+            "name": "issuerId",
+            "type": "string"
+          }
+        ]
+      },
+      "guarantees.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "guaranteeId",
+            "type": "string"
+          },
+          {
+            "name": "guaranteeType",
+            "type": "string"
+          },
+          {
+            "name": "coveragePct",
+            "type": "string"
+          },
+          {
+            "name": "priorityLevel",
+            "type": "string"
+          },
+          {
+            "name": "securityId",
+            "type": "string"
+          }
+        ]
+      },
+      "guarantors.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "guaranteeId",
+            "type": "string"
+          },
+          {
+            "name": "guarantorId",
+            "type": "string"
+          }
+        ]
+      },
+      "ratings.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ratingId",
+            "type": "string"
+          },
+          {
+            "name": "ratingValue",
+            "type": "string"
+          },
+          {
+            "name": "investmentGrade",
+            "type": "string"
+          },
+          {
+            "name": "watchStatus",
+            "type": "string"
+          },
+          {
+            "name": "ratingDate",
+            "type": "string"
+          },
+          {
+            "name": "agencyId",
+            "type": "string"
+          },
+          {
+            "name": "ratedSecurityId",
+            "type": "string"
+          },
+          {
+            "name": "ratedEntityId",
+            "type": "string"
+          }
+        ]
+      },
+      "credit_events.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "eventId",
+            "type": "string"
+          },
+          {
+            "name": "eventType",
+            "type": "string"
+          },
+          {
+            "name": "eventDate",
+            "type": "string"
+          },
+          {
+            "name": "entityId",
+            "type": "string"
+          },
+          {
+            "name": "securityId",
+            "type": "string"
+          }
+        ]
+      },
+      "funds.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "fundId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "fundType",
+            "type": "string"
+          },
+          {
+            "name": "baseCurrency",
+            "type": "string"
+          },
+          {
+            "name": "reportingDate",
+            "type": "string"
+          }
+        ]
+      },
+      "holdings.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "fundId",
+            "type": "string"
+          },
+          {
+            "name": "securityId",
+            "type": "string"
+          },
+          {
+            "name": "weightPct",
+            "type": "string"
+          },
+          {
+            "name": "marketValue",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "LegalEntity",
+          "table": "legal_entities.csv",
+          "mode": "MERGE",
+          "key": [
+            "entityId"
+          ],
+          "properties": {
+            "entityId": {
+              "column": "entityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "lei": {
+              "column": "lei"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Security",
+          "table": "securities.csv",
+          "mode": "MERGE",
+          "key": [
+            "securityId"
+          ],
+          "properties": {
+            "securityId": {
+              "column": "securityId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "securityType": {
+              "column": "securityType"
+            },
+            "currency": {
+              "column": "currency"
+            },
+            "faceAmountOutstanding": {
+              "column": "faceAmountOutstanding"
+            },
+            "maturityDate": {
+              "column": "maturityDate"
+            },
+            "seniority": {
+              "column": "seniority"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Fund",
+          "table": "funds.csv",
+          "mode": "MERGE",
+          "key": [
+            "fundId"
+          ],
+          "properties": {
+            "fundId": {
+              "column": "fundId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "fundType": {
+              "column": "fundType"
+            },
+            "baseCurrency": {
+              "column": "baseCurrency"
+            },
+            "reportingDate": {
+              "column": "reportingDate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Guarantee",
+          "table": "guarantees.csv",
+          "mode": "MERGE",
+          "key": [
+            "guaranteeId"
+          ],
+          "properties": {
+            "guaranteeId": {
+              "column": "guaranteeId"
+            },
+            "guaranteeType": {
+              "column": "guaranteeType"
+            },
+            "coveragePct": {
+              "column": "coveragePct"
+            },
+            "priorityLevel": {
+              "column": "priorityLevel"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Rating",
+          "table": "ratings.csv",
+          "mode": "MERGE",
+          "key": [
+            "ratingId"
+          ],
+          "properties": {
+            "ratingId": {
+              "column": "ratingId"
+            },
+            "ratingValue": {
+              "column": "ratingValue"
+            },
+            "investmentGrade": {
+              "column": "investmentGrade"
+            },
+            "watchStatus": {
+              "column": "watchStatus"
+            },
+            "ratingDate": {
+              "column": "ratingDate"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "CreditEvent",
+          "table": "credit_events.csv",
+          "mode": "MERGE",
+          "key": [
+            "eventId"
+          ],
+          "properties": {
+            "eventId": {
+              "column": "eventId"
+            },
+            "eventType": {
+              "column": "eventType"
+            },
+            "eventDate": {
+              "column": "eventDate"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "issuedBy",
+          "table": "securities.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "issuerId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "directlyConsolidatedBy",
+          "table": "entity_parents.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "entityId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "parentId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "guaranteedBy",
+          "table": "guarantors.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Guarantee",
+            "properties": {
+              "guaranteeId": {
+                "column": "guaranteeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "guarantorId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "covers",
+          "table": "guarantees.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Guarantee",
+            "properties": {
+              "guaranteeId": {
+                "column": "guaranteeId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ratesSecurity",
+          "table": "ratings.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rating",
+            "properties": {
+              "ratingId": {
+                "column": "ratingId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "ratedSecurityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ratesEntity",
+          "table": "ratings.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rating",
+            "properties": {
+              "ratingId": {
+                "column": "ratingId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "ratedEntityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "assignedBy",
+          "table": "ratings.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rating",
+            "properties": {
+              "ratingId": {
+                "column": "ratingId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "agencyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "affectsEntity",
+          "table": "credit_events.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "CreditEvent",
+            "properties": {
+              "eventId": {
+                "column": "eventId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "LegalEntity",
+            "properties": {
+              "entityId": {
+                "column": "entityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "affectsSecurity",
+          "table": "credit_events.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "CreditEvent",
+            "properties": {
+              "eventId": {
+                "column": "eventId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "holds",
+          "table": "holdings.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Fund",
+            "properties": {
+              "fundId": {
+                "column": "fundId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Security",
+            "properties": {
+              "securityId": {
+                "column": "securityId"
+              }
+            }
+          },
+          "properties": {
+            "weightPct": {
+              "column": "weightPct"
+            },
+            "marketValue": {
+              "column": "marketValue"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+guaranteeId,guaranteeType,coveragePct,priorityLevel,securityId
+GTY-0001,guaranty,100.0,1,SEC-0462
+GTY-0002,letter of credit guaranty,50.0,1,SEC-0296
+GTY-0003,guaranty,100.0,1,SEC-0395
+GTY-0004,joint guaranty,100.0,1,SEC-0541
+GTY-0005,guaranty,100.0,1,SEC-0320
+GTY-0006,insurance-backed guaranty,100.0,1,SEC-0369
+GTY-0007,letter of credit guaranty,100.0,1,SEC-0208
+GTY-0008,guaranty,100.0,1,SEC-0460
+GTY-0009,guaranty,100.0,1,SEC-0507
+GTY-0010,guaranty,100.0,1,SEC-0406
+GTY-0011,letter of credit guaranty,100.0,1,SEC-0207
+GTY-0012,guaranty,100.0,1,SEC-0465
+GTY-0013,guaranty,100.0,1,SEC-0056
+GTY-0014,guaranty,100.0,1,SEC-0442
+GTY-0015,guaranty,100.0,1,SEC-0452
+GTY-0016,guaranty,100.0,1,SEC-0504
+GTY-0017,guaranty,100.0,1,SEC-0013
+GTY-0018,letter of credit guaranty,100.0,1,SEC-0229
+GTY-0019,insurance-backed guaranty,100.0,1,SEC-0365
+GTY-0020,guaranty,100.0,1,SEC-0461
+GTY-0021,guaranty,100.0,1,SEC-0197
+GTY-0022,guaranty,100.0,1,SEC-0071
+GTY-0023,letter of credit guaranty,100.0,1,SEC-0564
+GTY-0024,guaranty,100.0,1,SEC-0380
+GTY-0025,insurance-backed guaranty,100.0,1,SEC-0151
+GTY-0026,letter of credit guaranty,100.0,2,SEC-0304
+GTY-0027,guaranty,100.0,1,SEC-0457
+GTY-0028,guaranty,100.0,1,SEC-0200
+GTY-0029,guaranty,100.0,1,SEC-0154
+GTY-0030,guaranty,100.0,1,SEC-0520
+GTY-0031,guaranty,100.0,1,SEC-0407
+GTY-0032,guaranty,100.0,1,SEC-0159
+GTY-0033,guaranty,100.0,1,SEC-0297
+GTY-0034,guaranty,100.0,1,SEC-0334
+GTY-0035,guaranty,100.0,1,SEC-0527
+GTY-0036,guaranty,100.0,1,SEC-0489
+GTY-0037,guaranty,100.0,1,SEC-0324
+GTY-0038,guaranty,100.0,1,SEC-0482
+GTY-0039,guaranty,100.0,1,SEC-0206
+GTY-0040,guaranty,100.0,1,SEC-0336
+GTY-0041,insurance-backed guaranty,100.0,1,SEC-0136
+GTY-0042,insurance-backed guaranty,100.0,1,SEC-0160
+GTY-0043,guaranty,100.0,1,SEC-0437
+GTY-0044,guaranty,100.0,1,SEC-0558
+GTY-0045,insurance-backed guaranty,100.0,1,SEC-0249
+GTY-0046,joint guaranty,100.0,1,SEC-0555
+GTY-0047,guaranty,100.0,1,SEC-0347
+GTY-0048,guaranty,100.0,1,SEC-0314
+GTY-0049,guaranty,100.0,1,SEC-0386
+GTY-0050,guaranty,100.0,1,SEC-0024
+GTY-0051,guaranty,100.0,1,SEC-0027
+GTY-0052,guaranty,100.0,1,SEC-0413
+GTY-0053,guaranty,100.0,1,SEC-0169
+GTY-0054,joint guaranty,100.0,1,SEC-0007
+GTY-0055,guaranty,50.0,1,SEC-0094
+GTY-0056,letter of credit guaranty,25.0,2,SEC-0565
+GTY-0057,guaranty,100.0,1,SEC-0096
+GTY-0058,guaranty,100.0,1,SEC-0143
+GTY-0059,insurance-backed guaranty,100.0,1,SEC-0304
+GTY-0060,guaranty,100.0,1,SEC-0579
+GTY-0061,letter of credit guaranty,100.0,1,SEC-0063
+GTY-0062,insurance-backed guaranty,100.0,1,SEC-0069
+GTY-0063,guaranty,100.0,1,SEC-0099
+GTY-0064,insurance-backed guaranty,100.0,1,SEC-0535
+GTY-0065,guaranty,100.0,1,SEC-0022
+GTY-0066,guaranty,100.0,1,SEC-0260
+GTY-0067,guaranty,100.0,1,SEC-0090
+GTY-0068,letter of credit guaranty,100.0,1,SEC-0308
+GTY-0069,guaranty,100.0,1,SEC-0109
+GTY-0070,guaranty,100.0,1,SEC-0295
+GTY-0071,letter of credit guaranty,100.0,1,SEC-0450
+GTY-0072,guaranty,100.0,1,SEC-0529
+GTY-0073,guaranty,100.0,1,SEC-0565
+GTY-0074,letter of credit guaranty,50.0,2,SEC-0263
+GTY-0075,guaranty,100.0,1,SEC-0213
+GTY-0076,guaranty,100.0,1,SEC-0416
+GTY-0077,guaranty,100.0,1,SEC-0483
+GTY-0078,guaranty,100.0,1,SEC-0346
+GTY-0079,guaranty,100.0,1,SEC-0550
+GTY-0080,guaranty,100.0,1,SEC-0287
+GTY-0081,letter of credit guaranty,100.0,1,SEC-0259
+GTY-0082,guaranty,100.0,1,SEC-0317
+GTY-0083,letter of credit guaranty,100.0,1,SEC-0176
+GTY-0084,guaranty,100.0,1,SEC-0566
+GTY-0085,guaranty,100.0,1,SEC-0103
+GTY-0086,insurance-backed guaranty,100.0,1,SEC-0285
+GTY-0087,guaranty,100.0,1,SEC-0263
+GTY-0088,guaranty,100.0,1,SEC-0188
+GTY-0089,insurance-backed guaranty,100.0,1,SEC-0472
+GTY-0090,guaranty,100.0,1,SEC-0519
+GTY-0091,insurance-backed guaranty,100.0,1,SEC-0141
+GTY-0092,guaranty,100.0,1,SEC-0363
+GTY-0093,guaranty,100.0,1,SEC-0576
+GTY-0094,insurance-backed guaranty,100.0,1,SEC-0144
+GTY-0095,joint guaranty,100.0,1,SEC-0061
+GTY-0096,letter of credit guaranty,100.0,1,SEC-0095
+GTY-0097,guaranty,100.0,1,SEC-0580
+GTY-0098,guaranty,100.0,1,SEC-0428
+GTY-0099,guaranty,100.0,1,SEC-0319
+GTY-0100,guaranty,100.0,1,SEC-0060
+GTY-0101,letter of credit guaranty,100.0,1,SEC-0526
+GTY-0102,letter of credit guaranty,100.0,1,SEC-0241
+GTY-0103,letter of credit guaranty,50.0,1,SEC-0318
+GTY-0104,guaranty,100.0,1,SEC-0562
+GTY-0105,guaranty,100.0,1,SEC-0585
+GTY-0106,insurance-backed guaranty,100.0,1,SEC-0101
+GTY-0107,guaranty,100.0,1,SEC-0373
+GTY-0108,insurance-backed guaranty,100.0,1,SEC-0037
+GTY-0109,letter of credit guaranty,50.0,1,SEC-0370
+GTY-0110,guaranty,100.0,1,SEC-0533
+GTY-0111,guaranty,100.0,1,SEC-0532
+GTY-0112,letter of credit guaranty,25.0,2,SEC-0319
+GTY-0113,guaranty,100.0,1,SEC-0537
+GTY-0114,guaranty,100.0,1,SEC-0155
+GTY-0115,guaranty,100.0,1,SEC-0039
+GTY-0116,guaranty,100.0,1,SEC-0590
+GTY-0117,guaranty,100.0,1,SEC-0328
+GTY-0118,guaranty,100.0,1,SEC-0294
+GTY-0119,letter of credit guaranty,100.0,1,SEC-0374
+GTY-0120,guaranty,100.0,1,SEC-0575
+GTY-0121,guaranty,100.0,1,SEC-0447
+GTY-0122,guaranty,100.0,1,SEC-0020
+GTY-0123,guaranty,100.0,1,SEC-0167
+GTY-0124,guaranty,100.0,1,SEC-0495
+GTY-0125,letter of credit guaranty,100.0,1,SEC-0277
+GTY-0126,guaranty,100.0,1,SEC-0107
+GTY-0127,insurance-backed guaranty,100.0,1,SEC-0359
+GTY-0128,guaranty,100.0,1,SEC-0010
+GTY-0129,guaranty,100.0,1,SEC-0271
+GTY-0130,guaranty,100.0,1,SEC-0177
+GTY-0131,guaranty,100.0,1,SEC-0563
+GTY-0132,joint guaranty,100.0,1,SEC-0329
+GTY-0133,guaranty,100.0,1,SEC-0162
+GTY-0134,guaranty,100.0,1,SEC-0003
+GTY-0135,guaranty,100.0,1,SEC-0278
+GTY-0136,guaranty,100.0,1,SEC-0270
+GTY-0137,guaranty,100.0,1,SEC-0139
+GTY-0138,guaranty,100.0,1,SEC-0029
+GTY-0139,guaranty,100.0,1,SEC-0118
+GTY-0140,guaranty,100.0,1,SEC-0587
+GTY-0141,guaranty,100.0,1,SEC-0514
+GTY-0142,guaranty,100.0,1,SEC-0232
+GTY-0143,insurance-backed guaranty,100.0,1,SEC-0198
+GTY-0144,letter of credit guaranty,50.0,1,SEC-0220
+GTY-0145,guaranty,100.0,1,SEC-0487
+GTY-0146,insurance-backed guaranty,100.0,1,SEC-0243
+GTY-0147,letter of credit guaranty,100.0,2,SEC-0101
+GTY-0148,guaranty,100.0,1,SEC-0310
+GTY-0149,guaranty,100.0,1,SEC-0193
+GTY-0150,letter of credit guaranty,50.0,2,SEC-0020
