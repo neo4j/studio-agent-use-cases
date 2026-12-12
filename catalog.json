@@ -443,6 +443,37 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "commerce",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/addresses.csv",
+          "sample-data/adjustment_lines.csv",
+          "sample-data/adjustments.csv",
+          "sample-data/customer_addresses.csv",
+          "sample-data/customers.csv",
+          "sample-data/fulfillment_event_lines.csv",
+          "sample-data/fulfillment_events.csv",
+          "sample-data/fulfillment_expectation_lines.csv",
+          "sample-data/fulfillment_expectations.csv",
+          "sample-data/inventory_positions.csv",
+          "sample-data/locations.csv",
+          "sample-data/order_lines.csv",
+          "sample-data/orders.csv",
+          "sample-data/payments.csv",
+          "sample-data/product_variants.csv",
+          "sample-data/return_lines.csv",
+          "sample-data/returns.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md",
+          "LICENSE.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

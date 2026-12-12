@@ -44,6 +44,7 @@ ALLOWED_CATEGORIES = (
     "Healthcare & Life Sciences",
     "Manufacturing & Supply Chain",
     "Cybersecurity",
+    "Commerce",
     "General",
 )
 
