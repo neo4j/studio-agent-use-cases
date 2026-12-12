@@ -68,7 +68,7 @@ metadata:
 | `name` | Skill id. Must match the skill directory name (kebab-case). |
 | `description` | Skill description used by the agent. |
 | `metadata.neo4j-card-title` | Display title on the use-case card. |
-| `metadata.neo4j-card-category` | Display category used to group related use cases. A closed set, matched exactly: `Retail Banking`, `Investment Banking`, `Asset Management`, `Insurance`, `Healthcare & Life Sciences`, `Manufacturing & Supply Chain`, `Cybersecurity`, `General`. An unlisted value is rejected and the package is dropped from the catalog. |
+| `metadata.neo4j-card-category` | Display category used to group related use cases. A closed set, matched exactly: `Retail Banking`, `Investment Banking`, `Asset Management`, `Insurance`, `Healthcare & Life Sciences`, `Manufacturing & Supply Chain`, `Cybersecurity`, `Commerce`, `General`. An unlisted value is rejected and the package is dropped from the catalog. |
 | `metadata.neo4j-card-description` | Short summary shown on the use-case card. |
 
 ## Raw files

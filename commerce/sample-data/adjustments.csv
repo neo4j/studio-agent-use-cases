@@ -1,0 +1,88 @@
+id,orderId,paymentId,type,occurredAt,status,amount,description
+adj-00001,ord-0025,pay-00661,cancellation,2026-02-04T01:12:30Z,completed,-10277,Cancelled by buyer before shipment
+adj-00002,ord-0081,pay-00662,cancellation,2026-03-19T23:44:52Z,completed,-95485,Cancelled by buyer before shipment
+adj-00003,ord-0120,pay-00663,cancellation,2026-04-25T09:13:41Z,completed,-14775,Cancelled by buyer before shipment
+adj-00004,ord-0179,pay-00664,cancellation,2026-05-31T01:49:21Z,completed,-40228,Cancelled by buyer before shipment
+adj-00005,ord-0212,pay-00665,cancellation,2026-06-29T11:27:00Z,completed,-14655,Cancelled by buyer before shipment
+adj-00006,ord-0218,pay-00666,cancellation,2026-07-06T11:43:44Z,completed,-13107,Cancelled by buyer before shipment
+adj-00007,ord-0225,pay-00667,cancellation,2026-07-10T04:57:08Z,completed,-46217,Cancelled by buyer before shipment
+adj-00008,ord-0227,pay-00668,cancellation,2026-07-11T08:15:26Z,completed,-12994,Cancelled by buyer before shipment
+adj-00009,ord-0273,pay-00669,cancellation,2026-08-15T16:45:21Z,completed,-30962,Cancelled by buyer before shipment
+adj-00010,ord-0285,pay-00670,cancellation,2026-08-26T18:00:42Z,completed,-3163,Cancelled by buyer before shipment
+adj-00011,ord-0001,pay-00671,return,2026-01-30T10:58:22Z,completed,-2200,Goods returned: size_issue
+adj-00012,ord-0005,,return,2026-01-30T18:33:59Z,completed,0,Goods returned: wrong_item
+adj-00013,ord-0006,pay-00672,return,2026-02-04T03:20:10Z,completed,-3400,Goods returned: defective
+adj-00014,ord-0009,pay-00673,return,2026-02-03T13:27:43Z,completed,-3400,Goods returned: defective
+adj-00015,ord-0010,,return,2026-01-21T18:05:56Z,completed,-7100,Goods returned: changed_mind
+adj-00016,ord-0024,pay-00674,return,2026-02-23T23:52:21Z,completed,-13300,Goods returned: not_as_described
+adj-00017,ord-0027,,return,2026-02-26T15:46:18Z,completed,0,Goods returned: defective
+adj-00018,ord-0033,pay-00675,return,2026-03-05T01:58:21Z,completed,-5900,Goods returned: size_issue
+adj-00019,ord-0035,pay-00676,return,2026-02-21T20:04:59Z,completed,-12900,Goods returned: not_as_described
+adj-00020,ord-0036,pay-00677,return,2026-02-23T22:08:27Z,completed,-13300,Goods returned: changed_mind
+adj-00021,ord-0043,,return,2026-03-07T15:42:47Z,completed,0,Goods returned: changed_mind
+adj-00022,ord-0047,pay-00678,return,2026-03-03T01:06:57Z,completed,-19300,Goods returned: changed_mind
+adj-00023,ord-0051,pay-00679,return,2026-03-09T23:12:05Z,completed,-7100,Goods returned: wrong_item
+adj-00024,ord-0060,pay-00680,return,2026-03-22T23:28:24Z,completed,-13500,Goods returned: size_issue
+adj-00025,ord-0065,pay-00681,return,2026-03-26T18:06:40Z,completed,-10500,Goods returned: not_as_described
+adj-00026,ord-0066,,return,2026-03-22T04:54:04Z,completed,0,Goods returned: defective
+adj-00027,ord-0076,,return,2026-04-03T03:05:12Z,completed,-3600,Goods returned: defective
+adj-00028,ord-0079,pay-00682,return,2026-04-03T00:56:15Z,completed,-13500,Goods returned: size_issue
+adj-00029,ord-0084,pay-00683,return,2026-04-11T09:03:18Z,completed,-13300,Goods returned: size_issue
+adj-00030,ord-0087,pay-00684,return,2026-04-17T15:11:45Z,completed,-12900,Goods returned: size_issue
+adj-00031,ord-0092,,return,2026-04-14T08:53:57Z,completed,0,Goods returned: not_as_described
+adj-00032,ord-0094,pay-00685,return,2026-04-24T05:24:58Z,completed,-2000,Goods returned: not_as_described
+adj-00033,ord-0105,pay-00686,return,2026-04-26T04:33:14Z,completed,-4800,Goods returned: not_as_described
+adj-00034,ord-0110,pay-00687,return,2026-05-05T02:06:46Z,completed,-3400,Goods returned: defective
+adj-00035,ord-0117,pay-00688,return,2026-05-15T19:55:42Z,completed,-1800,Goods returned: defective
+adj-00036,ord-0125,,return,2026-05-24T02:31:27Z,completed,0,Goods returned: size_issue
+adj-00037,ord-0132,pay-00689,return,2026-05-24T13:05:22Z,completed,-1800,Goods returned: changed_mind
+adj-00038,ord-0136,,return,2026-05-27T20:26:12Z,completed,-3400,Goods returned: size_issue
+adj-00039,ord-0140,pay-00690,return,2026-05-30T10:26:30Z,completed,-6300,Goods returned: changed_mind
+adj-00040,ord-0142,pay-00691,return,2026-06-05T21:54:49Z,completed,-3400,Goods returned: wrong_item
+adj-00041,ord-0148,pay-00692,return,2026-06-01T14:54:26Z,completed,-2200,Goods returned: size_issue
+adj-00042,ord-0152,pay-00693,return,2026-06-06T01:22:54Z,completed,-1800,Goods returned: defective
+adj-00043,ord-0154,pay-00694,return,2026-06-04T04:28:50Z,completed,-22300,Goods returned: wrong_item
+adj-00044,ord-0156,,return,2026-06-09T15:17:30Z,completed,0,Goods returned: defective
+adj-00045,ord-0157,pay-00695,return,2026-05-31T06:41:10Z,completed,-3400,Goods returned: defective
+adj-00046,ord-0158,pay-00696,return,2026-06-07T10:15:02Z,completed,-2200,Goods returned: size_issue
+adj-00047,ord-0159,pay-00697,return,2026-05-31T14:16:16Z,completed,-8300,Goods returned: wrong_item
+adj-00048,ord-0162,,return,2026-06-10T19:51:29Z,completed,-8500,Goods returned: size_issue
+adj-00049,ord-0166,,return,2026-06-09T20:46:08Z,completed,0,Goods returned: defective
+adj-00050,ord-0167,pay-00698,return,2026-06-05T23:35:11Z,completed,-1800,Goods returned: wrong_item
+adj-00051,ord-0170,pay-00699,return,2026-06-05T10:48:29Z,completed,-22100,Goods returned: changed_mind
+adj-00052,ord-0175,pay-00700,return,2026-06-14T13:54:32Z,completed,-22300,Goods returned: changed_mind
+adj-00053,ord-0182,pay-00701,return,2026-06-26T03:27:57Z,completed,-4600,Goods returned: wrong_item
+adj-00054,ord-0183,,return,2026-06-20T21:07:57Z,completed,0,Goods returned: wrong_item
+adj-00055,ord-0188,pay-00702,return,2026-06-15T19:26:15Z,completed,-10100,Goods returned: wrong_item
+adj-00056,ord-0192,pay-00703,return,2026-06-29T01:49:11Z,completed,-6100,Goods returned: size_issue
+adj-00057,ord-0195,pay-00704,return,2026-07-01T19:06:15Z,completed,-7300,Goods returned: size_issue
+adj-00058,ord-0197,pay-00705,return,2026-07-07T12:18:19Z,completed,-13500,Goods returned: changed_mind
+adj-00059,ord-0202,pay-00706,return,2026-07-12T13:10:50Z,completed,-9900,Goods returned: size_issue
+adj-00060,ord-0209,pay-00707,return,2026-07-12T13:55:37Z,completed,-5900,Goods returned: size_issue
+adj-00061,ord-0228,pay-00708,return,2026-07-31T04:59:21Z,completed,-3600,Goods returned: not_as_described
+adj-00062,ord-0229,pay-00709,return,2026-07-30T11:05:56Z,completed,-1800,Goods returned: defective
+adj-00063,ord-0234,pay-00710,return,2026-08-10T07:54:08Z,completed,-7300,Goods returned: wrong_item
+adj-00064,ord-0236,pay-00711,return,2026-08-04T11:30:27Z,completed,-3600,Goods returned: defective
+adj-00065,ord-0237,pay-00712,return,2026-08-11T15:15:13Z,completed,-3400,Goods returned: defective
+adj-00066,ord-0238,pay-00713,return,2026-08-12T18:50:43Z,completed,-3400,Goods returned: defective
+adj-00067,ord-0241,pay-00714,return,2026-08-19T07:17:52Z,completed,-3400,Goods returned: defective
+adj-00068,ord-0243,pay-00715,return,2026-08-14T23:22:55Z,completed,-3400,Goods returned: defective
+adj-00069,ord-0246,pay-00716,return,2026-08-14T19:29:11Z,completed,-7100,Goods returned: changed_mind
+adj-00070,ord-0247,pay-00717,return,2026-08-09T22:36:41Z,completed,-6100,Goods returned: changed_mind
+adj-00071,ord-0248,pay-00718,return,2026-08-07T17:16:30Z,completed,-22100,Goods returned: wrong_item
+adj-00072,ord-0250,pay-00719,return,2026-08-09T06:47:03Z,completed,-3400,Goods returned: defective
+adj-00073,ord-0252,,return,2026-08-22T06:01:03Z,completed,0,Goods returned: defective
+adj-00074,ord-0263,pay-00720,return,2026-08-23T06:18:48Z,completed,-2000,Goods returned: size_issue
+adj-00075,ord-0267,pay-00721,return,2026-08-18T05:03:03Z,completed,-1800,Goods returned: defective
+adj-00076,ord-0272,pay-00722,return,2026-09-10T00:59:55Z,completed,-3400,Goods returned: defective
+adj-00077,ord-0276,pay-00723,return,2026-08-29T23:17:19Z,completed,-6500,Goods returned: not_as_described
+adj-00078,ord-0278,pay-00724,return,2026-08-31T00:17:46Z,completed,-3600,Goods returned: defective
+adj-00079,ord-0279,pay-00725,return,2026-09-14T02:10:38Z,completed,-7900,Goods returned: wrong_item
+adj-00080,ord-0280,,return,2026-09-07T17:26:07Z,completed,0,Goods returned: defective
+adj-00081,ord-0283,pay-00726,return,2026-09-15T20:38:08Z,completed,-7100,Goods returned: size_issue
+adj-00082,ord-0289,pay-00727,return,2026-09-22T12:29:54Z,completed,-5000,Goods returned: not_as_described
+adj-00083,ord-0297,pay-00728,return,2026-09-19T15:36:05Z,completed,-19100,Goods returned: size_issue
+adj-00084,ord-0307,,return,2026-10-01T19:57:00Z,pending,-3400,Goods returned: defective
+adj-00085,ord-0311,pay-00729,return,2026-09-28T18:27:30Z,completed,-6500,Goods returned: changed_mind
+adj-00086,ord-0315,,return,2026-09-30T01:04:38Z,pending,-6500,Goods returned: size_issue
+adj-00087,ord-0316,pay-00730,return,2026-09-29T10:04:11Z,completed,-2400,Goods returned: size_issue

@@ -1,0 +1,1457 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "commerce",
+  "version": "1",
+  "name": "Commerce Orders",
+  "description": "A vendor-neutral reference ontology of an ecommerce order and the entities around it: customers, addresses, orders and lines, product variants, delivery promises and fulfilment events, adjustments and returns, payments, and stock. What was promised is kept apart from what happened, post-order changes are an append-only log, and all money is an integer in the ISO 4217 minor unit with the sign carrying direction (negative means money or goods going back to the buyer).",
+  "nodes": {
+    "Customer": {
+      "label": "Customer",
+      "description": "The party who places orders. A guest order has no Customer. A customer may place many orders, or none.",
+      "aliases": ["Buyer", "Party"],
+      "reference": "https://github.com/commerce-operations-foundation/mcp-reference-server/blob/v0.5.1/schemas/customer.json",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the customer. e.g. `cust-0054`.",
+          "key": true
+        },
+        "externalId": {
+          "type": "STRING",
+          "description": "Id of the customer in the source system. e.g. `ext-10054`."
+        },
+        "type": {
+          "type": "STRING",
+          "description": " e.g. `individual`.",
+          "one_of": ["individual", "company"]
+        },
+        "email": {"type": "STRING", "description": " e.g. `chloe.wilson54@example.com`."},
+        "firstName": {"type": "STRING", "description": " e.g. `Chloe`."},
+        "lastName": {"type": "STRING", "description": " e.g. `Wilson`."},
+        "phone": {
+          "type": "STRING",
+          "description": "Contact phone number in E.164 format. e.g. `+14165556628`."
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Account status, for example active or suspended. e.g. `active`."
+        }
+      },
+      "extensions": {
+        "display": {"x": -260, "y": 0}
+      }
+    },
+    "Address": {
+      "label": "Address",
+      "description": "A postal address used for billing, delivery or returns.",
+      "reference": "https://schema.org/PostalAddress",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the address. e.g. `addr-0081`.",
+          "key": true
+        },
+        "line1": {
+          "type": "STRING",
+          "description": " e.g. `372 Birch St`.",
+          "aliases": ["address1", "street_address"]
+        },
+        "line2": {
+          "type": "STRING",
+          "description": " e.g. `Unit 34`.",
+          "aliases": ["address2", "extended_address"]
+        },
+        "city": {
+          "type": "STRING",
+          "description": " e.g. `Calgary`.",
+          "aliases": ["address_locality"]
+        },
+        "region": {
+          "type": "STRING",
+          "description": " e.g. `AB`.",
+          "aliases": ["stateOrProvince", "address_region"]
+        },
+        "postalCode": {
+          "type": "STRING",
+          "description": " e.g. `T2P 2B1`.",
+          "aliases": ["zipCodeOrPostalCode", "postal_code"]
+        },
+        "country": {
+          "type": "STRING",
+          "description": "Country as an ISO 3166-1 alpha-2 code. e.g. `CA`.",
+          "pattern": "^[A-Z]{2}$"
+        }
+      },
+      "extensions": {
+        "display": {"x": -260, "y": -130}
+      }
+    },
+    "Order": {
+      "label": "Order",
+      "description": "A buyer's commitment to purchase, created from one checkout. The order is the stable root; its state is derived from its lines, fulfilment events and adjustments, never edited in place.",
+      "aliases": ["SalesOrder"],
+      "reference": "https://ucp.dev/schemas/shopping/order.json",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the order. e.g. `ord-0114`.",
+          "key": true
+        },
+        "externalId": {
+          "type": "STRING",
+          "description": "Id of the order in the source system. e.g. `shp-20114`."
+        },
+        "orderNumber": {
+          "type": "STRING",
+          "description": "Human-readable order number shown to the buyer. e.g. `#1114`.",
+          "aliases": ["name"]
+        },
+        "checkoutId": {
+          "type": "STRING",
+          "description": "The checkout that created the order. e.g. `chk-00114`.",
+          "aliases": ["checkout_id"]
+        },
+        "source": {
+          "type": "STRING",
+          "description": "Channel the order came from, for example web, marketplace, agent or exchange (an order created to replace returned goods). e.g. `agent`.",
+          "aliases": ["orderSource"]
+        },
+        "placedAt": {
+          "type": "ZONED DATETIME",
+          "description": " e.g. `2026-04-20T06:12:14Z`.",
+          "must_exist": true
+        },
+        "currency": {
+          "type": "STRING",
+          "description": "ISO 4217. e.g. `CAD`.",
+          "must_exist": true,
+          "pattern": "^[A-Z]{3}$"
+        },
+        "subtotal": {
+          "type": "INTEGER",
+          "description": "Sum of the line totals at checkout, in the order currency's ISO 4217 minor unit (for example cents). e.g. `8300`."
+        },
+        "discountTotal": {
+          "type": "INTEGER",
+          "description": "Total discount at checkout, in the ISO 4217 minor unit of the order currency. Zero or negative. e.g. `0`."
+        },
+        "fulfillmentTotal": {
+          "type": "INTEGER",
+          "description": "Shipping or delivery charge at checkout, in the ISO 4217 minor unit of the order currency. e.g. `999`.",
+          "aliases": ["shippingPrice"]
+        },
+        "taxTotal": {
+          "type": "INTEGER",
+          "description": "Total tax at checkout, in the ISO 4217 minor unit of the order currency. e.g. `1209`.",
+          "aliases": ["orderTax"]
+        },
+        "feeTotal": {
+          "type": "INTEGER",
+          "description": "Total fees at checkout, in the ISO 4217 minor unit of the order currency. e.g. `0`."
+        },
+        "total": {
+          "type": "INTEGER",
+          "description": "Amount the buyer was asked to pay at checkout, in the ISO 4217 minor unit of the order currency. Expected to equal subtotal + discountTotal + fulfillmentTotal + taxTotal + feeTotal. Later changes are recorded as adjustments and never rewrite this value. e.g. `10508`.",
+          "must_exist": true,
+          "aliases": ["totalPrice"]
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Derived summary for display, computed from the order's lines. Not a source of truth. e.g. `fulfilled`."
+        }
+      },
+      "extensions": {
+        "display": {"x": -130, "y": 0}
+      }
+    },
+    "OrderLine": {
+      "label": "OrderLine",
+      "description": "One purchased item on an order. Lines are never deleted; a removed line stays with a current quantity of zero. Each line belongs to exactly one order and is for exactly one product variant.",
+      "aliases": ["LineItem"],
+      "reference": "https://ucp.dev/schemas/shopping/types/order_line_item.json",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the order line. e.g. `line-00211`.",
+          "key": true
+        },
+        "title": {
+          "type": "STRING",
+          "description": "Product title captured at checkout. e.g. `Merino Base Layer L`."
+        },
+        "unitPrice": {
+          "type": "INTEGER",
+          "description": "Price per unit captured at checkout, in the ISO 4217 minor unit of the order currency. e.g. `8300`.",
+          "must_exist": true
+        },
+        "quantityOriginal": {"type": "INTEGER", "description": "Units ordered at checkout. e.g. `1`."},
+        "quantityTotal": {
+          "type": "INTEGER",
+          "description": "Current active units after returns, cancellations and edits. Expected to equal quantityOriginal plus the signed quantities of the line's completed adjustments. e.g. `1`.",
+          "must_exist": true
+        },
+        "quantityFulfilled": {
+          "type": "INTEGER",
+          "description": "Units shipped so far, counted from the line's shipped fulfilment events only. Delivered and in-transit events repeat units already counted and are not added. e.g. `1`.",
+          "must_exist": true
+        },
+        "lineTotal": {
+          "type": "INTEGER",
+          "description": "unitPrice multiplied by quantityOriginal, in the ISO 4217 minor unit of the order currency. e.g. `8300`."
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Derived from the quantities: removed when quantityTotal is 0, fulfilled when quantityFulfilled reaches quantityTotal, partial when some but not all units shipped, otherwise processing. e.g. `fulfilled`.",
+          "one_of": ["processing", "partial", "fulfilled", "removed"]
+        }
+      },
+      "extensions": {
+        "display": {"x": 0, "y": 0}
+      }
+    },
+    "ProductVariant": {
+      "label": "ProductVariant",
+      "description": "The sellable unit a line refers to.",
+      "aliases": ["Item", "SKU"],
+      "reference": "https://schema.org/Product",
+      "properties": {
+        "sku": {
+          "type": "STRING",
+          "description": "Stock keeping unit: the seller's identifier for the variant. e.g. `SKU-014`.",
+          "key": true
+        },
+        "gtin": {
+          "type": "STRING",
+          "description": "Global Trade Item Number (barcode) of the variant, 8 to 14 digits. e.g. `0614100000145`.",
+          "pattern": "^[0-9]{8,14}$",
+          "aliases": ["barcode", "upc"]
+        },
+        "title": {
+          "type": "STRING",
+          "description": "Display name of the variant. e.g. `Insulated Bottle Mk2`."
+        }
+      },
+      "extensions": {
+        "display": {"x": 130, "y": 0}
+      }
+    },
+    "FulfillmentExpectation": {
+      "label": "FulfillmentExpectation",
+      "description": "What the buyer has been told to expect: which lines arrive, how and where. Can be split, merged or changed after the order is placed.",
+      "aliases": ["Promise"],
+      "reference": "https://ucp.dev/schemas/shopping/types/expectation.json",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the fulfilment expectation. e.g. `exp-00119`.",
+          "key": true
+        },
+        "methodType": {
+          "type": "STRING",
+          "description": "Well-known values: shipping, pickup, digital. e.g. `shipping`.",
+          "must_exist": true
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Buyer-facing text, for example 'Arrives in 5-8 business days'. e.g. `Arrives in 3-7 business days`."
+        },
+        "fulfillableOn": {
+          "type": "STRING",
+          "description": "'now' or an ISO 8601 timestamp for backorder and pre-order. e.g. `now`."
+        }
+      },
+      "extensions": {
+        "display": {"x": -130, "y": -130}
+      }
+    },
+    "FulfillmentEvent": {
+      "label": "FulfillmentEvent",
+      "description": "Something that actually happened to physical goods. Append-only: a correction is a new event, never an edit.",
+      "aliases": ["Shipment"],
+      "reference": "https://ucp.dev/schemas/shopping/types/fulfillment_event.json",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the fulfilment event. e.g. `evt-00213`.",
+          "key": true
+        },
+        "occurredAt": {
+          "type": "ZONED DATETIME",
+          "description": " e.g. `2026-04-18T05:06:46Z`.",
+          "must_exist": true
+        },
+        "type": {
+          "type": "STRING",
+          "description": "Kind of event. Open list. Common values: shipped, in_transit, delivered. Only shipped events count towards OrderLine.quantityFulfilled. e.g. `shipped`.",
+          "must_exist": true
+        },
+        "carrier": {
+          "type": "STRING",
+          "description": " e.g. `QuickShip`.",
+          "aliases": ["shippingCarrier"]
+        },
+        "trackingNumber": {"type": "STRING", "description": " e.g. `TRK852245768`."},
+        "trackingUrl": {"type": "STRING", "description": " e.g. `https://track.example.com/TRK00000213`."}
+      },
+      "extensions": {
+        "display": {"x": -130, "y": 130}
+      }
+    },
+    "Adjustment": {
+      "label": "Adjustment",
+      "description": "A post-order change to money or quantity, independent of fulfilment: refund, return, credit, price adjustment, dispute or cancellation. Append-only.",
+      "reference": "https://ucp.dev/schemas/shopping/types/adjustment.json",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the adjustment. e.g. `adj-00030`.",
+          "key": true
+        },
+        "type": {
+          "type": "STRING",
+          "description": "Open list. Common values: refund, return, credit, price_adjustment, dispute, cancellation. e.g. `return`.",
+          "must_exist": true
+        },
+        "occurredAt": {
+          "type": "ZONED DATETIME",
+          "description": " e.g. `2026-04-17T15:11:45Z`.",
+          "must_exist": true
+        },
+        "status": {
+          "type": "STRING",
+          "description": " e.g. `completed`.",
+          "must_exist": true,
+          "one_of": ["pending", "completed", "failed"]
+        },
+        "amount": {
+          "type": "INTEGER",
+          "description": "Net money effect in the ISO 4217 minor unit of the order currency. Negative when money goes back to the buyer. Zero for a quantity-only change such as an exchange. e.g. `-12900`."
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Human-readable reason. e.g. `Goods returned: size_issue`."
+        }
+      },
+      "extensions": {
+        "display": {"x": 0, "y": -130}
+      }
+    },
+    "ProductReturn": {
+      "label": "ProductReturn",
+      "description": "The operational process of goods coming back: request, receipt, inspection and outcome. Its money effect is recorded as an Adjustment. Labelled ProductReturn to avoid a clash with the reserved word Return in the query language.",
+      "aliases": ["Return", "RMA"],
+      "reference": "https://github.com/commerce-operations-foundation/mcp-reference-server/blob/v0.5.1/schemas/return.json",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the return. e.g. `ret-0026`.",
+          "key": true
+        },
+        "returnNumber": {"type": "STRING", "description": " e.g. `RMA-0026`."},
+        "status": {"type": "STRING", "description": " e.g. `completed`."},
+        "outcome": {
+          "type": "STRING",
+          "description": "What the customer receives, for example refund or exchange. e.g. `exchange`.",
+          "must_exist": true
+        },
+        "requestedAt": {"type": "ZONED DATETIME", "description": " e.g. `2026-05-17T02:31:27Z`."},
+        "receivedAt": {"type": "ZONED DATETIME", "description": " e.g. `2026-05-21T02:31:27Z`."},
+        "completedAt": {"type": "ZONED DATETIME", "description": " e.g. `2026-05-24T02:31:27Z`."}
+      },
+      "extensions": {
+        "display": {"x": 0, "y": 130}
+      }
+    },
+    "Payment": {
+      "label": "Payment",
+      "description": "A movement of money against an order: authorisation, capture, refund or void. Neither onX nor UCP defines this entity, so it is original to this reference ontology.",
+      "aliases": ["Transaction"],
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the payment. e.g. `pay-00244`.",
+          "key": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": " e.g. `capture`.",
+          "must_exist": true,
+          "one_of": ["authorization", "capture", "refund", "void"]
+        },
+        "amount": {
+          "type": "INTEGER",
+          "description": "Amount in the ISO 4217 minor unit of the payment currency. Negative for refunds. e.g. `27052`.",
+          "must_exist": true
+        },
+        "currency": {
+          "type": "STRING",
+          "description": " e.g. `CAD`.",
+          "must_exist": true,
+          "pattern": "^[A-Z]{3}$"
+        },
+        "status": {
+          "type": "STRING",
+          "description": " e.g. `completed`.",
+          "must_exist": true,
+          "one_of": ["pending", "completed", "failed"]
+        },
+        "occurredAt": {
+          "type": "ZONED DATETIME",
+          "description": " e.g. `2026-04-26T03:55:19Z`.",
+          "must_exist": true
+        },
+        "method": {
+          "type": "STRING",
+          "description": "For example card, wallet or bank transfer. Never a card number. e.g. `card`."
+        },
+        "processorReference": {
+          "type": "STRING",
+          "description": "The payment processor's id for this transaction. e.g. `pr_2458049823`."
+        }
+      },
+      "extensions": {
+        "display": {"x": 130, "y": -130}
+      }
+    },
+    "Location": {
+      "label": "Location",
+      "description": "A place that holds stock or ships orders, such as a warehouse, store or 3PL site.",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the location. e.g. `loc-2`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Display name of the location. e.g. `Calgary Warehouse`."
+        }
+      },
+      "extensions": {
+        "display": {"x": 0, "y": 260}
+      }
+    },
+    "InventoryPosition": {
+      "label": "InventoryPosition",
+      "description": "Stock of one variant at one location.",
+      "reference": "https://github.com/commerce-operations-foundation/mcp-reference-server/blob/v0.5.1/schemas/inventory.json",
+      "properties": {
+        "id": {
+          "type": "STRING",
+          "description": "Unique identifier of the inventory position (one variant at one location). e.g. `inv-013-1`.",
+          "key": true
+        },
+        "onHand": {"type": "INTEGER", "description": "Units physically present at the location. e.g. `52`."},
+        "unavailable": {
+          "type": "INTEGER",
+          "description": "Units that cannot be sold: damaged, committed or missing. e.g. `1`."
+        },
+        "available": {
+          "type": "INTEGER",
+          "description": "Units that can be sold: onHand minus unavailable. e.g. `51`.",
+          "must_exist": true
+        }
+      },
+      "extensions": {
+        "display": {"x": 130, "y": 130}
+      }
+    }
+  },
+  "relationships": {
+    "placed": {
+      "type": "PLACED",
+      "description": "The customer placed the order.",
+      "from": {"node": "Customer"},
+      "to": {"node": "Order", "max_count": 1}
+    },
+    "hasAddress": {
+      "type": "HAS_ADDRESS",
+      "description": "An address saved on the customer's account.",
+      "from": {"node": "Customer"},
+      "to": {"node": "Address"},
+      "properties": {
+        "name": {
+          "type": "STRING",
+          "description": "What the customer calls the address, for example home or work. e.g. `work`."
+        }
+      }
+    },
+    "billedTo": {
+      "type": "BILLED_TO",
+      "description": "The address the order is billed to.",
+      "from": {"node": "Order", "max_count": 1},
+      "to": {"node": "Address"}
+    },
+    "contains": {
+      "type": "CONTAINS",
+      "description": "The order contains the line.",
+      "from": {"node": "Order", "min_count": 1},
+      "to": {"node": "OrderLine", "count": 1}
+    },
+    "childOf": {
+      "type": "CHILD_OF",
+      "description": "Nests a line under a parent line, for bundles and add-ons.",
+      "from": {"node": "OrderLine", "max_count": 1},
+      "to": {"node": "OrderLine"}
+    },
+    "ofVariant": {
+      "type": "OF_VARIANT",
+      "description": "The product variant a line is for.",
+      "from": {"node": "OrderLine", "count": 1},
+      "to": {"node": "ProductVariant"}
+    },
+    "expects": {
+      "type": "EXPECTS",
+      "description": "The order's current delivery promises.",
+      "from": {"node": "Order"},
+      "to": {"node": "FulfillmentExpectation", "count": 1}
+    },
+    "covers": {
+      "type": "COVERS",
+      "description": "The lines, and how many units of each, a delivery promise covers.",
+      "from": {"node": "FulfillmentExpectation", "min_count": 1},
+      "to": {"node": "OrderLine"},
+      "properties": {
+        "quantity": {
+          "type": "INTEGER",
+          "description": "Units of the line the promise covers. e.g. `1`.",
+          "must_exist": true
+        }
+      }
+    },
+    "deliversTo": {
+      "type": "DELIVERS_TO",
+      "description": "The address a delivery promise ships to.",
+      "from": {"node": "FulfillmentExpectation", "count": 1},
+      "to": {"node": "Address"}
+    },
+    "hasFulfillmentEvent": {
+      "type": "HAS_FULFILLMENT_EVENT",
+      "description": "The order's fulfilment history.",
+      "from": {"node": "Order"},
+      "to": {"node": "FulfillmentEvent", "count": 1}
+    },
+    "fulfills": {
+      "type": "FULFILLS",
+      "description": "The lines, and how many units of each, a fulfilment event moved.",
+      "from": {"node": "FulfillmentEvent", "min_count": 1},
+      "to": {"node": "OrderLine"},
+      "properties": {
+        "quantity": {
+          "type": "INTEGER",
+          "description": "Units of the line the event moved. e.g. `1`.",
+          "must_exist": true
+        }
+      }
+    },
+    "shippedFrom": {
+      "type": "SHIPPED_FROM",
+      "description": "The location a shipment left from.",
+      "from": {"node": "FulfillmentEvent", "max_count": 1},
+      "to": {"node": "Location"}
+    },
+    "hasAdjustment": {
+      "type": "HAS_ADJUSTMENT",
+      "description": "The order's append-only log of post-order changes.",
+      "from": {"node": "Order"},
+      "to": {"node": "Adjustment", "count": 1}
+    },
+    "adjusts": {
+      "type": "ADJUSTS",
+      "description": "The lines an adjustment changes. Omitted for order-level adjustments such as a shipping refund.",
+      "from": {"node": "Adjustment"},
+      "to": {"node": "OrderLine"},
+      "properties": {
+        "quantity": {
+          "type": "INTEGER",
+          "description": "Signed units changed on the line. Negative for returns and cancellations, positive for exchanges. e.g. `-1`.",
+          "must_exist": true
+        }
+      }
+    },
+    "returnOf": {
+      "type": "RETURN_OF",
+      "description": "The order the goods came from.",
+      "from": {"node": "ProductReturn", "count": 1},
+      "to": {"node": "Order"}
+    },
+    "returns": {
+      "type": "RETURNS",
+      "description": "The lines, and how many units of each, that came back.",
+      "from": {"node": "ProductReturn", "min_count": 1},
+      "to": {"node": "OrderLine"},
+      "properties": {
+        "quantity": {
+          "type": "INTEGER",
+          "description": "Units of the line that came back. e.g. `1`.",
+          "must_exist": true,
+          "aliases": ["quantityReturned"]
+        },
+        "reason": {
+          "type": "STRING",
+          "description": "Why the goods came back, for example defective, wrong_item, size_issue, not_as_described or changed_mind. Open list. e.g. `size_issue`.",
+          "must_exist": true,
+          "aliases": ["returnReason"]
+        }
+      }
+    },
+    "resultedIn": {
+      "type": "RESULTED_IN",
+      "description": "Links the operational return to its entry in the order's adjustment log.",
+      "from": {"node": "ProductReturn"},
+      "to": {"node": "Adjustment", "max_count": 1}
+    },
+    "exchangedFor": {
+      "type": "EXCHANGED_FOR",
+      "description": "The new order created when a return ends in an exchange.",
+      "from": {"node": "ProductReturn"},
+      "to": {"node": "Order", "max_count": 1}
+    },
+    "paidBy": {
+      "type": "PAID_BY",
+      "description": "A payment movement against the order.",
+      "from": {"node": "Order"},
+      "to": {"node": "Payment", "count": 1}
+    },
+    "settledBy": {
+      "type": "SETTLED_BY",
+      "description": "The payment that carried out an adjustment's money movement, such as the refund transaction.",
+      "from": {"node": "Adjustment"},
+      "to": {"node": "Payment", "max_count": 1}
+    },
+    "stockOf": {
+      "type": "STOCK_OF",
+      "description": "The variant a position counts.",
+      "from": {"node": "InventoryPosition", "count": 1},
+      "to": {"node": "ProductVariant"}
+    },
+    "heldAt": {
+      "type": "HELD_AT",
+      "description": "The location where the stock is held.",
+      "from": {"node": "InventoryPosition", "count": 1},
+      "to": {"node": "Location"}
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "addresses.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "line1", "type": "string"},
+          {"name": "line2", "type": "string"},
+          {"name": "city", "type": "string"},
+          {"name": "region", "type": "string"},
+          {"name": "postalCode", "type": "string"},
+          {"name": "country", "type": "string"}
+        ]
+      },
+      "adjustment_lines.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "adjustmentId", "type": "string"},
+          {"name": "lineId", "type": "string"},
+          {"name": "quantity", "type": "string"}
+        ]
+      },
+      "adjustments.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "orderId", "type": "string"},
+          {"name": "paymentId", "type": "string"},
+          {"name": "type", "type": "string"},
+          {"name": "occurredAt", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "amount", "type": "string"},
+          {"name": "description", "type": "string"}
+        ]
+      },
+      "customer_addresses.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "customerId", "type": "string"},
+          {"name": "addressId", "type": "string"},
+          {"name": "name", "type": "string"}
+        ]
+      },
+      "customers.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "externalId", "type": "string"},
+          {"name": "type", "type": "string"},
+          {"name": "email", "type": "string"},
+          {"name": "firstName", "type": "string"},
+          {"name": "lastName", "type": "string"},
+          {"name": "phone", "type": "string"},
+          {"name": "status", "type": "string"}
+        ]
+      },
+      "fulfillment_event_lines.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "eventId", "type": "string"},
+          {"name": "lineId", "type": "string"},
+          {"name": "quantity", "type": "string"}
+        ]
+      },
+      "fulfillment_events.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "orderId", "type": "string"},
+          {"name": "locationId", "type": "string"},
+          {"name": "occurredAt", "type": "string"},
+          {"name": "type", "type": "string"},
+          {"name": "carrier", "type": "string"},
+          {"name": "trackingNumber", "type": "string"},
+          {"name": "trackingUrl", "type": "string"}
+        ]
+      },
+      "fulfillment_expectation_lines.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "expectationId", "type": "string"},
+          {"name": "lineId", "type": "string"},
+          {"name": "quantity", "type": "string"}
+        ]
+      },
+      "fulfillment_expectations.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "orderId", "type": "string"},
+          {"name": "addressId", "type": "string"},
+          {"name": "methodType", "type": "string"},
+          {"name": "description", "type": "string"},
+          {"name": "fulfillableOn", "type": "string"}
+        ]
+      },
+      "inventory_positions.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "sku", "type": "string"},
+          {"name": "locationId", "type": "string"},
+          {"name": "onHand", "type": "string"},
+          {"name": "unavailable", "type": "string"},
+          {"name": "available", "type": "string"}
+        ]
+      },
+      "locations.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "name", "type": "string"}
+        ]
+      },
+      "order_lines.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "orderId", "type": "string"},
+          {"name": "sku", "type": "string"},
+          {"name": "parentLineId", "type": "string"},
+          {"name": "title", "type": "string"},
+          {"name": "unitPrice", "type": "string"},
+          {"name": "quantityOriginal", "type": "string"},
+          {"name": "quantityTotal", "type": "string"},
+          {"name": "quantityFulfilled", "type": "string"},
+          {"name": "lineTotal", "type": "string"},
+          {"name": "status", "type": "string"}
+        ]
+      },
+      "orders.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "externalId", "type": "string"},
+          {"name": "orderNumber", "type": "string"},
+          {"name": "checkoutId", "type": "string"},
+          {"name": "source", "type": "string"},
+          {"name": "placedAt", "type": "string"},
+          {"name": "currency", "type": "string"},
+          {"name": "subtotal", "type": "string"},
+          {"name": "discountTotal", "type": "string"},
+          {"name": "fulfillmentTotal", "type": "string"},
+          {"name": "taxTotal", "type": "string"},
+          {"name": "feeTotal", "type": "string"},
+          {"name": "total", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "customerId", "type": "string"},
+          {"name": "billingAddressId", "type": "string"}
+        ]
+      },
+      "payments.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "orderId", "type": "string"},
+          {"name": "kind", "type": "string"},
+          {"name": "amount", "type": "string"},
+          {"name": "currency", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "occurredAt", "type": "string"},
+          {"name": "method", "type": "string"},
+          {"name": "processorReference", "type": "string"}
+        ]
+      },
+      "product_variants.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "sku", "type": "string"},
+          {"name": "gtin", "type": "string"},
+          {"name": "title", "type": "string"}
+        ]
+      },
+      "return_lines.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "returnId", "type": "string"},
+          {"name": "lineId", "type": "string"},
+          {"name": "quantity", "type": "string"},
+          {"name": "reason", "type": "string"}
+        ]
+      },
+      "returns.csv": {
+        "source": "local",
+        "columns": [
+          {"name": "id", "type": "string"},
+          {"name": "orderId", "type": "string"},
+          {"name": "adjustmentId", "type": "string"},
+          {"name": "exchangeOrderId", "type": "string"},
+          {"name": "returnNumber", "type": "string"},
+          {"name": "status", "type": "string"},
+          {"name": "outcome", "type": "string"},
+          {"name": "requestedAt", "type": "string"},
+          {"name": "receivedAt", "type": "string"},
+          {"name": "completedAt", "type": "string"}
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Customer",
+          "table": "customers.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "externalId": {"column": "externalId"},
+            "type": {"column": "type"},
+            "email": {"column": "email"},
+            "firstName": {"column": "firstName"},
+            "lastName": {"column": "lastName"},
+            "phone": {"column": "phone"},
+            "status": {"column": "status"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Address",
+          "table": "addresses.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "line1": {"column": "line1"},
+            "line2": {"column": "line2"},
+            "city": {"column": "city"},
+            "region": {"column": "region"},
+            "postalCode": {"column": "postalCode"},
+            "country": {"column": "country"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Order",
+          "table": "orders.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "externalId": {"column": "externalId"},
+            "orderNumber": {"column": "orderNumber"},
+            "checkoutId": {"column": "checkoutId"},
+            "source": {"column": "source"},
+            "placedAt": {"column": "placedAt"},
+            "currency": {"column": "currency"},
+            "subtotal": {"column": "subtotal"},
+            "discountTotal": {"column": "discountTotal"},
+            "fulfillmentTotal": {"column": "fulfillmentTotal"},
+            "taxTotal": {"column": "taxTotal"},
+            "feeTotal": {"column": "feeTotal"},
+            "total": {"column": "total"},
+            "status": {"column": "status"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "OrderLine",
+          "table": "order_lines.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "title": {"column": "title"},
+            "unitPrice": {"column": "unitPrice"},
+            "quantityOriginal": {"column": "quantityOriginal"},
+            "quantityTotal": {"column": "quantityTotal"},
+            "quantityFulfilled": {"column": "quantityFulfilled"},
+            "lineTotal": {"column": "lineTotal"},
+            "status": {"column": "status"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ProductVariant",
+          "table": "product_variants.csv",
+          "mode": "MERGE",
+          "key": ["sku"],
+          "properties": {
+            "sku": {"column": "sku"},
+            "gtin": {"column": "gtin"},
+            "title": {"column": "title"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "FulfillmentExpectation",
+          "table": "fulfillment_expectations.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "methodType": {"column": "methodType"},
+            "description": {"column": "description"},
+            "fulfillableOn": {"column": "fulfillableOn"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "FulfillmentEvent",
+          "table": "fulfillment_events.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "occurredAt": {"column": "occurredAt"},
+            "type": {"column": "type"},
+            "carrier": {"column": "carrier"},
+            "trackingNumber": {"column": "trackingNumber"},
+            "trackingUrl": {"column": "trackingUrl"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Adjustment",
+          "table": "adjustments.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "type": {"column": "type"},
+            "occurredAt": {"column": "occurredAt"},
+            "status": {"column": "status"},
+            "amount": {"column": "amount"},
+            "description": {"column": "description"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ProductReturn",
+          "table": "returns.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "returnNumber": {"column": "returnNumber"},
+            "status": {"column": "status"},
+            "outcome": {"column": "outcome"},
+            "requestedAt": {"column": "requestedAt"},
+            "receivedAt": {"column": "receivedAt"},
+            "completedAt": {"column": "completedAt"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Payment",
+          "table": "payments.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "kind": {"column": "kind"},
+            "amount": {"column": "amount"},
+            "currency": {"column": "currency"},
+            "status": {"column": "status"},
+            "occurredAt": {"column": "occurredAt"},
+            "method": {"column": "method"},
+            "processorReference": {"column": "processorReference"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Location",
+          "table": "locations.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "name": {"column": "name"}
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "InventoryPosition",
+          "table": "inventory_positions.csv",
+          "mode": "MERGE",
+          "key": ["id"],
+          "properties": {
+            "id": {"column": "id"},
+            "onHand": {"column": "onHand"},
+            "unavailable": {"column": "unavailable"},
+            "available": {"column": "available"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "placed",
+          "table": "orders.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Customer",
+            "properties": {
+              "id": {"column": "customerId"}
+            }
+          },
+          "to_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasAddress",
+          "table": "customer_addresses.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Customer",
+            "properties": {
+              "id": {"column": "customerId"}
+            }
+          },
+          "to_node": {
+            "label": "Address",
+            "properties": {
+              "id": {"column": "addressId"}
+            }
+          },
+          "properties": {
+            "name": {"column": "name"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "billedTo",
+          "table": "orders.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "Address",
+            "properties": {
+              "id": {"column": "billingAddressId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "contains",
+          "table": "order_lines.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "orderId"}
+            }
+          },
+          "to_node": {
+            "label": "OrderLine",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "childOf",
+          "table": "order_lines.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "OrderLine",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "OrderLine",
+            "properties": {
+              "id": {"column": "parentLineId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ofVariant",
+          "table": "order_lines.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "OrderLine",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "ProductVariant",
+            "properties": {
+              "sku": {"column": "sku"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "expects",
+          "table": "fulfillment_expectations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "orderId"}
+            }
+          },
+          "to_node": {
+            "label": "FulfillmentExpectation",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "covers",
+          "table": "fulfillment_expectation_lines.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "FulfillmentExpectation",
+            "properties": {
+              "id": {"column": "expectationId"}
+            }
+          },
+          "to_node": {
+            "label": "OrderLine",
+            "properties": {
+              "id": {"column": "lineId"}
+            }
+          },
+          "properties": {
+            "quantity": {"column": "quantity"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "deliversTo",
+          "table": "fulfillment_expectations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "FulfillmentExpectation",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "Address",
+            "properties": {
+              "id": {"column": "addressId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasFulfillmentEvent",
+          "table": "fulfillment_events.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "orderId"}
+            }
+          },
+          "to_node": {
+            "label": "FulfillmentEvent",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "fulfills",
+          "table": "fulfillment_event_lines.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "FulfillmentEvent",
+            "properties": {
+              "id": {"column": "eventId"}
+            }
+          },
+          "to_node": {
+            "label": "OrderLine",
+            "properties": {
+              "id": {"column": "lineId"}
+            }
+          },
+          "properties": {
+            "quantity": {"column": "quantity"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "shippedFrom",
+          "table": "fulfillment_events.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "FulfillmentEvent",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "Location",
+            "properties": {
+              "id": {"column": "locationId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasAdjustment",
+          "table": "adjustments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "orderId"}
+            }
+          },
+          "to_node": {
+            "label": "Adjustment",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "adjusts",
+          "table": "adjustment_lines.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Adjustment",
+            "properties": {
+              "id": {"column": "adjustmentId"}
+            }
+          },
+          "to_node": {
+            "label": "OrderLine",
+            "properties": {
+              "id": {"column": "lineId"}
+            }
+          },
+          "properties": {
+            "quantity": {"column": "quantity"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "returnOf",
+          "table": "returns.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProductReturn",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "orderId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "returns",
+          "table": "return_lines.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProductReturn",
+            "properties": {
+              "id": {"column": "returnId"}
+            }
+          },
+          "to_node": {
+            "label": "OrderLine",
+            "properties": {
+              "id": {"column": "lineId"}
+            }
+          },
+          "properties": {
+            "quantity": {"column": "quantity"},
+            "reason": {"column": "reason"}
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "resultedIn",
+          "table": "returns.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProductReturn",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "Adjustment",
+            "properties": {
+              "id": {"column": "adjustmentId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "exchangedFor",
+          "table": "returns.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProductReturn",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "exchangeOrderId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "paidBy",
+          "table": "payments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Order",
+            "properties": {
+              "id": {"column": "orderId"}
+            }
+          },
+          "to_node": {
+            "label": "Payment",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "settledBy",
+          "table": "adjustments.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Adjustment",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "Payment",
+            "properties": {
+              "id": {"column": "paymentId"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "stockOf",
+          "table": "inventory_positions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InventoryPosition",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "ProductVariant",
+            "properties": {
+              "sku": {"column": "sku"}
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "heldAt",
+          "table": "inventory_positions.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "InventoryPosition",
+            "properties": {
+              "id": {"column": "id"}
+            }
+          },
+          "to_node": {
+            "label": "Location",
+            "properties": {
+              "id": {"column": "locationId"}
+            }
+          }
+        }
+      ]
+    }
+  }
+}
