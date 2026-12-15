@@ -1,0 +1,471 @@
+resourceId,name,resourceType,sensitivity,legalEntity,applicationId
+RES-1001,Vendor payments (GB01),transaction,restricted,GB01,APP-101
+RES-1002,Vendor master (GB01),dataset,confidential,GB01,APP-101
+RES-1003,General ledger (GB01),transaction,restricted,GB01,APP-101
+RES-1004,Financial reports (GB01),report,confidential,GB01,APP-101
+RES-1005,Vendor payments (DE01),transaction,restricted,DE01,APP-101
+RES-1006,Vendor master (DE01),dataset,confidential,DE01,APP-101
+RES-1007,General ledger (DE01),transaction,restricted,DE01,APP-101
+RES-1008,Financial reports (DE01),report,confidential,DE01,APP-101
+RES-1009,Vendor payments (FR01),transaction,restricted,FR01,APP-101
+RES-1010,Vendor master (FR01),dataset,confidential,FR01,APP-101
+RES-1011,General ledger (FR01),transaction,restricted,FR01,APP-101
+RES-1012,Financial reports (FR01),report,confidential,FR01,APP-101
+RES-1013,Vendor payments (US01),transaction,restricted,US01,APP-101
+RES-1014,Vendor master (US01),dataset,confidential,US01,APP-101
+RES-1015,General ledger (US01),transaction,restricted,US01,APP-101
+RES-1016,Financial reports (US01),report,confidential,US01,APP-101
+RES-1017,Finance ERP configuration,configuration,restricted,,APP-101
+RES-1018,Payroll database,database,restricted,,APP-102
+RES-1019,Payroll configuration,configuration,restricted,,APP-102
+RES-1020,Payslips,dataset,restricted,,APP-102
+RES-1021,Salary bands,dataset,confidential,,APP-102
+RES-1022,Payroll reports,report,confidential,,APP-102
+RES-1023,Payroll runs (GB01),transaction,restricted,GB01,APP-102
+RES-1024,Payroll runs (DE01),transaction,restricted,DE01,APP-102
+RES-1025,Payroll runs (FR01),transaction,restricted,FR01,APP-102
+RES-1026,Payroll runs (US01),transaction,restricted,US01,APP-102
+RES-1027,Bank payment files,transaction,restricted,,APP-103
+RES-1028,Cash positions,report,confidential,,APP-103
+RES-1029,FX deals,transaction,restricted,,APP-103
+RES-1030,Bank account register,dataset,confidential,,APP-103
+RES-1031,Employee records,dataset,restricted,,APP-104
+RES-1032,Org chart,dataset,internal,,APP-104
+RES-1033,Compensation data,dataset,restricted,,APP-104
+RES-1034,HR Core workflows,configuration,internal,,APP-104
+RES-1035,HR Core reports,report,internal,,APP-104
+RES-1036,HR Core templates,folder,public,,APP-104
+RES-1037,HR Core integration credentials,configuration,restricted,,APP-104
+RES-1038,HR Core attachments,folder,internal,,APP-104
+RES-1039,HR Core configuration,configuration,restricted,,APP-104
+RES-1040,HR Core archive,folder,internal,,APP-104
+RES-1041,HR Core data export,dataset,confidential,,APP-104
+RES-1042,HR Core dashboards,report,internal,,APP-104
+RES-1043,Procurement Portal data export,dataset,confidential,,APP-105
+RES-1044,Procurement Portal reports,report,internal,,APP-105
+RES-1045,Procurement Portal dashboards,report,internal,,APP-105
+RES-1046,Procurement Portal audit log,dataset,confidential,,APP-105
+RES-1047,Procurement Portal workflows,configuration,internal,,APP-105
+RES-1048,Procurement Portal user directory,dataset,confidential,,APP-105
+RES-1049,Procurement Portal records,dataset,internal,,APP-105
+RES-1050,Procurement Portal integration credentials,configuration,restricted,,APP-105
+RES-1051,Procurement Portal templates,folder,public,,APP-105
+RES-1052,Procurement Portal help pages,folder,public,,APP-105
+RES-1053,Procurement Portal configuration,configuration,restricted,,APP-105
+RES-1054,Procurement Portal archive,folder,internal,,APP-105
+RES-1055,Procurement Portal attachments,folder,internal,,APP-105
+RES-1056,Expense Management templates,folder,public,,APP-106
+RES-1057,Expense Management integration credentials,configuration,restricted,,APP-106
+RES-1058,Expense Management configuration,configuration,restricted,,APP-106
+RES-1059,Expense Management attachments,folder,internal,,APP-106
+RES-1060,Expense Management records,dataset,internal,,APP-106
+RES-1061,Expense Management audit log,dataset,confidential,,APP-106
+RES-1062,Expense Management user directory,dataset,confidential,,APP-106
+RES-1063,Expense Management data export,dataset,confidential,,APP-106
+RES-1064,Expense Management workflows,configuration,internal,,APP-106
+RES-1065,Expense Management reports,report,internal,,APP-106
+RES-1066,Customer accounts,dataset,confidential,,APP-107
+RES-1067,Opportunities,dataset,confidential,,APP-107
+RES-1068,Contacts,dataset,confidential,,APP-107
+RES-1069,Customer CRM workflows,configuration,internal,,APP-107
+RES-1070,Customer CRM help pages,folder,public,,APP-107
+RES-1071,Customer CRM attachments,folder,internal,,APP-107
+RES-1072,Customer CRM reports,report,internal,,APP-107
+RES-1073,Customer CRM configuration,configuration,restricted,,APP-107
+RES-1074,Customer CRM audit log,dataset,confidential,,APP-107
+RES-1075,Customer CRM dashboards,report,internal,,APP-107
+RES-1076,Customer CRM data export,dataset,confidential,,APP-107
+RES-1077,Customer CRM records,dataset,internal,,APP-107
+RES-1078,Customer CRM integration credentials,configuration,restricted,,APP-107
+RES-1079,Campaigns,dataset,internal,,APP-108
+RES-1080,Mailing lists,dataset,confidential,,APP-108
+RES-1081,Marketing Automation reports,report,internal,,APP-108
+RES-1082,Marketing Automation audit log,dataset,confidential,,APP-108
+RES-1083,Marketing Automation attachments,folder,internal,,APP-108
+RES-1084,Marketing Automation data export,dataset,confidential,,APP-108
+RES-1085,Marketing Automation archive,folder,internal,,APP-108
+RES-1086,Marketing Automation configuration,configuration,restricted,,APP-108
+RES-1087,Marketing Automation integration credentials,configuration,restricted,,APP-108
+RES-1088,Marketing Automation user directory,dataset,confidential,,APP-108
+RES-1089,Finance mart,dataset,confidential,,APP-109
+RES-1090,Customer mart,dataset,confidential,,APP-109
+RES-1091,HR mart,dataset,restricted,,APP-109
+RES-1092,Sales mart,dataset,confidential,,APP-109
+RES-1093,Data Warehouse dashboards,report,internal,,APP-109
+RES-1094,Data Warehouse workflows,configuration,internal,,APP-109
+RES-1095,Data Warehouse user directory,dataset,confidential,,APP-109
+RES-1096,Data Warehouse audit log,dataset,confidential,,APP-109
+RES-1097,Data Warehouse templates,folder,public,,APP-109
+RES-1098,Data Warehouse attachments,folder,internal,,APP-109
+RES-1099,Board papers,folder,restricted,,APP-110
+RES-1100,Policies,folder,internal,,APP-110
+RES-1101,Contracts archive,folder,confidential,,APP-110
+RES-1102,Document Management reports,report,internal,,APP-110
+RES-1103,Document Management dashboards,report,internal,,APP-110
+RES-1104,Document Management attachments,folder,internal,,APP-110
+RES-1105,Document Management archive,folder,internal,,APP-110
+RES-1106,Document Management data export,dataset,confidential,,APP-110
+RES-1107,Document Management integration credentials,configuration,restricted,,APP-110
+RES-1108,Document Management help pages,folder,public,,APP-110
+RES-1109,Document Management records,dataset,internal,,APP-110
+RES-1110,Document Management workflows,configuration,internal,,APP-110
+RES-1111,Document Management templates,folder,public,,APP-110
+RES-1112,Payments service repository,repository,confidential,,APP-111
+RES-1113,Web storefront repository,repository,internal,,APP-111
+RES-1114,Infrastructure code repository,repository,confidential,,APP-111
+RES-1115,Code Repository dashboards,report,internal,,APP-111
+RES-1116,Code Repository integration credentials,configuration,restricted,,APP-111
+RES-1117,Code Repository templates,folder,public,,APP-111
+RES-1118,Code Repository archive,folder,internal,,APP-111
+RES-1119,Code Repository audit log,dataset,confidential,,APP-111
+RES-1120,Code Repository attachments,folder,internal,,APP-111
+RES-1121,Code Repository configuration,configuration,restricted,,APP-111
+RES-1122,Production environment (payments),environment,restricted,,APP-112
+RES-1123,Staging environment,environment,internal,,APP-112
+RES-1124,Build and Release Pipeline workflows,configuration,internal,,APP-112
+RES-1125,Build and Release Pipeline dashboards,report,internal,,APP-112
+RES-1126,Build and Release Pipeline templates,folder,public,,APP-112
+RES-1127,Build and Release Pipeline archive,folder,internal,,APP-112
+RES-1128,Build and Release Pipeline help pages,folder,public,,APP-112
+RES-1129,Build and Release Pipeline user directory,dataset,confidential,,APP-112
+RES-1130,Build and Release Pipeline records,dataset,internal,,APP-112
+RES-1131,Build and Release Pipeline integration credentials,configuration,restricted,,APP-112
+RES-1132,Build and Release Pipeline audit log,dataset,confidential,,APP-112
+RES-1133,Build and Release Pipeline data export,dataset,confidential,,APP-112
+RES-1134,Production cloud account,console,restricted,,APP-113
+RES-1135,Sandbox cloud account,console,internal,,APP-113
+RES-1136,Cloud Console help pages,folder,public,,APP-113
+RES-1137,Cloud Console dashboards,report,internal,,APP-113
+RES-1138,Cloud Console configuration,configuration,restricted,,APP-113
+RES-1139,Cloud Console workflows,configuration,internal,,APP-113
+RES-1140,Cloud Console templates,folder,public,,APP-113
+RES-1141,Cloud Console audit log,dataset,confidential,,APP-113
+RES-1142,Cloud Console user directory,dataset,confidential,,APP-113
+RES-1143,Cloud Console data export,dataset,confidential,,APP-113
+RES-1144,Cloud Console attachments,folder,internal,,APP-113
+RES-1145,Cloud Console archive,folder,internal,,APP-113
+RES-1146,Cloud Console records,dataset,internal,,APP-113
+RES-1147,Service Desk workflows,configuration,internal,,APP-114
+RES-1148,Service Desk templates,folder,public,,APP-114
+RES-1149,Service Desk audit log,dataset,confidential,,APP-114
+RES-1150,Service Desk records,dataset,internal,,APP-114
+RES-1151,Service Desk archive,folder,internal,,APP-114
+RES-1152,Service Desk configuration,configuration,restricted,,APP-114
+RES-1153,Service Desk user directory,dataset,confidential,,APP-114
+RES-1154,Service Desk data export,dataset,confidential,,APP-114
+RES-1155,Service Desk help pages,folder,public,,APP-114
+RES-1156,Service Desk dashboards,report,internal,,APP-114
+RES-1157,News pages,folder,public,,APP-115
+RES-1158,Team sites,folder,internal,,APP-115
+RES-1159,Intranet dashboards,report,internal,,APP-115
+RES-1160,Intranet templates,folder,public,,APP-115
+RES-1161,Intranet user directory,dataset,confidential,,APP-115
+RES-1162,Intranet reports,report,internal,,APP-115
+RES-1163,Intranet help pages,folder,public,,APP-115
+RES-1164,Intranet workflows,configuration,internal,,APP-115
+RES-1165,Intranet configuration,configuration,restricted,,APP-115
+RES-1166,Intranet integration credentials,configuration,restricted,,APP-115
+RES-1167,Mailboxes,mailbox,internal,,APP-116
+RES-1168,Shared calendars,folder,internal,,APP-116
+RES-1169,Email and Calendar templates,folder,public,,APP-116
+RES-1170,Email and Calendar dashboards,report,internal,,APP-116
+RES-1171,Email and Calendar audit log,dataset,confidential,,APP-116
+RES-1172,Email and Calendar attachments,folder,internal,,APP-116
+RES-1173,Email and Calendar reports,report,internal,,APP-116
+RES-1174,Email and Calendar archive,folder,internal,,APP-116
+RES-1175,Email and Calendar user directory,dataset,confidential,,APP-116
+RES-1176,Email and Calendar records,dataset,internal,,APP-116
+RES-1177,Email and Calendar data export,dataset,confidential,,APP-116
+RES-1178,Email and Calendar workflows,configuration,internal,,APP-116
+RES-1179,Email and Calendar configuration,configuration,restricted,,APP-116
+RES-1180,Contract Management dashboards,report,internal,,APP-117
+RES-1181,Contract Management user directory,dataset,confidential,,APP-117
+RES-1182,Contract Management templates,folder,public,,APP-117
+RES-1183,Contract Management reports,report,internal,,APP-117
+RES-1184,Contract Management records,dataset,internal,,APP-117
+RES-1185,Contract Management attachments,folder,internal,,APP-117
+RES-1186,Contract Management workflows,configuration,internal,,APP-117
+RES-1187,Contract Management data export,dataset,confidential,,APP-117
+RES-1188,Contract Management audit log,dataset,confidential,,APP-117
+RES-1189,Contract Management help pages,folder,public,,APP-117
+RES-1190,Invoices,transaction,confidential,,APP-118
+RES-1191,Credit notes,transaction,confidential,,APP-118
+RES-1192,Billing reports,report,internal,,APP-118
+RES-1193,Billing templates,folder,public,,APP-118
+RES-1194,Billing integration credentials,configuration,restricted,,APP-118
+RES-1195,Billing configuration,configuration,restricted,,APP-118
+RES-1196,Billing user directory,dataset,confidential,,APP-118
+RES-1197,Billing archive,folder,internal,,APP-118
+RES-1198,Billing dashboards,report,internal,,APP-118
+RES-1199,Billing audit log,dataset,confidential,,APP-118
+RES-1200,Billing attachments,folder,internal,,APP-118
+RES-1201,Billing workflows,configuration,internal,,APP-118
+RES-1202,Inventory Management audit log,dataset,confidential,,APP-119
+RES-1203,Inventory Management attachments,folder,internal,,APP-119
+RES-1204,Inventory Management dashboards,report,internal,,APP-119
+RES-1205,Inventory Management configuration,configuration,restricted,,APP-119
+RES-1206,Inventory Management archive,folder,internal,,APP-119
+RES-1207,Inventory Management workflows,configuration,internal,,APP-119
+RES-1208,Inventory Management templates,folder,public,,APP-119
+RES-1209,Inventory Management help pages,folder,public,,APP-119
+RES-1210,Inventory Management records,dataset,internal,,APP-119
+RES-1211,Inventory Management user directory,dataset,confidential,,APP-119
+RES-1212,Inventory Management reports,report,internal,,APP-119
+RES-1213,Warehouse Management help pages,folder,public,,APP-120
+RES-1214,Warehouse Management archive,folder,internal,,APP-120
+RES-1215,Warehouse Management dashboards,report,internal,,APP-120
+RES-1216,Warehouse Management user directory,dataset,confidential,,APP-120
+RES-1217,Warehouse Management attachments,folder,internal,,APP-120
+RES-1218,Warehouse Management records,dataset,internal,,APP-120
+RES-1219,Warehouse Management audit log,dataset,confidential,,APP-120
+RES-1220,Warehouse Management data export,dataset,confidential,,APP-120
+RES-1221,Warehouse Management workflows,configuration,internal,,APP-120
+RES-1222,Warehouse Management integration credentials,configuration,restricted,,APP-120
+RES-1223,Warehouse Management templates,folder,public,,APP-120
+RES-1224,Transport Management records,dataset,internal,,APP-121
+RES-1225,Transport Management archive,folder,internal,,APP-121
+RES-1226,Transport Management audit log,dataset,confidential,,APP-121
+RES-1227,Transport Management reports,report,internal,,APP-121
+RES-1228,Transport Management data export,dataset,confidential,,APP-121
+RES-1229,Transport Management configuration,configuration,restricted,,APP-121
+RES-1230,Transport Management user directory,dataset,confidential,,APP-121
+RES-1231,Transport Management templates,folder,public,,APP-121
+RES-1232,Transport Management help pages,folder,public,,APP-121
+RES-1233,Transport Management attachments,folder,internal,,APP-121
+RES-1234,Transport Management workflows,configuration,internal,,APP-121
+RES-1235,Transport Management integration credentials,configuration,restricted,,APP-121
+RES-1236,Transport Management dashboards,report,internal,,APP-121
+RES-1237,Learning Management workflows,configuration,internal,,APP-122
+RES-1238,Learning Management reports,report,internal,,APP-122
+RES-1239,Learning Management help pages,folder,public,,APP-122
+RES-1240,Learning Management templates,folder,public,,APP-122
+RES-1241,Learning Management dashboards,report,internal,,APP-122
+RES-1242,Learning Management integration credentials,configuration,restricted,,APP-122
+RES-1243,Learning Management attachments,folder,internal,,APP-122
+RES-1244,Learning Management configuration,configuration,restricted,,APP-122
+RES-1245,Learning Management archive,folder,internal,,APP-122
+RES-1246,Learning Management records,dataset,internal,,APP-122
+RES-1247,Recruitment dashboards,report,internal,,APP-123
+RES-1248,Recruitment reports,report,internal,,APP-123
+RES-1249,Recruitment configuration,configuration,restricted,,APP-123
+RES-1250,Recruitment audit log,dataset,confidential,,APP-123
+RES-1251,Recruitment templates,folder,public,,APP-123
+RES-1252,Recruitment records,dataset,internal,,APP-123
+RES-1253,Recruitment help pages,folder,public,,APP-123
+RES-1254,Recruitment integration credentials,configuration,restricted,,APP-123
+RES-1255,Recruitment user directory,dataset,confidential,,APP-123
+RES-1256,Recruitment workflows,configuration,internal,,APP-123
+RES-1257,Recruitment archive,folder,internal,,APP-123
+RES-1258,Recruitment attachments,folder,internal,,APP-123
+RES-1259,Performance Reviews attachments,folder,internal,,APP-124
+RES-1260,Performance Reviews templates,folder,public,,APP-124
+RES-1261,Performance Reviews dashboards,report,internal,,APP-124
+RES-1262,Performance Reviews reports,report,internal,,APP-124
+RES-1263,Performance Reviews audit log,dataset,confidential,,APP-124
+RES-1264,Performance Reviews workflows,configuration,internal,,APP-124
+RES-1265,Performance Reviews archive,folder,internal,,APP-124
+RES-1266,Performance Reviews records,dataset,internal,,APP-124
+RES-1267,Performance Reviews user directory,dataset,confidential,,APP-124
+RES-1268,Performance Reviews integration credentials,configuration,restricted,,APP-124
+RES-1269,Performance Reviews configuration,configuration,restricted,,APP-124
+RES-1270,Customer Support Portal workflows,configuration,internal,,APP-125
+RES-1271,Customer Support Portal configuration,configuration,restricted,,APP-125
+RES-1272,Customer Support Portal archive,folder,internal,,APP-125
+RES-1273,Customer Support Portal templates,folder,public,,APP-125
+RES-1274,Customer Support Portal integration credentials,configuration,restricted,,APP-125
+RES-1275,Customer Support Portal attachments,folder,internal,,APP-125
+RES-1276,Customer Support Portal dashboards,report,internal,,APP-125
+RES-1277,Customer Support Portal user directory,dataset,confidential,,APP-125
+RES-1278,Customer Support Portal records,dataset,internal,,APP-125
+RES-1279,Customer Support Portal audit log,dataset,confidential,,APP-125
+RES-1280,Customer Support Portal reports,report,internal,,APP-125
+RES-1281,Customer Support Portal data export,dataset,confidential,,APP-125
+RES-1282,Customer Support Portal help pages,folder,public,,APP-125
+RES-1283,Product Catalogue data export,dataset,confidential,,APP-126
+RES-1284,Product Catalogue reports,report,internal,,APP-126
+RES-1285,Product Catalogue archive,folder,internal,,APP-126
+RES-1286,Product Catalogue records,dataset,internal,,APP-126
+RES-1287,Product Catalogue attachments,folder,internal,,APP-126
+RES-1288,Product Catalogue dashboards,report,internal,,APP-126
+RES-1289,Product Catalogue configuration,configuration,restricted,,APP-126
+RES-1290,Product Catalogue integration credentials,configuration,restricted,,APP-126
+RES-1291,Product Catalogue workflows,configuration,internal,,APP-126
+RES-1292,Product Catalogue audit log,dataset,confidential,,APP-126
+RES-1293,E-commerce Back Office configuration,configuration,restricted,,APP-127
+RES-1294,E-commerce Back Office archive,folder,internal,,APP-127
+RES-1295,E-commerce Back Office audit log,dataset,confidential,,APP-127
+RES-1296,E-commerce Back Office integration credentials,configuration,restricted,,APP-127
+RES-1297,E-commerce Back Office records,dataset,internal,,APP-127
+RES-1298,E-commerce Back Office templates,folder,public,,APP-127
+RES-1299,E-commerce Back Office workflows,configuration,internal,,APP-127
+RES-1300,E-commerce Back Office data export,dataset,confidential,,APP-127
+RES-1301,E-commerce Back Office user directory,dataset,confidential,,APP-127
+RES-1302,E-commerce Back Office help pages,folder,public,,APP-127
+RES-1303,E-commerce Back Office dashboards,report,internal,,APP-127
+RES-1304,Business Intelligence data export,dataset,confidential,,APP-128
+RES-1305,Business Intelligence records,dataset,internal,,APP-128
+RES-1306,Business Intelligence dashboards,report,internal,,APP-128
+RES-1307,Business Intelligence user directory,dataset,confidential,,APP-128
+RES-1308,Business Intelligence help pages,folder,public,,APP-128
+RES-1309,Business Intelligence archive,folder,internal,,APP-128
+RES-1310,Business Intelligence attachments,folder,internal,,APP-128
+RES-1311,Business Intelligence audit log,dataset,confidential,,APP-128
+RES-1312,Business Intelligence integration credentials,configuration,restricted,,APP-128
+RES-1313,Business Intelligence templates,folder,public,,APP-128
+RES-1314,Business Intelligence reports,report,internal,,APP-128
+RES-1315,Risk Register dashboards,report,internal,,APP-129
+RES-1316,Risk Register workflows,configuration,internal,,APP-129
+RES-1317,Risk Register user directory,dataset,confidential,,APP-129
+RES-1318,Risk Register records,dataset,internal,,APP-129
+RES-1319,Risk Register reports,report,internal,,APP-129
+RES-1320,Risk Register templates,folder,public,,APP-129
+RES-1321,Risk Register data export,dataset,confidential,,APP-129
+RES-1322,Risk Register integration credentials,configuration,restricted,,APP-129
+RES-1323,Risk Register archive,folder,internal,,APP-129
+RES-1324,Risk Register attachments,folder,internal,,APP-129
+RES-1325,Risk Register help pages,folder,public,,APP-129
+RES-1326,Risk Register audit log,dataset,confidential,,APP-129
+RES-1327,Risk Register configuration,configuration,restricted,,APP-129
+RES-1328,Audit Management help pages,folder,public,,APP-130
+RES-1329,Audit Management configuration,configuration,restricted,,APP-130
+RES-1330,Audit Management records,dataset,internal,,APP-130
+RES-1331,Audit Management integration credentials,configuration,restricted,,APP-130
+RES-1332,Audit Management data export,dataset,confidential,,APP-130
+RES-1333,Audit Management workflows,configuration,internal,,APP-130
+RES-1334,Audit Management attachments,folder,internal,,APP-130
+RES-1335,Audit Management templates,folder,public,,APP-130
+RES-1336,Audit Management dashboards,report,internal,,APP-130
+RES-1337,Audit Management archive,folder,internal,,APP-130
+RES-1338,Audit Management reports,report,internal,,APP-130
+RES-1339,Audit Management user directory,dataset,confidential,,APP-130
+RES-1340,Legal Case Management attachments,folder,internal,,APP-131
+RES-1341,Legal Case Management records,dataset,internal,,APP-131
+RES-1342,Legal Case Management reports,report,internal,,APP-131
+RES-1343,Legal Case Management configuration,configuration,restricted,,APP-131
+RES-1344,Legal Case Management audit log,dataset,confidential,,APP-131
+RES-1345,Legal Case Management integration credentials,configuration,restricted,,APP-131
+RES-1346,Legal Case Management user directory,dataset,confidential,,APP-131
+RES-1347,Legal Case Management dashboards,report,internal,,APP-131
+RES-1348,Legal Case Management workflows,configuration,internal,,APP-131
+RES-1349,Legal Case Management templates,folder,public,,APP-131
+RES-1350,Facilities Booking workflows,configuration,internal,,APP-132
+RES-1351,Facilities Booking user directory,dataset,confidential,,APP-132
+RES-1352,Facilities Booking templates,folder,public,,APP-132
+RES-1353,Facilities Booking dashboards,report,internal,,APP-132
+RES-1354,Facilities Booking configuration,configuration,restricted,,APP-132
+RES-1355,Facilities Booking attachments,folder,internal,,APP-132
+RES-1356,Facilities Booking integration credentials,configuration,restricted,,APP-132
+RES-1357,Facilities Booking data export,dataset,confidential,,APP-132
+RES-1358,Facilities Booking help pages,folder,public,,APP-132
+RES-1359,Facilities Booking reports,report,internal,,APP-132
+RES-1360,Facilities Booking records,dataset,internal,,APP-132
+RES-1361,Facilities Booking audit log,dataset,confidential,,APP-132
+RES-1362,Facilities Booking archive,folder,internal,,APP-132
+RES-1363,Travel Booking archive,folder,internal,,APP-133
+RES-1364,Travel Booking audit log,dataset,confidential,,APP-133
+RES-1365,Travel Booking configuration,configuration,restricted,,APP-133
+RES-1366,Travel Booking dashboards,report,internal,,APP-133
+RES-1367,Travel Booking integration credentials,configuration,restricted,,APP-133
+RES-1368,Travel Booking user directory,dataset,confidential,,APP-133
+RES-1369,Travel Booking data export,dataset,confidential,,APP-133
+RES-1370,Travel Booking help pages,folder,public,,APP-133
+RES-1371,Travel Booking workflows,configuration,internal,,APP-133
+RES-1372,Travel Booking records,dataset,internal,,APP-133
+RES-1373,Travel Booking templates,folder,public,,APP-133
+RES-1374,Travel Booking reports,report,internal,,APP-133
+RES-1375,Asset Register audit log,dataset,confidential,,APP-134
+RES-1376,Asset Register user directory,dataset,confidential,,APP-134
+RES-1377,Asset Register archive,folder,internal,,APP-134
+RES-1378,Asset Register attachments,folder,internal,,APP-134
+RES-1379,Asset Register integration credentials,configuration,restricted,,APP-134
+RES-1380,Asset Register templates,folder,public,,APP-134
+RES-1381,Asset Register help pages,folder,public,,APP-134
+RES-1382,Asset Register dashboards,report,internal,,APP-134
+RES-1383,Asset Register records,dataset,internal,,APP-134
+RES-1384,Asset Register configuration,configuration,restricted,,APP-134
+RES-1385,Access certifications,dataset,confidential,,APP-135
+RES-1386,Identity Governance attachments,folder,internal,,APP-135
+RES-1387,Identity Governance dashboards,report,internal,,APP-135
+RES-1388,Identity Governance templates,folder,public,,APP-135
+RES-1389,Identity Governance data export,dataset,confidential,,APP-135
+RES-1390,Identity Governance archive,folder,internal,,APP-135
+RES-1391,Identity Governance help pages,folder,public,,APP-135
+RES-1392,Identity Governance reports,report,internal,,APP-135
+RES-1393,Identity Governance integration credentials,configuration,restricted,,APP-135
+RES-1394,Identity Governance configuration,configuration,restricted,,APP-135
+RES-1395,Identity Governance records,dataset,internal,,APP-135
+RES-1396,Identity Governance user directory,dataset,confidential,,APP-135
+RES-1397,Shared admin credentials,configuration,restricted,,APP-136
+RES-1398,Privileged Access Vault workflows,configuration,internal,,APP-136
+RES-1399,Privileged Access Vault user directory,dataset,confidential,,APP-136
+RES-1400,Privileged Access Vault help pages,folder,public,,APP-136
+RES-1401,Privileged Access Vault archive,folder,internal,,APP-136
+RES-1402,Privileged Access Vault dashboards,report,internal,,APP-136
+RES-1403,Privileged Access Vault data export,dataset,confidential,,APP-136
+RES-1404,Privileged Access Vault audit log,dataset,confidential,,APP-136
+RES-1405,Privileged Access Vault attachments,folder,internal,,APP-136
+RES-1406,Privileged Access Vault configuration,configuration,restricted,,APP-136
+RES-1407,Endpoint Management integration credentials,configuration,restricted,,APP-137
+RES-1408,Endpoint Management workflows,configuration,internal,,APP-137
+RES-1409,Endpoint Management help pages,folder,public,,APP-137
+RES-1410,Endpoint Management reports,report,internal,,APP-137
+RES-1411,Endpoint Management attachments,folder,internal,,APP-137
+RES-1412,Endpoint Management records,dataset,internal,,APP-137
+RES-1413,Endpoint Management user directory,dataset,confidential,,APP-137
+RES-1414,Endpoint Management templates,folder,public,,APP-137
+RES-1415,Endpoint Management audit log,dataset,confidential,,APP-137
+RES-1416,Endpoint Management data export,dataset,confidential,,APP-137
+RES-1417,Security logs,dataset,confidential,,APP-138
+RES-1418,Log Analytics workflows,configuration,internal,,APP-138
+RES-1419,Log Analytics reports,report,internal,,APP-138
+RES-1420,Log Analytics records,dataset,internal,,APP-138
+RES-1421,Log Analytics data export,dataset,confidential,,APP-138
+RES-1422,Log Analytics templates,folder,public,,APP-138
+RES-1423,Log Analytics dashboards,report,internal,,APP-138
+RES-1424,Log Analytics archive,folder,internal,,APP-138
+RES-1425,Log Analytics configuration,configuration,restricted,,APP-138
+RES-1426,Log Analytics help pages,folder,public,,APP-138
+RES-1427,Log Analytics integration credentials,configuration,restricted,,APP-138
+RES-1428,Log Analytics user directory,dataset,confidential,,APP-138
+RES-1429,Log Analytics attachments,folder,internal,,APP-138
+RES-1430,Network Management archive,folder,internal,,APP-139
+RES-1431,Network Management user directory,dataset,confidential,,APP-139
+RES-1432,Network Management attachments,folder,internal,,APP-139
+RES-1433,Network Management configuration,configuration,restricted,,APP-139
+RES-1434,Network Management records,dataset,internal,,APP-139
+RES-1435,Network Management integration credentials,configuration,restricted,,APP-139
+RES-1436,Network Management help pages,folder,public,,APP-139
+RES-1437,Network Management dashboards,report,internal,,APP-139
+RES-1438,Network Management workflows,configuration,internal,,APP-139
+RES-1439,Network Management data export,dataset,confidential,,APP-139
+RES-1440,Network Management reports,report,internal,,APP-139
+RES-1441,Network Management templates,folder,public,,APP-139
+RES-1442,Bank statements,dataset,confidential,,APP-140
+RES-1443,Banking Portal attachments,folder,internal,,APP-140
+RES-1444,Banking Portal user directory,dataset,confidential,,APP-140
+RES-1445,Banking Portal records,dataset,internal,,APP-140
+RES-1446,Banking Portal audit log,dataset,confidential,,APP-140
+RES-1447,Banking Portal integration credentials,configuration,restricted,,APP-140
+RES-1448,Banking Portal configuration,configuration,restricted,,APP-140
+RES-1449,Banking Portal archive,folder,internal,,APP-140
+RES-1450,Banking Portal data export,dataset,confidential,,APP-140
+RES-1451,Banking Portal reports,report,internal,,APP-140
+RES-1452,Banking Portal dashboards,report,internal,,APP-140
+RES-1453,Finance ERP audit log,dataset,confidential,,APP-101
+RES-1454,Finance ERP user directory,dataset,confidential,,APP-101
+RES-1455,Finance ERP data export,dataset,confidential,,APP-101
+RES-1456,Finance ERP reports,report,internal,,APP-101
+RES-1457,Finance ERP dashboards,report,internal,,APP-101
+RES-1458,Finance ERP records,dataset,internal,,APP-101
+RES-1459,Payroll audit log,dataset,confidential,,APP-102
+RES-1460,Payroll user directory,dataset,confidential,,APP-102
+RES-1461,Payroll data export,dataset,confidential,,APP-102
+RES-1462,Payroll reports,report,internal,,APP-102
+RES-1463,Payroll dashboards,report,internal,,APP-102
+RES-1464,Payroll records,dataset,internal,,APP-102
+RES-1465,Treasury Workstation audit log,dataset,confidential,,APP-103
+RES-1466,Treasury Workstation user directory,dataset,confidential,,APP-103
+RES-1467,Treasury Workstation data export,dataset,confidential,,APP-103
+RES-1468,Treasury Workstation reports,report,internal,,APP-103
+RES-1469,Treasury Workstation dashboards,report,internal,,APP-103
+RES-1470,Treasury Workstation records,dataset,internal,,APP-103

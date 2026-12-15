@@ -1,0 +1,382 @@
+groupId,displayName,source
+217c04d5-3733-4ddd-94a1-440d4463b0dd,AP Approvers DE01,application
+1c836260-32ca-4f2b-859a-b3ca8a3fade9,AP Approvers FR01,application
+879a2135-71a5-4275-a18e-b887b582b6d4,AP Approvers GB01,application
+8fcda7d0-8508-4495-a7fb-b27d75c27dbb,AP Approvers US01,application
+d75cf505-dfd3-4915-bbe6-5ab5337db16d,AP Clerks DE01,application
+320118de-ee89-443c-97ea-e8bcc3817153,AP Clerks FR01,application
+c317738b-e04b-4e90-acde-18ed585e10c6,AP Clerks GB01,application
+8c203f38-8d48-4c33-8f18-31f42a99122a,AP Clerks US01,application
+cf6436cd-215a-4626-a766-4da491961f99,Accounts Payable,corporate-directory
+10787740-ce50-44dc-8e10-05250449a238,Accounts Payable DE,corporate-directory
+38a91c57-1382-47be-93b8-32bed6d0d419,Accounts Payable FR,corporate-directory
+9800cdc1-87ed-48aa-ac40-0375559adc18,Accounts Payable GB,corporate-directory
+a002460d-1d1e-47ed-9f44-f04ae5cd4590,Accounts Payable US,corporate-directory
+a84dac86-84af-4281-8fc8-d1ec9e1bcb23,All staff,corporate-directory
+2c3977e6-8c6a-4d09-b59f-5d20450d4549,Asset Register Admins,cloud-idp
+216cd725-3561-460e-8ebb-b200b456f8d3,Asset Register Contributors,cloud-idp
+7dbb7add-92f4-49e9-b120-77c69a007ff5,Asset Register Users,cloud-idp
+5af8ec12-21d1-427d-bfc0-c7cb08badc1a,Audit Management Admins,cloud-idp
+3d55ef22-17fb-4df8-bdaf-c09d7df20cee,Audit Management Contributors,cloud-idp
+0ddd1b44-7545-49e5-83c2-dddb6417a529,Audit Management Users,cloud-idp
+f9a906fe-5904-4ce3-ae06-f52a961b1652,Banking Portal Admins,cloud-idp
+3f74f02a-f90b-4d81-8d6e-a4db844ecfa3,Banking Portal Contributors,cloud-idp
+bdd9eb98-4c04-45dc-8d81-320f8efcb346,Banking Portal Users,cloud-idp
+85f775fc-38e4-4323-a3ad-506a5f37990a,Billing Admins,application
+c12cd422-a1d3-45a2-9628-e18f8485fd31,Billing Contributors,application
+b31347b0-4281-4597-b757-b2861072e2c1,Billing Users,application
+d78bce36-c8a4-4042-81f5-2daca5b9fd98,Build and Release Pipeline Admins,cloud-idp
+d833732c-4f21-4629-a1a0-4d5bf4938ebd,Build and Release Pipeline Contributors,cloud-idp
+f9ed54ae-c7d6-49a4-ba47-4b311e213eae,Build and Release Pipeline Users,cloud-idp
+6661f0c3-ea0d-4660-8f4c-8e7ad31dda18,Business Applications,corporate-directory
+121be2ec-e4ef-4659-8b69-00dcf1a6f60b,Business Applications APAC,corporate-directory
+536fb692-b80a-4b3c-9e4a-8bb01a61330f,Business Applications EU,corporate-directory
+391303a1-2e5f-4ecf-a91e-e1f0ac90a0d5,Business Applications UK,corporate-directory
+153d73a4-39d5-424e-b6a5-1f7acf726be3,Business Applications US,corporate-directory
+e7a13d0a-63ed-434b-b601-f11560d23108,Business Intelligence Admins,cloud-idp
+46cdae1e-56d8-4e4a-996a-7dc818db6151,Business Intelligence Contributors,cloud-idp
+bcb6def4-7f1a-4e55-b52b-6448fc937d1b,Business Intelligence Users,cloud-idp
+396cfcd0-cf3f-43da-8d87-77e1f3338bd9,CRM Power Users,cloud-idp
+dd5a9efe-e9d2-470e-92cf-40861760dd3a,CRM Reporting,cloud-idp
+367a05e6-5886-47a6-8e8b-e10dbf1d084f,Cash Forecasting,corporate-directory
+758c8c62-a0c6-4552-92e7-8396b024fba1,Cash Management,corporate-directory
+5d64e167-2068-4447-9770-fb473c83a37f,Cash Management Contractors,corporate-directory
+d3186fab-5d74-4ffe-9d84-a8bf2563356d,Cloud Console Admins,cloud-idp
+eb245003-aaa8-496d-91cd-84a21e3c1fe4,Cloud Console Contributors,cloud-idp
+798e9b04-91b3-4c4d-92f6-d7991ec8f36a,Cloud Console Users,cloud-idp
+add2d93b-7da0-4152-844f-af3b8dbca308,Code Repository Admins,cloud-idp
+e519ab5a-fbe8-4c70-acb7-583540f66bcc,Code Repository Contributors,cloud-idp
+ab70c9b0-1e1d-4520-ac2f-932a9aa4b51c,Code Repository Users,cloud-idp
+a05f53b5-a4f3-4253-8221-c84ff9acd59a,Communications,corporate-directory
+8d89c392-789b-434c-9c1f-f3606a58a111,Communications APAC,corporate-directory
+ff6fe36f-0357-4d2b-983b-000f028229b4,Communications EU,corporate-directory
+191cdf99-16f4-40c4-b9ef-9171f110b5c3,Communications UK,corporate-directory
+d637c115-e30f-4cfb-a9e7-7add458fa210,Communications US,corporate-directory
+66cd2c45-e105-4908-addc-66a6f48d52f6,Contract Management Admins,cloud-idp
+0e9f1fa3-2f80-4971-937b-ffb455fa3fb2,Contract Management Contributors,cloud-idp
+8cb676a1-ec93-4b8f-a986-4f773b075327,Contract Management Users,cloud-idp
+90ec0503-f134-482e-91c2-d7f822857ac9,Contractors,corporate-directory
+e88abb2c-4f7f-403e-9f87-c20db7ebb6a4,Corporate apps,corporate-directory
+e0809758-3e1e-406a-812a-0afc1c7b5cf1,Customer CRM Admins,cloud-idp
+a380ded6-ed0e-4659-8409-0475391741f4,Customer CRM Contributors,cloud-idp
+beeeb4ac-ff2c-4111-84d6-8e4d112b5503,Customer CRM Users,cloud-idp
+3afb4f8b-95e6-4d7e-86e0-09c50476a9f7,Customer Service,corporate-directory
+fc6b3b81-0e2b-4783-aa44-90cda89881c3,Customer Service APAC,corporate-directory
+37738a6f-4035-48cb-9786-7e095af15fe1,Customer Service EU,corporate-directory
+03f38fca-1cc8-495c-ab28-c776228e76a7,Customer Service UK,corporate-directory
+81f4eda9-cdaf-4b97-8004-dcc52b2f1f09,Customer Service US,corporate-directory
+c5f48619-5767-4694-8cfc-1748b5fe7045,Customer Success,corporate-directory
+735335e6-229b-41aa-a236-be8f403de895,Customer Success APAC,corporate-directory
+7ed8ddf1-0693-4eb7-bc2d-353c696d2d2d,Customer Success EU,corporate-directory
+4c3499e7-cb9a-45ab-add1-570b49f8bfde,Customer Success UK,corporate-directory
+14f6b0d7-9bb4-48fa-8ad9-0cd10e9e242a,Customer Success US,corporate-directory
+7920c70e-def0-407b-a524-b2f2bc69ae59,Customer Support Portal Admins,cloud-idp
+b1bb81d0-1439-4ea2-812b-27080fb0c6a9,Customer Support Portal Contributors,cloud-idp
+52ce6181-07e8-4f63-a54b-a52b8b69e134,Customer Support Portal Users,cloud-idp
+ee570bba-4a24-4147-b588-a525661ed259,Data Platform,corporate-directory
+d06a0107-c81c-4471-8f5d-c965207049e3,Data Platform APAC,corporate-directory
+d2530f56-0d34-4034-835f-a95fc2b24dae,Data Platform Admins,cloud-idp
+166d17ed-e9ae-40ba-abac-1e0ca703c5db,Data Platform Admins (legacy),cloud-idp
+c563a9f4-9b85-498c-820a-3eb9e1f70a30,Data Platform EU,corporate-directory
+5b48d5c6-d6b2-4eef-8a4c-3d7ac540adb9,Data Platform Engineers,cloud-idp
+34289222-77ff-4418-b597-c8b96ac48ea5,Data Platform UK,corporate-directory
+f86436bd-d680-456d-a2dc-e436261bb491,Data Platform US,corporate-directory
+c799c794-1168-4c08-b0a7-50c137d46d23,Data Platform Users,cloud-idp
+95d7b0a6-9181-4f1e-b7db-61ac7eeae5cd,Data Warehouse Admins,cloud-idp
+b706ed05-83cd-4efc-9802-ff86aaa73f23,Data Warehouse Contributors,cloud-idp
+4c274acd-da43-480b-89cc-ca6431407a1b,Data Warehouse Users,cloud-idp
+c8052d35-c742-41cb-a29a-084c923abd5a,Database Operations,corporate-directory
+da4584c1-73a1-4869-b067-4ff9486c516e,Division - Corporate,corporate-directory
+b8864bc6-4fce-436a-a2aa-152e7b7e575c,Division - Finance,corporate-directory
+bb242b82-2855-41b0-a5a7-89fed943a319,Division - Operations,corporate-directory
+98b7a241-942b-48c8-b247-4ce65778c501,Division - People,corporate-directory
+a1321958-fd51-47dc-9175-1196f6904bc0,Division - Sales and Marketing,corporate-directory
+b7ada467-26d5-43dd-8f07-314b40df95cd,Division - Technology,corporate-directory
+c0937dba-c2ed-472e-9779-149bf9641e13,Document Management Admins,cloud-idp
+18d858ce-e822-4abf-82c4-3c65b3cdef60,Document Management Contributors,cloud-idp
+57f9ed0c-113e-47d2-bf75-9af47a6fc639,Document Management Users,cloud-idp
+4c9af489-1630-4eea-b158-8d2266f62ced,E-commerce Back Office Admins,cloud-idp
+910e461b-b46a-41fc-b3da-0bf75e4be696,E-commerce Back Office Contributors,cloud-idp
+34b144b0-5ab4-45a2-9439-b4ec30307126,E-commerce Back Office Users,cloud-idp
+91dbe574-f29c-4c69-bd5a-20e13ef61a4a,ERP Support,corporate-directory
+4ea8051a-35d3-4feb-8ad1-d86d2a0e3f47,Email and Calendar Admins,cloud-idp
+5ac7c55f-b7b4-46ed-80c7-66a0a98c3066,Email and Calendar Contributors,cloud-idp
+6b94a1fc-0055-4945-86e8-848e5f818b43,Email and Calendar Users,cloud-idp
+87ef7e6d-eddc-4f98-b8a4-c283f1b0dd13,Employee Relations,corporate-directory
+8dba376f-6e96-483e-b03f-78ad003439e7,Employee Relations APAC,corporate-directory
+789b1d3f-2937-487d-8e70-0d94077fc3e0,Employee Relations EU,corporate-directory
+39a5acc3-d534-4204-8142-40ec5fb559ab,Employee Relations UK,corporate-directory
+133fe271-a75b-4ba0-9aee-115b3df75aa0,Employee Relations US,corporate-directory
+8689a28e-474e-4563-8546-acdde62a1f42,Endpoint Management Admins,cloud-idp
+45bd4da2-f85c-424a-a197-ec3a225ece27,Endpoint Management Contributors,cloud-idp
+22a57b4d-08e5-48ef-9f79-47b14c8a1c66,Endpoint Management Users,cloud-idp
+53df4412-0533-4dd9-b1f0-8bb068b971c3,Executive Office,corporate-directory
+3b7eb254-6c69-49a1-86d6-4e8a98b8fe87,Executive Office APAC,corporate-directory
+0176790c-cbfa-46d9-ac67-3fb23f3d18af,Executive Office EU,corporate-directory
+7b67c351-8d57-4365-96eb-70aa22d56edc,Executive Office UK,corporate-directory
+73593797-6df2-4dbb-8ad6-7dcd2744fac1,Executive Office US,corporate-directory
+a2417acf-e31f-46b8-9637-0f51cc6c0d6a,Expense Management Admins,cloud-idp
+86853e03-3709-4dc5-a022-0df8e5017e36,Expense Management Contributors,cloud-idp
+b3b9ccbc-2224-43a2-998b-a748183f303a,Expense Management Users,cloud-idp
+ed4ef6bf-42dc-439a-a2c8-a18bf8129b96,Facilities,corporate-directory
+1a290c55-0d7a-4090-8e03-20c9ca060302,Facilities APAC,corporate-directory
+2b46d08a-d0da-43e4-851f-99bde2f6342b,Facilities Booking Admins,cloud-idp
+1bb19526-006f-45f9-bb3b-a569414c087e,Facilities Booking Contributors,cloud-idp
+a7daaf84-2ecd-4a83-a636-98756e626335,Facilities Booking Users,cloud-idp
+2db5c173-9a9e-4cbc-bc73-c20c673e161d,Facilities EU,corporate-directory
+49a0b02f-f54d-489c-b66f-bf73bfac123a,Facilities UK,corporate-directory
+b82f0582-d293-4052-b622-484fbd6d9000,Facilities US,corporate-directory
+ac0cd1f8-7f1b-4d72-b477-fcd3e251b117,Finance Controllers DE,corporate-directory
+6794c19c-f90c-40c5-bb1b-f459fd50b92c,Finance Controllers FR,corporate-directory
+dd451102-d758-43b7-8d37-92105764cba9,Finance Controllers GB,corporate-directory
+dd9abcc9-540d-4876-ad2e-a7125e3bafac,Finance Controllers US,corporate-directory
+ab468713-4219-481a-ac9d-fc3ae4ecf020,Finance ERP Admins,application
+d20a55af-9400-41e6-bef0-eaddbc5072b9,Finance ERP Contributors,application
+0da0b09e-2062-4570-8306-5ab678152e37,Finance ERP Users,application
+9797551e-644e-404c-afd8-48b3a6531aca,Finance Management DE,corporate-directory
+22d84e7e-7d6d-458f-99df-c09892f0740d,Finance Management FR,corporate-directory
+09a82b17-9d76-4f85-8563-7d82550a3f2c,Finance Management GB,corporate-directory
+f3d0272e-d398-42f7-be90-d6e7b3a04e2d,Finance Management US,corporate-directory
+5931a379-159b-4189-a770-48a5231f579f,Finance Projects US,corporate-directory
+4a8e4634-b3d7-48de-bc1c-003321d5d51f,Finance Shared Services DE,corporate-directory
+8f7f3a0b-dd79-46c8-a1ea-dba6ea68d25b,Finance Systems Admins,corporate-directory
+c28282b4-fe31-442b-9123-067251a186fb,Finance apps,corporate-directory
+97e8e741-fd09-4f59-b79e-0c1c792e869f,Financial Controlling,corporate-directory
+c20c6a99-fe3d-4d12-91d4-3e417999ab16,GL Accountants DE01,application
+418aa5de-2915-4e2c-b229-ffabfcf237f3,GL Accountants FR01,application
+8523437a-f185-490a-a68a-c223313bf3f2,GL Accountants GB01,application
+f2f55e75-5b50-4984-944b-d57b0710987d,GL Accountants US01,application
+478c82a8-c38b-4682-82fa-7c82e843ce4c,GL Controllers DE01,application
+b5d7713e-77fc-4ef3-bd4d-3272247eab55,GL Controllers FR01,application
+268cc006-ef98-408e-b97a-0630b1771fcd,GL Controllers GB01,application
+8612f931-e949-4dd7-b1ff-e355ec2993f6,GL Controllers US01,application
+ef141629-a5c0-4316-9cee-4a712a7cbef6,General Ledger,corporate-directory
+8576bc09-adcc-483b-852a-d089195fbbd3,General Ledger DE,corporate-directory
+02e4d0d8-aac6-435d-bad4-ab853a442442,General Ledger FR,corporate-directory
+885d2c10-c721-46a9-a0cd-68e3f9b0eb23,General Ledger GB,corporate-directory
+e6d5fe56-f4c1-445c-92fd-083871a8b9d8,General Ledger US,corporate-directory
+8f7baed0-9023-4013-b964-6d95a8779984,HR Core Admins,application
+4706691c-0973-4751-8cd9-da4e0ac08139,HR Core Contributors,application
+86e679de-c66a-4904-99c6-f4e604398029,HR Core Users,application
+36aaff6e-0c00-4d08-8492-f69e3ccf5391,HR Operations,corporate-directory
+ac22dfef-dc04-40b7-bb8e-f0dbd552c205,HR Operations APAC,corporate-directory
+15b6e6a0-a016-47d4-b979-863dd9ee7c0d,HR Operations EU,corporate-directory
+81294c71-8446-463b-bcd5-df5188c1d82a,HR Operations UK,corporate-directory
+5cb7dcbb-4fa5-4495-a559-910516702b9e,HR Operations US,corporate-directory
+1e6d6821-6e24-494b-a5dd-cca8593d557c,IT Operations,corporate-directory
+51b0b30f-16b6-4d51-9575-0bfbbe31ea29,Identity Governance Admins,cloud-idp
+85a0d35c-1ac6-44e2-b974-981b8e70a9a9,Identity Governance Contributors,cloud-idp
+a5960136-f8b2-4f59-9187-7a89737d6a27,Identity Governance Users,cloud-idp
+2599ca78-8709-40d2-8d90-7eb776284d79,Information Security,corporate-directory
+fff2829f-a5ae-45e9-966d-37ab9e67a8aa,Information Security APAC,corporate-directory
+7b7ff623-5cfe-4ba2-b830-2cca152102df,Information Security EU,corporate-directory
+252c7863-fd9f-4332-a5d8-716646edd7fd,Information Security UK,corporate-directory
+275a38db-9510-4d35-9930-18b183536ba3,Information Security US,corporate-directory
+3c94ceee-7c18-4ce5-97b6-c06f1dc97e69,Infrastructure Operations EU,corporate-directory
+e56e5e02-288e-4332-b937-8681f1d73668,Infrastructure Operations US,corporate-directory
+97494dd8-0bed-4ef7-b1a9-4cce2719ba79,Internal Audit,corporate-directory
+731e36f7-6efa-4ed5-a9d5-b9ac6ee1f0c7,Internal Audit APAC,corporate-directory
+6be072a5-1c58-47d8-9aca-61a7ba0c1720,Internal Audit EU,corporate-directory
+5e8acfcb-091f-4838-b75d-b3db4af694e9,Internal Audit UK,corporate-directory
+02788179-7185-47d1-a999-75a52c902f01,Internal Audit US,corporate-directory
+e05d0a76-1368-4df3-84c0-2a5f40f6c61f,Intranet Admins,cloud-idp
+2e6c8857-fa40-4cdf-89fc-b350412af6ae,Intranet Contributors,cloud-idp
+ad2e9cae-7f56-407e-9ffa-9e67845e3700,Intranet Users,cloud-idp
+55399eb3-5fe9-40e6-9bbf-7d260f60a694,Inventory Management Admins,cloud-idp
+267842ee-222e-4363-a348-3e3af5b8543a,Inventory Management Contributors,cloud-idp
+af8a5b2b-7b8b-47e6-a3c9-1fa035931db4,Inventory Management Users,cloud-idp
+cd4e8e8c-0011-42ef-a437-1333376e48f6,Learning Management Admins,cloud-idp
+0dc595c9-579e-425b-9c33-a97a585f343a,Learning Management Contributors,cloud-idp
+82a11fd4-4a88-4f5c-b17c-70dc5ca78ad2,Learning Management Users,cloud-idp
+fe972ae4-36f1-476f-87e5-f09f06e4f00e,Learning and Development,corporate-directory
+c1ea6832-df99-4e0d-a0d6-0bed63e24b84,Learning and Development APAC,corporate-directory
+a03a6798-ddf8-419c-8fdf-ccc504737ce3,Learning and Development EU,corporate-directory
+f4c949fc-5ccb-4b55-8076-e3fd0c78f6c3,Learning and Development UK,corporate-directory
+8096aa6c-c19c-4373-ad71-1572f418fa0e,Learning and Development US,corporate-directory
+c82efd25-63df-4737-b759-8a8b6b6b311a,Legal,corporate-directory
+03879f7f-a5a2-420a-8f56-b309e22c5aaf,Legal APAC,corporate-directory
+387ae586-304c-4e96-aacd-e57858e1b769,Legal Case Management Admins,cloud-idp
+dadb9c24-f566-4316-ab13-71d03dae7949,Legal Case Management Contributors,cloud-idp
+aeb24a5f-dc7e-40d5-b3a2-4e1451f047db,Legal Case Management Users,cloud-idp
+66b85267-b2f9-4b9d-9d58-e38fb091dcfa,Legal EU,corporate-directory
+2dcafd12-b355-4d3d-93ac-5ee1b5aa038b,Legal UK,corporate-directory
+4116e173-55b6-482c-962c-fe7f4498b320,Legal US,corporate-directory
+d6386ebe-596d-4a43-b6b3-db7f19d8ae76,Log Analytics Admins,cloud-idp
+ccb705ae-f460-430f-89a6-f53ac6be4e0d,Log Analytics Contributors,cloud-idp
+9044d266-757a-4109-93ed-fdfcc772c3b7,Log Analytics Users,cloud-idp
+60b7a48b-33be-466f-8596-b6843fdcd608,Logistics,corporate-directory
+a8ebead6-24dc-4d10-b898-62f2851775d1,Logistics APAC,corporate-directory
+2166cac7-a70a-4f97-bbea-d723971ba9b7,Logistics EU,corporate-directory
+e8182df9-bc3a-4848-ac1a-8345ccbffc9e,Logistics UK,corporate-directory
+21ea7adb-1ad2-4b3f-beb6-5296f01369ed,Logistics US,corporate-directory
+4c6be21f-8ec2-4c58-8b66-34fd7a13efb9,Marketing,corporate-directory
+c0a98465-bc3e-4e5c-aed7-74f5bf92a683,Marketing APAC,corporate-directory
+41d46225-5ef3-49fd-8861-41a66ca5dda2,Marketing Automation Admins,cloud-idp
+346bc63e-a2ef-41d8-ba81-34247881c562,Marketing Automation Contributors,cloud-idp
+e3bc65c8-adc0-4ade-8171-bbd32b020560,Marketing Automation Users,cloud-idp
+f24ad512-049f-4d25-981f-7f9ad1f0647e,Marketing EU,corporate-directory
+7f4b3fa6-d816-4109-96c7-23c9f64dc67f,Marketing UK,corporate-directory
+9060b4c3-7daf-4fbe-9d3d-a4067ca4f29f,Marketing US,corporate-directory
+bdeab877-4cb1-480b-8d5a-4efa56f740f9,Mobile Engineering,corporate-directory
+f5a992cd-ab62-41e4-abf3-3f1680ead80c,Network Management Admins,cloud-idp
+f011ec34-1fb7-43b7-8982-649efd05daa0,Network Management Contributors,cloud-idp
+5a388436-d2c8-48a4-b485-eff159c533aa,Network Management Users,cloud-idp
+f4144e78-87e4-4abf-a087-e7c3a16bccf9,Network Operations,corporate-directory
+b5dab2f3-2b44-4f23-ac3d-30f219a0b616,Operations apps,corporate-directory
+9f12981c-13a5-47a5-bc5d-ffd1d519c6f8,Payment Release US,application
+2b943872-1e3d-429f-869d-5a97467291d6,Payments Approval,corporate-directory
+4c3d1e48-4468-460a-8bf2-3ed41a5d8faf,Payments Engineering,corporate-directory
+6d653eb5-6ce9-45db-b4c5-6fb4016a4d6c,Payroll Admins,application
+02783077-bf63-4bcc-8e1b-b38978cd614d,Payroll Contributors,application
+ea401c4a-67b9-4082-8bef-9ac921c5e0ee,Payroll DBAs,corporate-directory
+b9ffd1f9-4dea-4836-9cc4-3162fe48e022,Payroll Operations DE,corporate-directory
+f19231a4-4305-4663-9d37-73830eae2c9d,Payroll Operations FR,corporate-directory
+2e8c2e83-45f9-450d-b4f4-b4fd5dd45280,Payroll Operations GB,corporate-directory
+2231c3e6-7412-45c5-96b1-7f1ea2e59fd5,Payroll Operations US,corporate-directory
+79a939c6-9063-4780-a49f-6ecf93cea4ac,Payroll Processing,application
+498edb03-06aa-4dd1-8290-d03897585442,Payroll Services,corporate-directory
+9c4cb4ad-b9d6-4c56-a63c-63b30062c226,Payroll Users,application
+4608a107-ae8e-43ab-a3be-1fd2d0afbd89,Payroll migration 2019,corporate-directory
+58d0a9e5-ef88-42f4-a4f1-b197b27dc381,Payroll platform admins,application
+5dfbdc5b-2744-465c-8185-bff3cf1de6ae,People apps,corporate-directory
+4ec6ae5e-cfcb-42e9-8a9c-8d9f0d1f417e,Performance Reviews Admins,cloud-idp
+161dd76a-f6f9-4f90-8726-8c7e11ffd107,Performance Reviews Contributors,cloud-idp
+3e60bc26-176a-4532-a00e-bc6dec94e28f,Performance Reviews Users,cloud-idp
+dd8746f3-e1ad-4827-90e7-020ca54d69bd,Platform Engineering,corporate-directory
+1516277f-a345-43f0-9294-2bb84e7593c6,Privileged Access Vault Admins,cloud-idp
+d57ffde0-06dd-4899-9698-4d741e62598a,Privileged Access Vault Contributors,cloud-idp
+604effea-bb30-47d9-b268-40bbd8e5a4f5,Privileged Access Vault Users,cloud-idp
+0e6852cf-adb5-44c1-bf6f-a31def57ffe4,Procurement,corporate-directory
+392b032c-c789-4825-99d2-ff9cf32c5cc2,Procurement Data DE,corporate-directory
+7a35cb24-4e58-4a4d-a311-25a982ad9bfd,Procurement Data FR,corporate-directory
+734897b7-632c-47be-a5c2-afed928bc310,Procurement Data GB,corporate-directory
+99eb6ff9-0e4d-4776-81b7-2b4f3ae508ab,Procurement Data US,corporate-directory
+c11d3574-f4da-4d10-9185-d2d28abb744f,Procurement Operations GB,corporate-directory
+19ca25ba-b4d6-4b5a-9806-5b5704b6a8c8,Procurement Portal Admins,cloud-idp
+1efb4087-10a1-4f9f-b823-2f930941977c,Procurement Portal Contributors,cloud-idp
+b78edbbd-73ce-44e9-88b4-1eecd5c18088,Procurement Portal Users,cloud-idp
+312ddb99-f025-4958-adfa-35321a770fba,Product Catalogue Admins,cloud-idp
+8802d111-523f-485b-9f23-fb023ca7701a,Product Catalogue Contributors,cloud-idp
+d25936a3-d6df-4b5b-bab7-5f3216eeed1d,Product Catalogue Users,cloud-idp
+33540071-8a1d-488b-939b-a861bdb3ff7b,Project Atlas,corporate-directory
+a268b4f4-e343-4c67-ab48-ec6fdc099c89,Project Aurora,corporate-directory
+aa86fc67-4a6b-4773-bac4-28a3ccc35a59,Project Beacon,corporate-directory
+46d67e9d-b06b-4b04-95e9-91f19f513379,Project Boreal,corporate-directory
+da69235e-19f3-4985-87f5-46ae58410eea,Project Cedar,corporate-directory
+3ad99fe3-7c99-429d-b286-072ca94c5b17,Project Comet,corporate-directory
+74ad0689-6eb4-419c-8999-6652b4a441fb,Project Delta,corporate-directory
+516222b9-3f37-4528-975e-f9d256d8ce31,Project Dune,corporate-directory
+ba8a16ed-618c-4ab9-8d13-2429ebe796c8,Project Echo,corporate-directory
+f93b82b2-24f4-4b1c-a9bf-6189c6072896,Project Ember,corporate-directory
+ba6eb4ae-fde7-4f78-a47e-0c3184725ff6,Project Falcon,corporate-directory
+c9b3575a-aecc-4dc6-945d-0d8a6d3a650f,Project Fjord,corporate-directory
+e8bc5ede-fab8-4d2f-9353-34e0992a476f,Project Garnet,corporate-directory
+1b561c70-af6e-4d4b-bec1-f1cb312da76c,Project Glacier,corporate-directory
+2f57f194-9299-4a05-9a81-b614809884cf,Project Harbour,corporate-directory
+3501ce5e-0ee9-4918-ad7b-a00c165b82e5,Project Horizon,corporate-directory
+2f4350a9-5f3d-4ed3-8680-362ca6ea778f,Project Indigo,corporate-directory
+0590dba4-ac40-4509-be11-3ab3353e6e75,Project Iris,corporate-directory
+b6498b2b-dd38-437d-bda7-ff7650ee8c59,Project Jasper,corporate-directory
+d4016503-0f00-48f5-97c7-554aee740401,Project Juniper,corporate-directory
+2da911e6-3431-4711-b00e-f6038385bc9e,Project Kelp,corporate-directory
+e305bf95-b7b1-4f44-9aab-69e08d231c63,Project Kestrel,corporate-directory
+cb927a97-d609-42d8-9455-6565a9b70084,Project Lagoon,corporate-directory
+edc48b9c-e4ae-421c-8c11-94a662ff0a4d,Project Lumen,corporate-directory
+1e8b8562-eee4-48da-9345-8bfc1f8bcb76,Project Maple,corporate-directory
+271628e4-53d6-4894-bd63-0dc33491fc6e,Project Meridian,corporate-directory
+ce999e9e-8d57-4ad1-9a42-931521f64b51,Project Nimbus,corporate-directory
+7d125cc2-2621-4629-820c-dfc4f9aaed82,Project Nova,corporate-directory
+400d1fb2-118f-46dc-968a-6fa7ec3aa33c,Project Onyx,corporate-directory
+8d4535d3-bd06-4a13-b7f9-995662bad258,Project Orbit,corporate-directory
+7529ff91-90c7-415f-a8a8-b27226ac4a96,Project Pioneer,corporate-directory
+b6d2bdf0-1c6d-468f-b2d9-785ca45ab2e2,Project Prairie,corporate-directory
+7e53c087-1bf2-4e4d-a4d9-01fbed9ca816,Project Quartz,corporate-directory
+a10b4290-4053-4429-be14-4e0c1aa53d11,Project Quill,corporate-directory
+638eec12-2708-4aa2-a684-42b62d82ccb0,Project Raven,corporate-directory
+d2075c60-bf72-4939-9062-f2a1a607b8c8,Project Ridge,corporate-directory
+4ee62593-6180-4a68-ae25-8ec4d162110d,Project Sierra,corporate-directory
+ac4d4eb1-07e9-4c70-a92f-3dd85fb409ff,Project Summit,corporate-directory
+733295e0-e926-48db-bd2e-536753c2f950,Project Tidal,corporate-directory
+c2619196-62c0-4af6-a96a-9b93cd5221b8,Project Tundra,corporate-directory
+d2863775-4215-4942-9b41-e4e3d44f9789,Project Umber,corporate-directory
+1781af42-2cbd-4457-b341-caa1d46bd26b,Project Upland,corporate-directory
+75097d27-ebfc-472b-aaf4-b0abb7a3452c,Project Valley,corporate-directory
+651bebbd-502c-46f6-8269-fdeb536e2874,Project Vertex,corporate-directory
+512b6393-3a44-4dac-923e-89d00691daf6,Project Willow,corporate-directory
+07407fd7-5e2d-4290-9a7a-b1231484aaff,Project Wren,corporate-directory
+e67ec25f-9095-41f1-994c-fd6648200344,Project Xenon,corporate-directory
+0c05b9d8-7832-42b0-95ea-883563cf7588,Project Yarrow,corporate-directory
+bd0050ac-a3ab-4156-8e27-3ba7ab5898f9,Project Zenith,corporate-directory
+f620807c-205c-40e3-b3aa-a835b94ee887,Project Zephyr,corporate-directory
+3ed81883-b148-40aa-8bac-67f68d5f86c0,Recruitment Admins,cloud-idp
+53c011a5-f334-4421-aa49-959fd33f374e,Recruitment Contributors,cloud-idp
+02c5464f-bd16-448a-b94d-8f14bba24cbb,Recruitment Users,cloud-idp
+b381bdd8-8b79-4bae-b008-cff066490e6a,Release Managers,corporate-directory
+c1422120-d41d-4c82-b6f9-e8756a640bc9,Risk Register Admins,cloud-idp
+685fa67a-c261-46a5-805a-e1293982b88a,Risk Register Contributors,cloud-idp
+2c0b6061-3b56-48ab-8d81-c8fe4fc7038c,Risk Register Users,cloud-idp
+1d5ba9e8-b92b-4903-b575-5d4d4517bb8d,Risk and Compliance,corporate-directory
+9c7d4ba5-2021-43c9-a9a0-a245b30213b6,Risk and Compliance APAC,corporate-directory
+5217160e-3703-481d-8200-9a0d09f1d969,Risk and Compliance EU,corporate-directory
+3c6b7857-3c5f-46d4-bef9-89755f7551a1,Risk and Compliance UK,corporate-directory
+f33e1c50-a896-4550-8c03-b5013b5395e2,Risk and Compliance US,corporate-directory
+48527481-50a8-43d1-8733-3672601c408b,Sales Americas,corporate-directory
+3d35ef10-7e2c-4b79-bdb4-b07e29308121,Sales Americas APAC,corporate-directory
+ca43d058-f14e-47a3-ba6d-52ebb616606d,Sales Americas EU,corporate-directory
+1b88ac98-cd8f-44aa-a86d-e167fa1a9953,Sales Americas UK,corporate-directory
+879b928a-a902-4051-ab0f-bf89ed990048,Sales Americas US,corporate-directory
+8437f4a6-aa4a-49da-a1b6-3f634af97a99,Sales EMEA,corporate-directory
+4790afc0-5206-4539-98f9-2a313d387be4,Sales EMEA APAC,corporate-directory
+029f93ad-79ad-4502-96d0-7e31ae8064bf,Sales EMEA Distribution,corporate-directory
+c053daa7-5473-4e29-94bf-c2951cacbbdd,Sales EMEA EU,corporate-directory
+fc8c15fc-d408-4971-b8e9-b3fa0f49aca9,Sales EMEA UK,corporate-directory
+26532a57-bb87-43b4-9475-9121be66bec6,Sales EMEA US,corporate-directory
+0cc39776-5a5a-4089-bd8c-89757c238a12,Sales Global Distribution,corporate-directory
+6867671b-4686-4c15-92f2-e7cf5333bdab,Sales Operations,corporate-directory
+b638c151-4795-450f-b98e-37aa3a4eb789,Sales Operations APAC,corporate-directory
+76227261-91b3-437d-b672-69dd5e02a2b6,Sales Operations EU,corporate-directory
+e7142248-1b2d-45e9-9f63-63fd839de649,Sales Operations UK,corporate-directory
+77336bae-9f28-4175-adb9-3c359f0ab434,Sales Operations US,corporate-directory
+70f426f6-1e8b-477c-9d14-e66045df13c5,Sales and Marketing apps,corporate-directory
+27af1690-326f-4e74-8dbb-6592c7a9e391,Service Desk Admins,cloud-idp
+153f0a63-c602-44c4-9ec2-fa5c725576e0,Service Desk Contributors,cloud-idp
+6cfb061f-737d-407d-a632-ee8153f4beb0,Service Desk Users,cloud-idp
+fc7d5a24-5864-414f-b889-ce9b7ba15041,Software Engineering,corporate-directory
+a7de4d89-8b51-4007-9a99-85ad260bd09d,Storefront Engineering,corporate-directory
+3fc67d0f-9c32-451a-91ff-fba8d03ae7b4,Supply Planning,corporate-directory
+0b96d061-e4bf-46b8-84aa-c54fba10dc83,Supply Planning APAC,corporate-directory
+90a0e5b3-11e0-4ca1-b0e1-40cb39df907c,Supply Planning EU,corporate-directory
+82d3a3fc-30ad-4b38-b50c-5af16347c33b,Supply Planning UK,corporate-directory
+88128eb2-9e2a-4def-83ba-de8cefe921f1,Supply Planning US,corporate-directory
+288f2d23-6d27-460c-8042-28daeebe338d,Talent Acquisition,corporate-directory
+8ae45946-57c2-4e4b-818a-192197b84df5,Talent Acquisition APAC,corporate-directory
+e813d35b-877f-4a36-b64c-9e65c0378d28,Talent Acquisition EU,corporate-directory
+42e7d0ad-1056-4747-a345-bee1c267e3e9,Talent Acquisition UK,corporate-directory
+9ec393da-d81d-47f5-9d08-cf2d09f20ee0,Talent Acquisition US,corporate-directory
+b1017dd6-09f1-439f-8ca1-6fbc6866da0b,Technology apps,corporate-directory
+4a6e2630-a658-4534-b4ef-8c7f08228f0b,Transport Management Admins,cloud-idp
+6627147d-f313-4bd8-8e87-d65d2c3fe7bb,Transport Management Contributors,cloud-idp
+7c5cce88-78e8-4348-be31-060b14de7d4f,Transport Management Users,cloud-idp
+e9686a34-64d8-4413-a41c-1d53c7cf6956,Travel Booking Admins,cloud-idp
+c5a75b42-c7ba-4748-ae77-f915181fb68c,Travel Booking Contributors,cloud-idp
+45f295de-c44c-4754-a1a0-608b4a39236a,Travel Booking Users,cloud-idp
+da070092-e969-4172-b179-949c8fce1a30,Treasury,corporate-directory
+a260f5b6-8703-4f0a-a2b4-5760c4552323,Treasury Analytics,corporate-directory
+f142eda3-5a19-41a5-aacf-24b249e2bbed,Treasury Operations GB,corporate-directory
+aa0a1798-d5e5-43a3-b503-7a5ed9286d88,Treasury Operations US,corporate-directory
+9ea32cbd-95cc-47a0-8f8d-5a3ff9ad9406,Treasury Payments,application
+0b2c39bd-a148-4041-977d-9eb1666337bf,Treasury Workstation Admins,application
+c41a98da-ab32-4049-bcfe-f774195efdb6,Treasury Workstation Contributors,application
+e9ca524d-0a71-4338-838d-cf4374e93068,Treasury Workstation Users,application
+ac4468f3-89d2-4047-bb24-c152d782ad96,Vendor Master DE01,application
+ebd6fa7e-4e99-4a59-bb30-81ee322fcf5e,Vendor Master FR01,application
+3e7c820d-12dd-405c-9666-810e80445117,Vendor Master GB01,application
+8bf62a67-2db4-4d56-9d8a-19f69e957dc0,Vendor Master US01,application
+fdc67965-667d-4462-b9bd-6c60cc1b2990,Warehouse Management Admins,cloud-idp
+c8821302-547d-4876-ba4a-8611812595fa,Warehouse Management Contributors,cloud-idp
+213fa24e-f5dc-46b7-b8be-608cdd164ec7,Warehouse Management Users,cloud-idp
+d3c4b85b-f08a-4bad-94b2-1d7e007d17f4,Warehousing,corporate-directory
+c5f99eaa-1813-4813-8ea6-d59ffad42031,Warehousing APAC,corporate-directory
+a91e7266-6c77-4bdc-8581-8a7af0a14859,Warehousing EU,corporate-directory
+09196edc-3cd7-44b9-8d47-e85af6936d7c,Warehousing UK,corporate-directory
+ba31185e-40c5-4b04-a931-98126168700f,Warehousing US,corporate-directory
