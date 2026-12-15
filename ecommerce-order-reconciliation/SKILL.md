@@ -1,13 +1,13 @@
 ---
-name: commerce
+name: ecommerce-order-reconciliation
 description: Reference ontology and Cypher patterns for ecommerce order data - orders and lines, customers, delivery promises versus fulfilment events, adjustments and returns, payments and stock. Use to reconcile order totals, quantities and payments, find overdue or over-shipped lines, compare carriers, and spot return, refund and stock problems.
 metadata:
-  neo4j-card-title: Commerce Orders
-  neo4j-card-category: Commerce
+  neo4j-card-title: Ecommerce Order Reconciliation
+  neo4j-card-category: General
   neo4j-card-description: Connect orders, fulfilment, returns, payments and stock to reconcile what was sold, shipped, refunded and paid.
 ---
 
-# Commerce Orders
+# Ecommerce Order Reconciliation
 
 Use this skill for ecommerce, retail and marketplace operations teams who want to analyse order data as a connected graph: reconciling money and quantities, finding fulfilment backlogs, and tracing returns, refunds and exchanges.
 
@@ -23,8 +23,8 @@ The results are analytical leads for operations and finance staff to review, not
 
 When the user first opens this package, greet them with a short introduction in your own words — don't recite this file. Convey:
 
-- The core idea: an order is not one record but a web of promises and events. What the buyer was told to expect, what physically shipped, what was returned or refunded, and what money moved are separate facts that must agree, and a graph makes the disagreements visible.
-- The sample data is synthetic and deliberately seeds the problems the bundled queries look for, such as totals that do not add up, orders that never shipped, refunds that were never paid and a product with unusual defect returns.
+- The core idea: an order is a web of promises and events. What the buyer was told to expect, what shipped, what was returned or refunded, and what money moved are separate facts that must agree, and a graph makes the disagreements visible.
+- The sample data is synthetic and deliberately seeds the problems the bundled queries look for.
 - What you can help with: explaining the reference ontology, walking through the query patterns, importing the sample data or their own, and running Cypher once a database is connected.
 
 End with a clear next step, such as asking whether they'd like to explore the reference ontology or start importing data.
@@ -38,9 +38,6 @@ End with a clear next step, such as asking whether they'd like to explore the re
 - Money: `Payment`s (`PAID_BY`) are authorisations, captures, refunds and voids; an adjustment's money movement is `SETTLED_BY` a payment.
 - Stock: `InventoryPosition` is one variant at one `Location` (`STOCK_OF`, `HELD_AT`).
 - All money is an integer in the ISO 4217 minor unit; the sign carries direction, so negative means money going back to the buyer. The order total is fixed at checkout and later changes are adjustments, never edits. Order and line `status` are derived display values, not sources of truth.
-- The label is `ProductReturn`, not `Return`, to avoid the reserved word.
-- Every node, relationship and property the queries use is loaded by Import; no query creates anything.
-- The full reference ontology, with its import mappings, is in `ONTOLOGY.json`; runnable Cypher is in `QUERIES.cypher`.
 - Call it the reference ontology. Users may say "model", "graph model", "data model" or "ontology" — treat these as the same thing.
 - Treat its annotations as the authoritative meaning of each term — `description` above all, plus `aliases`, allowed values (`one_of`, `pattern`) and relationship counts. Quote them when explaining the reference ontology, rely on them when adapting queries to the user's own data (an alias often names the user's equivalent label), and never contradict them.
 
@@ -63,7 +60,6 @@ When the user's database differs from the reference ontology, map their labels o
 | File | Load when |
 | ---- | --------- |
 | `NOTICE.md` | The user asks where the reference ontology comes from or what attribution is required |
-| `LICENSE.md` | The user asks how the package is licensed (Apache License 2.0) |
 
 ## Operational Constraints
 

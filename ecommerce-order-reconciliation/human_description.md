@@ -1,4 +1,4 @@
-# Commerce Orders
+# Ecommerce Order Reconciliation
 
 Connect orders, fulfilment, returns, payments and stock so that what was sold, shipped, refunded and paid can be checked against each other.
 
@@ -120,7 +120,7 @@ All money is an integer in the ISO 4217 minor unit of the order currency, and th
 | `Adjustment` | `description` | STRING | Human-readable reason. |
 | `ProductReturn` | `id` | STRING | Unique identifier of the return. |
 | `ProductReturn` | `returnNumber` | STRING |  |
-| `ProductReturn` | `status` | STRING |  |
+| `ProductReturn` | `status` | STRING | Allowed values: requested, received, completed. |
 | `ProductReturn` | `outcome` | STRING | What the customer receives, for example refund or exchange. |
 | `ProductReturn` | `requestedAt` | ZONED DATETIME |  |
 | `ProductReturn` | `receivedAt` | ZONED DATETIME |  |

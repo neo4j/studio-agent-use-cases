@@ -52,7 +52,6 @@ Insurance
 Healthcare & Life Sciences
 Manufacturing & Supply Chain
 Cybersecurity
-Commerce
 General
 ```
 

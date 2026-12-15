@@ -445,7 +445,7 @@
       }
     },
     {
-      "skillId": "commerce",
+      "skillId": "ecommerce-order-reconciliation",
       "files": {
         "graph": "ONTOLOGY.json",
         "skill": [
@@ -469,8 +469,7 @@
           "human_description.md",
           "NOTICE.md",
           "QUERIES.cypher",
-          "TESTS.md",
-          "LICENSE.md"
+          "TESTS.md"
         ],
         "markdown": "SKILL.md"
       }

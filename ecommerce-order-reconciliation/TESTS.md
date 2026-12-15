@@ -1,4 +1,4 @@
-# Commerce Orders tests
+# Ecommerce Order Reconciliation tests
 
 The test oracle for the bundled sample data. The runtime never loads this file.
 
@@ -179,6 +179,6 @@ Exchange, `ord-0005` (#1005): 2 payments, 1 adjustment, 1 return, 0 settled adju
 
 **Invariant:** returns exactly the three variants seeded with less available stock than open demand; each has shortfall 1.
 
-**Expected:** 3 rows: SKU-017 (4 open, 3 available), SKU-012 (3 open, 2 available), SKU-021 (3 open, 2 available).
+**Expected:** 3 rows, each with shortfall 1, ordered by sku: SKU-012 (3 open, 2 available), SKU-017 (4 open, 3 available), SKU-021 (3 open, 2 available).
 
 **Sensitivity:** open demand includes orders that are recent and not yet late. Every other variant has far more available stock than open demand, so none appears.
