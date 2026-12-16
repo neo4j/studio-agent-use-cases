@@ -1,0 +1,632 @@
+id,orderId,sku,parentLineId,title,unitPrice,quantityOriginal,quantityTotal,quantityFulfilled,lineTotal,status
+line-00001,ord-0001,SKU-031,,Wool Socks L,2200,1,0,1,2200,removed
+line-00002,ord-0001,SKU-028,,Headlamp Mk4,5000,2,2,2,10000,fulfilled
+line-00003,ord-0002,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00004,ord-0002,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00005,ord-0002,SKU-018,,Daypack 24L Mk2,10100,2,2,2,20200,fulfilled
+line-00006,ord-0003,SKU-036,,Sleeping Bag Mk4,22500,2,1,2,45000,fulfilled
+line-00007,ord-0003,SKU-030,,Wool Socks M,2000,2,2,2,4000,fulfilled
+line-00008,ord-0004,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00009,ord-0005,SKU-019,,Daypack 24L Mk3,10300,1,0,1,10300,removed
+line-00010,ord-0006,SKU-013,,Insulated Bottle Mk1,3400,1,1,1,3400,fulfilled
+line-00011,ord-0006,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00012,ord-0006,SKU-027,,Headlamp Mk3,4800,3,3,3,14400,fulfilled
+line-00013,ord-0006,SKU-008,,Rain Shell Jacket XL,19500,2,2,2,39000,fulfilled
+line-00014,ord-0007,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00015,ord-0007,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00016,ord-0008,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00017,ord-0009,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00018,ord-0009,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00019,ord-0009,SKU-010,,Merino Base Layer M,8100,2,2,2,16200,fulfilled
+line-00020,ord-0010,SKU-038,,Trekking Poles Mk2,7100,1,0,1,7100,removed
+line-00021,ord-0011,SKU-006,,Rain Shell Jacket M,19100,1,1,1,19100,fulfilled
+line-00022,ord-0011,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00023,ord-0012,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00024,ord-0012,SKU-015,,Insulated Bottle Mk3,3800,2,2,2,7600,fulfilled
+line-00025,ord-0012,SKU-018,,Daypack 24L Mk2,10100,2,2,2,20200,fulfilled
+line-00026,ord-0012,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00027,ord-0013,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00028,ord-0013,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00029,ord-0013,SKU-004,,Trail Runner Shoe XL,13500,3,3,3,40500,fulfilled
+line-00030,ord-0013,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00031,ord-0014,SKU-013,,Insulated Bottle Mk1,3400,2,1,2,6800,fulfilled
+line-00032,ord-0014,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00033,ord-0014,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00034,ord-0015,SKU-026,,Headlamp Mk2,4600,2,2,2,9200,fulfilled
+line-00035,ord-0016,SKU-013,,Insulated Bottle Mk1,3400,1,1,1,3400,fulfilled
+line-00036,ord-0017,SKU-015,,Insulated Bottle Mk3,3800,1,1,1,3800,fulfilled
+line-00037,ord-0017,SKU-001,,Trail Runner Shoe S,12900,1,1,1,12900,fulfilled
+line-00038,ord-0018,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00039,ord-0018,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00040,ord-0019,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00041,ord-0020,SKU-027,,Headlamp Mk3,4800,2,2,2,9600,fulfilled
+line-00042,ord-0020,SKU-039,,Trekking Poles Mk3,7300,3,3,3,21900,fulfilled
+line-00043,ord-0020,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00044,ord-0020,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00045,ord-0021,SKU-004,,Trail Runner Shoe XL,13500,1,1,1,13500,fulfilled
+line-00046,ord-0021,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00047,ord-0022,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00048,ord-0022,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00049,ord-0023,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00050,ord-0024,SKU-003,,Trail Runner Shoe L,13300,1,0,1,13300,removed
+line-00051,ord-0024,SKU-008,,Rain Shell Jacket XL,19500,2,2,2,39000,fulfilled
+line-00052,ord-0024,SKU-001,,Trail Runner Shoe S,12900,2,2,2,25800,fulfilled
+line-00053,ord-0025,SKU-025,,Headlamp Mk1,4400,2,0,0,8800,removed
+line-00054,ord-0026,SKU-003,,Trail Runner Shoe L,13300,1,1,2,13300,fulfilled
+line-00055,ord-0026,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00056,ord-0026,SKU-001,,Trail Runner Shoe S,12900,2,2,2,25800,fulfilled
+line-00057,ord-0027,SKU-014,,Insulated Bottle Mk2,3600,1,0,1,3600,removed
+line-00058,ord-0028,SKU-001,,Trail Runner Shoe S,12900,1,1,1,12900,fulfilled
+line-00059,ord-0028,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00060,ord-0029,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00061,ord-0029,SKU-025,,Headlamp Mk1,4400,2,2,2,8800,fulfilled
+line-00062,ord-0029,SKU-029,,Wool Socks S,1800,1,1,1,1800,fulfilled
+line-00063,ord-0030,SKU-012,,Merino Base Layer XL,8500,2,2,2,17000,fulfilled
+line-00064,ord-0030,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00065,ord-0030,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00066,ord-0031,SKU-012,,Merino Base Layer XL,8500,2,2,0,17000,processing
+line-00067,ord-0031,SKU-040,,Trekking Poles Mk4,7500,1,1,0,7500,processing
+line-00068,ord-0032,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00069,ord-0033,SKU-021,,Camp Stove Mk1,5900,1,0,1,5900,removed
+line-00070,ord-0034,SKU-006,,Rain Shell Jacket M,19100,1,1,1,19100,fulfilled
+line-00071,ord-0035,SKU-001,,Trail Runner Shoe S,12900,1,0,1,12900,removed
+line-00072,ord-0035,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00073,ord-0035,SKU-004,,Trail Runner Shoe XL,13500,1,1,1,13500,fulfilled
+line-00074,ord-0036,SKU-003,,Trail Runner Shoe L,13300,1,0,1,13300,removed
+line-00075,ord-0037,SKU-007,,Rain Shell Jacket L,19300,3,3,3,57900,fulfilled
+line-00076,ord-0038,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00077,ord-0038,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00078,ord-0039,SKU-011,,Merino Base Layer L,8300,2,2,2,16600,fulfilled
+line-00079,ord-0039,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00080,ord-0040,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00081,ord-0041,SKU-033,,Sleeping Bag Mk1,21900,2,2,2,43800,fulfilled
+line-00082,ord-0042,SKU-016,,Insulated Bottle Mk4,4000,3,3,3,12000,fulfilled
+line-00083,ord-0042,SKU-014,,Insulated Bottle Mk2,3600,1,1,1,3600,fulfilled
+line-00084,ord-0042,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00085,ord-0043,SKU-037,,Trekking Poles Mk1,6900,2,2,2,13800,fulfilled
+line-00086,ord-0043,SKU-001,,Trail Runner Shoe S,12900,1,0,1,12900,removed
+line-00087,ord-0044,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00088,ord-0044,SKU-009,,Merino Base Layer S,7900,1,1,1,7900,fulfilled
+line-00089,ord-0044,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00090,ord-0045,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00091,ord-0046,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00092,ord-0046,SKU-013,,Insulated Bottle Mk1,3400,2,2,2,6800,fulfilled
+line-00093,ord-0047,SKU-007,,Rain Shell Jacket L,19300,1,0,1,19300,removed
+line-00094,ord-0048,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00095,ord-0049,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00096,ord-0049,SKU-010,,Merino Base Layer M,8100,2,2,2,16200,fulfilled
+line-00097,ord-0050,SKU-009,,Merino Base Layer S,7900,3,3,3,23700,fulfilled
+line-00098,ord-0050,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00099,ord-0051,SKU-038,,Trekking Poles Mk2,7100,3,2,3,21300,fulfilled
+line-00100,ord-0051,SKU-038,,Trekking Poles Mk2,7100,1,1,1,7100,fulfilled
+line-00101,ord-0052,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00102,ord-0053,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00103,ord-0054,SKU-016,,Insulated Bottle Mk4,4000,1,1,1,4000,fulfilled
+line-00104,ord-0054,SKU-023,,Camp Stove Mk3,6300,2,2,2,12600,fulfilled
+line-00105,ord-0054,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00106,ord-0054,SKU-030,,Wool Socks M,2000,3,3,3,6000,fulfilled
+line-00107,ord-0055,SKU-001,,Trail Runner Shoe S,12900,2,2,2,25800,fulfilled
+line-00108,ord-0055,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00109,ord-0055,SKU-038,,Trekking Poles Mk2,7100,1,1,1,7100,fulfilled
+line-00110,ord-0056,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00111,ord-0056,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00112,ord-0057,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00113,ord-0058,SKU-008,,Rain Shell Jacket XL,19500,3,3,3,58500,fulfilled
+line-00114,ord-0059,SKU-035,,Sleeping Bag Mk3,22300,2,2,2,44600,fulfilled
+line-00115,ord-0059,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00116,ord-0060,SKU-004,,Trail Runner Shoe XL,13500,2,1,2,27000,fulfilled
+line-00117,ord-0061,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00118,ord-0062,SKU-009,,Merino Base Layer S,7900,1,1,1,7900,fulfilled
+line-00119,ord-0062,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00120,ord-0062,SKU-014,,Insulated Bottle Mk2,3600,1,1,1,3600,fulfilled
+line-00121,ord-0063,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00122,ord-0063,SKU-018,,Daypack 24L Mk2,10100,1,1,1,10100,fulfilled
+line-00123,ord-0064,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00124,ord-0064,SKU-027,,Headlamp Mk3,4800,2,2,2,9600,fulfilled
+line-00125,ord-0065,SKU-020,,Daypack 24L Mk4,10500,1,0,1,10500,removed
+line-00126,ord-0065,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00127,ord-0065,SKU-015,,Insulated Bottle Mk3,3800,1,1,1,3800,fulfilled
+line-00128,ord-0066,SKU-040,,Trekking Poles Mk4,7500,3,3,3,22500,fulfilled
+line-00129,ord-0066,SKU-014,,Insulated Bottle Mk2,3600,1,0,1,3600,removed
+line-00130,ord-0067,SKU-031,,Wool Socks L,2200,2,2,2,4400,fulfilled
+line-00131,ord-0067,SKU-008,,Rain Shell Jacket XL,19500,1,1,1,19500,fulfilled
+line-00132,ord-0067,SKU-005,,Rain Shell Jacket S,18900,1,1,1,18900,fulfilled
+line-00133,ord-0068,SKU-016,,Insulated Bottle Mk4,4000,1,1,1,4000,fulfilled
+line-00134,ord-0069,SKU-005,,Rain Shell Jacket S,18900,1,1,1,18900,fulfilled
+line-00135,ord-0070,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00136,ord-0071,SKU-008,,Rain Shell Jacket XL,19500,1,1,1,19500,fulfilled
+line-00137,ord-0071,SKU-004,,Trail Runner Shoe XL,13500,2,2,2,27000,fulfilled
+line-00138,ord-0072,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00139,ord-0073,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00140,ord-0073,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00141,ord-0073,SKU-028,,Headlamp Mk4,5000,2,2,2,10000,fulfilled
+line-00142,ord-0074,SKU-015,,Insulated Bottle Mk3,3800,1,1,1,3800,fulfilled
+line-00143,ord-0075,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00144,ord-0075,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00145,ord-0076,SKU-014,,Insulated Bottle Mk2,3600,1,0,1,3600,removed
+line-00146,ord-0077,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00147,ord-0077,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00148,ord-0077,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00149,ord-0078,SKU-020,,Daypack 24L Mk4,10500,1,1,0,10500,processing
+line-00150,ord-0078,SKU-022,,Camp Stove Mk2,6100,1,1,0,6100,processing
+line-00151,ord-0079,SKU-004,,Trail Runner Shoe XL,13500,1,0,1,13500,removed
+line-00152,ord-0080,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00153,ord-0080,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00154,ord-0081,SKU-029,,Wool Socks S,1800,1,0,0,1800,removed
+line-00155,ord-0081,SKU-012,,Merino Base Layer XL,8500,2,0,0,17000,removed
+line-00156,ord-0081,SKU-033,,Sleeping Bag Mk1,21900,3,0,0,65700,removed
+line-00157,ord-0082,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00158,ord-0083,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00159,ord-0083,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00160,ord-0084,SKU-003,,Trail Runner Shoe L,13300,1,0,1,13300,removed
+line-00161,ord-0085,SKU-019,,Daypack 24L Mk3,10300,1,1,0,10300,processing
+line-00162,ord-0086,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00163,ord-0086,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00164,ord-0087,SKU-001,,Trail Runner Shoe S,12900,2,1,2,25800,fulfilled
+line-00165,ord-0088,SKU-014,,Insulated Bottle Mk2,3600,1,1,0,3600,processing
+line-00166,ord-0088,SKU-026,,Headlamp Mk2,4600,3,3,0,13800,processing
+line-00167,ord-0089,SKU-008,,Rain Shell Jacket XL,19500,1,1,1,19500,fulfilled
+line-00168,ord-0089,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00169,ord-0089,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00170,ord-0090,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00171,ord-0090,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00172,ord-0091,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00173,ord-0091,SKU-034,,Sleeping Bag Mk2,22100,1,1,1,22100,fulfilled
+line-00174,ord-0091,SKU-006,,Rain Shell Jacket M,19100,2,2,2,38200,fulfilled
+line-00175,ord-0091,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00176,ord-0092,SKU-031,,Wool Socks L,2200,1,0,1,2200,removed
+line-00177,ord-0092,SKU-025,,Headlamp Mk1,4400,2,2,2,8800,fulfilled
+line-00178,ord-0093,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00179,ord-0093,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00180,ord-0094,SKU-030,,Wool Socks M,2000,1,0,1,2000,removed
+line-00181,ord-0094,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00182,ord-0095,SKU-018,,Daypack 24L Mk2,10100,1,1,1,10100,fulfilled
+line-00183,ord-0096,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00184,ord-0097,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00185,ord-0097,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00186,ord-0097,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00187,ord-0098,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00188,ord-0099,SKU-003,,Trail Runner Shoe L,13300,3,3,3,39900,fulfilled
+line-00189,ord-0100,SKU-035,,Sleeping Bag Mk3,22300,2,2,2,44600,fulfilled
+line-00190,ord-0101,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00191,ord-0102,SKU-020,,Daypack 24L Mk4,10500,3,3,3,31500,fulfilled
+line-00192,ord-0103,SKU-027,,Headlamp Mk3,4800,2,2,2,9600,fulfilled
+line-00193,ord-0103,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00194,ord-0104,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00195,ord-0104,SKU-016,,Insulated Bottle Mk4,4000,1,1,1,4000,fulfilled
+line-00196,ord-0105,SKU-027,,Headlamp Mk3,4800,1,0,1,4800,removed
+line-00197,ord-0106,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00198,ord-0106,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00199,ord-0107,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00200,ord-0107,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00201,ord-0108,SKU-015,,Insulated Bottle Mk3,3800,1,1,1,3800,fulfilled
+line-00202,ord-0109,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00203,ord-0109,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00204,ord-0110,SKU-030,,Wool Socks M,2000,2,2,2,4000,fulfilled
+line-00205,ord-0110,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00206,ord-0111,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00207,ord-0112,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00208,ord-0112,SKU-040,,Trekking Poles Mk4,7500,2,2,2,15000,fulfilled
+line-00209,ord-0112,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00210,ord-0113,SKU-002,,Trail Runner Shoe M,13100,2,2,2,26200,fulfilled
+line-00211,ord-0114,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00212,ord-0115,SKU-008,,Rain Shell Jacket XL,19500,3,3,3,58500,fulfilled
+line-00213,ord-0115,SKU-027,,Headlamp Mk3,4800,2,2,2,9600,fulfilled
+line-00214,ord-0115,SKU-031,,Wool Socks L,2200,2,2,2,4400,fulfilled
+line-00215,ord-0115,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00216,ord-0116,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00217,ord-0117,SKU-029,,Wool Socks S,1800,1,0,1,1800,removed
+line-00218,ord-0117,SKU-008,,Rain Shell Jacket XL,19500,1,1,1,19500,fulfilled
+line-00219,ord-0118,SKU-024,,Camp Stove Mk4,6500,2,2,2,13000,fulfilled
+line-00220,ord-0118,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00221,ord-0118,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00222,ord-0119,SKU-022,,Camp Stove Mk2,6100,3,3,3,18300,fulfilled
+line-00223,ord-0120,SKU-010,,Merino Base Layer M,8100,1,0,0,8100,removed
+line-00224,ord-0120,SKU-015,,Insulated Bottle Mk3,3800,1,0,0,3800,removed
+line-00225,ord-0121,SKU-009,,Merino Base Layer S,7900,2,2,0,15800,processing
+line-00226,ord-0122,SKU-003,,Trail Runner Shoe L,13300,2,2,2,26600,fulfilled
+line-00227,ord-0123,SKU-004,,Trail Runner Shoe XL,13500,1,1,1,13500,fulfilled
+line-00228,ord-0123,SKU-036,,Sleeping Bag Mk4,22500,2,2,2,45000,fulfilled
+line-00229,ord-0123,SKU-012,,Merino Base Layer XL,8500,1,1,0,8500,processing
+line-00230,ord-0124,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00231,ord-0124,SKU-022,,Camp Stove Mk2,6100,2,2,2,12200,fulfilled
+line-00232,ord-0125,SKU-014,,Insulated Bottle Mk2,3600,1,0,1,3600,removed
+line-00233,ord-0125,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00234,ord-0125,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00235,ord-0125,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00236,ord-0126,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00237,ord-0127,SKU-019,,Daypack 24L Mk3,10300,1,1,1,10300,fulfilled
+line-00238,ord-0127,SKU-034,,Sleeping Bag Mk2,22100,1,1,1,22100,fulfilled
+line-00239,ord-0127,SKU-004,,Trail Runner Shoe XL,13500,2,2,2,27000,fulfilled
+line-00240,ord-0128,SKU-001,,Trail Runner Shoe S,12900,1,1,1,12900,fulfilled
+line-00241,ord-0129,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00242,ord-0129,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00243,ord-0130,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00244,ord-0131,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00245,ord-0131,SKU-006,,Rain Shell Jacket M,19100,1,1,1,19100,fulfilled
+line-00246,ord-0132,SKU-029,,Wool Socks S,1800,1,0,1,1800,removed
+line-00247,ord-0133,SKU-005,,Rain Shell Jacket S,18900,1,1,1,18900,fulfilled
+line-00248,ord-0134,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00249,ord-0134,SKU-004,,Trail Runner Shoe XL,13500,1,1,1,13500,fulfilled
+line-00250,ord-0134,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00251,ord-0134,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00252,ord-0135,SKU-005,,Rain Shell Jacket S,18900,1,1,0,18900,processing
+line-00253,ord-0136,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00254,ord-0137,SKU-025,,Headlamp Mk1,4400,1,1,1,4400,fulfilled
+line-00255,ord-0137,SKU-005,,Rain Shell Jacket S,18900,1,1,1,18900,fulfilled
+line-00256,ord-0138,SKU-003,,Trail Runner Shoe L,13300,2,2,2,26600,fulfilled
+line-00257,ord-0138,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00258,ord-0139,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00259,ord-0139,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00260,ord-0139,SKU-029,,Wool Socks S,1800,1,1,1,1800,fulfilled
+line-00261,ord-0139,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00262,ord-0140,SKU-004,,Trail Runner Shoe XL,13500,1,1,1,13500,fulfilled
+line-00263,ord-0140,SKU-023,,Camp Stove Mk3,6300,1,0,1,6300,removed
+line-00264,ord-0141,SKU-011,,Merino Base Layer L,8300,2,2,2,16600,fulfilled
+line-00265,ord-0141,SKU-001,,Trail Runner Shoe S,12900,1,1,1,12900,fulfilled
+line-00266,ord-0142,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00267,ord-0142,SKU-019,,Daypack 24L Mk3,10300,1,1,1,10300,fulfilled
+line-00268,ord-0143,SKU-021,,Camp Stove Mk1,5900,2,2,2,11800,fulfilled
+line-00269,ord-0144,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00270,ord-0145,SKU-032,,Wool Socks XL,2400,3,3,3,7200,fulfilled
+line-00271,ord-0145,SKU-003,,Trail Runner Shoe L,13300,3,3,3,39900,fulfilled
+line-00272,ord-0145,SKU-006,,Rain Shell Jacket M,19100,1,1,1,19100,fulfilled
+line-00273,ord-0146,SKU-036,,Sleeping Bag Mk4,22500,2,1,2,45000,fulfilled
+line-00274,ord-0146,SKU-037,,Trekking Poles Mk1,6900,3,3,3,20700,fulfilled
+line-00275,ord-0146,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00276,ord-0146,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00277,ord-0147,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00278,ord-0147,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00279,ord-0147,SKU-001,,Trail Runner Shoe S,12900,2,2,2,25800,fulfilled
+line-00280,ord-0147,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00281,ord-0148,SKU-031,,Wool Socks L,2200,2,1,2,4400,fulfilled
+line-00282,ord-0149,SKU-034,,Sleeping Bag Mk2,22100,1,1,1,22100,fulfilled
+line-00283,ord-0149,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00284,ord-0150,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00285,ord-0150,SKU-008,,Rain Shell Jacket XL,19500,1,1,1,19500,fulfilled
+line-00286,ord-0151,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00287,ord-0152,SKU-029,,Wool Socks S,1800,3,2,3,5400,fulfilled
+line-00288,ord-0153,SKU-039,,Trekking Poles Mk3,7300,3,3,3,21900,fulfilled
+line-00289,ord-0153,SKU-040,,Trekking Poles Mk4,7500,1,1,1,7500,fulfilled
+line-00290,ord-0154,SKU-025,,Headlamp Mk1,4400,1,1,1,4400,fulfilled
+line-00291,ord-0154,SKU-035,,Sleeping Bag Mk3,22300,2,1,2,44600,fulfilled
+line-00292,ord-0154,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00293,ord-0155,SKU-040,,Trekking Poles Mk4,7500,2,2,2,15000,fulfilled
+line-00294,ord-0156,SKU-014,,Insulated Bottle Mk2,3600,1,0,1,3600,removed
+line-00295,ord-0156,SKU-014,,Insulated Bottle Mk2,3600,2,2,2,7200,fulfilled
+line-00296,ord-0157,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00297,ord-0158,SKU-031,,Wool Socks L,2200,2,1,2,4400,fulfilled
+line-00298,ord-0159,SKU-011,,Merino Base Layer L,8300,1,0,1,8300,removed
+line-00299,ord-0160,SKU-024,,Camp Stove Mk4,6500,2,2,2,13000,fulfilled
+line-00300,ord-0160,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00301,ord-0160,SKU-028,,Headlamp Mk4,5000,3,3,3,15000,fulfilled
+line-00302,ord-0161,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00303,ord-0162,SKU-012,,Merino Base Layer XL,8500,1,0,1,8500,removed
+line-00304,ord-0162,SKU-010,,Merino Base Layer M,8100,2,2,2,16200,fulfilled
+line-00305,ord-0163,SKU-006,,Rain Shell Jacket M,19100,2,2,2,38200,fulfilled
+line-00306,ord-0163,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00307,ord-0164,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00308,ord-0165,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00309,ord-0165,SKU-018,,Daypack 24L Mk2,10100,1,1,1,10100,fulfilled
+line-00310,ord-0166,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00311,ord-0166,SKU-029,,Wool Socks S,1800,1,0,1,1800,removed
+line-00312,ord-0166,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00313,ord-0166,SKU-036,,Sleeping Bag Mk4,22500,2,2,2,45000,fulfilled
+line-00314,ord-0167,SKU-029,,Wool Socks S,1800,1,1,1,1800,fulfilled
+line-00315,ord-0167,SKU-021,,Camp Stove Mk1,5900,3,3,3,17700,fulfilled
+line-00316,ord-0167,SKU-029,,Wool Socks S,1800,1,0,1,1800,removed
+line-00317,ord-0167,SKU-016,,Insulated Bottle Mk4,4000,1,1,1,4000,fulfilled
+line-00318,ord-0168,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00319,ord-0168,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00320,ord-0168,SKU-009,,Merino Base Layer S,7900,1,1,1,7900,fulfilled
+line-00321,ord-0169,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00322,ord-0169,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00323,ord-0170,SKU-034,,Sleeping Bag Mk2,22100,1,0,1,22100,removed
+line-00324,ord-0171,SKU-034,,Sleeping Bag Mk2,22100,2,2,2,44200,fulfilled
+line-00325,ord-0171,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00326,ord-0171,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00327,ord-0171,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00328,ord-0172,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00329,ord-0172,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00330,ord-0173,SKU-019,,Daypack 24L Mk3,10300,1,1,1,10300,fulfilled
+line-00331,ord-0174,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00332,ord-0175,SKU-035,,Sleeping Bag Mk3,22300,1,0,1,22300,removed
+line-00333,ord-0176,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00334,ord-0176,SKU-034,,Sleeping Bag Mk2,22100,1,1,1,22100,fulfilled
+line-00335,ord-0177,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00336,ord-0178,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00337,ord-0179,SKU-014,,Insulated Bottle Mk2,3600,1,0,0,3600,removed
+line-00338,ord-0179,SKU-018,,Daypack 24L Mk2,10100,1,0,0,10100,removed
+line-00339,ord-0179,SKU-033,,Sleeping Bag Mk1,21900,1,0,0,21900,removed
+line-00340,ord-0180,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00341,ord-0180,SKU-034,,Sleeping Bag Mk2,22100,1,1,1,22100,fulfilled
+line-00342,ord-0181,SKU-005,,Rain Shell Jacket S,18900,1,1,1,18900,fulfilled
+line-00343,ord-0181,SKU-008,,Rain Shell Jacket XL,19500,3,3,3,58500,fulfilled
+line-00344,ord-0182,SKU-026,,Headlamp Mk2,4600,1,0,1,4600,removed
+line-00345,ord-0183,SKU-029,,Wool Socks S,1800,2,1,2,3600,fulfilled
+line-00346,ord-0184,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00347,ord-0185,SKU-009,,Merino Base Layer S,7900,2,2,2,15800,fulfilled
+line-00348,ord-0185,SKU-016,,Insulated Bottle Mk4,4000,2,1,2,8000,fulfilled
+line-00349,ord-0186,SKU-029,,Wool Socks S,1800,1,1,1,1800,fulfilled
+line-00350,ord-0186,SKU-005,,Rain Shell Jacket S,18900,2,2,2,37800,fulfilled
+line-00351,ord-0187,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00352,ord-0187,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00353,ord-0187,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00354,ord-0188,SKU-018,,Daypack 24L Mk2,10100,1,0,1,10100,removed
+line-00355,ord-0189,SKU-021,,Camp Stove Mk1,5900,3,3,3,17700,fulfilled
+line-00356,ord-0190,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00357,ord-0190,SKU-005,,Rain Shell Jacket S,18900,2,2,2,37800,fulfilled
+line-00358,ord-0191,SKU-025,,Headlamp Mk1,4400,1,1,2,4400,fulfilled
+line-00359,ord-0192,SKU-022,,Camp Stove Mk2,6100,1,0,1,6100,removed
+line-00360,ord-0193,SKU-010,,Merino Base Layer M,8100,2,2,2,16200,fulfilled
+line-00361,ord-0193,SKU-019,,Daypack 24L Mk3,10300,1,1,1,10300,fulfilled
+line-00362,ord-0194,SKU-021,,Camp Stove Mk1,5900,1,1,0,5900,processing
+line-00363,ord-0195,SKU-039,,Trekking Poles Mk3,7300,1,0,1,7300,removed
+line-00364,ord-0196,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00365,ord-0197,SKU-004,,Trail Runner Shoe XL,13500,1,0,1,13500,removed
+line-00366,ord-0198,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00367,ord-0199,SKU-019,,Daypack 24L Mk3,10300,2,1,2,20600,fulfilled
+line-00368,ord-0200,SKU-037,,Trekking Poles Mk1,6900,2,2,2,13800,fulfilled
+line-00369,ord-0201,SKU-009,,Merino Base Layer S,7900,2,2,3,15800,fulfilled
+line-00370,ord-0201,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00371,ord-0202,SKU-017,,Daypack 24L Mk1,9900,1,0,1,9900,removed
+line-00372,ord-0203,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00373,ord-0204,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00374,ord-0205,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00375,ord-0205,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00376,ord-0205,SKU-021,,Camp Stove Mk1,5900,2,2,2,11800,fulfilled
+line-00377,ord-0206,SKU-037,,Trekking Poles Mk1,6900,2,2,2,13800,fulfilled
+line-00378,ord-0206,SKU-004,,Trail Runner Shoe XL,13500,2,2,2,27000,fulfilled
+line-00379,ord-0206,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00380,ord-0207,SKU-034,,Sleeping Bag Mk2,22100,1,1,1,22100,fulfilled
+line-00381,ord-0207,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00382,ord-0208,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00383,ord-0209,SKU-021,,Camp Stove Mk1,5900,1,0,1,5900,removed
+line-00384,ord-0210,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00385,ord-0211,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00386,ord-0212,SKU-003,,Trail Runner Shoe L,13300,1,0,0,13300,removed
+line-00387,ord-0213,SKU-008,,Rain Shell Jacket XL,19500,1,1,1,19500,fulfilled
+line-00388,ord-0214,SKU-001,,Trail Runner Shoe S,12900,1,1,1,12900,fulfilled
+line-00389,ord-0215,SKU-030,,Wool Socks M,2000,3,3,3,6000,fulfilled
+line-00390,ord-0216,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00391,ord-0216,SKU-032,,Wool Socks XL,2400,2,2,2,4800,fulfilled
+line-00392,ord-0216,SKU-036,,Sleeping Bag Mk4,22500,2,2,2,45000,fulfilled
+line-00393,ord-0216,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00394,ord-0217,SKU-039,,Trekking Poles Mk3,7300,1,1,0,7300,processing
+line-00395,ord-0218,SKU-014,,Insulated Bottle Mk2,3600,2,0,0,7200,removed
+line-00396,ord-0218,SKU-013,,Insulated Bottle Mk1,3400,1,0,0,3400,removed
+line-00397,ord-0219,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00398,ord-0219,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00399,ord-0219,SKU-002,,Trail Runner Shoe M,13100,2,2,2,26200,fulfilled
+line-00400,ord-0220,SKU-025,,Headlamp Mk1,4400,1,1,0,4400,processing
+line-00401,ord-0220,SKU-017,,Daypack 24L Mk1,9900,1,1,0,9900,processing
+line-00402,ord-0220,SKU-024,,Camp Stove Mk4,6500,1,1,0,6500,processing
+line-00403,ord-0221,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00404,ord-0222,SKU-024,,Camp Stove Mk4,6500,2,2,2,13000,fulfilled
+line-00405,ord-0222,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00406,ord-0223,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00407,ord-0223,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00408,ord-0223,SKU-010,,Merino Base Layer M,8100,3,3,3,24300,fulfilled
+line-00409,ord-0224,SKU-040,,Trekking Poles Mk4,7500,1,1,1,7500,fulfilled
+line-00410,ord-0224,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00411,ord-0225,SKU-002,,Trail Runner Shoe M,13100,3,0,0,39300,removed
+line-00412,ord-0226,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00413,ord-0227,SKU-020,,Daypack 24L Mk4,10500,1,0,0,10500,removed
+line-00414,ord-0228,SKU-014,,Insulated Bottle Mk2,3600,1,0,1,3600,removed
+line-00415,ord-0229,SKU-004,,Trail Runner Shoe XL,13500,1,1,1,13500,fulfilled
+line-00416,ord-0229,SKU-029,,Wool Socks S,1800,1,0,1,1800,removed
+line-00417,ord-0229,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00418,ord-0230,SKU-038,,Trekking Poles Mk2,7100,2,2,2,14200,fulfilled
+line-00419,ord-0231,SKU-031,,Wool Socks L,2200,2,2,2,4400,fulfilled
+line-00420,ord-0231,SKU-017,,Daypack 24L Mk1,9900,3,3,3,29700,fulfilled
+line-00421,ord-0232,SKU-021,,Camp Stove Mk1,5900,1,1,1,5900,fulfilled
+line-00422,ord-0232,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00423,ord-0232,SKU-007,,Rain Shell Jacket L,19300,2,2,2,38600,fulfilled
+line-00424,ord-0233,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00425,ord-0233,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00426,ord-0233,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00427,ord-0234,SKU-039,,Trekking Poles Mk3,7300,1,0,1,7300,removed
+line-00428,ord-0235,SKU-016,,Insulated Bottle Mk4,4000,1,1,1,4000,fulfilled
+line-00429,ord-0236,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00430,ord-0236,SKU-014,,Insulated Bottle Mk2,3600,1,0,1,3600,removed
+line-00431,ord-0236,SKU-005,,Rain Shell Jacket S,18900,1,1,1,18900,fulfilled
+line-00432,ord-0237,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00433,ord-0238,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00434,ord-0238,SKU-013,,Insulated Bottle Mk1,3400,3,2,3,10200,fulfilled
+line-00435,ord-0239,SKU-009,,Merino Base Layer S,7900,2,2,2,15800,fulfilled
+line-00436,ord-0240,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00437,ord-0241,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00438,ord-0241,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00439,ord-0242,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00440,ord-0242,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00441,ord-0242,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00442,ord-0243,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00443,ord-0243,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00444,ord-0244,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00445,ord-0245,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00446,ord-0245,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00447,ord-0245,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00448,ord-0246,SKU-038,,Trekking Poles Mk2,7100,2,1,2,14200,fulfilled
+line-00449,ord-0246,SKU-005,,Rain Shell Jacket S,18900,1,1,1,18900,fulfilled
+line-00450,ord-0247,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00451,ord-0247,SKU-022,,Camp Stove Mk2,6100,1,0,1,6100,removed
+line-00452,ord-0248,SKU-034,,Sleeping Bag Mk2,22100,1,0,1,22100,removed
+line-00453,ord-0249,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00454,ord-0250,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00455,ord-0250,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00456,ord-0250,SKU-035,,Sleeping Bag Mk3,22300,3,3,3,66900,fulfilled
+line-00457,ord-0251,SKU-017,,Daypack 24L Mk1,9900,2,2,2,19800,fulfilled
+line-00458,ord-0251,SKU-010,,Merino Base Layer M,8100,2,2,2,16200,fulfilled
+line-00459,ord-0251,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00460,ord-0252,SKU-029,,Wool Socks S,1800,3,2,3,5400,fulfilled
+line-00461,ord-0252,SKU-015,,Insulated Bottle Mk3,3800,3,3,3,11400,fulfilled
+line-00462,ord-0253,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00463,ord-0253,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00464,ord-0254,SKU-024,,Camp Stove Mk4,6500,2,2,2,13000,fulfilled
+line-00465,ord-0254,SKU-031,,Wool Socks L,2200,2,2,2,4400,fulfilled
+line-00466,ord-0254,SKU-034,,Sleeping Bag Mk2,22100,1,1,1,22100,fulfilled
+line-00467,ord-0255,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00468,ord-0256,SKU-014,,Insulated Bottle Mk2,3600,2,2,2,7200,fulfilled
+line-00469,ord-0256,SKU-024,,Camp Stove Mk4,6500,2,2,2,13000,fulfilled
+line-00470,ord-0257,SKU-021,,Camp Stove Mk1,5900,1,1,0,5900,processing
+line-00471,ord-0258,SKU-039,,Trekking Poles Mk3,7300,2,2,2,14600,fulfilled
+line-00472,ord-0258,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00473,ord-0259,SKU-002,,Trail Runner Shoe M,13100,2,2,2,26200,fulfilled
+line-00474,ord-0260,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00475,ord-0260,SKU-016,,Insulated Bottle Mk4,4000,1,1,1,4000,fulfilled
+line-00476,ord-0260,SKU-014,,Insulated Bottle Mk2,3600,2,2,2,7200,fulfilled
+line-00477,ord-0260,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00478,ord-0261,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00479,ord-0262,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00480,ord-0262,SKU-040,,Trekking Poles Mk4,7500,2,2,2,15000,fulfilled
+line-00481,ord-0263,SKU-030,,Wool Socks M,2000,1,0,1,2000,removed
+line-00482,ord-0264,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00483,ord-0264,SKU-027,,Headlamp Mk3,4800,1,1,1,4800,fulfilled
+line-00484,ord-0264,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00485,ord-0265,SKU-025,,Headlamp Mk1,4400,1,1,1,4400,fulfilled
+line-00486,ord-0265,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00487,ord-0266,SKU-004,,Trail Runner Shoe XL,13500,3,3,3,40500,fulfilled
+line-00488,ord-0266,SKU-014,,Insulated Bottle Mk2,3600,2,2,2,7200,fulfilled
+line-00489,ord-0266,SKU-037,,Trekking Poles Mk1,6900,2,2,2,13800,fulfilled
+line-00490,ord-0267,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00491,ord-0267,SKU-029,,Wool Socks S,1800,1,0,1,1800,removed
+line-00492,ord-0268,SKU-023,,Camp Stove Mk3,6300,3,3,3,18900,fulfilled
+line-00493,ord-0268,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00494,ord-0268,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00495,ord-0268,SKU-031,,Wool Socks L,2200,2,2,2,4400,fulfilled
+line-00496,ord-0269,SKU-040,,Trekking Poles Mk4,7500,1,1,1,7500,fulfilled
+line-00497,ord-0270,SKU-009,,Merino Base Layer S,7900,1,1,1,7900,fulfilled
+line-00498,ord-0271,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00499,ord-0271,SKU-036,,Sleeping Bag Mk4,22500,3,3,3,67500,fulfilled
+line-00500,ord-0272,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00501,ord-0272,SKU-037,,Trekking Poles Mk1,6900,1,1,1,6900,fulfilled
+line-00502,ord-0273,SKU-023,,Camp Stove Mk3,6300,2,0,0,12600,removed
+line-00503,ord-0273,SKU-023,,Camp Stove Mk3,6300,2,0,0,12600,removed
+line-00504,ord-0273,SKU-031,,Wool Socks L,2200,1,0,0,2200,removed
+line-00505,ord-0274,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00506,ord-0275,SKU-007,,Rain Shell Jacket L,19300,2,2,2,38600,fulfilled
+line-00507,ord-0276,SKU-024,,Camp Stove Mk4,6500,2,1,2,13000,fulfilled
+line-00508,ord-0276,SKU-038,,Trekking Poles Mk2,7100,1,1,1,7100,fulfilled
+line-00509,ord-0277,SKU-006,,Rain Shell Jacket M,19100,2,2,2,38200,fulfilled
+line-00510,ord-0277,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00511,ord-0277,SKU-019,,Daypack 24L Mk3,10300,1,1,1,10300,fulfilled
+line-00512,ord-0278,SKU-031,,Wool Socks L,2200,3,3,3,6600,fulfilled
+line-00513,ord-0278,SKU-034,,Sleeping Bag Mk2,22100,2,2,2,44200,fulfilled
+line-00514,ord-0278,SKU-014,,Insulated Bottle Mk2,3600,1,0,1,3600,removed
+line-00515,ord-0278,SKU-026,,Headlamp Mk2,4600,2,2,2,9200,fulfilled
+line-00516,ord-0279,SKU-009,,Merino Base Layer S,7900,1,0,1,7900,removed
+line-00517,ord-0280,SKU-013,,Insulated Bottle Mk1,3400,1,0,1,3400,removed
+line-00518,ord-0281,SKU-019,,Daypack 24L Mk3,10300,1,1,1,10300,fulfilled
+line-00519,ord-0282,SKU-019,,Daypack 24L Mk3,10300,2,2,2,20600,fulfilled
+line-00520,ord-0282,SKU-025,,Headlamp Mk1,4400,2,2,2,8800,fulfilled
+line-00521,ord-0283,SKU-009,,Merino Base Layer S,7900,2,2,2,15800,fulfilled
+line-00522,ord-0283,SKU-038,,Trekking Poles Mk2,7100,1,0,1,7100,removed
+line-00523,ord-0283,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00524,ord-0284,SKU-021,,Camp Stove Mk1,5900,2,2,2,11800,fulfilled
+line-00525,ord-0285,SKU-029,,Wool Socks S,1800,1,0,0,1800,removed
+line-00526,ord-0286,SKU-016,,Insulated Bottle Mk4,4000,2,2,2,8000,fulfilled
+line-00527,ord-0286,SKU-039,,Trekking Poles Mk3,7300,1,1,1,7300,fulfilled
+line-00528,ord-0287,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00529,ord-0287,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00530,ord-0288,SKU-002,,Trail Runner Shoe M,13100,2,2,2,26200,fulfilled
+line-00531,ord-0288,SKU-022,,Camp Stove Mk2,6100,1,1,1,6100,fulfilled
+line-00532,ord-0289,SKU-028,,Headlamp Mk4,5000,1,0,1,5000,removed
+line-00533,ord-0290,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00534,ord-0291,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00535,ord-0292,SKU-016,,Insulated Bottle Mk4,4000,1,1,1,4000,fulfilled
+line-00536,ord-0292,SKU-023,,Camp Stove Mk3,6300,3,3,3,18900,fulfilled
+line-00537,ord-0293,SKU-014,,Insulated Bottle Mk2,3600,1,1,1,3600,fulfilled
+line-00538,ord-0294,SKU-013,,Insulated Bottle Mk1,3400,2,2,0,6800,processing
+line-00539,ord-0294,SKU-017,,Daypack 24L Mk1,9900,3,3,0,29700,processing
+line-00540,ord-0295,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00541,ord-0295,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00542,ord-0295,SKU-021,,Camp Stove Mk1,5900,2,2,2,11800,fulfilled
+line-00543,ord-0296,SKU-034,,Sleeping Bag Mk2,22100,2,2,2,44200,fulfilled
+line-00544,ord-0296,SKU-023,,Camp Stove Mk3,6300,1,1,1,6300,fulfilled
+line-00545,ord-0297,SKU-009,,Merino Base Layer S,7900,1,1,1,7900,fulfilled
+line-00546,ord-0297,SKU-006,,Rain Shell Jacket M,19100,1,0,1,19100,removed
+line-00547,ord-0298,SKU-030,,Wool Socks M,2000,2,2,2,4000,fulfilled
+line-00548,ord-0298,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00549,ord-0298,SKU-012,,Merino Base Layer XL,8500,1,1,1,8500,fulfilled
+line-00550,ord-0299,SKU-009,,Merino Base Layer S,7900,2,2,2,15800,fulfilled
+line-00551,ord-0300,SKU-015,,Insulated Bottle Mk3,3800,3,3,3,11400,fulfilled
+line-00552,ord-0301,SKU-011,,Merino Base Layer L,8300,1,1,1,8300,fulfilled
+line-00553,ord-0302,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00554,ord-0303,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00555,ord-0304,SKU-015,,Insulated Bottle Mk3,3800,1,1,1,3800,fulfilled
+line-00556,ord-0305,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00557,ord-0306,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00558,ord-0307,SKU-013,,Insulated Bottle Mk1,3400,3,3,3,10200,fulfilled
+line-00559,ord-0308,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00560,ord-0309,SKU-040,,Trekking Poles Mk4,7500,1,1,1,7500,fulfilled
+line-00561,ord-0310,SKU-015,,Insulated Bottle Mk3,3800,1,1,1,3800,fulfilled
+line-00562,ord-0310,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00563,ord-0311,SKU-036,,Sleeping Bag Mk4,22500,1,1,1,22500,fulfilled
+line-00564,ord-0311,SKU-035,,Sleeping Bag Mk3,22300,1,1,1,22300,fulfilled
+line-00565,ord-0311,SKU-008,,Rain Shell Jacket XL,19500,1,1,1,19500,fulfilled
+line-00566,ord-0311,SKU-024,,Camp Stove Mk4,6500,1,0,1,6500,removed
+line-00567,ord-0312,SKU-034,,Sleeping Bag Mk2,22100,2,2,2,44200,fulfilled
+line-00568,ord-0312,SKU-022,,Camp Stove Mk2,6100,3,3,3,18300,fulfilled
+line-00569,ord-0312,SKU-010,,Merino Base Layer M,8100,1,1,1,8100,fulfilled
+line-00570,ord-0312,SKU-015,,Insulated Bottle Mk3,3800,2,2,2,7600,fulfilled
+line-00571,ord-0313,SKU-001,,Trail Runner Shoe S,12900,1,1,1,12900,fulfilled
+line-00572,ord-0314,SKU-022,,Camp Stove Mk2,6100,3,3,3,18300,fulfilled
+line-00573,ord-0315,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00574,ord-0316,SKU-032,,Wool Socks XL,2400,1,0,1,2400,removed
+line-00575,ord-0316,SKU-040,,Trekking Poles Mk4,7500,2,2,2,15000,fulfilled
+line-00576,ord-0316,SKU-002,,Trail Runner Shoe M,13100,3,3,3,39300,fulfilled
+line-00577,ord-0317,SKU-027,,Headlamp Mk3,4800,2,2,2,9600,fulfilled
+line-00578,ord-0317,SKU-017,,Daypack 24L Mk1,9900,1,1,1,9900,fulfilled
+line-00579,ord-0317,SKU-026,,Headlamp Mk2,4600,1,1,1,4600,fulfilled
+line-00580,ord-0318,SKU-003,,Trail Runner Shoe L,13300,1,1,0,13300,processing
+line-00581,ord-0318,SKU-034,,Sleeping Bag Mk2,22100,1,1,0,22100,processing
+line-00582,ord-0319,SKU-001,,Trail Runner Shoe S,12900,1,1,1,12900,fulfilled
+line-00583,ord-0319,SKU-034,,Sleeping Bag Mk2,22100,1,1,1,22100,fulfilled
+line-00584,ord-0319,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
+line-00585,ord-0319,SKU-001,,Trail Runner Shoe S,12900,2,2,2,25800,fulfilled
+line-00586,ord-0320,SKU-038,,Trekking Poles Mk2,7100,1,1,0,7100,processing
+line-00587,ord-0321,SKU-021,,Camp Stove Mk1,5900,3,3,3,17700,fulfilled
+line-00588,ord-0322,SKU-030,,Wool Socks M,2000,1,1,1,2000,fulfilled
+line-00589,ord-0323,SKU-032,,Wool Socks XL,2400,1,1,1,2400,fulfilled
+line-00590,ord-0324,SKU-021,,Camp Stove Mk1,5900,1,1,0,5900,processing
+line-00591,ord-0324,SKU-036,,Sleeping Bag Mk4,22500,1,1,0,22500,processing
+line-00592,ord-0324,SKU-027,,Headlamp Mk3,4800,1,1,0,4800,processing
+line-00593,ord-0325,SKU-003,,Trail Runner Shoe L,13300,1,1,1,13300,fulfilled
+line-00594,ord-0325,SKU-016,,Insulated Bottle Mk4,4000,2,2,2,8000,fulfilled
+line-00595,ord-0326,SKU-024,,Camp Stove Mk4,6500,1,1,0,6500,processing
+line-00596,ord-0326,SKU-023,,Camp Stove Mk3,6300,2,2,0,12600,processing
+line-00597,ord-0327,SKU-002,,Trail Runner Shoe M,13100,1,1,0,13100,processing
+line-00598,ord-0328,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00599,ord-0329,SKU-008,,Rain Shell Jacket XL,19500,1,1,0,19500,processing
+line-00600,ord-0330,SKU-024,,Camp Stove Mk4,6500,1,1,0,6500,processing
+line-00601,ord-0110,SKU-017,line-00204,Daypack 24L Mk1,2475,1,1,1,2475,fulfilled
+line-00602,ord-0110,SKU-018,line-00204,Daypack 24L Mk2,2525,1,1,1,2525,fulfilled
+line-00603,ord-0225,SKU-030,line-00411,Wool Socks M,500,1,0,0,500,removed
+line-00604,ord-0225,SKU-025,line-00411,Headlamp Mk1,1100,1,0,0,1100,removed
+line-00605,ord-0181,SKU-027,line-00342,Headlamp Mk3,1200,1,1,1,1200,fulfilled
+line-00606,ord-0181,SKU-020,line-00342,Daypack 24L Mk4,2625,1,1,1,2625,fulfilled
+line-00607,ord-0228,SKU-025,line-00414,Headlamp Mk1,1100,1,1,1,1100,fulfilled
+line-00608,ord-0228,SKU-036,line-00414,Sleeping Bag Mk4,5625,1,1,1,5625,fulfilled
+line-00609,ord-0005,SKU-036,line-00009,Sleeping Bag Mk4,5625,1,1,1,5625,fulfilled
+line-00610,ord-0005,SKU-033,line-00009,Sleeping Bag Mk1,5475,1,1,1,5475,fulfilled
+line-00611,ord-0283,SKU-025,line-00521,Headlamp Mk1,1100,1,1,1,1100,fulfilled
+line-00612,ord-0283,SKU-029,line-00521,Wool Socks S,450,1,1,1,450,fulfilled
+line-00613,ord-0096,SKU-001,line-00183,Trail Runner Shoe S,3225,1,1,1,3225,fulfilled
+line-00614,ord-0096,SKU-038,line-00183,Trekking Poles Mk2,1775,1,1,1,1775,fulfilled
+line-00615,ord-0161,SKU-020,line-00302,Daypack 24L Mk4,2625,1,1,1,2625,fulfilled
+line-00616,ord-0161,SKU-017,line-00302,Daypack 24L Mk1,2475,1,1,1,2475,fulfilled
+line-00617,ord-0230,SKU-003,line-00418,Trail Runner Shoe L,3325,1,1,1,3325,fulfilled
+line-00618,ord-0230,SKU-031,line-00418,Wool Socks L,550,1,1,1,550,fulfilled
+line-00619,ord-0098,SKU-010,line-00187,Merino Base Layer M,2025,1,1,1,2025,fulfilled
+line-00620,ord-0098,SKU-033,line-00187,Sleeping Bag Mk1,5475,1,1,1,5475,fulfilled
+line-00621,ord-0331,SKU-040,,Trekking Poles Mk4,7500,1,1,1,7500,fulfilled
+line-00622,ord-0332,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00623,ord-0333,SKU-031,,Wool Socks L,2200,1,1,1,2200,fulfilled
+line-00624,ord-0334,SKU-033,,Sleeping Bag Mk1,21900,1,1,1,21900,fulfilled
+line-00625,ord-0335,SKU-009,,Merino Base Layer S,7900,1,1,1,7900,fulfilled
+line-00626,ord-0336,SKU-004,,Trail Runner Shoe XL,13500,1,1,1,13500,fulfilled
+line-00627,ord-0337,SKU-020,,Daypack 24L Mk4,10500,1,1,1,10500,fulfilled
+line-00628,ord-0338,SKU-007,,Rain Shell Jacket L,19300,1,1,1,19300,fulfilled
+line-00629,ord-0339,SKU-002,,Trail Runner Shoe M,13100,1,1,1,13100,fulfilled
+line-00630,ord-0340,SKU-028,,Headlamp Mk4,5000,1,1,1,5000,fulfilled
+line-00631,ord-0341,SKU-024,,Camp Stove Mk4,6500,1,1,1,6500,fulfilled
