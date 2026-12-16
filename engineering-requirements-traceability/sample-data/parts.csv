@@ -1,0 +1,1201 @@
+partId,description,cost,weight
+PN-101150,Steering assist motor relay,1.40,0.070
+PN-102316,"Brake pedal module wiring harness, right-hand-drive variant",16.07,1.573
+PN-103134,Seat heater wiring harness,79.20,2.068
+PN-103284,"Brake pad set housing, long-wheelbase variant",32.52,0.372
+PN-103390,HVAC control panel fuse holder,2.55,0.054
+PN-103414,"Steering rack machined body, right-hand-drive variant",31.65,0.166
+PN-103628,"Inverter power module fuse holder, cold-climate variant",45.28,1.684
+PN-104592,Defrost system spring,10.68,0.487
+PN-105014,"Brake disc bracket, long-wheelbase variant",39.20,0.686
+PN-105768,Motor coolant pump wiring harness,45.44,1.732
+PN-106061,Steering column housing,106.63,0.607
+PN-106353,Parking brake actuator relay,5.27,0.052
+PN-106411,"Charge port machined body, high-payload variant",15.74,1.530
+PN-107276,"Gearbox housing machined body, right-hand-drive variant",6.04,1.256
+PN-107311,"Heat pump sensor element, long-wheelbase variant",33.98,1.357
+PN-108321,"Diagnostic interface sensor element, right-hand-drive variant",25.55,1.056
+PN-109027,"Parking brake seal kit, cold-climate variant",20.93,0.207
+PN-109277,Parking assistance gasket,6.82,0.067
+PN-110198,Door hinge bracket,23.17,0.363
+PN-110278,Interior and cargo lighting housing,86.41,0.990
+PN-111363,"Inverter gasket, right-hand-drive variant",9.48,1.752
+PN-114054,Telematics unit software part,0.00,0.000
+PN-114328,Door seal cover,23.26,1.459
+PN-115158,Blower motor printed circuit board,216.30,0.529
+PN-116358,Door latch cover,14.76,1.005
+PN-116912,Rear doors fastener set,2.80,0.210
+PN-117564,"HVAC module fuse holder, high-payload variant",9.63,0.797
+PN-119520,"Reduction gearbox bracket, right-hand-drive variant",32.50,0.482
+PN-120727,"On-board charger module printed circuit board, right-hand-drive variant",35.05,0.119
+PN-121045,"Rear lamps connector, long-wheelbase variant",13.82,0.470
+PN-121187,"Parking assistance bracket, right-hand-drive variant",4.31,1.854
+PN-122982,"Steering rack fastener set, right-hand-drive variant",48.40,0.802
+PN-123459,"Charge port seal kit, long-wheelbase variant",21.54,1.048
+PN-124236,Damper fastener set,2.64,0.055
+PN-126950,"Rear doors housing, long-wheelbase variant",41.94,1.844
+PN-127029,"Charge inlet connector, right-hand-drive variant",19.42,0.948
+PN-127126,Parking assistance housing,93.04,3.784
+PN-127577,"Central locking seal kit, high-payload variant",8.54,0.849
+PN-129956,"Air distribution flap seal kit, cold-climate variant",40.02,1.781
+PN-130048,"On-board charger module printed circuit board, high-payload variant",5.39,0.455
+PN-130570,Hydraulic brake circuit gasket,7.49,0.016
+PN-133370,Update manager calibration data set,0.00,0.000
+PN-133704,"Forward camera printed circuit board, right-hand-drive variant",21.55,0.157
+PN-135431,"On-board charger connector, high-payload variant",36.08,1.394
+PN-135693,"Hydraulic brake circuit seal kit, cold-climate variant",36.93,0.941
+PN-136286,DC fast-charge interface printed circuit board,190.20,0.303
+PN-136802,"Rear suspension spring, chassis-cab variant",17.41,0.187
+PN-138189,Ride height sensor relay,3.29,0.036
+PN-139743,Drive motor printed circuit board,64.10,0.124
+PN-142495,"Steering rack seal kit, high-payload variant",7.87,0.687
+PN-143959,"Brake pedal module printed circuit board, right-hand-drive variant",36.06,1.494
+PN-145242,"Anti-roll bar bracket, long-wheelbase variant",40.44,1.322
+PN-145726,Cabin temperature sensor wiring harness,13.77,1.638
+PN-145823,Cargo area lamp connector,6.84,0.088
+PN-146531,"Coolant circuit bracket, long-wheelbase variant",11.55,1.231
+PN-147369,Electric power steering bracket,3.96,0.861
+PN-148007,Battery chiller spring,21.45,0.595
+PN-149294,Rear-view camera connector,6.81,0.080
+PN-150858,"Air distribution flap housing, right-hand-drive variant",40.95,0.993
+PN-150977,"Battery chiller cover, long-wheelbase variant",42.56,0.713
+PN-151229,"Drive motor wiring harness, right-hand-drive variant",13.64,1.725
+PN-151993,"Brake pedal module relay, right-hand-drive variant",49.95,0.154
+PN-152339,Wheel speed sensor element,52.35,0.158
+PN-153071,PTC heater sensor element,33.03,0.187
+PN-155101,"Brake caliper housing, front",5.56,0.366
+PN-155493,"Central locking spring, long-wheelbase variant",17.75,1.252
+PN-156618,"Cabin temperature sensor fuse holder, right-hand-drive variant",18.19,0.119
+PN-157256,"Ride height control machined body, high-payload variant",39.98,1.860
+PN-157784,"Defrost system bracket, chassis-cab variant",10.24,1.422
+PN-157989,Inverter housing,19.49,3.812
+PN-159669,"HVAC module sensor element, long-wheelbase variant",34.76,0.153
+PN-159997,Hydraulic brake circuit machined body,79.78,1.156
+PN-160111,"Central locking spring, right-hand-drive variant",46.61,1.733
+PN-160876,"Central locking fastener set, cold-climate variant",24.31,1.420
+PN-161888,"Defrost system spring, long-wheelbase variant",10.66,0.195
+PN-162676,"Charge port fastener set, cold-climate variant",49.47,0.130
+PN-162868,Defrost system machined body,145.80,4.446
+PN-165075,Damper housing,48.72,0.938
+PN-168157,"Door check strap machined body, right-hand-drive variant",39.21,0.186
+PN-169435,"Forward camera sensor element, cold-climate variant",17.82,0.162
+PN-170597,"Brake fluid reservoir cover, long-wheelbase variant",34.00,1.981
+PN-172007,"Rotor position sensor printed circuit board, long-wheelbase variant",22.48,1.328
+PN-172414,"Hydraulic modulator bracket, long-wheelbase variant",23.59,1.639
+PN-172698,"Front suspension seal kit, chassis-cab variant",10.96,0.109
+PN-173288,"Front suspension seal kit, cold-climate variant",10.54,0.457
+PN-173607,Side sliding door cover,28.52,0.229
+PN-173650,"DC fast-charge interface sensor element, long-wheelbase variant",43.57,1.611
+PN-174121,Tie rod fastener set,3.02,0.123
+PN-174136,Rack housing spring,37.52,1.930
+PN-175187,Control arm bracket,11.01,0.620
+PN-175813,"Coil spring spring, long-wheelbase variant",10.22,1.071
+PN-175974,"HVAC module fuse holder, chassis-cab variant",49.03,0.697
+PN-175995,"Front suspension seal kit, chassis-cab variant",14.05,0.431
+PN-176461,Defrost system cover,26.11,0.928
+PN-177150,Control arm spring,19.37,0.766
+PN-177182,HVAC module printed circuit board,121.22,0.101
+PN-177256,"Telematics unit software part, right-hand-drive variant",34.25,0.513
+PN-178618,"Gearbox housing cover, long-wheelbase variant",1.69,0.579
+PN-180228,"Front suspension bracket, long-wheelbase variant",33.65,1.641
+PN-182117,Front suspension seal kit,9.76,0.047
+PN-182326,Central locking gasket,6.62,0.020
+PN-182587,Update manager software wiring harness,57.80,2.369
+PN-183008,Side sliding door gasket,5.21,0.019
+PN-183710,"Front camera connector, long-wheelbase variant",7.03,0.640
+PN-184200,"Ride height control housing, cold-climate variant",20.02,1.834
+PN-185346,"Coil spring seal kit, right-hand-drive variant",48.87,1.714
+PN-186243,HVAC module wiring harness,21.49,0.486
+PN-186729,Electric power steering spring,29.30,1.160
+PN-187216,"Parking assistance housing, cold-climate variant",40.15,0.405
+PN-187951,Headlamp module sensor element,18.32,0.053
+PN-188122,"Battery chiller gasket, right-hand-drive variant",40.53,0.628
+PN-188281,"HVAC module wiring harness, high-payload variant",2.84,0.527
+PN-189764,"Front suspension seal kit, right-hand-drive variant",17.93,1.431
+PN-190851,"Drive motor printed circuit board, chassis-cab variant",9.64,1.138
+PN-191115,Charge inlet relay,7.46,0.054
+PN-191463,Drive motor printed circuit board,157.65,0.541
+PN-191913,"Tie rod fastener set, long-wheelbase variant",42.93,0.857
+PN-191945,"HVAC module relay, chassis-cab variant",1.32,0.247
+PN-192232,"Brake control unit connector, long-wheelbase variant",41.26,1.023
+PN-193305,"HVAC module sensor element, right-hand-drive variant",4.36,1.816
+PN-194343,"Telematics unit calibration data set, long-wheelbase variant",38.74,1.638
+PN-194682,"Parking brake machined body, long-wheelbase variant",22.71,0.293
+PN-195245,"Steering rack bracket, cold-climate variant",20.43,0.054
+PN-195719,Cellular antenna printed circuit board,26.43,0.075
+PN-196194,"Drive motor connector, right-hand-drive variant",2.50,1.040
+PN-198406,"Inverter power module printed circuit board, right-hand-drive variant",18.89,0.484
+PN-198606,"On-board charger module printed circuit board, cold-climate variant",28.82,1.373
+PN-199266,Blower motor connector,5.78,0.150
+PN-199454,Side sliding door machined body,82.45,4.939
+PN-200688,Front suspension bracket,11.97,0.478
+PN-200926,Parking assistance machined body,83.56,5.542
+PN-201157,Steering torque sensor connector,1.10,0.079
+PN-202410,"Steering rack seal kit, long-wheelbase variant",21.38,1.778
+PN-203590,"Steering rack fastener set, cold-climate variant",22.93,1.949
+PN-203854,Forward camera printed circuit board,73.98,0.105
+PN-206031,"Tie rod seal kit, right-hand-drive variant",30.40,1.115
+PN-206896,"HVAC module connector, high-payload variant",42.35,0.745
+PN-208440,"DC fast-charge interface wiring harness, right-hand-drive variant",19.79,0.462
+PN-209174,"Rear doors seal kit, cold-climate variant",29.01,1.035
+PN-209313,"Front suspension bracket, long-wheelbase variant",5.41,0.858
+PN-209814,Rear doors fastener set,1.30,0.280
+PN-209964,"Cabin temperature sensor connector, cold-climate variant",36.51,1.122
+PN-210085,"Rear suspension fastener set, cold-climate variant",36.52,0.935
+PN-210288,Hydraulic brake circuit seal kit,12.56,0.029
+PN-210877,"Door hinge spring, right-hand-drive variant",18.87,1.253
+PN-211062,Headlamps wiring harness,55.97,2.482
+PN-211339,"HVAC module relay, right-hand-drive variant",14.88,1.404
+PN-211493,"Drive motor connector, right-hand-drive variant",24.81,1.372
+PN-211978,Coil spring spring,18.93,1.263
+PN-212247,"On-board charger module sensor element, right-hand-drive variant",44.62,0.520
+PN-213310,"Air distribution flap housing, chassis-cab variant",40.26,0.797
+PN-213623,"Rotor position sensor connector, right-hand-drive variant",10.19,1.179
+PN-213740,"Door hinge gasket, long-wheelbase variant",8.56,0.215
+PN-214116,"On-board charger relay, cold-climate variant",19.45,1.113
+PN-214877,Brake caliper fastener set,1.66,0.366
+PN-215287,"Cellular antenna connector, right-hand-drive variant",29.51,0.510
+PN-216727,Brake caliper gasket,1.78,0.039
+PN-216896,Charge port actuator printed circuit board,218.51,0.097
+PN-218217,Wheel speed tone ring,26.57,0.519
+PN-218708,"Drive motor connector, long-wheelbase variant",21.83,0.611
+PN-219470,"Drive motor connector, long-wheelbase variant",36.46,1.370
+PN-219768,"Side sliding door fastener set, cold-climate variant",34.46,1.446
+PN-220828,Motor coolant pump relay,13.48,0.098
+PN-221460,"Parking assistance seal kit, chassis-cab variant",37.97,0.674
+PN-221776,Side sliding door bracket,24.14,0.324
+PN-221976,Parking brake spring,9.42,0.707
+PN-222132,Charge inlet printed circuit board,126.31,0.469
+PN-222503,Steering rack bracket,9.56,0.865
+PN-223122,"DC fast-charge interface printed circuit board, right-hand-drive variant",48.83,0.230
+PN-223934,"Rear suspension bracket, right-hand-drive variant",13.45,1.167
+PN-224563,"HVAC module printed circuit board, long-wheelbase variant",20.91,0.756
+PN-224752,"HVAC module wiring harness, chassis-cab variant",4.57,0.398
+PN-226008,"Front camera relay, chassis-cab variant",36.58,1.065
+PN-226115,"Reduction gearbox spring, high-payload variant",26.77,0.229
+PN-226245,"Steering rack seal kit, right-hand-drive variant",30.43,1.701
+PN-227285,Wheel speed sensor sensor element,57.74,0.157
+PN-227934,"Headlamps fuse holder, long-wheelbase variant",40.02,1.570
+PN-228051,"Rear doors fastener set, right-hand-drive variant",20.54,1.393
+PN-228595,"Heat pump wiring harness, right-hand-drive variant",11.25,0.928
+PN-229031,Brake control unit calibration data set,0.00,0.000
+PN-231143,Hydraulic brake circuit housing,21.81,2.265
+PN-231426,Central locking fastener set,4.59,0.088
+PN-231830,Door handle seal kit,11.03,0.074
+PN-232592,"Rear suspension gasket, right-hand-drive variant",30.56,1.724
+PN-234108,Heat pump compressor fuse holder,4.84,0.024
+PN-234127,"Gearbox housing housing, long-wheelbase variant",10.08,0.298
+PN-234756,"Rack housing machined body, long-wheelbase variant",45.65,0.122
+PN-234826,"Air distribution flap seal kit, chassis-cab variant",5.37,0.550
+PN-235462,"Ride height control gasket, long-wheelbase variant",21.11,1.442
+PN-236331,"Cabin temperature sensor sensor element, right-hand-drive variant",1.45,0.699
+PN-236638,Steering torque sensor fuse holder,3.27,0.073
+PN-237029,"Parking assistance seal kit, chassis-cab variant",37.99,1.003
+PN-237336,"Tie rod seal kit, cold-climate variant",8.32,0.288
+PN-237892,"Wheel speed sensor relay, long-wheelbase variant",29.52,0.686
+PN-238556,Control arm gasket,5.33,0.081
+PN-239476,"Air distribution flap spring, high-payload variant",36.09,0.752
+PN-239617,Leaf spring cover,22.11,1.337
+PN-240403,"Front suspension seal kit, long-wheelbase variant",19.80,0.491
+PN-241686,"Door hinge seal kit, right-hand-drive variant",2.61,1.185
+PN-242461,"Charge port actuator relay, long-wheelbase variant",27.98,1.023
+PN-242778,"Brake pedal module connector, cold-climate variant",18.35,0.475
+PN-243090,"On-board charger fuse holder, high-payload variant",47.04,1.926
+PN-243348,"Central locking gasket, long-wheelbase variant",11.96,0.618
+PN-244133,"Headlamps relay, right-hand-drive variant",37.60,1.060
+PN-246214,"Radar sensing fuse holder, long-wheelbase variant",1.53,0.877
+PN-246312,Parking assistance bracket,23.37,0.626
+PN-247134,Coil spring fastener set,5.11,0.341
+PN-247368,"Update manager sensor element, long-wheelbase variant",5.09,0.974
+PN-247407,"Anti-roll bar fastener set, long-wheelbase variant",21.20,0.543
+PN-247579,"HVAC module fuse holder, high-payload variant",31.76,0.345
+PN-249580,"Ride height control housing, cold-climate variant",9.49,0.240
+PN-251273,"Battery chiller spring, high-payload variant",40.52,1.791
+PN-251652,"Reduction gearbox machined body, long-wheelbase variant",6.88,1.897
+PN-251694,"Wheel speed sensor wiring harness, long-wheelbase variant",22.36,0.082
+PN-253447,"Cabin temperature sensor fuse holder, chassis-cab variant",47.52,1.206
+PN-254286,"On-board charger module fuse holder, long-wheelbase variant",29.94,1.667
+PN-254528,"Door check strap gasket, cold-climate variant",23.76,1.991
+PN-257049,Driver assistance controller software part,0.00,0.000
+PN-258370,"Ride height control spring, right-hand-drive variant",27.10,0.660
+PN-258547,"Side sliding door seal kit, right-hand-drive variant",5.04,1.716
+PN-260688,Steering column lock fastener set,4.68,0.375
+PN-260719,"Tie rod seal kit, right-hand-drive variant",42.44,0.264
+PN-260799,"Brake pedal module sensor element, high-payload variant",25.32,0.306
+PN-261265,Inverter machined body,92.71,1.169
+PN-261453,"Air distribution flap gasket, cold-climate variant",23.72,1.105
+PN-261910,Ultrasonic sensor printed circuit board,106.59,0.267
+PN-262525,"Rear doors fastener set, high-payload variant",36.21,0.278
+PN-263977,"Front camera printed circuit board, long-wheelbase variant",34.76,1.360
+PN-265188,"Parking assistance bracket, cold-climate variant",46.07,0.831
+PN-267358,Ride height control bracket,15.10,0.198
+PN-268145,"Battery chiller machined body, long-wheelbase variant",6.87,0.790
+PN-268286,"Hydraulic modulator spring, high-payload variant",28.01,0.979
+PN-269152,"Coolant temperature sensor relay, cold-climate variant",29.43,0.066
+PN-270221,"Rear suspension machined body, right-hand-drive variant",11.89,0.103
+PN-270421,"Reduction gearbox seal kit, cold-climate variant",17.57,1.017
+PN-271576,"Rotor position sensor sensor element, long-wheelbase variant",48.36,0.057
+PN-272341,"Door handle housing, cold-climate variant",29.22,0.794
+PN-272923,Electric power steering gasket,5.64,0.070
+PN-273783,Inverter power module printed circuit board,123.67,0.436
+PN-274857,"Rotor position sensor sensor element, right-hand-drive variant",44.20,0.565
+PN-275512,"Central locking fastener set, cold-climate variant",4.53,1.017
+PN-276150,"Inverter bracket, right-hand-drive variant",22.96,0.210
+PN-277035,"Rear doors bracket, chassis-cab variant",40.58,1.506
+PN-277238,"Brake pedal module sensor element, high-payload variant",24.78,1.120
+PN-278468,Door check strap seal kit,11.92,0.098
+PN-279123,"DC fast-charge interface relay, right-hand-drive variant",45.68,0.656
+PN-280463,Brake fluid reservoir machined body,59.27,3.077
+PN-281143,"Anti-roll bar gasket, right-hand-drive variant",49.80,0.061
+PN-281466,"HVAC module fuse holder, long-wheelbase variant",41.94,0.284
+PN-282451,"On-board charger printed circuit board, long-wheelbase variant",47.20,0.936
+PN-282924,"Forward camera fuse holder, long-wheelbase variant",26.74,1.959
+PN-283199,"Driver assistance controller fuse holder, long-wheelbase variant",24.84,0.219
+PN-283828,"Ride height control machined body, cold-climate variant",36.48,1.305
+PN-284360,Electric power steering housing,67.61,2.932
+PN-284989,Charge port lid bracket,1.31,0.668
+PN-285088,"Rear doors bracket, chassis-cab variant",29.27,0.209
+PN-286351,"Tie rod cover, right-hand-drive variant",29.97,0.933
+PN-286682,"On-board charger module fuse holder, long-wheelbase variant",1.95,0.644
+PN-287865,"Tie rod spring, right-hand-drive variant",46.77,0.295
+PN-288361,"Door seal seal kit, right-hand-drive variant",22.75,1.452
+PN-289182,Headlamp module fuse holder,3.20,0.062
+PN-291509,"Coolant circuit housing, long-wheelbase variant",21.20,0.584
+PN-291639,"Hydraulic brake circuit machined body, cold-climate variant",45.74,0.348
+PN-292352,"Inverter power module connector, right-hand-drive variant",43.66,1.289
+PN-292543,"Heat pump fuse holder, long-wheelbase variant",14.46,1.451
+PN-292674,Leaf spring fastener set,0.75,0.355
+PN-293187,"Door check strap gasket, right-hand-drive variant",9.10,1.564
+PN-293793,"Inverter cover, right-hand-drive variant",16.01,1.578
+PN-294031,"Cabin heater printed circuit board, long-wheelbase variant",38.51,1.461
+PN-294448,On-board charger module connector,10.59,0.068
+PN-294707,"Tail lamp sensor element, long-wheelbase variant",7.13,0.889
+PN-294840,Door seal spring,25.49,2.791
+PN-295957,Cellular antenna connector,3.80,0.104
+PN-296882,Door check strap housing,81.43,0.785
+PN-297309,"Rear doors spring, high-payload variant",32.83,0.246
+PN-298851,Central gateway printed circuit board,80.26,0.593
+PN-301116,Air distribution flap cover,27.05,0.466
+PN-302000,Motor stator fuse holder,3.74,0.040
+PN-302004,"Front suspension housing, right-hand-drive variant",34.66,0.949
+PN-302496,Battery pack bracket,4.30,0.184
+PN-304063,Battery chiller machined body,58.74,1.678
+PN-304576,"Front suspension cover, long-wheelbase variant",2.06,0.405
+PN-308479,"Parking assistance machined body, long-wheelbase variant",35.68,1.586
+PN-310141,Rack housing fastener set,3.58,0.062
+PN-312621,Steering torque sensor element,58.59,0.159
+PN-313161,"Door hinge gasket, long-wheelbase variant",25.84,1.017
+PN-313225,"Brake control unit fuse holder, long-wheelbase variant",33.46,1.353
+PN-314208,Heat pump printed circuit board,40.84,0.296
+PN-315474,Diagnostic interface relay,6.70,0.091
+PN-316086,"Door check strap gasket, long-wheelbase variant",43.68,0.456
+PN-317003,"Hydraulic modulator bracket, right-hand-drive variant",9.43,1.376
+PN-317188,"Rear doors gasket, long-wheelbase variant",48.74,1.331
+PN-317371,Expansion valve gasket,7.34,0.064
+PN-317598,"Inverter power module sensor element, cold-climate variant",9.80,1.920
+PN-318291,"Coolant temperature sensor sensor element, cold-climate variant",21.80,0.390
+PN-319167,"Front camera fuse holder, chassis-cab variant",19.58,0.757
+PN-319832,Door hinge fastener set,4.54,0.100
+PN-319865,"PTC heater wiring harness, long-wheelbase variant",5.26,1.535
+PN-320741,"Door check strap bracket, long-wheelbase variant",5.56,1.522
+PN-321001,"Gearbox housing spring, right-hand-drive variant",19.99,0.549
+PN-322514,"Central locking machined body, long-wheelbase variant",45.73,0.204
+PN-324008,"Control arm housing, long-wheelbase variant",32.00,1.400
+PN-324029,"Charge port cover, right-hand-drive variant",38.18,0.143
+PN-324268,"Front suspension gasket, long-wheelbase variant",46.09,1.748
+PN-326673,"Coil spring bracket, cold-climate variant",33.19,1.966
+PN-326719,"Side sliding door machined body, right-hand-drive variant",7.37,0.743
+PN-326730,"Rear doors bracket, chassis-cab variant",45.25,0.765
+PN-326791,"Drive motor sensor element, chassis-cab variant",45.77,1.722
+PN-327254,"On-board charger module relay, long-wheelbase variant",38.15,1.174
+PN-328720,Wheel speed sensor wiring harness,42.66,0.400
+PN-328904,"Charge port actuator fuse holder, long-wheelbase variant",5.70,0.883
+PN-328950,"HVAC module sensor element, high-payload variant",39.33,0.292
+PN-329339,Brake control unit printed circuit board,222.57,0.569
+PN-329686,"Defrost system spring, high-payload variant",8.16,1.284
+PN-329721,"Ride height control spring, long-wheelbase variant",34.61,1.150
+PN-330026,Parking brake seal kit,6.55,0.054
+PN-330883,"Coolant temperature sensor connector, right-hand-drive variant",38.54,0.736
+PN-332342,"Anti-roll bar bracket, right-hand-drive variant",36.68,1.997
+PN-333158,"High-voltage disconnect spring, long-wheelbase variant",48.01,0.082
+PN-333429,Steering rack cover,12.61,0.542
+PN-334840,Brake caliper bracket,3.50,0.313
+PN-335056,Drive shaft bracket,24.91,0.736
+PN-337687,"Inverter bracket, cold-climate variant",16.46,0.130
+PN-338097,"Cabin temperature sensor relay, chassis-cab variant",13.12,1.023
+PN-338164,Rear doors housing,84.61,0.380
+PN-339152,"On-board charger wiring harness, long-wheelbase variant",40.57,1.420
+PN-339190,"Rear doors spring, long-wheelbase variant",39.57,1.387
+PN-340110,"Ride height control housing, right-hand-drive variant",29.69,0.896
+PN-340652,Update manager software part,0.00,0.000
+PN-341502,Ride height sensor fuse holder,4.43,0.054
+PN-341747,Drive shaft seal kit,10.12,0.127
+PN-341980,"On-board charger connector, cold-climate variant",49.79,0.910
+PN-343811,"Cabin heater connector, long-wheelbase variant",25.84,0.886
+PN-344626,Inverter gasket,1.01,0.060
+PN-345123,"Air distribution flap machined body, high-payload variant",9.98,1.147
+PN-345395,"HVAC module connector, high-payload variant",32.87,0.955
+PN-345649,"Front suspension cover, long-wheelbase variant",26.92,0.265
+PN-346378,Radiator bracket,15.89,0.663
+PN-346777,"Charge port bracket, long-wheelbase variant",41.27,0.891
+PN-346891,"Hydraulic brake circuit housing, cold-climate variant",18.95,0.885
+PN-347246,On-board charger wiring harness,53.37,2.445
+PN-347360,"Air distribution flap fastener set, long-wheelbase variant",28.49,1.671
+PN-347878,Brake caliper seal kit,14.16,0.143
+PN-348807,Parking assistance cover,22.26,1.316
+PN-350905,Tail lamp connector,2.11,0.097
+PN-350951,"Central locking fastener set, chassis-cab variant",7.58,0.101
+PN-351015,Hydraulic modulator bracket,9.29,0.832
+PN-351678,"Reduction gearbox bracket, right-hand-drive variant",19.44,1.649
+PN-352238,"Cabin heater relay, right-hand-drive variant",43.31,1.833
+PN-354358,"Front suspension seal kit, right-hand-drive variant",2.27,1.833
+PN-356031,"Tie rod seal kit, long-wheelbase variant",12.44,1.308
+PN-356251,"Forward camera connector, long-wheelbase variant",3.03,1.216
+PN-357077,"DC fast-charge interface relay, cold-climate variant",28.69,0.461
+PN-357847,"Front suspension gasket, chassis-cab variant",17.68,0.428
+PN-358111,Headlamp module connector,5.56,0.044
+PN-359486,"Air distribution flap machined body, long-wheelbase variant",29.18,0.257
+PN-359898,"HVAC module sensor element, chassis-cab variant",17.34,1.217
+PN-360290,"Drive motor sensor element, high-payload variant",22.03,0.131
+PN-360417,Charge inlet sensor element,55.93,0.151
+PN-360604,Gateway software part,0.00,0.000
+PN-362124,Brake control unit calibration data set,0.00,0.000
+PN-363159,Cabin heater connector,4.96,0.140
+PN-363320,Expansion valve machined body,98.40,0.420
+PN-363425,"Charge port seal kit, cold-climate variant",43.35,0.611
+PN-363933,"Tail lamp relay, long-wheelbase variant",34.35,0.554
+PN-364889,"Inverter power module sensor element, long-wheelbase variant",30.31,1.023
+PN-364951,"Rear lamps printed circuit board, long-wheelbase variant",36.56,1.027
+PN-365311,Gearbox housing machined body,60.34,1.053
+PN-365578,Parking brake seal kit,7.10,0.070
+PN-365865,Cabin heater sensor element,4.64,0.028
+PN-367424,"Telematics unit calibration data set, right-hand-drive variant",6.36,0.385
+PN-367718,Coolant circuit housing,17.64,1.120
+PN-368258,Parking brake fastener set,0.73,0.239
+PN-368265,Battery chiller spring,38.84,1.728
+PN-368681,"Radar sensing connector, cold-climate variant",17.02,0.384
+PN-369413,"Charge port actuator wiring harness, cold-climate variant",12.35,1.018
+PN-369765,"Door handle housing, cold-climate variant",40.69,0.834
+PN-369814,Steering torque sensor fuse holder,3.78,0.026
+PN-370088,"On-board charger module relay, cold-climate variant",26.99,1.987
+PN-370093,Central gateway connector,3.69,0.074
+PN-372376,Front camera connector,3.41,0.050
+PN-372726,"Tie rod gasket, long-wheelbase variant",3.26,0.307
+PN-373387,"Battery chiller housing, cold-climate variant",18.82,0.356
+PN-373692,Front camera printed circuit board,72.38,0.418
+PN-374004,"Cabin heater printed circuit board, cold-climate variant",9.47,1.234
+PN-374623,Front camera wiring harness,41.78,1.834
+PN-375110,"Front suspension gasket, long-wheelbase variant",3.78,1.902
+PN-375648,"Reduction gearbox seal kit, long-wheelbase variant",12.20,1.113
+PN-375919,"Cabin temperature sensor printed circuit board, high-payload variant",42.91,1.869
+PN-376603,"Inverter bracket, high-payload variant",49.97,1.185
+PN-377014,Motor coolant pump wiring harness,45.54,1.522
+PN-377185,"Parking assistance seal kit, cold-climate variant",44.83,1.757
+PN-377450,"Coolant temperature sensor relay, long-wheelbase variant",39.70,0.226
+PN-377804,Interior and cargo lighting fastener set,1.05,0.189
+PN-378442,"Door seal bracket, long-wheelbase variant",3.25,1.966
+PN-378590,"Air distribution flap seal kit, high-payload variant",48.86,0.363
+PN-379455,"Parking assistance seal kit, high-payload variant",21.47,1.809
+PN-379906,"Drive motor connector, chassis-cab variant",7.89,0.176
+PN-380030,Coolant circuit spring,5.02,2.418
+PN-380772,"Parking assistance cover, high-payload variant",30.60,0.983
+PN-381564,"Cabin heater printed circuit board, long-wheelbase variant",19.53,0.103
+PN-381658,"Door check strap seal kit, cold-climate variant",28.91,1.327
+PN-381938,"On-board charger module printed circuit board, right-hand-drive variant",26.00,1.944
+PN-382760,"Telematics unit calibration data set, long-wheelbase variant",15.82,0.429
+PN-383598,DC fast-charge interface printed circuit board,81.55,0.421
+PN-384601,"Charge port housing, right-hand-drive variant",48.90,1.130
+PN-384757,Front suspension cover,19.94,1.180
+PN-386207,"Parking brake housing, right-hand-drive variant",39.62,0.126
+PN-386964,"Motor coolant pump printed circuit board, right-hand-drive variant",37.27,0.541
+PN-388145,"Drive motor fuse holder, cold-climate variant",29.38,0.367
+PN-388298,"Drive motor wiring harness, chassis-cab variant",34.34,1.416
+PN-388548,Side sliding door fastener set,2.04,0.227
+PN-389593,"HVAC module wiring harness, chassis-cab variant",44.07,1.232
+PN-390080,Telematics unit software part,0.00,0.000
+PN-391443,"Reduction gearbox seal kit, long-wheelbase variant",10.86,1.680
+PN-392023,"Central locking bracket, long-wheelbase variant",41.14,0.859
+PN-392370,"Side sliding door machined body, high-payload variant",8.29,1.266
+PN-393565,"Coil spring fastener set, right-hand-drive variant",4.55,1.931
+PN-394723,Battery chiller cover,20.00,0.699
+PN-394770,"Hydraulic brake circuit housing, long-wheelbase variant",12.62,1.117
+PN-394954,"Battery chiller cover, right-hand-drive variant",6.94,1.738
+PN-396443,Driver assistance controller software part,0.00,0.000
+PN-396504,"Brake pad set fastener set, long-wheelbase variant",36.44,1.109
+PN-397045,Air distribution flap housing,110.09,2.479
+PN-397553,"Parking assistance cover, right-hand-drive variant",4.80,0.286
+PN-398690,"Inverter bracket, long-wheelbase variant",7.00,1.089
+PN-399386,"Front suspension gasket, cold-climate variant",5.96,1.256
+PN-399558,"Front suspension machined body, chassis-cab variant",45.52,0.137
+PN-399607,"Headlamps fuse holder, long-wheelbase variant",5.16,0.817
+PN-400041,"DC fast-charge interface sensor element, long-wheelbase variant",15.52,0.493
+PN-400336,"Radar sensing fuse holder, long-wheelbase variant",12.09,0.147
+PN-401606,Lamp control module calibration data set,0.00,0.000
+PN-401943,"Parking brake seal kit, right-hand-drive variant",41.81,1.890
+PN-402259,"Air distribution flap spring, chassis-cab variant",19.85,1.135
+PN-402500,Parking brake actuator connector,11.32,0.034
+PN-402660,"Charge port seal kit, right-hand-drive variant",36.76,0.667
+PN-404278,"Brake control unit calibration data set, long-wheelbase variant",35.93,1.099
+PN-404813,"Air distribution flap machined body, chassis-cab variant",17.95,0.814
+PN-405187,"Cabin heater printed circuit board, cold-climate variant",30.89,0.303
+PN-405733,Cell temperature sensor element,24.45,0.155
+PN-407079,"Parking assistance housing, high-payload variant",16.54,1.671
+PN-407901,Coolant circuit fastener set,5.45,0.199
+PN-408472,"Front camera printed circuit board, high-payload variant",27.75,1.393
+PN-409480,"Gearbox housing gasket, right-hand-drive variant",41.61,0.765
+PN-409789,Charge inlet printed circuit board,188.38,0.526
+PN-412504,Heat pump wiring harness,29.23,2.312
+PN-413447,"Motor coolant pump connector, long-wheelbase variant",25.76,0.512
+PN-414054,Parking assistance housing,21.33,3.005
+PN-414294,"Ride height control seal kit, high-payload variant",14.59,0.832
+PN-414805,"Drive motor relay, high-payload variant",25.87,0.589
+PN-415243,Central locking housing,102.88,1.767
+PN-415786,"Inverter power module relay, right-hand-drive variant",30.27,0.106
+PN-416291,Steering rack machined body,42.36,4.132
+PN-416539,"Battery chiller machined body, cold-climate variant",9.66,1.083
+PN-416543,"PTC heater connector, long-wheelbase variant",24.31,0.221
+PN-416971,"Gearbox housing machined body, cold-climate variant",21.31,1.204
+PN-417019,Inverter power module connector,2.70,0.105
+PN-417131,"Front suspension gasket, right-hand-drive variant",15.52,1.260
+PN-418337,Brake control unit bracket,16.24,0.678
+PN-418487,"Headlamps wiring harness, long-wheelbase variant",21.86,1.571
+PN-418560,DC fast-charge interface fuse holder,4.91,0.075
+PN-419529,"Steering rack gasket, cold-climate variant",11.25,0.487
+PN-419730,"Ride height control fastener set, high-payload variant",37.86,1.232
+PN-420465,Steering column lock gasket,0.69,0.010
+PN-420572,"Rear suspension cover, long-wheelbase variant",18.29,1.749
+PN-420837,"HVAC module sensor element, long-wheelbase variant",23.07,0.944
+PN-420985,Headlamp module printed circuit board,197.57,0.145
+PN-421573,Brake disc bracket,5.64,0.377
+PN-423344,"Side sliding door seal kit, long-wheelbase variant",38.65,0.651
+PN-423856,Charge port fastener set,5.49,0.077
+PN-424423,"Brake fluid reservoir machined body, long-wheelbase variant",16.31,1.596
+PN-425782,"Front suspension fastener set, right-hand-drive variant",20.08,0.976
+PN-425860,"Hydraulic brake circuit housing, right-hand-drive variant",21.55,1.019
+PN-426460,"DC fast-charge interface wiring harness, high-payload variant",15.46,1.747
+PN-426541,"Door hinge bracket, right-hand-drive variant",29.93,0.961
+PN-426812,Headlamps relay,13.91,0.086
+PN-426883,"Battery chiller fastener set, long-wheelbase variant",40.24,0.887
+PN-427181,"Rack housing machined body, long-wheelbase variant",20.75,1.682
+PN-428591,"Coil spring gasket, long-wheelbase variant",41.70,0.447
+PN-429257,"Defrost system fastener set, long-wheelbase variant",5.37,1.777
+PN-429509,"Drive motor sensor element, chassis-cab variant",22.30,1.644
+PN-430134,"Defrost system spring, long-wheelbase variant",9.10,1.834
+PN-431139,Current sensor printed circuit board,113.74,0.208
+PN-431628,"Air distribution flap bracket, right-hand-drive variant",5.98,1.651
+PN-432162,"HVAC module wiring harness, right-hand-drive variant",3.31,1.925
+PN-433383,"Drive motor sensor element, cold-climate variant",26.37,1.310
+PN-433825,Diagnostic interface sensor element,22.62,0.161
+PN-436212,"Electric power steering fastener set, long-wheelbase variant",49.47,1.405
+PN-436381,Central gateway calibration data set,0.00,0.000
+PN-436605,"Inverter fastener set, long-wheelbase variant",15.49,0.486
+PN-436811,Diagnostic interface fuse holder,4.06,0.019
+PN-438034,Ride height control cover,23.13,0.796
+PN-439121,"Rear doors spring, cold-climate variant",22.57,1.998
+PN-439635,"Reduction gearbox cover, long-wheelbase variant",42.25,0.256
+PN-440699,"Air distribution flap seal kit, cold-climate variant",34.08,1.571
+PN-440839,"Rear lamps relay, long-wheelbase variant",9.60,1.018
+PN-440867,"Anti-roll bar spring, long-wheelbase variant",35.50,0.591
+PN-442224,"Front suspension bracket, right-hand-drive variant",39.24,1.824
+PN-443135,"Defrost system bracket, right-hand-drive variant",46.15,0.617
+PN-443302,Charge port lid fastener set,1.72,0.263
+PN-443722,Gateway connector,7.81,0.067
+PN-443862,"Steering rack cover, right-hand-drive variant",27.91,0.260
+PN-445308,"Hydraulic brake circuit fastener set, long-wheelbase variant",30.28,0.974
+PN-445590,"Steering rack seal kit, long-wheelbase variant",36.87,1.100
+PN-446254,Motor coolant pump connector,6.68,0.113
+PN-446448,"Brake pedal module fuse holder, chassis-cab variant",28.17,1.642
+PN-447514,"Hydraulic brake circuit spring, right-hand-drive variant",31.84,1.047
+PN-449286,Steering column cover,17.43,0.996
+PN-449432,"Ride height sensor relay, long-wheelbase variant",8.61,1.157
+PN-449789,"Motor coolant pump fuse holder, long-wheelbase variant",35.48,0.135
+PN-450588,"Radar sensing fuse holder, cold-climate variant",41.55,0.112
+PN-453623,"HVAC module relay, right-hand-drive variant",41.24,1.422
+PN-453909,"Rotor position sensor connector, right-hand-drive variant",1.80,1.450
+PN-454049,Steering rack bracket,14.26,1.114
+PN-454126,"Coolant temperature sensor fuse holder, long-wheelbase variant",9.28,1.219
+PN-454522,"Reduction gearbox machined body, chassis-cab variant",25.82,1.322
+PN-456254,Driver assistance controller software part,0.00,0.000
+PN-456784,Door seal seal kit,7.51,0.163
+PN-458579,Drive shaft machined body,16.63,4.283
+PN-458918,"Rear suspension fastener set, right-hand-drive variant",6.24,0.611
+PN-459004,"Door check strap seal kit, cold-climate variant",20.74,0.446
+PN-460761,"Hydraulic modulator housing, long-wheelbase variant",30.08,0.692
+PN-460848,Wheel speed sensor wiring harness,56.52,0.204
+PN-461977,"Charge inlet printed circuit board, cold-climate variant",47.27,1.695
+PN-462940,"Coil spring fastener set, long-wheelbase variant",10.23,1.087
+PN-464993,Brake disc spring,19.08,2.332
+PN-465600,"Reduction gearbox machined body, long-wheelbase variant",21.16,0.517
+PN-465705,On-board charger fuse holder,2.89,0.066
+PN-465710,"HVAC control panel sensor element, long-wheelbase variant",7.01,1.162
+PN-465815,"HVAC module wiring harness, right-hand-drive variant",17.03,1.439
+PN-466144,"Steering rack machined body, cold-climate variant",35.58,0.964
+PN-466710,"DC fast-charge interface relay, right-hand-drive variant",41.98,0.855
+PN-466988,Charge port bracket,24.79,0.494
+PN-468325,"Heat pump fuse holder, long-wheelbase variant",47.68,1.928
+PN-468894,"Cabin temperature sensor fuse holder, right-hand-drive variant",14.50,0.268
+PN-471538,Gateway software part,0.00,0.000
+PN-472215,"Steering column bracket, long-wheelbase variant",9.63,1.335
+PN-472779,"Parking brake actuator wiring harness, long-wheelbase variant",47.54,0.334
+PN-473136,"Steering rack bracket, right-hand-drive variant",29.49,0.951
+PN-474284,"Steering rack spring, high-payload variant",15.83,1.313
+PN-474935,"Charge port housing, long-wheelbase variant",47.51,1.929
+PN-475621,"Front camera printed circuit board, long-wheelbase variant",17.74,0.298
+PN-476328,"Control arm cover, cold-climate variant",15.48,1.145
+PN-476943,Door check strap seal kit,3.09,0.065
+PN-478676,"Inverter housing, right-hand-drive variant",31.91,1.252
+PN-481253,"Battery chiller gasket, right-hand-drive variant",29.24,0.718
+PN-482658,"Central locking fastener set, right-hand-drive variant",42.47,0.436
+PN-483069,Door handle seal kit,14.26,0.085
+PN-483244,"Blower motor fuse holder, right-hand-drive variant",40.43,0.907
+PN-484267,"Rear suspension gasket, long-wheelbase variant",46.92,0.590
+PN-484468,"Drive motor wiring harness, chassis-cab variant",6.64,0.319
+PN-485362,Door latch gasket,7.15,0.011
+PN-485479,Door hinge bracket,22.00,0.334
+PN-486058,"Rear doors spring, high-payload variant",41.96,1.239
+PN-486288,Ride height control spring,33.94,1.294
+PN-486912,"Ride height control machined body, right-hand-drive variant",39.33,1.375
+PN-487532,"Expansion valve seal kit, long-wheelbase variant",6.93,1.756
+PN-488902,"Parking brake spring, right-hand-drive variant",15.29,1.612
+PN-488947,"Defrost system machined body, right-hand-drive variant",1.23,0.561
+PN-492120,"Parking assistance fastener set, right-hand-drive variant",19.30,1.979
+PN-492941,"Radar sensing relay, cold-climate variant",25.33,0.716
+PN-493503,"Battery chiller machined body, right-hand-drive variant",40.79,1.211
+PN-493906,"Defrost system cover, right-hand-drive variant",16.81,0.274
+PN-494610,Radiator seal kit,14.01,0.192
+PN-496203,HVAC control panel relay,11.89,0.033
+PN-497588,Tie rod bracket,23.00,0.672
+PN-498113,"Tie rod seal kit, long-wheelbase variant",46.32,0.235
+PN-498785,"Battery chiller gasket, cold-climate variant",5.08,1.704
+PN-498861,"Gearbox housing housing, long-wheelbase variant",2.12,1.661
+PN-499656,"Brake pedal module connector, long-wheelbase variant",21.02,0.314
+PN-500295,"Door check strap gasket, right-hand-drive variant",41.86,1.532
+PN-501586,"Front suspension fastener set, right-hand-drive variant",16.02,0.888
+PN-502043,Inverter power module wiring harness,29.66,0.716
+PN-502596,"Inverter power module sensor element, long-wheelbase variant",34.88,0.943
+PN-503631,Brake line pressure sensor element,52.02,0.014
+PN-503730,"Steering rack fastener set, right-hand-drive variant",14.65,1.068
+PN-504104,"Front suspension cover, right-hand-drive variant",4.61,0.794
+PN-505134,"Defrost system bracket, cold-climate variant",49.29,1.558
+PN-505163,"Front suspension cover, long-wheelbase variant",27.86,1.097
+PN-505483,Central gateway sensor element,37.41,0.158
+PN-505636,"Drive motor wiring harness, right-hand-drive variant",28.36,1.255
+PN-507258,Door check strap cover,23.24,0.525
+PN-508766,Charge port cover,13.19,1.064
+PN-510062,Leaf spring fastener set,3.11,0.318
+PN-510490,"Parking assistance bracket, right-hand-drive variant",39.26,0.955
+PN-510855,Ride height control gasket,1.07,0.015
+PN-511330,"DC fast-charge interface sensor element, right-hand-drive variant",43.30,0.661
+PN-512556,Blower motor relay,2.71,0.082
+PN-512754,Driver assistance controller fuse holder,5.97,0.031
+PN-513196,"Defrost system machined body, right-hand-drive variant",1.58,1.588
+PN-513500,"Telematics unit calibration data set, right-hand-drive variant",34.62,1.950
+PN-514518,"Ride height control cover, long-wheelbase variant",18.22,1.371
+PN-515365,"Drive motor fuse holder, long-wheelbase variant",26.64,0.556
+PN-516793,Gateway connector,0.97,0.113
+PN-517507,"Defrost system spring, long-wheelbase variant",36.18,1.423
+PN-517716,Roof hatch machined body,126.29,0.510
+PN-517719,Front suspension fastener set,2.78,0.116
+PN-519252,"Central locking cover, long-wheelbase variant",3.96,0.145
+PN-519312,"Parking assistance bracket, long-wheelbase variant",10.44,1.416
+PN-519415,Ultrasonic sensor fuse holder,4.43,0.057
+PN-520211,Electric power steering gasket,5.29,0.030
+PN-520240,"Parking assistance gasket, cold-climate variant",35.42,1.959
+PN-520481,"Control arm machined body, long-wheelbase variant",18.36,1.890
+PN-521102,"PTC heater fuse holder, right-hand-drive variant",6.57,0.065
+PN-521952,Charge port housing,94.52,1.835
+PN-524193,Battery chiller fastener set,5.72,0.257
+PN-524228,"Door hinge housing, right-hand-drive variant",40.21,1.067
+PN-525125,Anti-roll bar fastener set,2.00,0.289
+PN-525775,"Reduction gearbox housing, right-hand-drive variant",19.80,0.661
+PN-526059,"Steering rack gasket, long-wheelbase variant",20.95,1.133
+PN-526550,"Driver assistance controller relay, long-wheelbase variant",16.90,1.502
+PN-526980,"Steering column housing, long-wheelbase variant",44.19,1.700
+PN-527661,Coolant temperature sensor wiring harness,57.75,0.694
+PN-527700,"Inverter power module connector, long-wheelbase variant",6.06,1.771
+PN-527797,"Radiator seal kit, long-wheelbase variant",48.97,1.651
+PN-527917,"Side sliding door seal kit, right-hand-drive variant",5.12,0.848
+PN-528001,"Cabin temperature sensor fuse holder, right-hand-drive variant",4.69,1.281
+PN-528002,"Front suspension bracket, long-wheelbase variant",13.93,0.606
+PN-528640,"HVAC module sensor element, right-hand-drive variant",20.90,1.988
+PN-529517,"Battery chiller bracket, cold-climate variant",17.46,0.211
+PN-530035,Door seal housing,25.22,1.370
+PN-530748,"Motor coolant pump connector, long-wheelbase variant",27.12,1.967
+PN-531438,"On-board charger printed circuit board, high-payload variant",8.06,1.827
+PN-531588,Forward camera connector,8.33,0.080
+PN-531721,Leaf spring housing,85.60,0.320
+PN-531908,"Coil spring gasket, long-wheelbase variant",22.57,1.548
+PN-532066,Control arm gasket,4.95,0.026
+PN-533125,"Parking brake bracket, right-hand-drive variant",30.35,1.921
+PN-533630,HVAC module printed circuit board,204.65,0.557
+PN-534416,Rear-view camera fuse holder,3.66,0.056
+PN-534928,Ride height control housing,38.16,1.245
+PN-538068,"Parking assistance machined body, right-hand-drive variant",4.73,1.593
+PN-538164,"Defrost system seal kit, long-wheelbase variant",24.35,0.748
+PN-540630,"Drive motor wiring harness, cold-climate variant",26.08,0.187
+PN-540660,Leaf spring fastener set,2.14,0.135
+PN-542106,"Front suspension fastener set, high-payload variant",41.92,0.777
+PN-542727,Forward camera wiring harness,9.83,0.300
+PN-543188,Motor stator connector,7.03,0.107
+PN-544183,Cabin temperature sensor connector,0.93,0.150
+PN-545384,"Rear suspension housing, high-payload variant",48.93,0.327
+PN-545947,"Charge inlet connector, long-wheelbase variant",26.22,0.976
+PN-546046,"Air distribution flap fastener set, high-payload variant",11.32,1.208
+PN-546102,"Control arm seal kit, long-wheelbase variant",47.52,1.711
+PN-546573,"Ride height control gasket, right-hand-drive variant",41.99,1.143
+PN-548271,Heat pump printed circuit board,120.96,0.252
+PN-548579,"Front suspension housing, right-hand-drive variant",7.14,1.928
+PN-549255,"Battery chiller gasket, high-payload variant",35.86,1.694
+PN-549434,"Radar sensing wiring harness, long-wheelbase variant",21.98,0.429
+PN-550866,Inverter bracket,12.80,1.030
+PN-551456,Heat pump compressor fuse holder,3.83,0.042
+PN-551924,Rack housing bracket,3.34,0.518
+PN-552305,"Charge port actuator relay, cold-climate variant",11.34,1.876
+PN-552573,"Expansion valve cover, long-wheelbase variant",8.90,1.733
+PN-554840,"Ride height sensor fuse holder, long-wheelbase variant",24.16,0.295
+PN-555094,Update manager wiring harness,16.61,1.472
+PN-555326,"Radar sensing sensor element, right-hand-drive variant",49.63,0.818
+PN-556241,"Central locking cover, right-hand-drive variant",18.16,1.717
+PN-556297,"Parking brake cover, long-wheelbase variant",34.21,1.817
+PN-556393,"PTC heater connector, cold-climate variant",26.41,0.769
+PN-556429,"Heat pump printed circuit board, right-hand-drive variant",25.66,1.436
+PN-556651,Ride height control cover,6.63,0.468
+PN-556921,Door latch seal kit,8.01,0.055
+PN-557094,"Hydraulic modulator spring, right-hand-drive variant",39.49,1.095
+PN-557837,"Steering torque sensor fuse holder, long-wheelbase variant",28.72,0.568
+PN-558221,Leaf spring cover,23.97,0.513
+PN-558489,"Cabin temperature sensor connector, long-wheelbase variant",12.59,1.973
+PN-559170,Inverter housing,66.65,0.791
+PN-559839,Headlamp module sensor element,3.95,0.016
+PN-561126,"Front suspension fastener set, long-wheelbase variant",32.35,1.820
+PN-561638,"Electric power steering housing, cold-climate variant",23.25,0.653
+PN-561894,Busbar connector,6.17,0.148
+PN-562183,"On-board charger module wiring harness, cold-climate variant",9.55,1.579
+PN-563433,Rear-view camera fuse holder,5.20,0.017
+PN-563609,"Anti-roll bar seal kit, right-hand-drive variant",36.60,0.750
+PN-563688,Coil spring seal kit,3.34,0.183
+PN-565576,"Door check strap fastener set, long-wheelbase variant",20.18,1.940
+PN-566322,"Ride height control cover, right-hand-drive variant",16.81,1.174
+PN-566706,"Charge port housing, right-hand-drive variant",10.26,1.159
+PN-566944,Brake control unit software part,0.00,0.000
+PN-567224,Damper fastener set,4.48,0.108
+PN-567394,"HVAC control panel relay, cold-climate variant",6.29,0.320
+PN-568593,Rotor position sensor connector,10.56,0.062
+PN-568745,High-voltage disconnect bracket,21.74,0.718
+PN-569050,"DC fast-charge interface sensor element, long-wheelbase variant",28.88,0.946
+PN-570072,"Brake disc fastener set, long-wheelbase variant",11.71,1.752
+PN-570327,"Gearbox housing machined body, right-hand-drive variant",39.78,0.428
+PN-570859,Charge port lid gasket,5.12,0.014
+PN-572159,"Drive motor relay, right-hand-drive variant",31.09,1.292
+PN-572261,"Air distribution flap seal kit, right-hand-drive variant",15.60,0.787
+PN-572552,Brake disc machined body,110.38,2.135
+PN-574903,"HVAC module wiring harness, long-wheelbase variant",43.40,1.134
+PN-575187,"Anti-roll bar housing, long-wheelbase variant",45.63,0.466
+PN-575496,Drive motor fuse holder,1.24,0.010
+PN-577232,"Rear suspension spring, long-wheelbase variant",19.39,0.975
+PN-577747,High-voltage disconnect spring,27.77,2.858
+PN-578256,Brake caliper seal kit,9.80,0.100
+PN-578405,"Motor coolant pump relay, cold-climate variant",12.59,0.186
+PN-578590,Telematics control unit relay,10.05,0.081
+PN-579396,"On-board charger module connector, high-payload variant",42.76,1.333
+PN-581119,"Drive motor wiring harness, high-payload variant",39.79,0.210
+PN-581445,"Motor coolant pump relay, long-wheelbase variant",20.98,1.682
+PN-581745,"Steering assist motor relay, long-wheelbase variant",15.41,0.376
+PN-581830,Motor stator connector,8.43,0.138
+PN-582110,"HVAC module connector, long-wheelbase variant",20.42,0.665
+PN-583101,Air distribution flap cover,24.56,0.351
+PN-584265,Charge port lid seal kit,12.16,0.097
+PN-584644,"Telematics unit software part, cold-climate variant",18.06,1.142
+PN-584801,Charge inlet printed circuit board,95.81,0.321
+PN-585941,"On-board charger printed circuit board, cold-climate variant",41.91,1.931
+PN-586562,"Inverter gasket, cold-climate variant",33.75,0.403
+PN-586837,"Coolant temperature sensor printed circuit board, long-wheelbase variant",49.79,0.381
+PN-587009,"Charge port lid seal kit, long-wheelbase variant",9.90,0.969
+PN-587829,"Steering rack bracket, high-payload variant",17.28,1.203
+PN-588834,"HVAC module relay, chassis-cab variant",29.46,0.394
+PN-590943,"Gearbox housing gasket, cold-climate variant",46.81,0.163
+PN-591279,Motor stator wiring harness,27.54,2.118
+PN-591807,"On-board charger module printed circuit board, right-hand-drive variant",2.33,1.795
+PN-592122,"Front camera connector, high-payload variant",26.33,1.719
+PN-592246,"Cabin temperature sensor fuse holder, high-payload variant",49.47,0.999
+PN-592439,"Expansion valve machined body, long-wheelbase variant",7.90,0.752
+PN-593618,"Air distribution flap machined body, chassis-cab variant",18.14,1.679
+PN-593754,"Steering column fastener set, right-hand-drive variant",11.46,0.526
+PN-594901,Cabin temperature sensor connector,1.36,0.063
+PN-595263,Charge port bracket,12.14,0.760
+PN-595507,Roof hatch seal kit,9.80,0.171
+PN-595760,"Reduction gearbox machined body, long-wheelbase variant",44.53,0.849
+PN-595831,"Defrost system gasket, cold-climate variant",45.80,0.214
+PN-596159,On-board charger fuse holder,1.89,0.067
+PN-596232,Steering rack fastener set,0.91,0.169
+PN-596728,"HVAC module relay, right-hand-drive variant",28.99,0.391
+PN-596824,Front camera connector,11.06,0.039
+PN-600618,"Charge inlet connector, right-hand-drive variant",41.92,0.561
+PN-601304,"Battery chiller housing, cold-climate variant",14.13,1.096
+PN-601621,HVAC control panel fuse holder,4.04,0.079
+PN-601781,"Parking assistance seal kit, long-wheelbase variant",2.95,1.624
+PN-602299,"Battery chiller gasket, long-wheelbase variant",35.81,0.731
+PN-602315,"Charge port actuator relay, long-wheelbase variant",34.96,1.228
+PN-602813,"Brake pad set, front",10.28,0.374
+PN-604166,Coolant temperature sensor printed circuit board,117.61,0.479
+PN-604504,"Electric power steering fastener set, right-hand-drive variant",5.50,1.400
+PN-605080,"Rear doors spring, chassis-cab variant",29.85,1.237
+PN-605534,Parking assistance housing,101.23,3.672
+PN-606433,"Battery chiller housing, cold-climate variant",35.73,0.771
+PN-608077,Side sliding door cover,21.03,0.729
+PN-608254,"Pedal travel sensor sensor element, long-wheelbase variant",33.78,1.687
+PN-608385,"Drive motor fuse holder, long-wheelbase variant",26.77,1.244
+PN-608745,Ride height control housing,99.02,3.982
+PN-610852,"Blower motor relay, long-wheelbase variant",13.54,1.438
+PN-611977,"Defrost system spring, right-hand-drive variant",45.12,1.870
+PN-613931,"Air distribution flap machined body, high-payload variant",12.21,1.588
+PN-614844,Central gateway calibration data set,0.00,0.000
+PN-615255,"Coolant temperature sensor printed circuit board, right-hand-drive variant",20.11,1.858
+PN-615595,Door latch seal kit,7.18,0.143
+PN-615698,Tie rod bracket,9.83,0.555
+PN-616885,Expansion valve housing,110.65,2.613
+PN-617531,Ride height control spring,33.56,2.145
+PN-617647,"Ride height control fastener set, right-hand-drive variant",5.61,0.704
+PN-617972,"Air distribution flap cover, cold-climate variant",28.18,0.314
+PN-618092,Brake caliper bracket,16.85,0.126
+PN-618464,"Tail lamp connector, long-wheelbase variant",29.58,1.925
+PN-618602,Parking brake housing,81.48,3.283
+PN-619197,Pack current sensor element,37.98,0.186
+PN-620621,"Central locking spring, right-hand-drive variant",12.47,0.498
+PN-621329,"HVAC module connector, high-payload variant",34.77,1.868
+PN-623284,"Cellular antenna wiring harness, long-wheelbase variant",43.46,0.788
+PN-623492,"Charge inlet sensor element, high-payload variant",33.93,0.671
+PN-623496,"Door check strap seal kit, long-wheelbase variant",33.07,1.353
+PN-624851,"Hydraulic brake circuit housing, right-hand-drive variant",4.41,1.614
+PN-625089,"Door handle cover, right-hand-drive variant",36.54,0.844
+PN-626337,"Hydraulic brake circuit machined body, cold-climate variant",22.54,1.480
+PN-626417,Heat pump fuse holder,2.14,0.031
+PN-627126,"Front suspension housing, chassis-cab variant",25.41,0.406
+PN-627953,"Air distribution flap seal kit, cold-climate variant",38.19,0.390
+PN-628068,Coil spring cover,6.10,1.500
+PN-628314,"HVAC module relay, high-payload variant",5.51,1.997
+PN-628315,"Electric power steering machined body, right-hand-drive variant",21.15,1.114
+PN-629161,Current sensor sensor element,7.30,0.016
+PN-629186,"Leaf spring spring, right-hand-drive variant",35.51,0.150
+PN-629335,Brake disc machined body,128.46,3.808
+PN-630031,"Brake pad set cover, long-wheelbase variant",48.06,1.529
+PN-630273,"Front camera connector, right-hand-drive variant",8.94,0.444
+PN-630466,On-board charger module relay,13.23,0.065
+PN-631062,"Reduction gearbox machined body, long-wheelbase variant",7.05,1.403
+PN-631400,"Front suspension cover, right-hand-drive variant",42.06,1.078
+PN-631509,"High-voltage disconnect cover, long-wheelbase variant",20.49,0.140
+PN-631897,Central locking fastener set,5.73,0.231
+PN-632343,"HVAC module printed circuit board, long-wheelbase variant",36.47,0.974
+PN-633217,"Cellular antenna relay, long-wheelbase variant",11.53,1.696
+PN-634904,"Rear doors bracket, cold-climate variant",1.14,1.217
+PN-635409,"Heat pump fuse holder, long-wheelbase variant",8.92,0.676
+PN-635747,"Steering column cover, long-wheelbase variant",28.92,1.205
+PN-636784,"On-board charger sensor element, high-payload variant",34.78,1.920
+PN-637032,Brake pedal module relay,8.90,0.045
+PN-637592,"Central locking machined body, right-hand-drive variant",38.81,1.915
+PN-638309,Brake fluid reservoir seal kit,8.19,0.161
+PN-638802,Rear suspension cover,7.91,1.232
+PN-638971,Radar sensing connector,0.88,0.097
+PN-639529,Motor stator fuse holder,1.43,0.019
+PN-639584,"Air distribution flap spring, right-hand-drive variant",29.89,1.384
+PN-640659,"Ride height control fastener set, cold-climate variant",4.38,0.464
+PN-641417,"Steering torque sensor relay, long-wheelbase variant",37.58,0.535
+PN-642488,Brake fluid reservoir fastener set,3.95,0.292
+PN-643371,Motor stator lamination stack,39.98,0.403
+PN-643722,Hydraulic modulator valve block,46.17,0.071
+PN-645188,Inverter bracket,2.10,0.990
+PN-646527,"Steering assist motor sensor element, long-wheelbase variant",1.74,0.659
+PN-646726,"Control arm cover, right-hand-drive variant",49.57,0.900
+PN-648368,"HVAC control panel sensor element, right-hand-drive variant",12.34,1.486
+PN-649727,"Inverter gasket, right-hand-drive variant",3.01,0.694
+PN-650568,Telematics control unit sensor element,49.95,0.052
+PN-650644,Motor stator connector,2.80,0.135
+PN-651115,"Steering column fastener set, right-hand-drive variant",1.03,1.023
+PN-651858,"Charge port bracket, high-payload variant",15.11,0.657
+PN-653895,"Battery chiller cover, right-hand-drive variant",5.53,0.202
+PN-655503,"Diagnostic interface wiring harness, long-wheelbase variant",17.54,0.632
+PN-655723,"Rear doors housing, cold-climate variant",23.02,1.569
+PN-656456,"Defrost system fastener set, cold-climate variant",29.49,1.635
+PN-657087,Brake controller software part,0.00,0.000
+PN-657312,Radiator cover,16.04,1.081
+PN-657815,"Side sliding door spring, right-hand-drive variant",26.41,0.129
+PN-658412,"Front suspension machined body, high-payload variant",26.12,1.464
+PN-659257,Pedal travel sensor sensor element,50.63,0.161
+PN-659546,"HVAC control panel connector, long-wheelbase variant",37.67,0.763
+PN-660793,"Parking brake fastener set, long-wheelbase variant",47.02,1.865
+PN-660961,On-board charger module fuse holder,3.83,0.051
+PN-661186,Rear doors seal kit,12.61,0.022
+PN-662246,"Front suspension fastener set, chassis-cab variant",28.65,0.356
+PN-663595,"Parking brake housing, cold-climate variant",32.87,1.119
+PN-664380,"Wheel speed sensor wiring harness, long-wheelbase variant",42.98,1.185
+PN-665076,"Central locking machined body, right-hand-drive variant",12.81,1.751
+PN-665101,Forward camera wiring harness,64.34,0.776
+PN-666140,Battery pack machined body,17.60,1.561
+PN-666223,"HVAC module fuse holder, cold-climate variant",10.73,1.111
+PN-667238,Coolant circuit machined body,73.79,3.432
+PN-668478,"HVAC module sensor element, right-hand-drive variant",22.57,1.552
+PN-668875,Air distribution flap spring,6.64,0.930
+PN-668934,"Door check strap machined body, long-wheelbase variant",40.32,1.229
+PN-669200,"Rotor position sensor relay, right-hand-drive variant",4.59,1.492
+PN-669511,"Control arm spring, right-hand-drive variant",14.50,1.713
+PN-670715,"On-board charger module sensor element, long-wheelbase variant",21.36,1.262
+PN-671535,Drive motor sensor element,48.15,0.065
+PN-671640,Rear suspension machined body,85.05,5.002
+PN-671669,Steering assist motor relay,1.35,0.058
+PN-671791,"Side sliding door gasket, right-hand-drive variant",19.22,0.512
+PN-671867,"Control arm cover, long-wheelbase variant",7.46,0.217
+PN-671897,"Front suspension machined body, long-wheelbase variant",40.95,1.829
+PN-672582,Telematics unit software part,0.00,0.000
+PN-673984,"Central locking bracket, long-wheelbase variant",23.90,1.346
+PN-674239,"Cabin temperature sensor relay, cold-climate variant",23.97,1.180
+PN-674352,Coil spring spring,10.22,2.104
+PN-674448,Headlamps printed circuit board,82.44,0.341
+PN-676736,Diagnostic interface wiring harness,45.50,1.909
+PN-677007,Update manager connector,11.71,0.029
+PN-677488,Central locking gasket,7.97,0.012
+PN-678326,"HVAC control panel fuse holder, right-hand-drive variant",15.50,1.230
+PN-678711,"Charge port lid seal kit, long-wheelbase variant",19.51,1.327
+PN-678772,"Forward camera connector, right-hand-drive variant",33.34,0.275
+PN-678807,"Charge port actuator wiring harness, right-hand-drive variant",6.35,0.324
+PN-679293,"Defrost system seal kit, chassis-cab variant",45.85,0.976
+PN-679878,"Driver assistance controller sensor element, long-wheelbase variant",21.10,0.574
+PN-680904,Inverter spring,10.61,0.283
+PN-681633,"Cabin temperature sensor wiring harness, high-payload variant",1.88,1.762
+PN-681827,"On-board charger module fuse holder, cold-climate variant",28.15,1.935
+PN-681923,"Defrost system spring, cold-climate variant",20.72,1.958
+PN-682602,"Cabin temperature sensor connector, long-wheelbase variant",10.18,1.435
+PN-683462,Gearbox housing seal kit,6.63,0.158
+PN-685292,"Rear doors fastener set, right-hand-drive variant",39.84,1.332
+PN-685375,Update manager connector,3.22,0.095
+PN-685806,"Rear doors housing, high-payload variant",39.17,0.246
+PN-686239,"Drive motor relay, long-wheelbase variant",13.59,1.602
+PN-686644,Door seal bracket,7.44,0.670
+PN-686942,Coolant temperature sensor wiring harness,76.69,1.180
+PN-687292,"Telematics unit software part, right-hand-drive variant",3.24,0.237
+PN-688501,Radar sensing wiring harness,47.04,1.609
+PN-689633,Heat pump sensor element,28.82,0.060
+PN-689914,"Drive motor sensor element, high-payload variant",39.93,1.084
+PN-690361,Tie rod spring,17.04,1.347
+PN-690525,"Motor stator wiring harness, long-wheelbase variant",3.04,1.847
+PN-691288,"DC fast-charge interface printed circuit board, cold-climate variant",43.34,0.255
+PN-692045,"Rear doors fastener set, chassis-cab variant",13.49,0.478
+PN-692884,"Cabin temperature sensor relay, right-hand-drive variant",20.11,1.489
+PN-694495,"Battery chiller machined body, long-wheelbase variant",47.20,0.973
+PN-694970,"Front camera wiring harness, right-hand-drive variant",29.17,1.255
+PN-695472,"Parking assistance fastener set, cold-climate variant",48.53,1.402
+PN-695593,Steering column lock bracket,24.62,0.795
+PN-696427,"Door check strap spring, long-wheelbase variant",6.23,0.280
+PN-696756,"Defrost system housing, long-wheelbase variant",34.76,0.134
+PN-697059,"Control arm gasket, long-wheelbase variant",12.83,1.791
+PN-699416,"Air distribution flap spring, cold-climate variant",26.86,1.921
+PN-699566,"Leaf spring gasket, long-wheelbase variant",31.69,0.422
+PN-700828,"Battery chiller bracket, right-hand-drive variant",19.74,1.249
+PN-702374,Brake fluid reservoir cover,4.07,0.564
+PN-702795,"Tie rod spring, cold-climate variant",44.29,0.718
+PN-703100,Cargo area lamp wiring harness,15.37,1.865
+PN-703159,"Charge port bracket, long-wheelbase variant",8.08,0.213
+PN-705289,"Tie rod machined body, cold-climate variant",43.77,1.658
+PN-706031,"Charge inlet connector, high-payload variant",30.51,0.735
+PN-707010,Ride height sensor relay,14.06,0.087
+PN-707308,"Rear doors machined body, right-hand-drive variant",17.99,1.900
+PN-707904,"Charge inlet relay, long-wheelbase variant",8.69,0.304
+PN-708305,Charge port spring,5.89,2.275
+PN-708490,"Blower motor relay, long-wheelbase variant",37.38,0.659
+PN-708885,"Coolant temperature sensor connector, cold-climate variant",39.91,0.326
+PN-709487,"Charge inlet sensor element, right-hand-drive variant",13.34,0.689
+PN-709584,"Inverter power module printed circuit board, right-hand-drive variant",42.29,0.744
+PN-710240,"Control arm fastener set, cold-climate variant",21.88,1.866
+PN-710492,"Motor stator sensor element, long-wheelbase variant",45.11,0.292
+PN-711087,"Steering rack gasket, long-wheelbase variant",32.37,1.343
+PN-711609,"Brake pedal module sensor element, cold-climate variant",49.57,0.363
+PN-711704,Reduction gearbox housing,111.02,0.409
+PN-712595,"Rear suspension housing, long-wheelbase variant",33.78,1.745
+PN-712954,"Telematics unit calibration data set, long-wheelbase variant",15.87,1.364
+PN-714613,"Gearbox housing cover, right-hand-drive variant",45.65,1.551
+PN-714968,"HVAC module fuse holder, cold-climate variant",37.41,1.449
+PN-715425,"Front suspension cover, high-payload variant",40.91,1.283
+PN-715470,"Electric power steering spring, long-wheelbase variant",6.37,0.264
+PN-717989,"Cabin temperature sensor sensor element, high-payload variant",10.57,0.964
+PN-718380,"Parking brake actuator printed circuit board, long-wheelbase variant",49.50,1.228
+PN-719139,"Charge port lid bracket, long-wheelbase variant",15.99,0.369
+PN-719394,Rear suspension seal kit,5.69,0.189
+PN-720561,"Steering rack fastener set, right-hand-drive variant",15.62,1.683
+PN-722334,"Telematics unit software part, long-wheelbase variant",1.57,1.484
+PN-722503,Radar sensing fuse holder,2.26,0.074
+PN-723468,Forward camera relay,14.14,0.097
+PN-723473,"Reduction gearbox housing, cold-climate variant",23.01,0.891
+PN-723934,"Air distribution flap fastener set, chassis-cab variant",26.77,1.224
+PN-723943,"Inverter seal kit, long-wheelbase variant",49.35,0.457
+PN-724084,"Air distribution flap machined body, right-hand-drive variant",19.23,1.904
+PN-724270,"HVAC module sensor element, right-hand-drive variant",48.74,0.848
+PN-725182,"Cabin temperature sensor connector, high-payload variant",25.89,1.006
+PN-725183,"Ride height control fastener set, chassis-cab variant",16.28,0.186
+PN-725638,"Battery chiller cover, high-payload variant",39.24,1.347
+PN-725922,"Electric power steering seal kit, right-hand-drive variant",7.27,0.073
+PN-726188,"Door hinge cover, right-hand-drive variant",10.29,1.931
+PN-726724,"Front suspension fastener set, cold-climate variant",24.79,0.926
+PN-726725,"Parking assistance seal kit, high-payload variant",20.86,1.566
+PN-730247,Brake pedal box machined body,112.09,4.674
+PN-730325,"Air distribution flap seal kit, long-wheelbase variant",7.93,0.573
+PN-731729,Main contactor printed circuit board,175.35,0.439
+PN-731906,"Rear doors cover, cold-climate variant",31.95,0.764
+PN-733737,"On-board charger module relay, high-payload variant",20.96,0.142
+PN-733788,"On-board charger module printed circuit board, high-payload variant",7.95,1.719
+PN-734016,Blower motor sensor element,38.02,0.083
+PN-734560,"DC fast-charge interface printed circuit board, long-wheelbase variant",22.16,1.817
+PN-735677,"Defrost system gasket, long-wheelbase variant",26.86,0.138
+PN-736489,Charge port lid machined body,53.80,0.535
+PN-737064,"Steering rack housing, cold-climate variant",8.42,1.518
+PN-738570,"Parking assistance spring, cold-climate variant",6.72,1.540
+PN-740114,"Defrost system seal kit, long-wheelbase variant",7.40,0.638
+PN-740920,Central locking machined body,94.16,2.244
+PN-741022,Steering column housing,33.29,3.423
+PN-741049,"Steering rack machined body, high-payload variant",32.05,1.463
+PN-741251,"Diagnostic interface fuse holder, long-wheelbase variant",49.73,1.629
+PN-741326,"Front camera printed circuit board, long-wheelbase variant",27.65,1.293
+PN-742323,"Charge port seal kit, long-wheelbase variant",22.62,0.402
+PN-743593,Steering column seal kit,8.72,0.158
+PN-743682,Interior and cargo lighting gasket,4.58,0.036
+PN-744467,"Cabin heater printed circuit board, long-wheelbase variant",14.49,1.367
+PN-744495,"On-board charger module connector, high-payload variant",22.98,1.254
+PN-745533,"Ride height control seal kit, right-hand-drive variant",5.10,0.987
+PN-745892,Front suspension machined body,148.72,5.545
+PN-746620,"Ride height control machined body, long-wheelbase variant",10.73,1.497
+PN-747489,"HVAC module printed circuit board, long-wheelbase variant",25.87,1.411
+PN-747512,Door seal machined body,137.10,3.405
+PN-748758,Brake caliper gasket,7.26,0.075
+PN-749345,"Defrost system spring, long-wheelbase variant",25.27,1.214
+PN-749622,"Gearbox housing seal kit, cold-climate variant",16.96,0.782
+PN-749873,"Steering column seal kit, long-wheelbase variant",29.99,1.506
+PN-750152,"Brake pedal module printed circuit board, cold-climate variant",19.49,0.356
+PN-750462,Steering torque sensor wiring harness,51.14,1.588
+PN-751175,"HVAC module printed circuit board, high-payload variant",45.57,0.407
+PN-751260,"Cabin heater connector, right-hand-drive variant",28.21,1.118
+PN-751307,PTC heater fuse holder,2.96,0.025
+PN-751468,Forward camera printed circuit board,220.76,0.550
+PN-751946,Brake control unit calibration data set,0.00,0.000
+PN-752105,"Radiator spring, long-wheelbase variant",30.73,1.829
+PN-752742,"Door seal cover, right-hand-drive variant",30.77,0.176
+PN-752973,"Door hinge fastener set, right-hand-drive variant",17.39,1.409
+PN-753512,Battery pack spring,6.85,0.108
+PN-753875,"Door hinge fastener set, long-wheelbase variant",43.62,0.754
+PN-753923,Steering assist motor fuse holder,1.89,0.055
+PN-754254,"Gearbox housing cover, long-wheelbase variant",36.64,0.803
+PN-755057,"On-board charger module wiring harness, right-hand-drive variant",39.37,0.626
+PN-755983,"Brake caliper housing, rear",40.93,1.346
+PN-756198,"Door handle gasket, right-hand-drive variant",46.50,1.860
+PN-756353,"Front camera sensor element, cold-climate variant",35.25,0.874
+PN-756559,"Parking assistance gasket, chassis-cab variant",7.69,0.941
+PN-756715,"Charge inlet sensor element, cold-climate variant",49.82,0.420
+PN-758586,Brake control unit calibration data set,0.00,0.000
+PN-758791,Inverter power module connector,1.72,0.042
+PN-758829,Tie rod cover,22.76,1.385
+PN-759872,Rack housing fastener set,2.27,0.080
+PN-760335,"Brake pedal module relay, long-wheelbase variant",9.78,1.598
+PN-762642,Heat pump compressor relay,10.45,0.071
+PN-762767,Charge port lid cover,26.72,1.157
+PN-763692,"Charge port actuator printed circuit board, right-hand-drive variant",41.62,1.181
+PN-763879,"Coil spring cover, long-wheelbase variant",11.24,0.885
+PN-764442,"Coil spring bracket, right-hand-drive variant",41.92,0.690
+PN-765204,Control arm gasket,3.12,0.057
+PN-765829,"Cellular antenna sensor element, right-hand-drive variant",10.65,1.337
+PN-766152,"Steering rack gasket, long-wheelbase variant",23.45,1.857
+PN-766201,Front camera wiring harness,79.52,0.862
+PN-766763,"Side sliding door spring, cold-climate variant",34.13,1.571
+PN-767473,Rear doors bracket,4.91,0.853
+PN-768356,On-board charger printed circuit board,103.24,0.053
+PN-768428,"Defrost system fastener set, right-hand-drive variant",20.96,0.755
+PN-768704,Control arm bracket,19.91,0.534
+PN-770042,Rear-view camera wiring harness,70.38,0.484
+PN-771331,On-board charger module wiring harness,63.63,2.111
+PN-771345,"Tail lamp fuse holder, long-wheelbase variant",12.64,0.960
+PN-771368,"Door seal gasket, right-hand-drive variant",20.69,0.203
+PN-772449,"Drive motor printed circuit board, chassis-cab variant",47.97,1.922
+PN-772937,"Parking brake bracket, right-hand-drive variant",16.76,1.286
+PN-775055,Coolant temperature sensor fuse holder,0.52,0.053
+PN-775089,"Defrost system machined body, high-payload variant",6.23,0.490
+PN-775447,"Front suspension gasket, chassis-cab variant",44.06,1.875
+PN-775666,Coil spring machined body,87.72,1.532
+PN-776084,Control unit 24-pin connector,4.66,0.038
+PN-776095,"Rear doors cover, high-payload variant",47.76,1.436
+PN-776450,Central gateway software part,0.00,0.000
+PN-776817,Hydraulic brake circuit bracket,10.46,0.722
+PN-777797,"On-board charger connector, right-hand-drive variant",33.43,0.860
+PN-778191,Gearbox housing spring,29.56,2.447
+PN-779253,"Reduction gearbox machined body, long-wheelbase variant",16.63,1.614
+PN-779337,Parking brake bracket,15.61,1.182
+PN-780427,"Door hinge spring, long-wheelbase variant",38.02,1.701
+PN-781173,Ultrasonic sensor wiring harness,42.92,1.257
+PN-782706,"Charge port spring, high-payload variant",46.98,1.868
+PN-782790,"Parking brake machined body, right-hand-drive variant",38.48,1.389
+PN-783925,"Forward camera connector, right-hand-drive variant",30.67,0.400
+PN-784908,"Steering assist motor fuse holder, long-wheelbase variant",10.13,1.057
+PN-785373,"Radar sensing fuse holder, right-hand-drive variant",45.53,0.233
+PN-786570,Brake pedal module wiring harness,70.63,1.817
+PN-790374,"Rear doors bracket, long-wheelbase variant",2.33,0.394
+PN-790822,"Door check strap cover, right-hand-drive variant",42.57,0.589
+PN-790968,"Parking assistance machined body, high-payload variant",45.88,1.763
+PN-791551,Coil spring seal kit,13.26,0.137
+PN-791682,Rotor position sensor relay,12.42,0.046
+PN-791815,Charge port lid housing,82.94,0.665
+PN-793666,"Cellular antenna fuse holder, long-wheelbase variant",46.71,0.795
+PN-793728,"Defrost system machined body, long-wheelbase variant",5.41,1.547
+PN-795685,"Front suspension spring, cold-climate variant",38.91,1.563
+PN-796099,Main contactor printed circuit board,55.76,0.317
+PN-796161,"Hydraulic modulator housing, right-hand-drive variant",21.51,0.324
+PN-796996,Battery management controller software part,0.00,0.000
+PN-797139,Rear doors fastener set,1.28,0.346
+PN-797186,"Battery chiller cover, high-payload variant",25.53,1.033
+PN-797875,"Brake pedal module sensor element, cold-climate variant",41.52,1.952
+PN-798778,"Hydraulic modulator seal kit, cold-climate variant",31.67,0.233
+PN-799411,"Drive motor wiring harness, long-wheelbase variant",44.50,0.240
+PN-799433,"DC fast-charge interface fuse holder, high-payload variant",5.29,1.593
+PN-799646,"Electric power steering housing, cold-climate variant",33.80,0.984
+PN-800751,Rotor position sensor printed circuit board,219.39,0.241
+PN-801346,"Electric power steering spring, cold-climate variant",44.30,0.734
+PN-801834,Door handle housing,16.10,0.339
+PN-802898,"Charge port actuator wiring harness, right-hand-drive variant",31.85,1.559
+PN-803067,"On-board charger relay, cold-climate variant",12.80,1.014
+PN-803346,"Steering rack seal kit, high-payload variant",35.23,1.439
+PN-803487,"Control arm gasket, long-wheelbase variant",17.00,1.197
+PN-803949,"Ride height sensor sensor element, long-wheelbase variant",42.79,1.898
+PN-804263,Door handle housing,69.01,1.886
+PN-804682,"Parking brake gasket, long-wheelbase variant",20.54,1.810
+PN-805696,Defrost system fastener set,3.71,0.215
+PN-807516,Tie rod spring,37.33,1.588
+PN-809511,"Cabin temperature sensor wiring harness, long-wheelbase variant",1.18,1.233
+PN-811021,"HVAC module fuse holder, long-wheelbase variant",13.23,1.346
+PN-811914,"Central locking gasket, high-payload variant",32.31,0.851
+PN-812088,"Cabin temperature sensor wiring harness, long-wheelbase variant",38.05,0.356
+PN-813378,Rear lamps printed circuit board,197.07,0.384
+PN-813822,Steering torque sensor relay,14.05,0.073
+PN-814132,Anti-roll bar machined body,130.90,4.179
+PN-814455,"Parking assistance fastener set, cold-climate variant",22.74,0.475
+PN-816001,"Front camera printed circuit board, high-payload variant",49.65,0.728
+PN-816219,"Parking assistance bracket, long-wheelbase variant",44.58,0.771
+PN-816366,"Inverter seal kit, long-wheelbase variant",47.71,0.898
+PN-816434,"Reduction gearbox seal kit, high-payload variant",37.51,1.665
+PN-816783,Air distribution flap cover,22.29,0.574
+PN-817461,"Rear suspension cover, long-wheelbase variant",37.00,1.164
+PN-817819,Central gateway wiring harness,12.98,2.238
+PN-817868,Damper fastener set,4.52,0.373
+PN-819112,"Hydraulic brake circuit machined body, long-wheelbase variant",36.32,1.157
+PN-819352,Steering column lock bracket,16.52,0.112
+PN-819972,"Charge inlet sensor element, long-wheelbase variant",47.08,1.424
+PN-820318,Ultrasonic sensor sensor element,17.73,0.083
+PN-820551,"Forward camera connector, right-hand-drive variant",34.83,1.781
+PN-820741,Defrost system gasket,3.83,0.058
+PN-820794,Reduction gearbox fastener set,4.83,0.243
+PN-821476,Brake fluid reservoir machined body,58.30,2.905
+PN-823261,"Ride height control spring, cold-climate variant",4.19,1.543
+PN-823517,Cabin heater fuse holder,5.08,0.039
+PN-824492,Brake pedal module wiring harness,50.27,1.558
+PN-824564,"Defrost system gasket, cold-climate variant",13.83,0.321
+PN-825259,Brake caliper piston,23.54,1.501
+PN-825940,"Headlamp module sensor element, long-wheelbase variant",11.54,0.420
+PN-826243,Reduction gearbox bracket,22.53,1.103
+PN-826313,"Battery chiller seal kit, long-wheelbase variant",44.49,0.391
+PN-827309,"Brake pedal module fuse holder, cold-climate variant",5.21,0.087
+PN-828805,Pedal travel sensor element,29.94,0.023
+PN-831613,"Defrost system cover, high-payload variant",38.45,0.966
+PN-831727,"Rear doors fastener set, high-payload variant",27.81,0.762
+PN-833619,"Brake caliper machined body, long-wheelbase variant",4.69,1.165
+PN-834003,"Battery chiller bracket, long-wheelbase variant",13.38,1.280
+PN-834484,"Ride height control spring, long-wheelbase variant",2.85,1.835
+PN-834708,"Side sliding door gasket, long-wheelbase variant",41.23,1.884
+PN-835000,"Cabin temperature sensor wiring harness, cold-climate variant",20.67,0.264
+PN-835232,"Coolant circuit bracket, long-wheelbase variant",3.07,0.582
+PN-835413,"Parking assistance bracket, cold-climate variant",32.46,0.525
+PN-835578,"Telematics unit calibration data set, cold-climate variant",35.64,0.310
+PN-835883,"Brake pad set, rear",19.60,1.034
+PN-836342,"Cabin temperature sensor printed circuit board, cold-climate variant",13.46,0.443
+PN-836551,"Front suspension bracket, cold-climate variant",41.33,1.510
+PN-836555,"Motor coolant pump wiring harness, cold-climate variant",3.43,0.619
+PN-837189,"Ride height control housing, high-payload variant",9.89,1.392
+PN-837611,"Reduction gearbox bracket, right-hand-drive variant",33.57,0.321
+PN-837733,"Telematics unit calibration data set, long-wheelbase variant",5.03,0.383
+PN-838481,"Drive motor wiring harness, high-payload variant",30.16,1.824
+PN-838621,Parking brake bracket,6.92,0.677
+PN-838777,"Headlamps sensor element, long-wheelbase variant",12.23,1.357
+PN-839161,"Coolant temperature sensor printed circuit board, right-hand-drive variant",16.09,1.856
+PN-840021,"Parking brake actuator relay, long-wheelbase variant",43.04,0.273
+PN-840484,"Door hinge bracket, right-hand-drive variant",4.73,0.125
+PN-840820,"Hydraulic modulator spring, long-wheelbase variant",44.36,1.485
+PN-842804,Rear doors machined body,16.46,2.597
+PN-843742,"On-board charger module sensor element, cold-climate variant",3.80,1.266
+PN-843744,Brake control unit calibration data set,0.00,0.000
+PN-844042,Gateway relay,3.24,0.067
+PN-844284,Drive shaft spring,24.16,2.239
+PN-844662,Ride height sensor printed circuit board,230.39,0.456
+PN-844708,"Ride height control gasket, cold-climate variant",23.92,0.232
+PN-844800,Steering column gasket,4.12,0.064
+PN-845962,"Rear suspension machined body, long-wheelbase variant",7.29,1.805
+PN-846720,"Side sliding door seal kit, long-wheelbase variant",40.26,0.055
+PN-847024,"Front suspension fastener set, chassis-cab variant",17.50,1.428
+PN-848394,High-voltage disconnect machined body,100.89,2.593
+PN-849573,"Air distribution flap fastener set, long-wheelbase variant",4.77,0.313
+PN-849782,Steering column gasket,1.22,0.057
+PN-850077,Battery chiller fastener set,0.65,0.306
+PN-850314,Rear suspension housing,45.94,1.223
+PN-850698,"Side sliding door bracket, long-wheelbase variant",35.28,0.600
+PN-850725,"Brake pedal module wiring harness, right-hand-drive variant",41.76,1.833
+PN-851389,"Steering rack machined body, right-hand-drive variant",16.47,1.947
+PN-852092,"Hydraulic modulator bracket, cold-climate variant",34.86,1.148
+PN-855080,"Door handle housing, long-wheelbase variant",41.59,1.182
+PN-855100,"HVAC module printed circuit board, cold-climate variant",9.07,0.499
+PN-856453,Parking assistance spring,26.90,0.878
+PN-856496,"Parking brake fastener set, long-wheelbase variant",26.16,1.887
+PN-856526,Parking assistance machined body,47.85,1.677
+PN-856737,"Defrost system fastener set, right-hand-drive variant",12.91,0.255
+PN-857196,"Front camera wiring harness, chassis-cab variant",19.62,1.704
+PN-857861,"HVAC control panel connector, cold-climate variant",48.71,0.296
+PN-858298,"Front camera printed circuit board, cold-climate variant",27.11,1.910
+PN-858317,"Inverter bracket, right-hand-drive variant",8.85,0.425
+PN-860022,"Rack housing housing, long-wheelbase variant",32.03,1.671
+PN-860243,Steering assist printed circuit board,36.19,0.158
+PN-862275,"Inverter power module connector, long-wheelbase variant",25.82,1.582
+PN-863257,"Brake control unit calibration data set, long-wheelbase variant",31.47,0.514
+PN-863388,Door seal seal kit,3.76,0.107
+PN-863666,"Front suspension seal kit, cold-climate variant",28.07,1.283
+PN-863773,"HVAC control panel connector, right-hand-drive variant",31.73,0.103
+PN-864248,HVAC control panel sensor element,46.64,0.145
+PN-864292,Hydraulic modulator spring,25.11,2.655
+PN-864698,"Drive motor connector, high-payload variant",20.60,1.704
+PN-866829,Electric power steering spring,3.84,1.019
+PN-868394,Radar sensing sensor element,19.32,0.149
+PN-870157,"Forward camera relay, cold-climate variant",36.87,1.688
+PN-870246,Drive shaft seal kit,14.53,0.077
+PN-870445,"Charge port fastener set, long-wheelbase variant",36.96,0.882
+PN-872621,"Inverter machined body, right-hand-drive variant",22.89,0.680
+PN-873329,"Ride height control fastener set, high-payload variant",43.90,0.384
+PN-874181,Rack housing fastener set,1.49,0.303
+PN-875574,"Hydraulic brake circuit bracket, long-wheelbase variant",35.52,1.635
+PN-876038,Door latch cover,10.30,0.387
+PN-877143,Ride height control bracket,4.27,0.265
+PN-877449,"Blower motor connector, right-hand-drive variant",34.00,1.095
+PN-877509,Gateway sensor element,49.77,0.128
+PN-877705,Side sliding door cover,2.32,0.295
+PN-878615,"Heat pump sensor element, long-wheelbase variant",32.15,0.776
+PN-879061,"Motor coolant pump connector, cold-climate variant",10.39,0.510
+PN-879125,"Anti-roll bar seal kit, long-wheelbase variant",39.80,0.208
+PN-879232,Anti-roll bar gasket,1.48,0.032
+PN-879783,"Diagnostic interface relay, long-wheelbase variant",37.61,1.529
+PN-880665,HVAC module relay,10.98,0.070
+PN-881841,HVAC module relay,2.66,0.050
+PN-883494,Battery chiller machined body,79.17,1.760
+PN-884126,"Door check strap bracket, right-hand-drive variant",9.63,0.147
+PN-884521,Door check strap seal kit,5.13,0.116
+PN-885144,Parking brake actuator wiring harness,12.68,0.224
+PN-885249,"Inverter spring, cold-climate variant",38.63,1.430
+PN-887118,Battery management printed circuit board,147.70,0.136
+PN-889361,"Cabin temperature sensor connector, cold-climate variant",15.27,1.424
+PN-890128,Front suspension fastener set,2.53,0.219
+PN-891402,Radar sensing fuse holder,1.65,0.012
+PN-891585,"Front camera wiring harness, right-hand-drive variant",12.64,0.918
+PN-892835,"Door seal seal kit, long-wheelbase variant",43.01,1.283
+PN-895169,"HVAC module sensor element, chassis-cab variant",19.53,1.587
+PN-895875,"Forward camera fuse holder, right-hand-drive variant",10.19,1.530
+PN-897560,Steering rack housing,74.76,3.141
+PN-898061,"HVAC module relay, right-hand-drive variant",29.89,1.165
+PN-898928,"Defrost system cover, long-wheelbase variant",25.04,1.161
+PN-899248,"Parking assistance gasket, long-wheelbase variant",7.53,0.389
