@@ -1,0 +1,154 @@
+roleId,name
+ROLE-1001,AP clerk (GB01)
+ROLE-1002,AP approver (GB01)
+ROLE-1003,Vendor master maintainer (GB01)
+ROLE-1004,GL accountant (GB01)
+ROLE-1005,GL controller (GB01)
+ROLE-1006,AP clerk (DE01)
+ROLE-1007,AP approver (DE01)
+ROLE-1008,Vendor master maintainer (DE01)
+ROLE-1009,GL accountant (DE01)
+ROLE-1010,GL controller (DE01)
+ROLE-1011,AP clerk (FR01)
+ROLE-1012,AP approver (FR01)
+ROLE-1013,Vendor master maintainer (FR01)
+ROLE-1014,GL accountant (FR01)
+ROLE-1015,GL controller (FR01)
+ROLE-1016,AP clerk (US01)
+ROLE-1017,AP approver (US01)
+ROLE-1018,Vendor master maintainer (US01)
+ROLE-1019,GL accountant (US01)
+ROLE-1020,GL controller (US01)
+ROLE-1021,Payroll database administrator
+ROLE-1022,Payroll platform owner
+ROLE-1023,Payroll processor
+ROLE-1024,Bank payment file release
+ROLE-1025,ERP configuration administrator
+ROLE-1026,Finance ERP support
+ROLE-1027,Payments developer
+ROLE-1028,Release manager
+ROLE-1029,Database monitoring
+ROLE-1030,Intranet reader
+ROLE-1031,Email user
+ROLE-1032,Treasury dealer
+ROLE-1033,Payment file preparer
+ROLE-1034,Finance ERP reader
+ROLE-1035,Finance ERP contributor
+ROLE-1036,Finance ERP administrator
+ROLE-1037,Payroll reader
+ROLE-1038,Payroll contributor
+ROLE-1039,Payroll administrator
+ROLE-1040,Treasury Workstation reader
+ROLE-1041,Treasury Workstation contributor
+ROLE-1042,Treasury Workstation administrator
+ROLE-1043,HR Core reader
+ROLE-1044,HR Core contributor
+ROLE-1045,HR Core administrator
+ROLE-1046,Procurement Portal reader
+ROLE-1047,Procurement Portal contributor
+ROLE-1048,Procurement Portal administrator
+ROLE-1049,Expense Management reader
+ROLE-1050,Expense Management contributor
+ROLE-1051,Expense Management administrator
+ROLE-1052,Customer CRM reader
+ROLE-1053,Customer CRM contributor
+ROLE-1054,Customer CRM administrator
+ROLE-1055,Marketing Automation reader
+ROLE-1056,Marketing Automation contributor
+ROLE-1057,Marketing Automation administrator
+ROLE-1058,Data Warehouse reader
+ROLE-1059,Data Warehouse contributor
+ROLE-1060,Data Warehouse administrator
+ROLE-1061,Document Management reader
+ROLE-1062,Document Management contributor
+ROLE-1063,Document Management administrator
+ROLE-1064,Code Repository reader
+ROLE-1065,Code Repository contributor
+ROLE-1066,Code Repository administrator
+ROLE-1067,Build and Release Pipeline reader
+ROLE-1068,Build and Release Pipeline contributor
+ROLE-1069,Build and Release Pipeline administrator
+ROLE-1070,Cloud Console reader
+ROLE-1071,Cloud Console contributor
+ROLE-1072,Cloud Console administrator
+ROLE-1073,Service Desk reader
+ROLE-1074,Service Desk contributor
+ROLE-1075,Service Desk administrator
+ROLE-1076,Intranet reader
+ROLE-1077,Intranet contributor
+ROLE-1078,Intranet administrator
+ROLE-1079,Email and Calendar reader
+ROLE-1080,Email and Calendar contributor
+ROLE-1081,Email and Calendar administrator
+ROLE-1082,Contract Management reader
+ROLE-1083,Contract Management contributor
+ROLE-1084,Contract Management administrator
+ROLE-1085,Billing reader
+ROLE-1086,Billing contributor
+ROLE-1087,Billing administrator
+ROLE-1088,Inventory Management reader
+ROLE-1089,Inventory Management contributor
+ROLE-1090,Inventory Management administrator
+ROLE-1091,Warehouse Management reader
+ROLE-1092,Warehouse Management contributor
+ROLE-1093,Warehouse Management administrator
+ROLE-1094,Transport Management reader
+ROLE-1095,Transport Management contributor
+ROLE-1096,Transport Management administrator
+ROLE-1097,Learning Management reader
+ROLE-1098,Learning Management contributor
+ROLE-1099,Learning Management administrator
+ROLE-1100,Recruitment reader
+ROLE-1101,Recruitment contributor
+ROLE-1102,Recruitment administrator
+ROLE-1103,Performance Reviews reader
+ROLE-1104,Performance Reviews contributor
+ROLE-1105,Performance Reviews administrator
+ROLE-1106,Customer Support Portal reader
+ROLE-1107,Customer Support Portal contributor
+ROLE-1108,Customer Support Portal administrator
+ROLE-1109,Product Catalogue reader
+ROLE-1110,Product Catalogue contributor
+ROLE-1111,Product Catalogue administrator
+ROLE-1112,E-commerce Back Office reader
+ROLE-1113,E-commerce Back Office contributor
+ROLE-1114,E-commerce Back Office administrator
+ROLE-1115,Business Intelligence reader
+ROLE-1116,Business Intelligence contributor
+ROLE-1117,Business Intelligence administrator
+ROLE-1118,Risk Register reader
+ROLE-1119,Risk Register contributor
+ROLE-1120,Risk Register administrator
+ROLE-1121,Audit Management reader
+ROLE-1122,Audit Management contributor
+ROLE-1123,Audit Management administrator
+ROLE-1124,Legal Case Management reader
+ROLE-1125,Legal Case Management contributor
+ROLE-1126,Legal Case Management administrator
+ROLE-1127,Facilities Booking reader
+ROLE-1128,Facilities Booking contributor
+ROLE-1129,Facilities Booking administrator
+ROLE-1130,Travel Booking reader
+ROLE-1131,Travel Booking contributor
+ROLE-1132,Travel Booking administrator
+ROLE-1133,Asset Register reader
+ROLE-1134,Asset Register contributor
+ROLE-1135,Asset Register administrator
+ROLE-1136,Identity Governance reader
+ROLE-1137,Identity Governance contributor
+ROLE-1138,Identity Governance administrator
+ROLE-1139,Privileged Access Vault reader
+ROLE-1140,Privileged Access Vault contributor
+ROLE-1141,Privileged Access Vault administrator
+ROLE-1142,Endpoint Management reader
+ROLE-1143,Endpoint Management contributor
+ROLE-1144,Endpoint Management administrator
+ROLE-1145,Log Analytics reader
+ROLE-1146,Log Analytics contributor
+ROLE-1147,Log Analytics administrator
+ROLE-1148,Network Management reader
+ROLE-1149,Network Management contributor
+ROLE-1150,Network Management administrator
+ROLE-1151,Banking Portal reader
+ROLE-1152,Banking Portal contributor
+ROLE-1153,Banking Portal administrator

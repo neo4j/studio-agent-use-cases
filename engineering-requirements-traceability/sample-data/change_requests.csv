@@ -1,0 +1,201 @@
+changeRequestId,title,kind,state,priority
+CR-0001,Drive motor response time analysis: intermittent communication timeout,Defect,closed,Low
+CR-0002,Change to Tie rod functional performance: weight reduction,Enhancement,verified,Low
+CR-0003,Rack housing mass budget bench test: measured mass over budget,Defect,closed,Low
+CR-0004,Change to Ride height control vibration resistance: payload increase,Enhancement,inprogress,Low
+CR-0005,Drive shaft mass budget bench test: measured mass over budget,Defect,verified,High
+CR-0006,Change to Damper corrosion resistance: payload increase,ReviewTask,closed,Medium
+CR-0007,Gateway electromagnetic compatibility rig test: resets under radiated field,Defect,verified,Medium
+CR-0008,Change to Charge port actuator ingress protection: supplier change,ChangeNotice,,PriorityUnassigned
+CR-0009,Change to Headlamps service life: tighten tolerance after field data,Enhancement,verified,Medium
+CR-0010,Change to Electric power steering power consumption: customer complaint from pilot fleet,Enhancement,approved,Low
+CR-0011,Charging system electromagnetic compatibility demonstration: emissions above limit in one band,Defect,verified,Low
+CR-0012,Cellular antenna operating temperature range analysis: derates early at high ambient,Defect,,Low
+CR-0013,Cell temperature sensor reads 3 °C high below -10 °C,Defect,inprogress,High
+CR-0014,Change to Parking assistance operating temperature range: carry-over from the long-wheelbase variant,Enhancement,closed,Low
+CR-0015,Coolant pump power consumption bench test: quiescent current too high,Defect,closed,High
+CR-0016,Change to Fleet telematics reporting: weight reduction,Enhancement,reviewed,Low
+CR-0017,Braking system power consumption vehicle test: quiescent current too high,Defect,closed,High
+CR-0018,Charging system diagnostic coverage vehicle test: injected fault not detected,Defect,verified,Medium
+CR-0019,Change to Body and closures system service life: tighten tolerance after field data,Task,,Medium
+CR-0020,Change to Front suspension functional performance: supplier change,Task,inprogress,High
+CR-0021,Change to Ride height control functional performance: tighten tolerance after field data,Enhancement,inprogress,Low
+CR-0022,Change to Parking brake mass budget: cost reduction,ReviewTask,closed,Medium
+CR-0023,Change to Ride height sensor functional performance: tighten tolerance after field data,Enhancement,inprogress,Low
+CR-0024,On-board charger service life rig test: wear beyond limit before end of durability run,Defect,verified,High
+CR-0025,Ultrasonic sensor measurement accuracy analysis: calibration drift after soak,Defect,verified,Medium
+CR-0026,Change to Telematics unit electromagnetic compatibility: tighten tolerance after field data,Enhancement,,PriorityUnassigned
+CR-0027,Change to Electric drive system functional performance: new market regulation,Enhancement,approved,Medium
+CR-0028,"Raise rated payload to 1,250 kg",Enhancement,approved,High
+CR-0029,Change to Hydraulic modulator corrosion resistance: carry-over from the long-wheelbase variant,Enhancement,reviewed,Medium
+CR-0030,Change to Driver assistance system electromagnetic compatibility: carry-over from the long-wheelbase variant,Enhancement,approved,PriorityUnassigned
+CR-0031,Change to Braking system functional performance: tighten tolerance after field data,Enhancement,inprogress,Medium
+CR-0032,Change to Lane keeping on long routes: new market regulation,Enhancement,closed,Medium
+CR-0033,Battery system service life demonstration: wear beyond limit before end of durability run,Defect,verified,Medium
+CR-0034,Electric power steering response time rig test: intermittent communication timeout,Defect,closed,Medium
+CR-0035,Change to HVAC module diagnostic coverage: weight reduction,Enhancement,fixed,High
+CR-0036,Change to Thermal management system functional performance: tighten tolerance after field data,Enhancement,approved,Medium
+CR-0037,Change to Reversing safely at loading bays: customer complaint from pilot fleet,Enhancement,reviewed,PriorityUnassigned
+CR-0038,Change to Side sliding door operating temperature range: payload increase,Task,,Medium
+CR-0039,Drive motor functional performance rig test: unexpected fault code,Defect,verified,High
+CR-0040,Front camera mass budget analysis: measured mass over budget,Defect,inprogress,Low
+CR-0041,HVAC control panel electromagnetic compatibility bench test: emissions above limit in one band,Defect,closed,Medium
+CR-0042,Inverter power module response time bench test: response slower than specified,Defect,closed,Medium
+CR-0043,Air distribution flap functional performance inspection: unexpected fault code,Defect,verified,Low
+CR-0044,Change to HVAC module ingress protection: carry-over from the long-wheelbase variant,Task,,Medium
+CR-0045,Body and closures system diagnostic coverage vehicle test: unexpected fault code,Defect,verified,Medium
+CR-0046,Change to Door latch noise emission: tighten tolerance after field data,Enhancement,reviewed,High
+CR-0047,Change to Suspension system vibration resistance: supplier change,Enhancement,inprogress,High
+CR-0048,Change to Telematics unit ingress protection: weight reduction,Enhancement,reviewed,High
+CR-0049,Change to Cabin temperature sensor power consumption: weight reduction,Enhancement,,Medium
+CR-0050,Change to Radar sensing power consumption: weight reduction,Enhancement,inprogress,Medium
+CR-0051,Cellular antenna operating temperature range bench test: out of tolerance at low temperature,Defect,verified,Medium
+CR-0052,Coolant temperature sensor functional performance bench test: function lost at edge of operating envelope,Defect,verified,High
+CR-0053,Change to Battery chiller mass budget: cost reduction,Enhancement,approved,High
+CR-0054,Leaf spring vibration resistance bench test: connector fretting found,Defect,inprogress,High
+CR-0055,Parking brake service life rig test: cracks found after durability cycling,Defect,approved,High
+CR-0056,Change to Battery management controller service life: new market regulation,Enhancement,,Medium
+CR-0057,Central gateway fault reaction bench test: safe state reached too late,Defect,verified,Low
+CR-0058,Change to Front suspension corrosion resistance: carry-over from the long-wheelbase variant,Task,reviewed,Low
+CR-0059,Steering torque sensor service life analysis: cracks found after durability cycling,Defect,verified,Low
+CR-0060,Central locking corrosion resistance rig test: corrosion found after salt spray,Defect,verified,Medium
+CR-0061,Change to Brake pedal module diagnostic coverage: carry-over from the long-wheelbase variant,Enhancement,,Medium
+CR-0062,Charge port actuator fault reaction inspection: unexpected fault code,Defect,closed,High
+CR-0063,Door seal mass budget analysis: measured mass over budget,Defect,closed,Medium
+CR-0064,Cellular antenna electromagnetic compatibility bench test: resets under radiated field,Defect,verified,High
+CR-0065,Change to Side sliding door noise emission: carry-over from the long-wheelbase variant,Enhancement,reviewed,Medium
+CR-0066,Braking system response time analysis: intermittent communication timeout,Defect,verified,Low
+CR-0067,Change to Cabin temperature sensor power consumption: tighten tolerance after field data,Task,approved,Low
+CR-0068,Braking system electromagnetic compatibility vehicle test: emissions above limit in one band,Defect,verified,Medium
+CR-0069,Change to Anti-roll bar vibration resistance: payload increase,ChangeNotice,inprogress,Medium
+CR-0070,Charge port lid corrosion resistance inspection: seal leak after salt spray,Defect,approved,High
+CR-0071,Change to Brake pad set service life: new market regulation,Task,,High
+CR-0072,Door check strap noise emission bench test: tonal noise at mid speed,Defect,verified,Medium
+CR-0073,Change to Defrost system noise emission: new market regulation,Enhancement,verified,Medium
+CR-0074,Rack housing mass budget bench test: measured mass over budget,Defect,closed,Medium
+CR-0075,Change to Cabin climate system diagnostic coverage: weight reduction,Enhancement,inprogress,Low
+CR-0076,Change to Rear doors vibration resistance: customer complaint from pilot fleet,Enhancement,,Medium
+CR-0077,Change to Defrost system noise emission: weight reduction,Enhancement,inprogress,Low
+CR-0078,Charge inlet operating temperature range bench test: out of tolerance at low temperature,Defect,inprogress,Medium
+CR-0079,Rotor position sensor response time bench test: response slower than specified,Defect,inprogress,High
+CR-0080,Drive shaft mass budget bench test: measured mass over budget,Defect,closed,High
+CR-0081,Inverter power module response time bench test: intermittent communication timeout,Defect,closed,Low
+CR-0082,Brake pedal module mass budget rig test: measured mass over budget,Defect,inprogress,Medium
+CR-0083,Control arm functional performance bench test: unexpected fault code,Defect,approved,High
+CR-0084,Drive motor operating temperature range rig test: out of tolerance at low temperature,Defect,closed,Medium
+CR-0085,Diagnostic interface electromagnetic compatibility analysis: emissions above limit in one band,Defect,fixed,High
+CR-0086,Change to Constant ride height under load: cost reduction,Enhancement,inprogress,PriorityUnassigned
+CR-0087,Anti-roll bar corrosion resistance bench test: seal leak after salt spray,Defect,closed,High
+CR-0088,Change to Leaf spring corrosion resistance: tighten tolerance after field data,Enhancement,approved,Medium
+CR-0089,Change to Control arm operating temperature range: payload increase,Enhancement,closed,Low
+CR-0090,Suspension system fault reaction analysis: unexpected fault code,Defect,closed,Low
+CR-0091,Body and closures system operating temperature range vehicle test: derates early at high ambient,Defect,verified,Low
+CR-0092,Change to Easy loading through side and rear doors: supplier change,Enhancement,closed,Medium
+CR-0093,Drive shaft mass budget bench test: measured mass over budget,Defect,closed,Low
+CR-0094,Change to Charge inlet functional performance: new market regulation,Enhancement,inprogress,PriorityUnassigned
+CR-0095,Wheel speed sensor response time bench test: intermittent communication timeout,Defect,verified,High
+CR-0096,Radiator mass budget bench test: measured mass over budget,Defect,verified,Medium
+CR-0097,Change to Lamp control module fault reaction: new market regulation,ChangeNotice,reviewed,Medium
+CR-0098,Control arm operating temperature range bench test: derates early at high ambient,Defect,closed,Medium
+CR-0099,Steering column lock service life inspection: wear beyond limit before end of durability run,Defect,inprogress,High
+CR-0100,Coolant pump service life bench test: wear beyond limit before end of durability run,Defect,closed,Low
+CR-0101,Change to Steering column lock service life: tighten tolerance after field data,Enhancement,fixed,Medium
+CR-0102,Air distribution flap functional performance bench test: function lost at edge of operating envelope,Defect,inprogress,Low
+CR-0103,Fleet telematics reporting demonstration: does not meet the acceptance criterion,Defect,closed,Medium
+CR-0104,Rear doors noise emission analysis: tonal noise at mid speed,Defect,closed,Low
+CR-0105,Change to Leaf spring corrosion resistance: carry-over from the long-wheelbase variant,ChangeNotice,approved,Medium
+CR-0106,Change to Central gateway functional performance: supplier change,Enhancement,approved,High
+CR-0107,Change to On-board charger diagnostic coverage: payload increase,ChangeNotice,approved,Medium
+CR-0108,Change to Front suspension noise emission: tighten tolerance after field data,Enhancement,,PriorityUnassigned
+CR-0109,Steering column lock service life analysis: wear beyond limit before end of durability run,Defect,closed,Low
+CR-0110,Change to DC fast-charge interface response time: tighten tolerance after field data,ReviewTask,,Low
+CR-0111,Change to HVAC module power consumption: payload increase,Enhancement,inprogress,Low
+CR-0112,Change to Charging system corrosion resistance: supplier change,Enhancement,inprogress,Medium
+CR-0113,High-voltage disconnect diagnostic coverage rig test: injected fault not detected,Defect,verified,Medium
+CR-0114,Gearbox housing vibration resistance bench test: connector fretting found,Defect,closed,Low
+CR-0115,High-voltage disconnect ingress protection analysis: water found inside enclosure after jet test,Defect,closed,Medium
+CR-0116,Change to Air distribution flap operating temperature range: payload increase,Task,,Medium
+CR-0117,Change to Constant ride height under load: cost reduction,Enhancement,verified,High
+CR-0118,Change to Reduction gearbox vibration resistance: supplier change,Task,,PriorityUnassigned
+CR-0119,Update manager software response time bench test: response slower than specified,Defect,closed,Medium
+CR-0120,Change to Lighting system mass budget: carry-over from the long-wheelbase variant,Enhancement,inprogress,Medium
+CR-0121,Steering torque sensor measurement accuracy bench test: calibration drift after soak,Defect,closed,Medium
+CR-0122,DC fast-charge interface mass budget rig test: measured mass over budget,Defect,closed,Medium
+CR-0123,Braking system fault reaction analysis: safe state reached too late,Defect,closed,Medium
+CR-0124,Change to Central locking mass budget: supplier change,Enhancement,approved,Low
+CR-0125,Door hinge mass budget bench test: measured mass over budget,Defect,closed,Low
+CR-0126,Front suspension corrosion resistance rig test: seal leak after salt spray,Defect,verified,High
+CR-0127,DC fast-charge interface operating temperature range analysis: derates early at high ambient,Defect,verified,Low
+CR-0128,Change to Payload stability when cornering: new market regulation,Enhancement,approved,PriorityUnassigned
+CR-0129,Change to Battery chiller corrosion resistance: new market regulation,Enhancement,verified,Low
+CR-0130,Change to Charge at public fast chargers: new market regulation,Enhancement,approved,High
+CR-0131,Change to Body and closures system power consumption: customer complaint from pilot fleet,Enhancement,,Medium
+CR-0132,Change to Defrost system mass budget: new market regulation,Enhancement,reviewed,Low
+CR-0133,Coolant temperature sensor fault reaction bench test: unexpected fault code,Defect,closed,Low
+CR-0134,Front suspension operating temperature range analysis: out of tolerance at low temperature,Defect,inprogress,High
+CR-0135,Thermal management system electromagnetic compatibility vehicle test: resets under radiated field,Defect,closed,Medium
+CR-0136,Change to Inverter power module operating temperature range: customer complaint from pilot fleet,Enhancement,reviewed,High
+CR-0137,Change to Braking system mass budget: new market regulation,Enhancement,inprogress,Low
+CR-0138,Change to Inverter diagnostic coverage: cost reduction,Enhancement,inprogress,Low
+CR-0139,Rear doors mass budget rig test: measured mass over budget,Defect,closed,Low
+CR-0140,Battery chiller mass budget analysis: measured mass over budget,Defect,verified,Medium
+CR-0141,Change to Charge port actuator operating temperature range: weight reduction,Enhancement,verified,Low
+CR-0142,Drive shaft service life inspection: cracks found after durability cycling,Defect,approved,Low
+CR-0143,Change to Control arm mass budget: tighten tolerance after field data,Enhancement,closed,PriorityUnassigned
+CR-0144,Change to Charge port lid corrosion resistance: carry-over from the long-wheelbase variant,Enhancement,reviewed,Medium
+CR-0145,Change to Workshop diagnostics: weight reduction,Enhancement,inprogress,High
+CR-0146,Busbar power consumption bench test: draws more power than specified,Defect,verified,Medium
+CR-0147,Air distribution flap corrosion resistance bench test: seal leak after salt spray,Defect,inprogress,High
+CR-0148,Ultrasonic sensor measurement accuracy analysis: out of tolerance at low temperature,Defect,closed,Medium
+CR-0149,Change to Brake pedal module fault reaction: carry-over from the long-wheelbase variant,Task,approved,Medium
+CR-0150,Change to Control arm functional performance: supplier change,Task,verified,Low
+CR-0151,Charge port service life rig test: cracks found after durability cycling,Defect,closed,Low
+CR-0152,Change to Brake pedal module mass budget: customer complaint from pilot fleet,Enhancement,approved,Low
+CR-0153,Change to Fleet telematics reporting: supplier change,Enhancement,approved,Medium
+CR-0154,Headlamps ingress protection rig test: dust found inside enclosure,Defect,closed,Medium
+CR-0155,Electric drive system functional performance vehicle test: unexpected fault code,Defect,verified,Medium
+CR-0156,Battery chiller functional performance inspection: function lost at edge of operating envelope,Defect,closed,Medium
+CR-0157,Change to Lighting system ingress protection: payload increase,Enhancement,approved,PriorityUnassigned
+CR-0158,Body and closures system power consumption analysis: quiescent current too high,Defect,closed,Medium
+CR-0159,Lamp control module diagnostic coverage inspection: unexpected fault code,Defect,verified,High
+CR-0160,Change to Pedal travel sensor electromagnetic compatibility: tighten tolerance after field data,Enhancement,approved,Medium
+CR-0161,Change to Brake pad set noise emission: cost reduction,Enhancement,inprogress,High
+CR-0162,Motor coolant pump diagnostic coverage bench test: injected fault not detected,Defect,approved,Low
+CR-0163,Door hinge functional performance bench test: function lost at edge of operating envelope,Defect,fixed,High
+CR-0164,Change to Turning circle for urban streets: payload increase,Enhancement,inprogress,PriorityUnassigned
+CR-0165,Brake pedal module mass budget rig test: measured mass over budget,Defect,verified,High
+CR-0166,Gateway electromagnetic compatibility analysis: emissions above limit in one band,Defect,,Low
+CR-0167,Change to Front suspension operating temperature range: cost reduction,Enhancement,closed,High
+CR-0168,Change to Overnight depot charging: tighten tolerance after field data,Enhancement,reviewed,Low
+CR-0169,Change to Electric drive system mass budget: carry-over from the long-wheelbase variant,Enhancement,reviewed,Medium
+CR-0170,Change to PTC heater functional performance: tighten tolerance after field data,Enhancement,inprogress,Low
+CR-0171,Defrost system corrosion resistance rig test: corrosion found after salt spray,Defect,verified,Medium
+CR-0172,Change to Drive motor electromagnetic compatibility: payload increase,Task,,PriorityUnassigned
+CR-0173,HVAC control panel functional performance bench test: unexpected fault code,Defect,closed,Medium
+CR-0174,Change to Cabin temperature sensor response time: tighten tolerance after field data,Task,inprogress,Medium
+CR-0175,Change to Lamp control module fault reaction: tighten tolerance after field data,ReviewTask,closed,Medium
+CR-0176,Radiator end tank corrodes after salt spray,Defect,closed,Medium
+CR-0177,Charge inlet operating temperature range bench test: derates early at high ambient,Defect,verified,High
+CR-0178,Parking assistance noise emission analysis: exceeds noise limit,Defect,closed,Medium
+CR-0179,Ride height sensor operating temperature range bench test: out of tolerance at low temperature,Defect,closed,Low
+CR-0180,Brake pedal module operating temperature range rig test: derates early at high ambient,Defect,closed,Medium
+CR-0181,Change to Side sliding door mass budget: new market regulation,Task,,Medium
+CR-0182,Change to Door hinge functional performance: supplier change,Enhancement,reviewed,Medium
+CR-0183,Change to Energy recovery when slowing down: tighten tolerance after field data,Enhancement,inprogress,High
+CR-0184,Rear suspension corrosion resistance rig test: seal leak after salt spray,Defect,closed,Medium
+CR-0185,Change to Charge communication controller electromagnetic compatibility: tighten tolerance after field data,Enhancement,closed,Low
+CR-0186,Defrost system operating temperature range inspection: derates early at high ambient,Defect,approved,High
+CR-0187,Cabin temperature sensor operating temperature range bench test: out of tolerance at low temperature,Defect,closed,Medium
+CR-0188,Change to Thermal management system ingress protection: new market regulation,Task,closed,Low
+CR-0189,Central locking vibration resistance rig test: connector fretting found,Defect,verified,Medium
+CR-0190,Change to Ultrasonic sensor vibration resistance: tighten tolerance after field data,ChangeNotice,approved,PriorityUnassigned
+CR-0191,Air distribution flap vibration resistance bench test: connector fretting found,Defect,verified,Medium
+CR-0192,Drive motor functional performance rig test: unexpected fault code,Defect,closed,High
+CR-0193,HVAC control panel vibration resistance bench test: connector fretting found,Defect,verified,Low
+CR-0194,Rear suspension functional performance rig test: unexpected fault code,Defect,inprogress,High
+CR-0195,Change to Steering rack noise emission: tighten tolerance after field data,Enhancement,approved,Medium
+CR-0196,Change to Front suspension operating temperature range: payload increase,Task,inprogress,High
+CR-0197,Main contactor response time bench test: intermittent communication timeout,Defect,closed,Medium
+CR-0198,Change to Easy loading through side and rear doors: tighten tolerance after field data,Enhancement,closed,PriorityUnassigned
+CR-0199,Steering assist motor response time analysis: response slower than specified,Defect,verified,Low
+CR-0200,Brake control unit power consumption analysis: draws more power than specified,Defect,verified,Medium

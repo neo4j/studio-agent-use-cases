@@ -1,0 +1,1088 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "production-operations-critical-path",
+  "version": "1",
+  "name": "Production Operations Schedule",
+  "description": "ISA-95 operations schedules as exchanged in B2MML: operations requests, the segment requirements they are broken into, the process segments those run, and the equipment, people and materials each segment requirement uses, with the equipment and personnel classes that say which resources can stand in for each other. Answers which chain of steps decides when a request can finish, what an equipment outage holds up downstream, which capabilities rest on a single qualified resource, and where two requirements compete for the same unit.",
+  "nodes": {
+    "OperationsRequest": {
+      "label": "OperationsRequest",
+      "description": "A request to carry out one piece of manufacturing operations work within a time window: a production order, a maintenance job, a quality task or an inventory task, as listed in an operations schedule. It is broken into segment requirements, the steps that have to run for the work to be done, and it finishes when the last chain of those steps finishes. The B2MML operations request.",
+      "aliases": [
+        "Production order",
+        "Work order",
+        "Job"
+      ],
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L102",
+      "properties": {
+        "requestId": {
+          "type": "STRING",
+          "description": "Identifier of the operations request, unique across the schedule and stable for the life of the request (the B2MML ID). e.g. `OR-1001`.",
+          "key": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L104"
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Free-text account of the work requested: for production, typically the product and the quantity; for other work, the task and what it is done on. e.g. `Shampoo refill 1 L pouch: 1,848 units`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L105"
+        },
+        "operationsType": {
+          "type": "STRING",
+          "description": "Kind of operations work the request covers, as a B2MML operations type: Production, Maintenance, Quality, Inventory, Mixed (more than one of these) or Other. e.g. `Production`.",
+          "one_of": [
+            "Production",
+            "Maintenance",
+            "Quality",
+            "Inventory",
+            "Mixed",
+            "Other"
+          ],
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L115"
+        },
+        "priority": {
+          "type": "INTEGER",
+          "description": "Scheduling priority of the request as a whole number, where 1 is the most urgent and larger numbers are less urgent. B2MML carries priority as a number without fixing which end is urgent, so confirm the convention in the scheduling system. e.g. `3`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L117"
+        },
+        "requestState": {
+          "type": "STRING",
+          "description": "Lifecycle state of the request as a whole, as a B2MML request state: Forecast, Released, Ready, Waiting, Running, Held, Suspended, Completed, Closed, Aborted, Cancelled or Other. Forecast is planned work not yet released to the plant. e.g. `Completed`.",
+          "one_of": [
+            "Forecast",
+            "Released",
+            "Waiting",
+            "Cancelled",
+            "Ready",
+            "Running",
+            "Completed",
+            "Aborted",
+            "Held",
+            "Suspended",
+            "Closed",
+            "Other"
+          ],
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L119"
+        },
+        "startTime": {
+          "type": "ZONED DATETIME",
+          "description": "Start of the window in which the request is to be carried out, ISO 8601 with a time zone. e.g. `2026-02-23T08:15:00Z`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L109"
+        },
+        "endTime": {
+          "type": "ZONED DATETIME",
+          "description": "End of that window: the time by which the request is due to be finished, ISO 8601 with a time zone. The minutes between startTime and endTime, less the longest chain of segment requirement durations, is the request's slack. e.g. `2026-02-24T01:00:00Z`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L111"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    },
+    "SegmentRequirement": {
+      "label": "SegmentRequirement",
+      "description": "One step an operations request needs carried out: a run of one process segment, with the window it must fit in, how long it takes, and the specific equipment, people and materials it uses. The segment requirements of one request depend on one another finish-to-start, and the longest chain of their durations decides how soon the request can finish. The B2MML segment requirement of an operations request.",
+      "aliases": [
+        "Operation",
+        "Work order operation"
+      ],
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L136",
+      "properties": {
+        "segmentRequirementId": {
+          "type": "STRING",
+          "description": "Identifier of the segment requirement, unique across all requests (the B2MML ID). e.g. `OR-1001-010`.",
+          "key": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L138"
+        },
+        "earliestStartTime": {
+          "type": "ZONED DATETIME",
+          "description": "Earliest time the segment requirement may start, ISO 8601 with a time zone. With latestEndTime it bounds the window the work must fit in, and the window holds the requirement's equipment and people. e.g. `2026-02-23T08:25:00Z`.",
+          "must_exist": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L143"
+        },
+        "latestEndTime": {
+          "type": "ZONED DATETIME",
+          "description": "Latest time by which the segment requirement must be finished, ISO 8601 with a time zone. Expected to be no earlier than earliestStartTime plus durationMinutes. e.g. `2026-02-23T12:10:00Z`.",
+          "must_exist": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L145"
+        },
+        "durationMinutes": {
+          "type": "INTEGER",
+          "description": "Planned working time of the segment requirement in whole minutes, not counting any wait before it starts. B2MML carries the duration as an XML Schema duration; this reference ontology keeps whole minutes so that durations can be summed along a chain of dependencies. Added for this reference ontology. e.g. `50`.",
+          "must_exist": true
+        },
+        "segmentState": {
+          "type": "STRING",
+          "description": "Execution state of the segment requirement, with the same B2MML request state values as requestState. A requirement that is Completed, Closed, Cancelled or Aborted no longer needs its resources; any other state, or none, still does. e.g. `Completed`.",
+          "one_of": [
+            "Forecast",
+            "Released",
+            "Waiting",
+            "Cancelled",
+            "Ready",
+            "Running",
+            "Completed",
+            "Aborted",
+            "Held",
+            "Suspended",
+            "Closed",
+            "Other"
+          ],
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L156"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "ProcessSegment": {
+      "label": "ProcessSegment",
+      "description": "A reusable step of the plant's operations, defined once and run many times: dispensing, mixing, filling, cleaning, testing. It states which classes of equipment and personnel any run of it needs, and many segment requirements across many requests run the same process segment. The B2MML process segment.",
+      "aliases": [
+        "Process step"
+      ],
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-ProcessSegment.xsd#L114",
+      "properties": {
+        "processSegmentId": {
+          "type": "STRING",
+          "description": "Identifier of the process segment, unique across the plant's process segment definitions (the B2MML ID). e.g. `PS-DISSOLVE`.",
+          "key": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-ProcessSegment.xsd#L116"
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Short description of what the step does. e.g. `Dissolve thickener`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-ProcessSegment.xsd#L117"
+        },
+        "operationsType": {
+          "type": "STRING",
+          "description": "Kind of operations work the step belongs to, with the same B2MML operations type values as an operations request's operationsType. e.g. `Production`.",
+          "one_of": [
+            "Production",
+            "Maintenance",
+            "Quality",
+            "Inventory",
+            "Mixed",
+            "Other"
+          ],
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-ProcessSegment.xsd#L127"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": -130
+        }
+      }
+    },
+    "Equipment": {
+      "label": "Equipment",
+      "description": "A specific piece of plant equipment that segment requirements are scheduled on: a vessel, a mixer, a filling line, a laboratory analyser, a forklift. Its equipment classes say which process segments it is qualified to run, and so which other units can stand in for it. The B2MML equipment element.",
+      "aliases": [
+        "Machine"
+      ],
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Equipment.xsd#L140",
+      "properties": {
+        "equipmentId": {
+          "type": "STRING",
+          "description": "Identifier of the piece of equipment, unique across the plant, usually its equipment tag (the B2MML ID). e.g. `JV-154`.",
+          "key": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Equipment.xsd#L142"
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Short description of the piece of equipment. e.g. `Jacketed vessel 500 L, unit 4`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Equipment.xsd#L145"
+        },
+        "equipmentLevel": {
+          "type": "STRING",
+          "description": "Level of the equipment in the ISA-95 equipment hierarchy, as a B2MML equipment level: Enterprise, Site and Area at the top; ProcessCell, Unit, ProductionLine, ProductionUnit, WorkCell, StorageZone, StorageUnit, WorkCenter and WorkUnit for the units work is scheduled on; EquipmentModule and ControlModule below them; or Other. e.g. `Unit`.",
+          "one_of": [
+            "Enterprise",
+            "Site",
+            "Area",
+            "ProcessCell",
+            "Unit",
+            "ProductionLine",
+            "WorkCell",
+            "ProductionUnit",
+            "StorageZone",
+            "StorageUnit",
+            "WorkCenter",
+            "WorkUnit",
+            "EquipmentModule",
+            "ControlModule",
+            "Other"
+          ],
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Equipment.xsd#L155"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "Person": {
+      "label": "Person",
+      "description": "A member of the plant's staff who can be assigned to segment requirements. Personnel classes say which process segments the person is qualified for. The B2MML person element.",
+      "aliases": [
+        "Operator",
+        "Employee"
+      ],
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Personnel.xsd#L138",
+      "properties": {
+        "personId": {
+          "type": "STRING",
+          "description": "Identifier of the person, unique across the plant's personnel records (the B2MML ID). e.g. `EMP-10001`.",
+          "key": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Personnel.xsd#L140"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "The person's name as held in personnel records (B2MML PersonName). e.g. `Viktor Quist`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Personnel.xsd#L153"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 130
+        }
+      }
+    },
+    "Material": {
+      "label": "Material",
+      "description": "A material definition: a raw material, packaging component, intermediate bulk, finished product or cleaning agent that segment requirements consume, produce or sample. It identifies the kind of material, not a lot of it. The B2MML material definition.",
+      "aliases": [
+        "Item",
+        "Material definition"
+      ],
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Material.xsd#L193",
+      "properties": {
+        "materialId": {
+          "type": "STRING",
+          "description": "Identifier of the material definition, unique across the plant's materials (the B2MML ID). e.g. `RM-1002`.",
+          "key": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Material.xsd#L195"
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Name or short description of the material. e.g. `Glycerin`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Material.xsd#L198"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": -130
+        }
+      }
+    },
+    "ResourceClass": {
+      "label": "ResourceClass",
+      "description": "A class of interchangeable resources that process segments are specified against: an equipment class such as all 2000 L mixers, or a personnel class such as dispensing operators certified for allergens. Any member of a class a process segment needs is qualified to run it, so a class with one member is a single point of failure. Brings B2MML's equipment class and personnel class under one label, told apart by kind.",
+      "aliases": [
+        "Equipment class",
+        "Personnel class",
+        "Qualification"
+      ],
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Equipment.xsd#L193",
+      "properties": {
+        "resourceClassId": {
+          "type": "STRING",
+          "description": "Identifier of the resource class, unique across equipment and personnel classes together (the B2MML equipment class or personnel class ID). e.g. `EC-JV1000`.",
+          "key": true,
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Equipment.xsd#L195"
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Short description of what members of the class are or can do. e.g. `Jacketed vessel, 1000 L`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Equipment.xsd#L198"
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "Whether the class groups equipment (EquipmentClass) or people (PersonnelClass). Members of an EquipmentClass are Equipment nodes and members of a PersonnelClass are Person nodes. Added for this reference ontology to keep one label for both. e.g. `EquipmentClass`.",
+          "one_of": [
+            "EquipmentClass",
+            "PersonnelClass"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 260,
+          "y": 0
+        }
+      }
+    }
+  },
+  "relationships": {
+    "hasSegmentRequirement": {
+      "type": "HAS_SEGMENT_REQUIREMENT",
+      "description": "Lists a step the operations request needs carried out. Every operations request has at least one segment requirement, and every segment requirement belongs to exactly one request.",
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L125",
+      "from": {
+        "node": "OperationsRequest",
+        "min_count": 1
+      },
+      "to": {
+        "node": "SegmentRequirement",
+        "count": 1
+      }
+    },
+    "runs": {
+      "type": "RUNS",
+      "description": "Names the process segment that a segment requirement is a run of. Every segment requirement runs exactly one process segment; a process segment may be run by many segment requirements, or by none.",
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L151",
+      "from": {
+        "node": "SegmentRequirement",
+        "count": 1
+      },
+      "to": {
+        "node": "ProcessSegment"
+      }
+    },
+    "dependsOn": {
+      "type": "DEPENDS_ON",
+      "description": "Finish-to-start dependency between two segment requirements of the same operations request: the from-requirement cannot start until the to-requirement has finished. A requirement may depend on several others and have several depend on it; one that depends on none is where the request starts, and one that nothing depends on is where it finishes. The dependencies of a request form no loop. Added for this reference ontology: B2MML states dependencies between process segments, not between the segment requirements of one request.",
+      "aliases": [
+        "Precedence constraint"
+      ],
+      "from": {
+        "node": "SegmentRequirement"
+      },
+      "to": {
+        "node": "SegmentRequirement"
+      }
+    },
+    "needs": {
+      "type": "NEEDS",
+      "description": "States that every run of the process segment needs a member of the resource class: an equipment class for the unit it runs on, a personnel class for the people who carry it out. A process segment may need several classes, and a class may be needed by many process segments or by none.",
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-ProcessSegment.xsd#L133",
+      "from": {
+        "node": "ProcessSegment"
+      },
+      "to": {
+        "node": "ResourceClass"
+      }
+    },
+    "equipmentMemberOf": {
+      "type": "MEMBER_OF",
+      "description": "States that a piece of equipment belongs to an equipment class (a ResourceClass of kind EquipmentClass), and so is qualified to run any process segment that needs that class. A piece of equipment may belong to several classes, or none, and a class may have many members.",
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Equipment.xsd#L169",
+      "from": {
+        "node": "Equipment"
+      },
+      "to": {
+        "node": "ResourceClass"
+      }
+    },
+    "personMemberOf": {
+      "type": "MEMBER_OF",
+      "description": "States that a person belongs to a personnel class (a ResourceClass of kind PersonnelClass), and so is qualified for any process segment that needs that class. A person may belong to several classes, or none, and a class may have many members.",
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Personnel.xsd#L161",
+      "from": {
+        "node": "Person"
+      },
+      "to": {
+        "node": "ResourceClass"
+      }
+    },
+    "requiresEquipment": {
+      "type": "REQUIRES",
+      "description": "Assigns a specific piece of equipment to a segment requirement for its whole window. The unit is expected to be a member of an equipment class that the requirement's process segment needs. A segment requirement may require several pieces of equipment, or none when people alone do the work; a piece of equipment may be required by many segment requirements.",
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L162",
+      "from": {
+        "node": "SegmentRequirement"
+      },
+      "to": {
+        "node": "Equipment"
+      }
+    },
+    "requiresPerson": {
+      "type": "REQUIRES",
+      "description": "Assigns a specific person to a segment requirement for its whole window. The person is expected to be a member of a personnel class that the requirement's process segment needs. A segment requirement may require several people, and a person may be required by many segment requirements.",
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L160",
+      "from": {
+        "node": "SegmentRequirement"
+      },
+      "to": {
+        "node": "Person"
+      }
+    },
+    "requiresMaterial": {
+      "type": "REQUIRES",
+      "description": "States that a segment requirement uses or yields a material, with how much and in which way. A segment requirement may require many materials, or none; a material may be required by many segment requirements. One relationship per segment requirement and material.",
+      "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-OperationsSchedule.xsd#L166",
+      "from": {
+        "node": "SegmentRequirement"
+      },
+      "to": {
+        "node": "Material"
+      },
+      "properties": {
+        "quantity": {
+          "type": "FLOAT",
+          "description": "Amount of the material the segment requirement uses or yields, in unitOfMeasure, for the requirement as a whole rather than per unit produced. Expected on every REQUIRES relationship to a Material. e.g. `370`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Common.xsd#L1021"
+        },
+        "unitOfMeasure": {
+          "type": "STRING",
+          "description": "Unit the quantity is stated in, such as kg, L or ea (each). Expected on every REQUIRES relationship to a Material. e.g. `kg`.",
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Common.xsd#L1441"
+        },
+        "materialUse": {
+          "type": "STRING",
+          "description": "How the segment requirement uses the material, as a B2MML material use: Consumed or Material Consumed (used up as an input), Consumable (used but not part of the product, such as a cleaning agent), Produced, Material Produced, By-product Produced, Co-product Produced or Yield Produced (an output), Destructive Sample, Returned Sample or Retained Sample (taken for testing or keeping), Inventoried (received or counted into stock), or Other. e.g. `Consumed`.",
+          "one_of": [
+            "Consumable",
+            "Consumed",
+            "Produced",
+            "By-product Produced",
+            "Co-product Produced",
+            "Yield Produced",
+            "Material Consumed",
+            "Material Produced",
+            "Destructive Sample",
+            "Returned Sample",
+            "Retained Sample",
+            "Inventoried",
+            "Other"
+          ],
+          "reference": "https://github.com/MESAInternational/B2MML-BatchML/blob/V7.00.00/Schema/B2MML-Common.xsd#L1018"
+        }
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "operations_requests.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "requestId",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "operationsType",
+            "type": "string"
+          },
+          {
+            "name": "priority",
+            "type": "string"
+          },
+          {
+            "name": "requestState",
+            "type": "string"
+          },
+          {
+            "name": "startTime",
+            "type": "string"
+          },
+          {
+            "name": "endTime",
+            "type": "string"
+          }
+        ]
+      },
+      "segment_requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "segmentRequirementId",
+            "type": "string"
+          },
+          {
+            "name": "requestId",
+            "type": "string"
+          },
+          {
+            "name": "processSegmentId",
+            "type": "string"
+          },
+          {
+            "name": "earliestStartTime",
+            "type": "string"
+          },
+          {
+            "name": "latestEndTime",
+            "type": "string"
+          },
+          {
+            "name": "durationMinutes",
+            "type": "string"
+          },
+          {
+            "name": "segmentState",
+            "type": "string"
+          }
+        ]
+      },
+      "process_segments.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "processSegmentId",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "operationsType",
+            "type": "string"
+          }
+        ]
+      },
+      "equipment.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "equipmentId",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "equipmentLevel",
+            "type": "string"
+          }
+        ]
+      },
+      "people.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "personId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ]
+      },
+      "materials.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "materialId",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ]
+      },
+      "resource_classes.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "resourceClassId",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          }
+        ]
+      },
+      "segment_dependencies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "segmentRequirementId",
+            "type": "string"
+          },
+          {
+            "name": "prerequisiteId",
+            "type": "string"
+          }
+        ]
+      },
+      "process_segment_needs.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "processSegmentId",
+            "type": "string"
+          },
+          {
+            "name": "resourceClassId",
+            "type": "string"
+          }
+        ]
+      },
+      "equipment_class_members.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "equipmentId",
+            "type": "string"
+          },
+          {
+            "name": "resourceClassId",
+            "type": "string"
+          }
+        ]
+      },
+      "personnel_class_members.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "personId",
+            "type": "string"
+          },
+          {
+            "name": "resourceClassId",
+            "type": "string"
+          }
+        ]
+      },
+      "equipment_requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "segmentRequirementId",
+            "type": "string"
+          },
+          {
+            "name": "equipmentId",
+            "type": "string"
+          }
+        ]
+      },
+      "personnel_requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "segmentRequirementId",
+            "type": "string"
+          },
+          {
+            "name": "personId",
+            "type": "string"
+          }
+        ]
+      },
+      "material_requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "segmentRequirementId",
+            "type": "string"
+          },
+          {
+            "name": "materialId",
+            "type": "string"
+          },
+          {
+            "name": "materialUse",
+            "type": "string"
+          },
+          {
+            "name": "quantity",
+            "type": "string"
+          },
+          {
+            "name": "unitOfMeasure",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "OperationsRequest",
+          "table": "operations_requests.csv",
+          "mode": "MERGE",
+          "key": [
+            "requestId"
+          ],
+          "properties": {
+            "requestId": {
+              "column": "requestId"
+            },
+            "description": {
+              "column": "description"
+            },
+            "operationsType": {
+              "column": "operationsType"
+            },
+            "priority": {
+              "column": "priority"
+            },
+            "requestState": {
+              "column": "requestState"
+            },
+            "startTime": {
+              "column": "startTime"
+            },
+            "endTime": {
+              "column": "endTime"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "SegmentRequirement",
+          "table": "segment_requirements.csv",
+          "mode": "MERGE",
+          "key": [
+            "segmentRequirementId"
+          ],
+          "properties": {
+            "segmentRequirementId": {
+              "column": "segmentRequirementId"
+            },
+            "earliestStartTime": {
+              "column": "earliestStartTime"
+            },
+            "latestEndTime": {
+              "column": "latestEndTime"
+            },
+            "durationMinutes": {
+              "column": "durationMinutes"
+            },
+            "segmentState": {
+              "column": "segmentState"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ProcessSegment",
+          "table": "process_segments.csv",
+          "mode": "MERGE",
+          "key": [
+            "processSegmentId"
+          ],
+          "properties": {
+            "processSegmentId": {
+              "column": "processSegmentId"
+            },
+            "description": {
+              "column": "description"
+            },
+            "operationsType": {
+              "column": "operationsType"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Equipment",
+          "table": "equipment.csv",
+          "mode": "MERGE",
+          "key": [
+            "equipmentId"
+          ],
+          "properties": {
+            "equipmentId": {
+              "column": "equipmentId"
+            },
+            "description": {
+              "column": "description"
+            },
+            "equipmentLevel": {
+              "column": "equipmentLevel"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Person",
+          "table": "people.csv",
+          "mode": "MERGE",
+          "key": [
+            "personId"
+          ],
+          "properties": {
+            "personId": {
+              "column": "personId"
+            },
+            "name": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Material",
+          "table": "materials.csv",
+          "mode": "MERGE",
+          "key": [
+            "materialId"
+          ],
+          "properties": {
+            "materialId": {
+              "column": "materialId"
+            },
+            "description": {
+              "column": "description"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ResourceClass",
+          "table": "resource_classes.csv",
+          "mode": "MERGE",
+          "key": [
+            "resourceClassId"
+          ],
+          "properties": {
+            "resourceClassId": {
+              "column": "resourceClassId"
+            },
+            "description": {
+              "column": "description"
+            },
+            "kind": {
+              "column": "kind"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "hasSegmentRequirement",
+          "table": "segment_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "OperationsRequest",
+            "properties": {
+              "requestId": {
+                "column": "requestId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "SegmentRequirement",
+            "properties": {
+              "segmentRequirementId": {
+                "column": "segmentRequirementId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "runs",
+          "table": "segment_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "SegmentRequirement",
+            "properties": {
+              "segmentRequirementId": {
+                "column": "segmentRequirementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "ProcessSegment",
+            "properties": {
+              "processSegmentId": {
+                "column": "processSegmentId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "dependsOn",
+          "table": "segment_dependencies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "SegmentRequirement",
+            "properties": {
+              "segmentRequirementId": {
+                "column": "segmentRequirementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "SegmentRequirement",
+            "properties": {
+              "segmentRequirementId": {
+                "column": "prerequisiteId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "needs",
+          "table": "process_segment_needs.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ProcessSegment",
+            "properties": {
+              "processSegmentId": {
+                "column": "processSegmentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "ResourceClass",
+            "properties": {
+              "resourceClassId": {
+                "column": "resourceClassId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "equipmentMemberOf",
+          "table": "equipment_class_members.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Equipment",
+            "properties": {
+              "equipmentId": {
+                "column": "equipmentId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "ResourceClass",
+            "properties": {
+              "resourceClassId": {
+                "column": "resourceClassId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "personMemberOf",
+          "table": "personnel_class_members.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Person",
+            "properties": {
+              "personId": {
+                "column": "personId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "ResourceClass",
+            "properties": {
+              "resourceClassId": {
+                "column": "resourceClassId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "requiresEquipment",
+          "table": "equipment_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "SegmentRequirement",
+            "properties": {
+              "segmentRequirementId": {
+                "column": "segmentRequirementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Equipment",
+            "properties": {
+              "equipmentId": {
+                "column": "equipmentId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "requiresPerson",
+          "table": "personnel_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "SegmentRequirement",
+            "properties": {
+              "segmentRequirementId": {
+                "column": "segmentRequirementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Person",
+            "properties": {
+              "personId": {
+                "column": "personId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "requiresMaterial",
+          "table": "material_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "SegmentRequirement",
+            "properties": {
+              "segmentRequirementId": {
+                "column": "segmentRequirementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Material",
+            "properties": {
+              "materialId": {
+                "column": "materialId"
+              }
+            }
+          },
+          "properties": {
+            "quantity": {
+              "column": "quantity"
+            },
+            "unitOfMeasure": {
+              "column": "unitOfMeasure"
+            },
+            "materialUse": {
+              "column": "materialUse"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -416,6 +416,205 @@
         ],
         "markdown": "SKILL.md"
       }
+    },
+    {
+      "skillId": "iam-effective-access",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/applications.csv",
+          "sample-data/group_memberships.csv",
+          "sample-data/group_role_assignments.csv",
+          "sample-data/groups.csv",
+          "sample-data/permission_conflicts.csv",
+          "sample-data/permissions.csv",
+          "sample-data/resources.csv",
+          "sample-data/role_permissions.csv",
+          "sample-data/roles.csv",
+          "sample-data/sod_rule_permissions.csv",
+          "sample-data/sod_rules.csv",
+          "sample-data/user_memberships.csv",
+          "sample-data/user_role_assignments.csv",
+          "sample-data/users.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "digital-forensics-chain-of-custody",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/action_inputs.csv",
+          "sample-data/action_outputs.csv",
+          "sample-data/action_tools.csv",
+          "sample-data/actions.csv",
+          "sample-data/authorizations.csv",
+          "sample-data/evidence.csv",
+          "sample-data/investigation_people.csv",
+          "sample-data/investigations.csv",
+          "sample-data/persons.csv",
+          "sample-data/provenance_items.csv",
+          "sample-data/provenance_records.csv",
+          "sample-data/tools.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "graphrag-knowledge-graph",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/acquired.csv",
+          "sample-data/affected_by.csv",
+          "sample-data/chunks.csv",
+          "sample-data/component_of.csv",
+          "sample-data/documents.csv",
+          "sample-data/next_chunks.csv",
+          "sample-data/organization_mentions.csv",
+          "sample-data/organizations.csv",
+          "sample-data/partners_with.csv",
+          "sample-data/person_mentions.csv",
+          "sample-data/persons.csv",
+          "sample-data/product_mentions.csv",
+          "sample-data/products.csv",
+          "sample-data/responsible_for.csv",
+          "sample-data/supplies.csv",
+          "sample-data/topic_mentions.csv",
+          "sample-data/topics.csv",
+          "sample-data/works_for.csv",
+          "sample-data/works_on.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "engineering-requirements-traceability",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/change_request_requirements.csv",
+          "sample-data/change_requests.csv",
+          "sample-data/design_element_parts.csv",
+          "sample-data/design_element_requirements.csv",
+          "sample-data/design_elements.csv",
+          "sample-data/parts.csv",
+          "sample-data/requirement_derivations.csv",
+          "sample-data/requirements.csv",
+          "sample-data/test_case_requirements.csv",
+          "sample-data/test_cases.csv",
+          "sample-data/test_result_change_requests.csv",
+          "sample-data/test_results.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "agent-memory",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/component_dependencies.csv",
+          "sample-data/components.csv",
+          "sample-data/conversations.csv",
+          "sample-data/fact_contradictions.csv",
+          "sample-data/facts.csv",
+          "sample-data/incident_components.csv",
+          "sample-data/incidents.csv",
+          "sample-data/message_mentions.csv",
+          "sample-data/messages.csv",
+          "sample-data/preferences.csv",
+          "sample-data/reasoning_steps.csv",
+          "sample-data/reasoning_traces.csv",
+          "sample-data/same_as.csv",
+          "sample-data/step_components.csv",
+          "sample-data/step_incidents.csv",
+          "sample-data/step_recalls.csv",
+          "sample-data/teams.csv",
+          "sample-data/users.csv",
+          "human_description.md",
+          "LIBRARY_MAPPING.md",
+          "QUERIES.cypher",
+          "SETUP.md",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "data-usage-policy",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/asset_membership.csv",
+          "sample-data/assets.csv",
+          "sample-data/constraints.csv",
+          "sample-data/duty_consequences.csv",
+          "sample-data/parties.csv",
+          "sample-data/party_membership.csv",
+          "sample-data/policies.csv",
+          "sample-data/policy_assignees.csv",
+          "sample-data/policy_assigners.csv",
+          "sample-data/policy_inheritance.csv",
+          "sample-data/policy_rules.csv",
+          "sample-data/rule_assignees.csv",
+          "sample-data/rule_constraints.csv",
+          "sample-data/rule_duties.csv",
+          "sample-data/rule_refinements.csv",
+          "sample-data/rule_remedies.csv",
+          "sample-data/rule_targets.csv",
+          "sample-data/rules.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
+    },
+    {
+      "skillId": "production-operations-critical-path",
+      "files": {
+        "graph": "ONTOLOGY.json",
+        "skill": [
+          "sample-data/equipment.csv",
+          "sample-data/equipment_class_members.csv",
+          "sample-data/equipment_requirements.csv",
+          "sample-data/material_requirements.csv",
+          "sample-data/materials.csv",
+          "sample-data/operations_requests.csv",
+          "sample-data/people.csv",
+          "sample-data/personnel_class_members.csv",
+          "sample-data/personnel_requirements.csv",
+          "sample-data/process_segment_needs.csv",
+          "sample-data/process_segments.csv",
+          "sample-data/resource_classes.csv",
+          "sample-data/segment_dependencies.csv",
+          "sample-data/segment_requirements.csv",
+          "human_description.md",
+          "NOTICE.md",
+          "QUERIES.cypher",
+          "TESTS.md"
+        ],
+        "markdown": "SKILL.md"
+      }
     }
   ]
 }

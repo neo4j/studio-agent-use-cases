@@ -1,0 +1,1733 @@
+id,trace_id,step_number,tool_name,action,status,duration_ms
+step-00001,trace-0001,1,check_change_window,Check the change window for promotions-service,success,255
+step-00002,trace-0001,2,recall_memory,Recall facts about promotions-service,success,264
+step-00003,trace-0001,3,get_metrics,Get the error rate of promotions-service before the deploy,success,923
+step-00004,trace-0001,4,deploy_service,Deploy 7.3.3 of promotions-service,timeout,120000
+step-00005,trace-0002,1,check_change_window,Check the change window for stock-sync-worker,success,306
+step-00006,trace-0002,2,recall_memory,Recall facts about stock-sync-worker,success,396
+step-00007,trace-0002,3,describe_component,Describe the dependencies of stock-sync-worker,success,318
+step-00008,trace-0002,4,get_metrics,Get the error rate of stock-sync-worker before the deploy,success,652
+step-00009,trace-0002,5,deploy_service,Deploy 2.28.8 of stock-sync-worker,success,387536
+step-00010,trace-0002,6,run_smoke_tests,Run smoke tests on stock-sync-worker,success,59326
+step-00011,trace-0002,7,get_metrics,Check stock-sync-worker error rate after the deploy,success,1061
+step-00012,trace-0003,1,check_change_window,Check the change window for autocomplete-service,success,363
+step-00013,trace-0003,2,recall_memory,Recall facts about autocomplete-service,success,280
+step-00014,trace-0003,3,describe_component,Describe the dependencies of autocomplete-service,success,475
+step-00015,trace-0003,4,deploy_service,Deploy 9.3.8 of autocomplete-service,success,127697
+step-00016,trace-0003,5,run_smoke_tests,Run smoke tests on autocomplete-service,success,94808
+step-00017,trace-0004,1,check_change_window,Check the change window for billing-service,success,357
+step-00018,trace-0004,2,recall_memory,Recall facts about billing-service,success,264
+step-00019,trace-0004,3,describe_component,Describe the dependencies of billing-service,success,382
+step-00020,trace-0004,4,deploy_service,Deploy 1.29.6 of billing-service,success,230283
+step-00021,trace-0004,5,run_smoke_tests,Run smoke tests on billing-service,success,90464
+step-00022,trace-0004,6,get_metrics,Check billing-service error rate after the deploy,success,1419
+step-00023,trace-0005,1,describe_component,Describe what billing-service needs from ledger-service,success,126
+step-00024,trace-0005,2,get_metrics,Get error and latency metrics for ledger-service,success,273
+step-00025,trace-0006,1,check_change_window,Check the change window for shipping-service,success,398
+step-00026,trace-0006,2,recall_memory,Recall facts about shipping-service,success,312
+step-00027,trace-0006,3,describe_component,Describe the dependencies of shipping-service,success,105
+step-00028,trace-0006,4,get_metrics,Get the error rate of shipping-service before the deploy,success,234
+step-00029,trace-0006,5,deploy_service,Deploy 8.20.5 of shipping-service,success,316809
+step-00030,trace-0006,6,run_smoke_tests,Run smoke tests on shipping-service,success,87878
+step-00031,trace-0006,7,get_metrics,Check shipping-service error rate after the deploy,success,355
+step-00032,trace-0007,1,recall_memory,Recall facts about orders-db-replica,success,277
+step-00033,trace-0007,2,query_logs,Query logs for orders-db-replica,success,1934
+step-00034,trace-0007,3,get_metrics,Get error and latency metrics for orders-db-replica,success,713
+step-00035,trace-0007,4,describe_component,Describe the dependencies of orders-db-replica,success,325
+step-00036,trace-0008,1,check_change_window,Check the change window for secrets-service,success,296
+step-00037,trace-0008,2,recall_memory,Recall facts about secrets-service,success,269
+step-00038,trace-0008,3,deploy_service,Deploy 8.27.0 of secrets-service,success,250103
+step-00039,trace-0008,4,run_smoke_tests,Run smoke tests on secrets-service,success,46178
+step-00040,trace-0009,1,restart_pod,Restart pods of orders-db-replica,success,32406
+step-00041,trace-0009,2,get_metrics,Check orders-db-replica metrics after the restart,success,1082
+step-00042,trace-0010,1,check_change_window,Check the change window for checkout-api,success,88
+step-00043,trace-0011,1,recall_memory,Recall facts about inventory-db,success,254
+step-00044,trace-0011,2,query_logs,Query logs for inventory-db,success,1429
+step-00045,trace-0011,3,get_metrics,Get error and latency metrics for inventory-db,success,962
+step-00046,trace-0011,4,describe_component,Describe the dependencies of inventory-db,success,158
+step-00047,trace-0011,5,page_oncall,Page fulfilment-team on-call about inventory-db,success,1429
+step-00048,trace-0011,6,update_incident,Add findings for inventory-db to INC-1001,success,812
+step-00049,trace-0012,1,recall_memory,Recall facts about inventory-db,success,246
+step-00050,trace-0012,2,query_logs,Query logs for inventory-db,success,2462
+step-00051,trace-0012,3,get_metrics,Get error and latency metrics for inventory-db,success,686
+step-00052,trace-0012,4,update_incident,Add findings for inventory-db to INC-1001,success,721
+step-00053,trace-0013,1,restart_pod,Restart pods of inventory-db,timeout,120000
+step-00054,trace-0014,1,recall_memory,Recall facts about warehouse-service,success,157
+step-00055,trace-0014,2,list_incidents,List open incidents for warehouse-service: INC-1001,success,465
+step-00056,trace-0014,3,query_logs,Query logs for warehouse-service,success,2232
+step-00057,trace-0014,4,get_metrics,Get error and latency metrics for warehouse-service,success,763
+step-00058,trace-0014,5,query_logs,"Query logs for inventory-db, which warehouse-service depends on",success,2450
+step-00059,trace-0014,6,update_incident,Add findings for warehouse-service to INC-1001,success,873
+step-00060,trace-0015,1,get_metrics,Get error and latency metrics for inventory-db,timeout,120000
+step-00061,trace-0016,1,recall_memory,Recall facts about fulfilment-queue,success,106
+step-00062,trace-0016,2,page_oncall,Page fulfilment-team on-call about restarting fulfilment-queue,timeout,120000
+step-00063,trace-0017,1,list_incidents,List open incidents for warehouse-service: INC-1001,success,643
+step-00064,trace-0017,2,query_logs,Query logs for warehouse-service,success,470
+step-00065,trace-0017,3,get_metrics,Get error and latency metrics for warehouse-service,success,1238
+step-00066,trace-0017,4,query_logs,"Query logs for fulfilment-queue, which warehouse-service depends on",success,2246
+step-00067,trace-0017,5,describe_component,Describe the dependencies of warehouse-service,success,544
+step-00068,trace-0017,6,update_incident,Add findings for warehouse-service to INC-1001,success,873
+step-00069,trace-0018,1,restart_pod,Restart pods of fulfilment-queue,success,46039
+step-00070,trace-0018,2,get_metrics,Check fulfilment-queue metrics after the restart,success,689
+step-00071,trace-0018,3,update_incident,Record the fulfilment-queue restart in INC-1001,success,773
+step-00072,trace-0019,1,recall_memory,Recall facts about ranking-service,success,350
+step-00073,trace-0019,2,query_logs,Query logs for ranking-service,success,2015
+step-00074,trace-0019,3,get_metrics,Get error and latency metrics for ranking-service,success,1383
+step-00075,trace-0019,4,query_logs,"Query logs for query-cache, which ranking-service depends on",success,1742
+step-00076,trace-0019,5,describe_component,Describe the dependencies of ranking-service,success,515
+step-00077,trace-0020,1,recall_memory,Recall facts about ranking-service,success,197
+step-00078,trace-0020,2,restart_pod,Restart pods of ranking-service,success,69487
+step-00079,trace-0020,3,get_metrics,Check ranking-service metrics after the restart,success,977
+step-00080,trace-0021,1,recall_memory,Recall facts about product-page-service,success,80
+step-00081,trace-0021,2,list_incidents,List open incidents for product-page-service: INC-1002,success,499
+step-00082,trace-0021,3,query_logs,Query logs for product-page-service,success,959
+step-00083,trace-0021,4,get_metrics,Get error and latency metrics for product-page-service,timeout,120000
+step-00084,trace-0022,1,get_metrics,"Get memory, hit-rate and eviction metrics for session-cache",success,267
+step-00085,trace-0023,1,recall_memory,Recall facts about product-page-service,success,91
+step-00086,trace-0023,2,query_logs,Query logs for product-page-service,success,1595
+step-00087,trace-0023,3,get_metrics,Get error and latency metrics for product-page-service,success,1441
+step-00088,trace-0023,4,query_logs,"Query logs for promotions-db, which product-page-service depends on",success,1647
+step-00089,trace-0023,5,update_incident,Add findings for product-page-service to INC-1002,success,380
+step-00090,trace-0024,1,recall_memory,Recall facts about product-page-service,success,135
+step-00091,trace-0024,2,list_incidents,List open incidents for product-page-service: INC-1002,success,584
+step-00092,trace-0024,3,query_logs,Query logs for product-page-service,success,992
+step-00093,trace-0024,4,get_metrics,Get error and latency metrics for product-page-service,success,612
+step-00094,trace-0024,5,query_logs,"Query logs for promotions-db, which product-page-service depends on",success,2422
+step-00095,trace-0024,6,describe_component,Describe the dependencies of product-page-service,success,542
+step-00096,trace-0024,7,update_incident,Add findings for product-page-service to INC-1002,success,430
+step-00097,trace-0025,1,get_metrics,Get error and latency metrics for promotions-db,error,1267
+step-00098,trace-0026,1,recall_memory,Recall facts about product-page-service,success,160
+step-00099,trace-0026,2,list_incidents,List open incidents for product-page-service: INC-1002,success,170
+step-00100,trace-0026,3,query_logs,Query logs for product-page-service,success,1149
+step-00101,trace-0026,4,get_metrics,Get error and latency metrics for product-page-service,success,651
+step-00102,trace-0026,5,query_logs,"Query logs for cart-events-queue, which product-page-service depends on",success,1745
+step-00103,trace-0026,6,page_oncall,Page storefront-team on-call about product-page-service,success,473
+step-00104,trace-0026,7,update_incident,Add findings for product-page-service to INC-1002,success,834
+step-00105,trace-0027,1,get_metrics,Get error and latency metrics for cart-events-queue,success,611
+step-00106,trace-0027,2,query_logs,Query logs for calls from product-page-service to cart-events-queue,success,1151
+step-00107,trace-0028,1,check_change_window,Check the change window for pricing-service,success,177
+step-00108,trace-0028,2,recall_memory,Recall facts about pricing-service,success,191
+step-00109,trace-0028,3,describe_component,Describe the dependencies of pricing-service,success,497
+step-00110,trace-0028,4,deploy_service,Deploy 9.28.2 of pricing-service,success,291095
+step-00111,trace-0028,5,run_smoke_tests,Run smoke tests on pricing-service,success,67988
+step-00112,trace-0029,1,recall_memory,Recall facts about payout-worker,success,207
+step-00113,trace-0029,2,query_logs,Query logs for payout-worker,success,459
+step-00114,trace-0029,3,get_metrics,Get error and latency metrics for payout-worker,success,1358
+step-00115,trace-0029,4,query_logs,"Query logs for payments-queue, which payout-worker depends on",success,1335
+step-00116,trace-0029,5,describe_component,Describe the dependencies of payout-worker,success,117
+step-00117,trace-0030,1,recall_memory,Recall facts about payout-worker,success,139
+step-00118,trace-0030,2,restart_pod,Restart pods of payout-worker,error,69335
+step-00119,trace-0031,1,recall_memory,Recall facts about loyalty-service,success,255
+step-00120,trace-0031,2,get_metrics,Get error and latency metrics for loyalty-service,success,716
+step-00121,trace-0031,3,list_incidents,List open incidents for loyalty-service,success,137
+step-00122,trace-0032,1,check_change_window,Check the change window for warehouse-service,success,117
+step-00123,trace-0032,2,recall_memory,Recall facts about warehouse-service,success,271
+step-00124,trace-0032,3,describe_component,Describe the dependencies of warehouse-service,success,242
+step-00125,trace-0032,4,get_metrics,Get the error rate of warehouse-service before the deploy,success,378
+step-00126,trace-0032,5,deploy_service,Deploy 8.26.5 of warehouse-service,success,202322
+step-00127,trace-0032,6,run_smoke_tests,Run smoke tests on warehouse-service,success,119500
+step-00128,trace-0032,7,get_metrics,Check warehouse-service error rate after the deploy,success,470
+step-00129,trace-0033,1,recall_memory,Recall facts about promotions-service,success,223
+step-00130,trace-0033,2,query_logs,Query logs for promotions-service,success,2438
+step-00131,trace-0033,3,get_metrics,Get error and latency metrics for promotions-service,success,1127
+step-00132,trace-0033,4,query_logs,"Query logs for cart-events-queue, which promotions-service depends on",success,2483
+step-00133,trace-0033,5,describe_component,Describe the dependencies of promotions-service,success,371
+step-00134,trace-0034,1,recall_memory,Recall facts about cart-events-queue,success,227
+step-00135,trace-0034,2,restart_pod,Restart pods of cart-events-queue,success,22060
+step-00136,trace-0034,3,get_metrics,Check cart-events-queue metrics after the restart,success,1457
+step-00137,trace-0035,1,recall_memory,Recall facts about fraud-feature-store,success,383
+step-00138,trace-0035,2,get_metrics,Get error and latency metrics for fraud-feature-store,success,1492
+step-00139,trace-0035,3,query_logs,Query recent warnings for fraud-feature-store,success,508
+step-00140,trace-0035,4,list_incidents,List open incidents for fraud-feature-store,success,579
+step-00141,trace-0036,1,check_change_window,Check the change window for returns-service,success,168
+step-00142,trace-0036,2,recall_memory,Recall facts about returns-service,success,276
+step-00143,trace-0036,3,get_metrics,Get the error rate of returns-service before the deploy,success,677
+step-00144,trace-0036,4,deploy_service,Deploy 5.14.5 of returns-service,success,257779
+step-00145,trace-0036,5,run_smoke_tests,Run smoke tests on returns-service,success,31582
+step-00146,trace-0036,6,get_metrics,Check returns-service error rate after the deploy,success,911
+step-00147,trace-0037,1,check_change_window,Check the change window for mobile-bff,success,259
+step-00148,trace-0037,2,recall_memory,Recall facts about mobile-bff,success,210
+step-00149,trace-0037,3,describe_component,Describe the dependencies of mobile-bff,success,157
+step-00150,trace-0037,4,get_metrics,Get the error rate of mobile-bff before the deploy,success,904
+step-00151,trace-0037,5,deploy_service,Deploy 5.15.4 of mobile-bff,success,263770
+step-00152,trace-0037,6,run_smoke_tests,Run smoke tests on mobile-bff,success,76966
+step-00153,trace-0037,7,get_metrics,Check mobile-bff error rate after the deploy,success,683
+step-00154,trace-0038,1,describe_component,Describe what mobile-bff needs from account-api,success,169
+step-00155,trace-0038,2,get_metrics,Get error and latency metrics for account-api,failure,1463
+step-00156,trace-0039,1,recall_memory,Recall facts about email-queue,success,189
+step-00157,trace-0039,2,get_metrics,Get error and latency metrics for email-queue,success,738
+step-00158,trace-0039,3,query_logs,Query recent warnings for email-queue,success,1338
+step-00159,trace-0039,4,list_incidents,List open incidents for email-queue,success,291
+step-00160,trace-0040,1,check_change_window,Check the change window for refund-service,success,189
+step-00161,trace-0040,2,recall_memory,Recall facts about refund-service,success,43
+step-00162,trace-0040,3,describe_component,Describe the dependencies of refund-service,success,524
+step-00163,trace-0040,4,get_metrics,Get the error rate of refund-service before the deploy,success,1047
+step-00164,trace-0040,5,deploy_service,Deploy 1.3.1 of refund-service,success,268135
+step-00165,trace-0040,6,run_smoke_tests,Run smoke tests on refund-service,success,84085
+step-00166,trace-0041,1,recall_memory,Recall facts about feature-flag-service,success,312
+step-00167,trace-0041,2,get_metrics,Get error and latency metrics for feature-flag-service,success,1294
+step-00168,trace-0041,3,query_logs,Query recent warnings for feature-flag-service,success,348
+step-00169,trace-0041,4,list_incidents,List open incidents for feature-flag-service,success,435
+step-00170,trace-0042,1,recall_memory,Recall facts about customer-profile-service,success,375
+step-00171,trace-0042,2,list_incidents,List open incidents for customer-profile-service: INC-1003,success,626
+step-00172,trace-0042,3,query_logs,Query logs for customer-profile-service,success,1392
+step-00173,trace-0042,4,get_metrics,Get error and latency metrics for customer-profile-service,success,579
+step-00174,trace-0042,5,query_logs,"Query logs for etl-worker, which customer-profile-service depends on",success,1208
+step-00175,trace-0042,6,describe_component,Describe the dependencies of customer-profile-service,success,545
+step-00176,trace-0042,7,update_incident,Add findings for customer-profile-service to INC-1003,success,717
+step-00177,trace-0043,1,recall_memory,Recall facts about customer-profile-service,success,194
+step-00178,trace-0043,2,query_logs,Query logs for customer-profile-service,success,1134
+step-00179,trace-0043,3,get_metrics,Get error and latency metrics for customer-profile-service,success,1094
+step-00180,trace-0043,4,query_logs,"Query logs for etl-worker, which customer-profile-service depends on",success,1575
+step-00181,trace-0043,5,update_incident,Add findings for customer-profile-service to INC-1003,success,393
+step-00182,trace-0044,1,get_metrics,Get error and latency metrics for etl-worker,success,614
+step-00183,trace-0044,2,query_logs,Query logs for calls from customer-profile-service to etl-worker,success,2043
+step-00184,trace-0045,1,recall_memory,Recall facts about customer-profile-service,success,112
+step-00185,trace-0045,2,page_oncall,Page data-team on-call about restarting customer-profile-service,success,493
+step-00186,trace-0045,3,restart_pod,Restart pods of customer-profile-service,success,73088
+step-00187,trace-0045,4,get_metrics,Check customer-profile-service metrics after the restart,success,1150
+step-00188,trace-0045,5,update_incident,Record the customer-profile-service restart in INC-1003,success,250
+step-00189,trace-0046,1,recall_memory,Recall facts about customer-profile-service,success,94
+step-00190,trace-0046,2,restart_pod,Restart pods of customer-profile-service,success,39858
+step-00191,trace-0046,3,get_metrics,Check customer-profile-service metrics after the restart,success,1135
+step-00192,trace-0046,4,update_incident,Record the customer-profile-service restart in INC-1003,success,813
+step-00193,trace-0047,1,query_logs,Query logs for customer-db,success,553
+step-00194,trace-0047,2,get_metrics,Get error and latency metrics for customer-db,success,1200
+step-00195,trace-0047,3,describe_component,Describe the dependencies of customer-db,success,161
+step-00196,trace-0048,1,recall_memory,Recall facts about customer-profile-service,success,87
+step-00197,trace-0048,2,query_logs,Query logs for customer-profile-service,success,1785
+step-00198,trace-0048,3,get_metrics,Get error and latency metrics for customer-profile-service,success,330
+step-00199,trace-0048,4,query_logs,"Query logs for event-collector, which customer-profile-service depends on",success,558
+step-00200,trace-0048,5,describe_component,Describe the dependencies of customer-profile-service,success,494
+step-00201,trace-0048,6,page_oncall,Page data-team on-call about customer-profile-service,success,1026
+step-00202,trace-0048,7,update_incident,Add findings for customer-profile-service to INC-1003,success,848
+step-00203,trace-0049,1,restart_pod,Restart pods of customer-db,success,77033
+step-00204,trace-0049,2,get_metrics,Check customer-db metrics after the restart,success,1305
+step-00205,trace-0050,1,get_metrics,Get error and latency metrics for event-collector,success,288
+step-00206,trace-0050,2,query_logs,Query logs for calls from customer-profile-service to event-collector,success,1347
+step-00207,trace-0051,1,recall_memory,Recall facts about customer-profile-service,success,291
+step-00208,trace-0051,2,query_logs,Query logs for customer-profile-service,success,1799
+step-00209,trace-0051,3,get_metrics,Get error and latency metrics for customer-profile-service,success,1355
+step-00210,trace-0051,4,query_logs,"Query logs for customer-db, which customer-profile-service depends on",success,1345
+step-00211,trace-0051,5,describe_component,Describe the dependencies of customer-profile-service,success,128
+step-00212,trace-0051,6,update_incident,Add findings for customer-profile-service to INC-1003,success,755
+step-00213,trace-0052,1,get_metrics,Get error and latency metrics for customer-db,success,953
+step-00214,trace-0052,2,query_logs,Query logs for calls from customer-profile-service to customer-db,success,1300
+step-00215,trace-0053,1,recall_memory,Recall facts about customer-db,success,50
+step-00216,trace-0053,2,restart_pod,Restart pods of customer-db,success,29507
+step-00217,trace-0053,3,get_metrics,Check customer-db metrics after the restart,success,1303
+step-00218,trace-0053,4,update_incident,Record the customer-db restart in INC-1003,success,824
+step-00219,trace-0054,1,check_change_window,Check the change window for catalog-api,success,182
+step-00220,trace-0054,2,recall_memory,Recall facts about catalog-api,success,195
+step-00221,trace-0054,3,deploy_service,Deploy 5.6.8 of catalog-api,success,395607
+step-00222,trace-0054,4,run_smoke_tests,Run smoke tests on catalog-api,success,45661
+step-00223,trace-0054,5,get_metrics,Check catalog-api error rate after the deploy,success,1493
+step-00224,trace-0055,1,query_logs,Query logs for ledger-db,success,910
+step-00225,trace-0055,2,get_metrics,Get error and latency metrics for ledger-db,success,929
+step-00226,trace-0056,1,recall_memory,Recall facts about ledger-db,success,281
+step-00227,trace-0056,2,restart_pod,Restart pods of ledger-db,success,46222
+step-00228,trace-0056,3,get_metrics,Check ledger-db metrics after the restart,success,653
+step-00229,trace-0057,1,recall_memory,Recall facts about orders-db,success,128
+step-00230,trace-0057,2,query_logs,Query logs for orders-db,success,2290
+step-00231,trace-0057,3,get_metrics,Get error and latency metrics for orders-db,success,702
+step-00232,trace-0058,1,recall_memory,Recall facts about orders-db,success,207
+step-00233,trace-0058,2,restart_pod,Restart pods of orders-db,timeout,120000
+step-00234,trace-0059,1,recall_memory,Recall facts about search-api,success,327
+step-00235,trace-0059,2,query_logs,Query logs for search-api,success,2226
+step-00236,trace-0059,3,get_metrics,Get error and latency metrics for search-api,success,1470
+step-00237,trace-0059,4,query_logs,"Query logs for recommendations-service, which search-api depends on",success,1542
+step-00238,trace-0060,1,recall_memory,Recall facts about search-api,success,43
+step-00239,trace-0060,2,restart_pod,Restart pods of search-api,success,75898
+step-00240,trace-0060,3,get_metrics,Check search-api metrics after the restart,error,1076
+step-00241,trace-0061,1,check_change_window,Check the change window for shipping-service,success,319
+step-00242,trace-0061,2,recall_memory,Recall facts about shipping-service,success,244
+step-00243,trace-0061,3,describe_component,Describe the dependencies of shipping-service,success,145
+step-00244,trace-0061,4,deploy_service,Deploy 9.13.1 of shipping-service,success,261460
+step-00245,trace-0061,5,run_smoke_tests,Run smoke tests on shipping-service,success,96331
+step-00246,trace-0061,6,get_metrics,Check shipping-service error rate after the deploy,success,895
+step-00247,trace-0062,1,check_change_window,Check the change window for autocomplete-service,success,163
+step-00248,trace-0062,2,describe_component,Describe the dependencies of autocomplete-service,success,292
+step-00249,trace-0062,3,deploy_service,Deploy 5.6.5 of autocomplete-service,success,366971
+step-00250,trace-0062,4,run_smoke_tests,Run smoke tests on autocomplete-service,success,93573
+step-00251,trace-0063,1,check_change_window,Check the change window for payouts-api,success,280
+step-00252,trace-0063,2,recall_memory,Recall facts about payouts-api,success,383
+step-00253,trace-0063,3,describe_component,Describe the dependencies of payouts-api,success,497
+step-00254,trace-0063,4,deploy_service,Deploy 5.11.6 of payouts-api,success,332152
+step-00255,trace-0063,5,run_smoke_tests,Run smoke tests on payouts-api,success,90802
+step-00256,trace-0063,6,get_metrics,Check payouts-api error rate after the deploy,success,317
+step-00257,trace-0064,1,list_incidents,List open incidents for loyalty-service: INC-1004,success,153
+step-00258,trace-0064,2,query_logs,Query logs for loyalty-service,success,2039
+step-00259,trace-0064,3,get_metrics,Get error and latency metrics for loyalty-service,success,1168
+step-00260,trace-0064,4,describe_component,Describe the dependencies of loyalty-service,success,320
+step-00261,trace-0064,5,update_incident,Add findings for loyalty-service to INC-1004,success,421
+step-00262,trace-0065,1,recall_memory,Recall facts about promotions-db,success,121
+step-00263,trace-0065,2,restart_pod,Restart pods of promotions-db,success,44892
+step-00264,trace-0065,3,get_metrics,Check promotions-db metrics after the restart,success,860
+step-00265,trace-0065,4,update_incident,Record the promotions-db restart in INC-1004,success,162
+step-00266,trace-0066,1,recall_memory,Recall facts about catalog-api,success,147
+step-00267,trace-0066,2,query_logs,Query logs for catalog-api,success,2456
+step-00268,trace-0066,3,get_metrics,Get error and latency metrics for catalog-api,success,1276
+step-00269,trace-0066,4,query_logs,"Query logs for recommendations-service, which catalog-api depends on",success,712
+step-00270,trace-0066,5,describe_component,Describe the dependencies of catalog-api,success,137
+step-00271,trace-0067,1,restart_pod,Restart pods of catalog-events-queue,success,53881
+step-00272,trace-0067,2,get_metrics,Check catalog-events-queue metrics after the restart,success,1418
+step-00273,trace-0068,1,check_change_window,Check the change window for etl-worker,success,330
+step-00274,trace-0068,2,recall_memory,Recall facts about etl-worker,success,130
+step-00275,trace-0068,3,describe_component,Describe the dependencies of etl-worker,success,203
+step-00276,trace-0068,4,get_metrics,Get the error rate of etl-worker before the deploy,success,892
+step-00277,trace-0068,5,deploy_service,Deploy 7.10.8 of etl-worker,success,67730
+step-00278,trace-0068,6,run_smoke_tests,Run smoke tests on etl-worker,success,66589
+step-00279,trace-0069,1,describe_component,Describe what etl-worker needs from analytics-warehouse,success,553
+step-00280,trace-0069,2,get_metrics,Get error and latency metrics for analytics-warehouse,failure,442
+step-00281,trace-0070,1,recall_memory,Recall facts about loyalty-service,success,316
+step-00282,trace-0070,2,query_logs,Query logs for loyalty-service,success,1976
+step-00283,trace-0070,3,get_metrics,Get error and latency metrics for loyalty-service,success,287
+step-00284,trace-0070,4,query_logs,"Query logs for loyalty-engine, which loyalty-service depends on",success,1264
+step-00285,trace-0070,5,describe_component,Describe the dependencies of loyalty-service,success,584
+step-00286,trace-0070,6,update_incident,Add findings for loyalty-service to INC-1004,success,362
+step-00287,trace-0071,1,check_change_window,Check the change window for account-api,success,80
+step-00288,trace-0071,2,recall_memory,Recall facts about account-api,success,392
+step-00289,trace-0071,3,describe_component,Describe the dependencies of account-api,success,258
+step-00290,trace-0071,4,get_metrics,Get the error rate of account-api before the deploy,success,472
+step-00291,trace-0071,5,deploy_service,Deploy 3.23.2 of account-api,success,66638
+step-00292,trace-0071,6,run_smoke_tests,Run smoke tests on account-api,success,113613
+step-00293,trace-0071,7,get_metrics,Check account-api error rate after the deploy,success,861
+step-00294,trace-0072,1,recall_memory,Recall facts about checkout-api,success,163
+step-00295,trace-0072,2,get_metrics,Get error and latency metrics for checkout-api,success,799
+step-00296,trace-0072,3,list_incidents,List open incidents for checkout-api,success,559
+step-00297,trace-0073,1,get_metrics,Get error and latency metrics for payments-queue,success,269
+step-00298,trace-0073,2,query_logs,Query recent warnings for payments-queue,success,354
+step-00299,trace-0073,3,list_incidents,List open incidents for payments-queue,success,636
+step-00300,trace-0074,1,query_logs,Query logs for order-service,success,1003
+step-00301,trace-0075,1,recall_memory,Recall facts about inventory-service,success,280
+step-00302,trace-0075,2,query_logs,Query logs for inventory-service,success,1224
+step-00303,trace-0075,3,get_metrics,Get error and latency metrics for inventory-service,success,457
+step-00304,trace-0075,4,query_logs,"Query logs for orders-db-replica, which inventory-service depends on",success,1391
+step-00305,trace-0076,1,recall_memory,Recall facts about shipping-rates-cache,success,239
+step-00306,trace-0076,2,restart_pod,Restart pods of shipping-rates-cache,timeout,120000
+step-00307,trace-0077,1,get_metrics,Get error and latency metrics for partner-portal,success,937
+step-00308,trace-0077,2,list_incidents,List open incidents for partner-portal,success,636
+step-00309,trace-0078,1,recall_memory,Recall facts about returns-service,success,229
+step-00310,trace-0078,2,query_logs,Query logs for returns-service,success,2238
+step-00311,trace-0078,3,get_metrics,Get error and latency metrics for returns-service,success,479
+step-00312,trace-0078,4,describe_component,Describe the dependencies of returns-service,success,224
+step-00313,trace-0079,1,page_oncall,Page fulfilment-team on-call about restarting returns-service,success,722
+step-00314,trace-0079,2,restart_pod,Restart pods of returns-service,success,51548
+step-00315,trace-0079,3,get_metrics,Check returns-service metrics after the restart,success,1271
+step-00316,trace-0080,1,recall_memory,Recall facts about fraud-feature-store,success,295
+step-00317,trace-0080,2,query_logs,Query logs for fraud-feature-store,success,1306
+step-00318,trace-0080,3,get_metrics,Get error and latency metrics for fraud-feature-store,success,549
+step-00319,trace-0081,1,recall_memory,Recall facts about fraud-feature-store,success,129
+step-00320,trace-0081,2,restart_pod,Restart pods of fraud-feature-store,success,68653
+step-00321,trace-0081,3,get_metrics,Check fraud-feature-store metrics after the restart,success,723
+step-00322,trace-0082,1,check_change_window,Check the change window for order-service,success,358
+step-00323,trace-0082,2,recall_memory,Recall facts about order-service,success,62
+step-00324,trace-0082,3,deploy_service,Deploy 6.15.4 of order-service,success,299832
+step-00325,trace-0082,4,run_smoke_tests,Run smoke tests on order-service,success,68778
+step-00326,trace-0082,5,get_metrics,Check order-service error rate after the deploy,success,1118
+step-00327,trace-0083,1,recall_memory,Recall facts about feature-flag-service,success,266
+step-00328,trace-0083,2,query_logs,Query logs for feature-flag-service,success,2008
+step-00329,trace-0083,3,get_metrics,Get error and latency metrics for feature-flag-service,success,879
+step-00330,trace-0083,4,query_logs,"Query logs for rate-limit-cache, which feature-flag-service depends on",success,692
+step-00331,trace-0084,1,get_metrics,Get error and latency metrics for rate-limit-cache,success,1370
+step-00332,trace-0084,2,query_logs,Query logs for calls from feature-flag-service to rate-limit-cache,success,2293
+step-00333,trace-0085,1,page_oncall,Page platform-team on-call about restarting rate-limit-cache,success,773
+step-00334,trace-0085,2,restart_pod,Restart pods of rate-limit-cache,error,49545
+step-00335,trace-0086,1,recall_memory,Recall facts about session-cache-replica,success,121
+step-00336,trace-0086,2,query_logs,Query logs for session-cache-replica,success,468
+step-00337,trace-0086,3,get_metrics,Get error and latency metrics for session-cache-replica,success,396
+step-00338,trace-0087,1,recall_memory,Recall facts about session-cache-replica,success,113
+step-00339,trace-0087,2,restart_pod,Restart pods of session-cache-replica,success,71105
+step-00340,trace-0087,3,get_metrics,Check session-cache-replica metrics after the restart,success,1451
+step-00341,trace-0088,1,recall_memory,Recall facts about account-api,success,304
+step-00342,trace-0088,2,query_logs,Query logs for account-api,success,1361
+step-00343,trace-0088,3,get_metrics,Get error and latency metrics for account-api,error,1261
+step-00344,trace-0089,1,get_metrics,Get error and latency metrics for product-page-service,success,676
+step-00345,trace-0089,2,query_logs,Query logs for calls from account-api to product-page-service,success,695
+step-00346,trace-0090,1,recall_memory,Recall facts about account-api,success,256
+step-00347,trace-0090,2,restart_pod,Restart pods of account-api,success,66639
+step-00348,trace-0090,3,get_metrics,Check account-api metrics after the restart,success,393
+step-00349,trace-0091,1,check_change_window,Check the change window for payments-api,success,316
+step-00350,trace-0091,2,recall_memory,Recall facts about payments-api,success,70
+step-00351,trace-0091,3,describe_component,Describe the dependencies of payments-api,success,585
+step-00352,trace-0091,4,get_metrics,Get the error rate of payments-api before the deploy,success,1056
+step-00353,trace-0091,5,deploy_service,Deploy 2.20.8 of payments-api,success,200390
+step-00354,trace-0091,6,run_smoke_tests,Run smoke tests on payments-api,success,37471
+step-00355,trace-0092,1,check_change_window,Check the change window for product-page-service,success,184
+step-00356,trace-0092,2,recall_memory,Recall facts about product-page-service,success,397
+step-00357,trace-0092,3,describe_component,Describe the dependencies of product-page-service,success,557
+step-00358,trace-0092,4,get_metrics,Get the error rate of product-page-service before the deploy,success,858
+step-00359,trace-0092,5,deploy_service,Deploy 8.12.8 of product-page-service,success,72257
+step-00360,trace-0092,6,run_smoke_tests,Run smoke tests on product-page-service,success,106816
+step-00361,trace-0092,7,get_metrics,Check product-page-service error rate after the deploy,success,930
+step-00362,trace-0093,1,check_change_window,Check the change window for cart-service,success,171
+step-00363,trace-0093,2,recall_memory,Recall facts about cart-service,success,274
+step-00364,trace-0093,3,describe_component,Describe the dependencies of cart-service,success,310
+step-00365,trace-0093,4,get_metrics,Get the error rate of cart-service before the deploy,success,1128
+step-00366,trace-0093,5,deploy_service,Deploy 6.5.4 of cart-service,success,330115
+step-00367,trace-0093,6,run_smoke_tests,Run smoke tests on cart-service,success,62745
+step-00368,trace-0093,7,get_metrics,Check cart-service error rate after the deploy,success,816
+step-00369,trace-0094,1,get_metrics,Get error and latency metrics for session-cache-replica,success,331
+step-00370,trace-0094,2,list_incidents,List open incidents for session-cache-replica,success,666
+step-00371,trace-0095,1,recall_memory,Recall facts about payments-api,success,230
+step-00372,trace-0095,2,query_logs,Query logs for payments-api,success,1341
+step-00373,trace-0095,3,get_metrics,Get error and latency metrics for payments-api,success,1099
+step-00374,trace-0095,4,query_logs,"Query logs for payments-db-replica, which payments-api depends on",success,2448
+step-00375,trace-0095,5,describe_component,Describe the dependencies of payments-api,success,134
+step-00376,trace-0095,6,update_incident,Add findings for payments-api to INC-1005,success,489
+step-00377,trace-0096,1,get_metrics,Get error and latency metrics for payments-db-replica,success,1271
+step-00378,trace-0096,2,query_logs,Query logs for calls from payments-api to payments-db-replica,success,1742
+step-00379,trace-0097,1,recall_memory,Recall facts about payments-api,success,109
+step-00380,trace-0097,2,page_oncall,Page payments-team on-call about restarting payments-api,success,1168
+step-00381,trace-0097,3,restart_pod,Restart pods of payments-api,error,35937
+step-00382,trace-0098,1,recall_memory,Recall facts about payments-api,success,236
+step-00383,trace-0098,2,query_logs,Query logs for payments-api,success,1455
+step-00384,trace-0098,3,get_metrics,Get error and latency metrics for payments-api,success,528
+step-00385,trace-0098,4,describe_component,Describe the dependencies of payments-api,success,447
+step-00386,trace-0098,5,page_oncall,Page payments-team on-call about payments-api,success,492
+step-00387,trace-0098,6,update_incident,Add findings for payments-api to INC-1005,success,281
+step-00388,trace-0099,1,recall_memory,Recall facts about storefront-web,success,270
+step-00389,trace-0099,2,query_logs,Query logs for storefront-web,success,1185
+step-00390,trace-0099,3,get_metrics,Get error and latency metrics for storefront-web,success,793
+step-00391,trace-0099,4,query_logs,"Query logs for pricing-service, which storefront-web depends on",success,2006
+step-00392,trace-0099,5,describe_component,Describe the dependencies of storefront-web,success,410
+step-00393,trace-0099,6,page_oncall,Page storefront-team on-call about storefront-web,success,960
+step-00394,trace-0099,7,update_incident,Add findings for storefront-web to INC-1005,success,541
+step-00395,trace-0100,1,get_metrics,Get error and latency metrics for pricing-service,success,434
+step-00396,trace-0100,2,query_logs,Query logs for calls from storefront-web to pricing-service,success,1218
+step-00397,trace-0101,1,restart_pod,Restart pods of storefront-web,success,42638
+step-00398,trace-0101,2,get_metrics,Check storefront-web metrics after the restart,success,755
+step-00399,trace-0101,3,update_incident,Record the storefront-web restart in INC-1005,success,599
+step-00400,trace-0102,1,recall_memory,Recall facts about search-index,success,337
+step-00401,trace-0102,2,list_incidents,List open incidents for search-index: INC-1007,success,455
+step-00402,trace-0102,3,query_logs,Query logs for search-index,success,352
+step-00403,trace-0102,4,get_metrics,Get error and latency metrics for search-index,success,922
+step-00404,trace-0102,5,update_incident,Add findings for search-index to INC-1007,success,616
+step-00405,trace-0103,1,recall_memory,Recall facts about product-page-service,success,79
+step-00406,trace-0103,2,query_logs,Query logs for product-page-service,success,1397
+step-00407,trace-0103,3,get_metrics,Get error and latency metrics for product-page-service,success,342
+step-00408,trace-0103,4,query_logs,"Query logs for promotions-service, which product-page-service depends on",success,448
+step-00409,trace-0103,5,update_incident,Add findings for product-page-service to INC-1006,success,354
+step-00410,trace-0104,1,list_incidents,List open incidents for account-api: INC-1006,success,632
+step-00411,trace-0104,2,query_logs,Query logs for account-api,success,2167
+step-00412,trace-0104,3,get_metrics,Get error and latency metrics for account-api,success,272
+step-00413,trace-0104,4,query_logs,"Query logs for pricing-service, which account-api depends on",success,768
+step-00414,trace-0104,5,update_incident,Add findings for account-api to INC-1006,success,514
+step-00415,trace-0105,1,restart_pod,Restart pods of search-index,success,60979
+step-00416,trace-0105,2,get_metrics,Check search-index metrics after the restart,success,679
+step-00417,trace-0105,3,update_incident,Record the search-index restart in INC-1007,success,721
+step-00418,trace-0106,1,restart_pod,Restart pods of account-api,success,26387
+step-00419,trace-0106,2,get_metrics,Check account-api metrics after the restart,success,629
+step-00420,trace-0106,3,update_incident,Record the account-api restart in INC-1006,success,455
+step-00421,trace-0107,1,page_oncall,Page storefront-team on-call about restarting product-page-service,success,836
+step-00422,trace-0107,2,restart_pod,Restart pods of product-page-service,success,59517
+step-00423,trace-0107,3,get_metrics,Check product-page-service metrics after the restart,success,1019
+step-00424,trace-0107,4,update_incident,Record the product-page-service restart in INC-1006,success,373
+step-00425,trace-0108,1,recall_memory,Recall facts about account-api,success,68
+step-00426,trace-0108,2,query_logs,Query logs for account-api,success,1891
+step-00427,trace-0108,3,get_metrics,Get error and latency metrics for account-api,success,999
+step-00428,trace-0108,4,describe_component,Describe the dependencies of account-api,success,444
+step-00429,trace-0108,5,update_incident,Add findings for account-api to INC-1006,success,869
+step-00430,trace-0109,1,recall_memory,Recall facts about search-indexer,success,280
+step-00431,trace-0109,2,query_logs,Query logs for search-indexer,success,860
+step-00432,trace-0109,3,get_metrics,Get error and latency metrics for search-indexer,success,645
+step-00433,trace-0109,4,query_logs,"Query logs for search-index, which search-indexer depends on",success,2087
+step-00434,trace-0109,5,update_incident,Add findings for search-indexer to INC-1007,success,438
+step-00435,trace-0110,1,query_logs,Query logs for search-indexer,success,1501
+step-00436,trace-0110,2,get_metrics,Get error and latency metrics for search-indexer,success,223
+step-00437,trace-0110,3,query_logs,"Query logs for query-cache, which search-indexer depends on",success,1066
+step-00438,trace-0110,4,describe_component,Describe the dependencies of search-indexer,success,498
+step-00439,trace-0110,5,page_oncall,Page search-team on-call about search-indexer,success,1225
+step-00440,trace-0110,6,update_incident,Add findings for search-indexer to INC-1007,success,721
+step-00441,trace-0111,1,get_metrics,Get error and latency metrics for query-cache,success,260
+step-00442,trace-0111,2,query_logs,Query logs for calls from search-indexer to query-cache,success,1545
+step-00443,trace-0112,1,restart_pod,Restart pods of catalog-events-queue,error,40710
+step-00444,trace-0113,1,recall_memory,Recall facts about query-cache,success,319
+step-00445,trace-0113,2,list_incidents,List open incidents for query-cache: INC-1007,success,165
+step-00446,trace-0113,3,query_logs,Query logs for query-cache,success,1154
+step-00447,trace-0113,4,get_metrics,Get error and latency metrics for query-cache,success,1061
+step-00448,trace-0113,5,describe_component,Describe the dependencies of query-cache,success,569
+step-00449,trace-0113,6,update_incident,Add findings for query-cache to INC-1007,success,568
+step-00450,trace-0114,1,recall_memory,Recall facts about search-indexer,success,255
+step-00451,trace-0114,2,restart_pod,Restart pods of search-indexer,success,80683
+step-00452,trace-0114,3,get_metrics,Check search-indexer metrics after the restart,success,659
+step-00453,trace-0114,4,update_incident,Record the search-indexer restart in INC-1007,success,426
+step-00454,trace-0115,1,recall_memory,Recall facts about config-service,success,338
+step-00455,trace-0115,2,query_logs,Query logs for config-service,success,753
+step-00456,trace-0115,3,get_metrics,Get error and latency metrics for config-service,success,1279
+step-00457,trace-0115,4,query_logs,"Query logs for rate-limit-cache, which config-service depends on",success,1053
+step-00458,trace-0116,1,recall_memory,Recall facts about identity-db,success,257
+step-00459,trace-0116,2,restart_pod,Restart pods of identity-db,success,34581
+step-00460,trace-0116,3,get_metrics,Check identity-db metrics after the restart,success,768
+step-00461,trace-0117,1,check_change_window,Check the change window for payment-processor,success,306
+step-00462,trace-0117,2,recall_memory,Recall facts about payment-processor and payments-db,success,102
+step-00463,trace-0117,3,deploy_service,Deploy 3.8.1 of payment-processor,success,328276
+step-00464,trace-0117,4,run_smoke_tests,Run smoke tests on payment-processor,success,45551
+step-00465,trace-0118,1,recall_memory,Recall facts about session-store-service,success,288
+step-00466,trace-0118,2,query_logs,Query logs for session-store-service,success,1926
+step-00467,trace-0118,3,get_metrics,Get error and latency metrics for session-store-service,success,727
+step-00468,trace-0118,4,query_logs,"Query logs for session-cache-replica, which session-store-service depends on",success,452
+step-00469,trace-0118,5,describe_component,Describe the dependencies of session-store-service,success,424
+step-00470,trace-0119,1,recall_memory,Recall facts about session-store-service,success,238
+step-00471,trace-0119,2,restart_pod,Restart pods of session-store-service,success,38503
+step-00472,trace-0119,3,get_metrics,Check session-store-service metrics after the restart,success,253
+step-00473,trace-0120,1,recall_memory,Recall facts about partner-portal,success,120
+step-00474,trace-0120,2,query_logs,Query logs for partner-portal,success,2242
+step-00475,trace-0120,3,get_metrics,Get error and latency metrics for partner-portal,success,524
+step-00476,trace-0120,4,query_logs,"Query logs for payouts-api, which partner-portal depends on",success,1673
+step-00477,trace-0120,5,describe_component,Describe the dependencies of partner-portal,success,397
+step-00478,trace-0120,6,update_incident,Add findings for partner-portal to INC-1008,success,205
+step-00479,trace-0121,1,recall_memory,Recall facts about orders-db-replica,success,140
+step-00480,trace-0121,2,query_logs,Query logs for orders-db-replica,success,2193
+step-00481,trace-0121,3,get_metrics,Get error and latency metrics for orders-db-replica,success,270
+step-00482,trace-0121,4,describe_component,Describe the dependencies of orders-db-replica,success,583
+step-00483,trace-0121,5,page_oncall,Page fulfilment-team on-call about orders-db-replica,success,956
+step-00484,trace-0121,6,update_incident,Add findings for orders-db-replica to INC-1010,success,560
+step-00485,trace-0122,1,list_incidents,List open incidents for partner-portal: INC-1008,success,208
+step-00486,trace-0122,2,query_logs,Query logs for partner-portal,success,1633
+step-00487,trace-0122,3,get_metrics,Get error and latency metrics for partner-portal,success,1393
+step-00488,trace-0122,4,query_logs,"Query logs for payouts-api, which partner-portal depends on",success,727
+step-00489,trace-0122,5,describe_component,Describe the dependencies of partner-portal,success,590
+step-00490,trace-0122,6,update_incident,Add findings for partner-portal to INC-1008,success,693
+step-00491,trace-0123,1,get_metrics,Get error and latency metrics for payouts-api,success,729
+step-00492,trace-0123,2,query_logs,Query logs for calls from partner-portal to payouts-api,success,2423
+step-00493,trace-0124,1,restart_pod,Restart pods of partner-portal,success,49073
+step-00494,trace-0124,2,get_metrics,Check partner-portal metrics after the restart,success,1186
+step-00495,trace-0124,3,update_incident,Record the partner-portal restart in INC-1008,success,568
+step-00496,trace-0125,1,recall_memory,Recall facts about partner-portal,success,258
+step-00497,trace-0125,2,query_logs,Query logs for partner-portal,success,2411
+step-00498,trace-0125,3,get_metrics,Get error and latency metrics for partner-portal,success,581
+step-00499,trace-0125,4,page_oncall,Page payments-team on-call about partner-portal,success,424
+step-00500,trace-0125,5,update_incident,Add findings for partner-portal to INC-1008,success,588
+step-00501,trace-0126,1,recall_memory,Recall facts about feature-flag-service,success,90
+step-00502,trace-0126,2,query_logs,Query logs for feature-flag-service,success,884
+step-00503,trace-0126,3,get_metrics,Get error and latency metrics for feature-flag-service,success,1141
+step-00504,trace-0126,4,query_logs,"Query logs for rate-limit-cache, which feature-flag-service depends on",success,1005
+step-00505,trace-0126,5,describe_component,Describe the dependencies of feature-flag-service,success,311
+step-00506,trace-0126,6,page_oncall,Page platform-team on-call about feature-flag-service,success,845
+step-00507,trace-0126,7,update_incident,Add findings for feature-flag-service to INC-1009,success,743
+step-00508,trace-0127,1,recall_memory,Recall facts about partner-portal,success,145
+step-00509,trace-0127,2,restart_pod,Restart pods of partner-portal,success,41479
+step-00510,trace-0127,3,get_metrics,Check partner-portal metrics after the restart,success,1435
+step-00511,trace-0127,4,update_incident,Record the partner-portal restart in INC-1008,success,832
+step-00512,trace-0128,1,query_logs,Query logs for feature-flag-service,success,2372
+step-00513,trace-0128,2,get_metrics,Get error and latency metrics for feature-flag-service,success,416
+step-00514,trace-0128,3,query_logs,"Query logs for rate-limit-cache, which feature-flag-service depends on",success,1867
+step-00515,trace-0128,4,describe_component,Describe the dependencies of feature-flag-service,success,341
+step-00516,trace-0128,5,page_oncall,Page platform-team on-call about feature-flag-service,success,496
+step-00517,trace-0128,6,update_incident,Add findings for feature-flag-service to INC-1009,success,222
+step-00518,trace-0129,1,page_oncall,Page platform-team on-call about restarting rate-limit-cache,success,974
+step-00519,trace-0129,2,restart_pod,Restart pods of rate-limit-cache,error,73865
+step-00520,trace-0130,1,recall_memory,Recall facts about payout-worker,success,200
+step-00521,trace-0130,2,query_logs,Query logs for payout-worker,success,733
+step-00522,trace-0130,3,get_metrics,Get error and latency metrics for payout-worker,success,1093
+step-00523,trace-0130,4,describe_component,Describe the dependencies of payout-worker,success,196
+step-00524,trace-0131,1,recall_memory,Recall facts about feature-flag-service,success,171
+step-00525,trace-0131,2,query_logs,Query logs for feature-flag-service,success,1201
+step-00526,trace-0131,3,get_metrics,Get error and latency metrics for feature-flag-service,success,420
+step-00527,trace-0131,4,query_logs,"Query logs for email-queue, which feature-flag-service depends on",success,1754
+step-00528,trace-0131,5,update_incident,Add findings for feature-flag-service to INC-1009,success,368
+step-00529,trace-0132,1,recall_memory,Recall facts about payout-worker,success,58
+step-00530,trace-0132,2,restart_pod,Restart pods of payout-worker,success,24950
+step-00531,trace-0132,3,get_metrics,Check payout-worker metrics after the restart,success,705
+step-00532,trace-0133,1,recall_memory,Recall facts about orders-db-replica,success,273
+step-00533,trace-0133,2,list_incidents,List open incidents for orders-db-replica: INC-1010,success,512
+step-00534,trace-0133,3,query_logs,Query logs for orders-db-replica,success,994
+step-00535,trace-0133,4,get_metrics,Get error and latency metrics for orders-db-replica,timeout,120000
+step-00536,trace-0134,1,recall_memory,Recall facts about orders-db-replica,success,307
+step-00537,trace-0134,2,query_logs,Query logs for orders-db-replica,success,1165
+step-00538,trace-0134,3,get_metrics,Get error and latency metrics for orders-db-replica,success,377
+step-00539,trace-0134,4,page_oncall,Page fulfilment-team on-call about orders-db-replica,success,574
+step-00540,trace-0134,5,update_incident,Add findings for orders-db-replica to INC-1010,success,217
+step-00541,trace-0135,1,recall_memory,Recall facts about orders-db-replica,success,323
+step-00542,trace-0135,2,restart_pod,Restart pods of orders-db-replica,success,73391
+step-00543,trace-0135,3,get_metrics,Check orders-db-replica metrics after the restart,success,1402
+step-00544,trace-0135,4,update_incident,Record the orders-db-replica restart in INC-1010,success,451
+step-00545,trace-0136,1,recall_memory,Recall facts about orders-db-replica,success,163
+step-00546,trace-0136,2,restart_pod,Restart pods of orders-db-replica,success,82609
+step-00547,trace-0136,3,get_metrics,Check orders-db-replica metrics after the restart,success,761
+step-00548,trace-0136,4,update_incident,Record the orders-db-replica restart in INC-1010,success,834
+step-00549,trace-0137,1,check_change_window,Check the change window for experiment-service,success,326
+step-00550,trace-0137,2,recall_memory,Recall facts about experiment-service,success,74
+step-00551,trace-0137,3,describe_component,Describe the dependencies of experiment-service,success,411
+step-00552,trace-0137,4,deploy_service,Deploy 4.6.0 of experiment-service,success,120325
+step-00553,trace-0137,5,run_smoke_tests,Run smoke tests on experiment-service,cancelled,87967
+step-00554,trace-0138,1,get_metrics,"Get memory, hit-rate and eviction metrics for session-cache",success,778
+step-00555,trace-0139,1,recall_memory,Recall facts about stock-sync-worker,success,142
+step-00556,trace-0139,2,query_logs,Query logs for stock-sync-worker,success,428
+step-00557,trace-0139,3,get_metrics,Get error and latency metrics for stock-sync-worker,error,868
+step-00558,trace-0140,1,page_oncall,Page fulfilment-team on-call about restarting stock-sync-worker,success,1318
+step-00559,trace-0140,2,restart_pod,Restart pods of stock-sync-worker,success,86387
+step-00560,trace-0140,3,get_metrics,Check stock-sync-worker metrics after the restart,success,493
+step-00561,trace-0140,4,update_incident,Record the stock-sync-worker restart in INC-1011,success,303
+step-00562,trace-0141,1,check_change_window,Check the change window for loyalty-service,success,157
+step-00563,trace-0141,2,recall_memory,Recall facts about loyalty-service,success,261
+step-00564,trace-0141,3,get_metrics,Get the error rate of loyalty-service before the deploy,success,1495
+step-00565,trace-0141,4,deploy_service,Deploy 5.1.5 of loyalty-service,success,343458
+step-00566,trace-0141,5,run_smoke_tests,Run smoke tests on loyalty-service,success,55343
+step-00567,trace-0141,6,get_metrics,Check loyalty-service error rate after the deploy,success,312
+step-00568,trace-0142,1,recall_memory,Recall facts about stock-sync-worker,success,93
+step-00569,trace-0142,2,list_incidents,List open incidents for stock-sync-worker: INC-1011,success,406
+step-00570,trace-0142,3,query_logs,Query logs for stock-sync-worker,success,2241
+step-00571,trace-0142,4,get_metrics,Get error and latency metrics for stock-sync-worker,error,1270
+step-00572,trace-0143,1,recall_memory,Recall facts about orders-db,success,63
+step-00573,trace-0143,2,page_oncall,Page fulfilment-team on-call about restarting orders-db,success,1079
+step-00574,trace-0143,3,restart_pod,Restart pods of orders-db,failure,63345
+step-00575,trace-0144,1,query_logs,Query logs for stock-sync-worker,success,674
+step-00576,trace-0144,2,get_metrics,Get error and latency metrics for stock-sync-worker,success,918
+step-00577,trace-0144,3,query_logs,"Query logs for shipping-rates-cache, which stock-sync-worker depends on",success,1535
+step-00578,trace-0144,4,describe_component,Describe the dependencies of stock-sync-worker,success,488
+step-00579,trace-0144,5,update_incident,Add findings for stock-sync-worker to INC-1011,success,201
+step-00580,trace-0145,1,page_oncall,Page fulfilment-team on-call about restarting fulfilment-queue,success,585
+step-00581,trace-0145,2,restart_pod,Restart pods of fulfilment-queue,success,20661
+step-00582,trace-0145,3,get_metrics,Check fulfilment-queue metrics after the restart,success,748
+step-00583,trace-0145,4,update_incident,Record the fulfilment-queue restart in INC-1011,success,290
+step-00584,trace-0146,1,recall_memory,Recall facts about shipping-rates-cache,success,240
+step-00585,trace-0146,2,query_logs,Query logs for shipping-rates-cache,success,1625
+step-00586,trace-0146,3,get_metrics,Get error and latency metrics for shipping-rates-cache,success,1480
+step-00587,trace-0147,1,recall_memory,Recall facts about analytics-warehouse,success,171
+step-00588,trace-0147,2,query_logs,Query logs for analytics-warehouse,success,1054
+step-00589,trace-0147,3,get_metrics,Get error and latency metrics for analytics-warehouse,success,1127
+step-00590,trace-0148,1,page_oncall,Page data-team on-call about restarting analytics-warehouse,success,1459
+step-00591,trace-0148,2,restart_pod,Restart pods of analytics-warehouse,error,88119
+step-00592,trace-0149,1,check_change_window,Check the change window for config-service,success,107
+step-00593,trace-0149,2,recall_memory,Recall facts about config-service,success,223
+step-00594,trace-0149,3,describe_component,Describe the dependencies of config-service,success,368
+step-00595,trace-0149,4,get_metrics,Get the error rate of config-service before the deploy,success,984
+step-00596,trace-0149,5,deploy_service,Deploy 8.14.3 of config-service,success,189600
+step-00597,trace-0149,6,run_smoke_tests,Run smoke tests on config-service,success,61644
+step-00598,trace-0150,1,describe_component,Describe what config-service needs from identity-db,success,367
+step-00599,trace-0150,2,get_metrics,Get error and latency metrics for identity-db,success,1000
+step-00600,trace-0151,1,query_logs,Query logs for payments-db,success,1093
+step-00601,trace-0151,2,get_metrics,Get error and latency metrics for payments-db,success,582
+step-00602,trace-0152,1,recall_memory,Recall facts about payments-db,success,91
+step-00603,trace-0152,2,restart_pod,Restart pods of payments-db,failure,17344
+step-00604,trace-0153,1,check_change_window,Check the change window for ledger-service,success,320
+step-00605,trace-0153,2,recall_memory,Recall facts about ledger-service,success,360
+step-00606,trace-0153,3,get_metrics,Get the error rate of ledger-service before the deploy,success,282
+step-00607,trace-0153,4,deploy_service,Deploy 4.26.2 of ledger-service,success,169326
+step-00608,trace-0153,5,run_smoke_tests,Run smoke tests on ledger-service,success,74817
+step-00609,trace-0154,1,describe_component,Describe what ledger-service needs from ledger-db,success,423
+step-00610,trace-0154,2,get_metrics,Get error and latency metrics for ledger-db,success,732
+step-00611,trace-0155,1,check_change_window,Check the change window for cart-service,success,141
+step-00612,trace-0155,2,recall_memory,Recall facts about cart-service,success,286
+step-00613,trace-0155,3,deploy_service,Deploy 7.25.3 of cart-service,success,204128
+step-00614,trace-0155,4,run_smoke_tests,Run smoke tests on cart-service,success,23624
+step-00615,trace-0155,5,get_metrics,Check cart-service error rate after the deploy,success,316
+step-00616,trace-0156,1,recall_memory,Recall facts about inventory-db,success,160
+step-00617,trace-0156,2,query_logs,Query logs for inventory-db,success,2287
+step-00618,trace-0156,3,get_metrics,Get error and latency metrics for inventory-db,success,1234
+step-00619,trace-0156,4,describe_component,Describe the dependencies of inventory-db,success,324
+step-00620,trace-0157,1,recall_memory,Recall facts about inventory-db,success,229
+step-00621,trace-0157,2,restart_pod,Restart pods of inventory-db,timeout,120000
+step-00622,trace-0158,1,check_change_window,Check the change window for catalog-api,success,400
+step-00623,trace-0158,2,recall_memory,Recall facts about catalog-api,success,47
+step-00624,trace-0158,3,deploy_service,Deploy 6.7.0 of catalog-api,success,385736
+step-00625,trace-0158,4,run_smoke_tests,Run smoke tests on catalog-api,success,86283
+step-00626,trace-0158,5,get_metrics,Check catalog-api error rate after the deploy,success,793
+step-00627,trace-0159,1,recall_memory,Recall facts about fraud-scorer,success,240
+step-00628,trace-0159,2,query_logs,Query logs for fraud-scorer,success,2290
+step-00629,trace-0159,3,get_metrics,Get error and latency metrics for fraud-scorer,success,1037
+step-00630,trace-0159,4,describe_component,Describe the dependencies of fraud-scorer,success,532
+step-00631,trace-0160,1,get_metrics,Get error and latency metrics for payments-db,success,601
+step-00632,trace-0160,2,query_logs,Query logs for calls from fraud-scorer to payments-db,success,1309
+step-00633,trace-0161,1,query_logs,Query logs for config-service,success,683
+step-00634,trace-0161,2,get_metrics,Get error and latency metrics for config-service,success,1281
+step-00635,trace-0161,3,describe_component,Describe the dependencies of config-service,success,293
+step-00636,trace-0162,1,get_metrics,Get error and latency metrics for rate-limit-cache,success,1412
+step-00637,trace-0162,2,query_logs,Query logs for calls from config-service to rate-limit-cache,success,1292
+step-00638,trace-0163,1,restart_pod,Restart pods of ledger-db,failure,45252
+step-00639,trace-0164,1,recall_memory,Recall facts about rate-limit-cache,success,128
+step-00640,trace-0164,2,restart_pod,Restart pods of rate-limit-cache,failure,21231
+step-00641,trace-0165,1,check_change_window,Check the change window for refund-service,success,102
+step-00642,trace-0165,2,describe_component,Describe the dependencies of refund-service,success,215
+step-00643,trace-0165,3,get_metrics,Get the error rate of refund-service before the deploy,success,616
+step-00644,trace-0165,4,deploy_service,Deploy 8.22.9 of refund-service,success,187762
+step-00645,trace-0165,5,run_smoke_tests,Run smoke tests on refund-service,timeout,120000
+step-00646,trace-0165,6,rollback_deploy,Roll back refund-service to 8.22.8,success,65934
+step-00647,trace-0166,1,recall_memory,Recall facts about account-api,success,332
+step-00648,trace-0166,2,get_metrics,Get error and latency metrics for account-api,success,1152
+step-00649,trace-0166,3,query_logs,Query recent warnings for account-api,success,1388
+step-00650,trace-0166,4,list_incidents,List open incidents for account-api,success,308
+step-00651,trace-0167,1,recall_memory,Recall facts about search-indexer,success,232
+step-00652,trace-0167,2,list_incidents,List open incidents for search-indexer: INC-1012,success,605
+step-00653,trace-0167,3,query_logs,Query logs for search-indexer,success,1013
+step-00654,trace-0167,4,get_metrics,Get error and latency metrics for search-indexer,success,1002
+step-00655,trace-0167,5,describe_component,Describe the dependencies of search-indexer,success,168
+step-00656,trace-0167,6,page_oncall,Page search-team on-call about search-indexer,success,1088
+step-00657,trace-0167,7,update_incident,Add findings for search-indexer to INC-1012,success,367
+step-00658,trace-0168,1,recall_memory,Recall facts about query-cache,success,216
+step-00659,trace-0168,2,page_oncall,Page search-team on-call about restarting query-cache,success,743
+step-00660,trace-0168,3,restart_pod,Restart pods of query-cache,timeout,120000
+step-00661,trace-0169,1,recall_memory,Recall facts about search-indexer,success,212
+step-00662,trace-0169,2,query_logs,Query logs for search-indexer,success,2048
+step-00663,trace-0169,3,get_metrics,Get error and latency metrics for search-indexer,success,932
+step-00664,trace-0169,4,query_logs,"Query logs for search-index, which search-indexer depends on",success,1856
+step-00665,trace-0169,5,update_incident,Add findings for search-indexer to INC-1012,success,393
+step-00666,trace-0170,1,recall_memory,Recall facts about search-indexer,success,60
+step-00667,trace-0170,2,query_logs,Query logs for search-indexer,success,1094
+step-00668,trace-0170,3,get_metrics,Get error and latency metrics for search-indexer,success,896
+step-00669,trace-0170,4,query_logs,"Query logs for catalog-events-queue, which search-indexer depends on",success,1654
+step-00670,trace-0170,5,update_incident,Add findings for search-indexer to INC-1012,success,483
+step-00671,trace-0171,1,get_metrics,Get error and latency metrics for catalog-events-queue,success,1191
+step-00672,trace-0171,2,query_logs,Query logs for calls from search-indexer to catalog-events-queue,success,1813
+step-00673,trace-0172,1,query_logs,Query logs for search-index,success,537
+step-00674,trace-0172,2,get_metrics,Get error and latency metrics for search-index,success,467
+step-00675,trace-0172,3,describe_component,Describe the dependencies of search-index,success,237
+step-00676,trace-0172,4,update_incident,Add findings for search-index to INC-1012,success,828
+step-00677,trace-0173,1,recall_memory,Recall facts about search-indexer,success,98
+step-00678,trace-0173,2,page_oncall,Page search-team on-call about restarting search-indexer,error,1264
+step-00679,trace-0174,1,restart_pod,Restart pods of search-index,success,85519
+step-00680,trace-0174,2,get_metrics,Check search-index metrics after the restart,success,443
+step-00681,trace-0174,3,update_incident,Record the search-index restart in INC-1012,success,525
+step-00682,trace-0175,1,recall_memory,Recall facts about customer-db,success,216
+step-00683,trace-0175,2,query_logs,Query logs for customer-db,success,520
+step-00684,trace-0175,3,get_metrics,Get error and latency metrics for customer-db,success,929
+step-00685,trace-0176,1,restart_pod,Restart pods of customer-db,success,22136
+step-00686,trace-0176,2,get_metrics,Check customer-db metrics after the restart,success,874
+step-00687,trace-0177,1,check_change_window,Check the change window for partner-portal,success,265
+step-00688,trace-0177,2,recall_memory,Recall facts about partner-portal,success,99
+step-00689,trace-0177,3,describe_component,Describe the dependencies of partner-portal,success,293
+step-00690,trace-0177,4,get_metrics,Get the error rate of partner-portal before the deploy,success,894
+step-00691,trace-0177,5,deploy_service,Deploy 7.20.4 of partner-portal,success,209956
+step-00692,trace-0177,6,run_smoke_tests,Run smoke tests on partner-portal,success,50613
+step-00693,trace-0177,7,get_metrics,Check partner-portal error rate after the deploy,success,978
+step-00694,trace-0178,1,check_change_window,Check the change window for research-api,success,255
+step-00695,trace-0178,2,recall_memory,Recall facts about research-api,success,153
+step-00696,trace-0178,3,describe_component,Describe the dependencies of research-api,success,276
+step-00697,trace-0178,4,deploy_service,Deploy 6.25.5 of research-api,success,69652
+step-00698,trace-0178,5,run_smoke_tests,Run smoke tests on research-api,success,26997
+step-00699,trace-0178,6,get_metrics,Check research-api error rate after the deploy,success,291
+step-00700,trace-0179,1,query_logs,Query logs for search-api,success,2467
+step-00701,trace-0179,2,get_metrics,Get error and latency metrics for search-api,success,300
+step-00702,trace-0179,3,describe_component,Describe the dependencies of search-api,success,336
+step-00703,trace-0179,4,page_oncall,Page search-team on-call about search-api,success,1320
+step-00704,trace-0179,5,update_incident,Add findings for search-api to INC-1013,success,763
+step-00705,trace-0180,1,recall_memory,Recall facts about search-api,success,68
+step-00706,trace-0180,2,restart_pod,Restart pods of search-api,success,47336
+step-00707,trace-0180,3,get_metrics,Check search-api metrics after the restart,success,913
+step-00708,trace-0180,4,update_incident,Record the search-api restart in INC-1013,success,599
+step-00709,trace-0181,1,recall_memory,Recall facts about search-indexer,success,318
+step-00710,trace-0181,2,list_incidents,List open incidents for search-indexer: INC-1013,success,531
+step-00711,trace-0181,3,query_logs,Query logs for search-indexer,success,835
+step-00712,trace-0181,4,get_metrics,Get error and latency metrics for search-indexer,success,255
+step-00713,trace-0181,5,query_logs,"Query logs for query-cache, which search-indexer depends on",success,1833
+step-00714,trace-0181,6,page_oncall,Page search-team on-call about search-indexer,success,712
+step-00715,trace-0181,7,update_incident,Add findings for search-indexer to INC-1013,success,294
+step-00716,trace-0182,1,get_metrics,Get error and latency metrics for query-cache,success,719
+step-00717,trace-0182,2,query_logs,Query logs for calls from search-indexer to query-cache,success,871
+step-00718,trace-0183,1,recall_memory,Recall facts about search-indexer,success,207
+step-00719,trace-0183,2,list_incidents,List open incidents for search-indexer: INC-1013,success,327
+step-00720,trace-0183,3,query_logs,Query logs for search-indexer,success,1115
+step-00721,trace-0183,4,get_metrics,Get error and latency metrics for search-indexer,success,789
+step-00722,trace-0183,5,query_logs,"Query logs for query-cache, which search-indexer depends on",success,2044
+step-00723,trace-0183,6,update_incident,Add findings for search-indexer to INC-1013,success,621
+step-00724,trace-0184,1,get_metrics,Get error and latency metrics for query-cache,success,509
+step-00725,trace-0184,2,query_logs,Query logs for calls from search-indexer to query-cache,success,1501
+step-00726,trace-0185,1,recall_memory,Recall facts about search-index,success,198
+step-00727,trace-0185,2,restart_pod,Restart pods of search-index,success,48261
+step-00728,trace-0185,3,get_metrics,Check search-index metrics after the restart,success,963
+step-00729,trace-0185,4,update_incident,Record the search-index restart in INC-1013,success,322
+step-00730,trace-0186,1,restart_pod,Restart pods of catalog-events-queue,success,80219
+step-00731,trace-0186,2,get_metrics,Check catalog-events-queue metrics after the restart,success,810
+step-00732,trace-0186,3,update_incident,Record the catalog-events-queue restart in INC-1013,success,417
+step-00733,trace-0187,1,recall_memory,Recall facts about payments-api,success,262
+step-00734,trace-0187,2,query_logs,Query logs for payments-api,success,846
+step-00735,trace-0187,3,get_metrics,Get error and latency metrics for payments-api,success,475
+step-00736,trace-0188,1,query_logs,Query logs for search-indexer,success,473
+step-00737,trace-0188,2,get_metrics,Get error and latency metrics for search-indexer,success,398
+step-00738,trace-0188,3,query_logs,"Query logs for search-index, which search-indexer depends on",success,2262
+step-00739,trace-0188,4,update_incident,Add findings for search-indexer to INC-1014,success,295
+step-00740,trace-0189,1,get_metrics,Get error and latency metrics for search-index,success,817
+step-00741,trace-0189,2,query_logs,Query logs for calls from search-indexer to search-index,success,378
+step-00742,trace-0190,1,recall_memory,Recall facts about payments-api,success,94
+step-00743,trace-0190,2,restart_pod,Restart pods of payments-api,success,83166
+step-00744,trace-0190,3,get_metrics,Check payments-api metrics after the restart,success,1404
+step-00745,trace-0191,1,recall_memory,Recall facts about catalog-events-queue,success,349
+step-00746,trace-0191,2,restart_pod,Restart pods of catalog-events-queue,success,71014
+step-00747,trace-0191,3,get_metrics,Check catalog-events-queue metrics after the restart,success,1349
+step-00748,trace-0191,4,update_incident,Record the catalog-events-queue restart in INC-1014,success,717
+step-00749,trace-0192,1,query_logs,Query logs for search-index,success,976
+step-00750,trace-0192,2,get_metrics,Get error and latency metrics for search-index,success,663
+step-00751,trace-0192,3,describe_component,Describe the dependencies of search-index,success,111
+step-00752,trace-0192,4,page_oncall,Page search-team on-call about search-index,success,1328
+step-00753,trace-0192,5,update_incident,Add findings for search-index to INC-1014,success,803
+step-00754,trace-0193,1,restart_pod,Restart pods of search-index,failure,23523
+step-00755,trace-0194,1,check_change_window,Check the change window for product-page-service,success,142
+step-00756,trace-0194,2,recall_memory,Recall facts about product-page-service,success,114
+step-00757,trace-0194,3,deploy_service,Deploy 6.11.7 of product-page-service,success,216491
+step-00758,trace-0194,4,run_smoke_tests,Run smoke tests on product-page-service,success,115086
+step-00759,trace-0194,5,get_metrics,Check product-page-service error rate after the deploy,success,1238
+step-00760,trace-0195,1,recall_memory,Recall facts about search-api,success,122
+step-00761,trace-0195,2,list_incidents,List open incidents for search-api: INC-1015,success,587
+step-00762,trace-0195,3,query_logs,Query logs for search-api,success,697
+step-00763,trace-0195,4,get_metrics,Get error and latency metrics for search-api,success,628
+step-00764,trace-0195,5,query_logs,"Query logs for recommendations-service, which search-api depends on",success,2268
+step-00765,trace-0195,6,describe_component,Describe the dependencies of search-api,success,542
+step-00766,trace-0195,7,update_incident,Add findings for search-api to INC-1015,success,267
+step-00767,trace-0196,1,recall_memory,Recall facts about search-api,success,210
+step-00768,trace-0196,2,list_incidents,List open incidents for search-api: INC-1015,success,232
+step-00769,trace-0196,3,query_logs,Query logs for search-api,success,356
+step-00770,trace-0196,4,get_metrics,Get error and latency metrics for search-api,success,566
+step-00771,trace-0196,5,query_logs,"Query logs for ranking-service, which search-api depends on",success,2329
+step-00772,trace-0196,6,update_incident,Add findings for search-api to INC-1015,success,686
+step-00773,trace-0197,1,restart_pod,Restart pods of search-api,success,60300
+step-00774,trace-0197,2,get_metrics,Check search-api metrics after the restart,success,609
+step-00775,trace-0197,3,update_incident,Record the search-api restart in INC-1015,success,772
+step-00776,trace-0198,1,recall_memory,Recall facts about search-api,success,82
+step-00777,trace-0198,2,restart_pod,Restart pods of search-api,success,35105
+step-00778,trace-0198,3,get_metrics,Check search-api metrics after the restart,success,833
+step-00779,trace-0198,4,update_incident,Record the search-api restart in INC-1015,success,540
+step-00780,trace-0199,1,list_incidents,List open incidents for search-api: INC-1015,success,182
+step-00781,trace-0199,2,query_logs,Query logs for search-api,success,2242
+step-00782,trace-0199,3,get_metrics,Get error and latency metrics for search-api,success,1402
+step-00783,trace-0199,4,query_logs,"Query logs for search-indexer, which search-api depends on",success,1617
+step-00784,trace-0199,5,describe_component,Describe the dependencies of search-api,success,321
+step-00785,trace-0199,6,update_incident,Add findings for search-api to INC-1015,success,156
+step-00786,trace-0200,1,recall_memory,Recall facts about search-api,success,343
+step-00787,trace-0200,2,list_incidents,List open incidents for search-api: INC-1015,success,211
+step-00788,trace-0200,3,query_logs,Query logs for search-api,success,1449
+step-00789,trace-0200,4,get_metrics,Get error and latency metrics for search-api,success,740
+step-00790,trace-0200,5,page_oncall,Page search-team on-call about search-api,success,1084
+step-00791,trace-0200,6,update_incident,Add findings for search-api to INC-1015,success,892
+step-00792,trace-0201,1,check_change_window,Check the change window for search-indexer,success,219
+step-00793,trace-0201,2,recall_memory,Recall facts about search-indexer,success,313
+step-00794,trace-0201,3,get_metrics,Get the error rate of search-indexer before the deploy,success,472
+step-00795,trace-0201,4,deploy_service,Deploy 9.19.0 of search-indexer,success,76802
+step-00796,trace-0201,5,run_smoke_tests,Run smoke tests on search-indexer,success,105394
+step-00797,trace-0202,1,page_oncall,Page search-team on-call about restarting search-api,success,539
+step-00798,trace-0202,2,restart_pod,Restart pods of search-api,success,40057
+step-00799,trace-0202,3,get_metrics,Check search-api metrics after the restart,success,1436
+step-00800,trace-0202,4,update_incident,Record the search-api restart in INC-1015,success,813
+step-00801,trace-0203,1,recall_memory,Recall facts about fraud-feature-store,success,360
+step-00802,trace-0203,2,query_logs,Query logs for fraud-feature-store,success,2184
+step-00803,trace-0203,3,get_metrics,Get error and latency metrics for fraud-feature-store,success,833
+step-00804,trace-0204,1,recall_memory,Recall facts about fraud-feature-store,success,281
+step-00805,trace-0204,2,page_oncall,Page payments-team on-call about restarting fraud-feature-store,success,1450
+step-00806,trace-0204,3,restart_pod,Restart pods of fraud-feature-store,error,66752
+step-00807,trace-0205,1,check_change_window,Check the change window for search-indexer,success,379
+step-00808,trace-0205,2,recall_memory,Recall facts about search-indexer,success,175
+step-00809,trace-0205,3,describe_component,Describe the dependencies of search-indexer,success,385
+step-00810,trace-0205,4,deploy_service,Deploy 3.28.1 of search-indexer,success,287791
+step-00811,trace-0205,5,run_smoke_tests,Run smoke tests on search-indexer,error,59556
+step-00812,trace-0205,6,rollback_deploy,Roll back search-indexer to 3.28.0,success,68137
+step-00813,trace-0206,1,recall_memory,Recall facts about billing-service,success,187
+step-00814,trace-0206,2,get_metrics,Get error and latency metrics for billing-service,success,255
+step-00815,trace-0206,3,query_logs,Query recent warnings for billing-service,success,1471
+step-00816,trace-0206,4,list_incidents,List open incidents for billing-service,success,308
+step-00817,trace-0207,1,check_change_window,Check the change window for config-service,success,304
+step-00818,trace-0207,2,recall_memory,Recall facts about config-service,success,292
+step-00819,trace-0207,3,describe_component,Describe the dependencies of config-service,success,195
+step-00820,trace-0207,4,get_metrics,Get the error rate of config-service before the deploy,success,1115
+step-00821,trace-0207,5,deploy_service,Deploy 9.3.4 of config-service,success,138701
+step-00822,trace-0207,6,run_smoke_tests,Run smoke tests on config-service,success,77194
+step-00823,trace-0208,1,check_change_window,Check the change window for rate-limiter-service,success,201
+step-00824,trace-0208,2,recall_memory,Recall facts about rate-limiter-service,success,218
+step-00825,trace-0208,3,describe_component,Describe the dependencies of rate-limiter-service,success,350
+step-00826,trace-0208,4,deploy_service,Deploy 9.12.5 of rate-limiter-service,success,88828
+step-00827,trace-0208,5,run_smoke_tests,Run smoke tests on rate-limiter-service,success,92416
+step-00828,trace-0208,6,get_metrics,Check rate-limiter-service error rate after the deploy,success,737
+step-00829,trace-0209,1,check_change_window,Check the change window for customer-profile-service,success,316
+step-00830,trace-0209,2,recall_memory,Recall facts about customer-profile-service,success,172
+step-00831,trace-0209,3,deploy_service,Deploy 4.13.1 of customer-profile-service,success,124640
+step-00832,trace-0209,4,run_smoke_tests,Run smoke tests on customer-profile-service,success,100616
+step-00833,trace-0209,5,get_metrics,Check customer-profile-service error rate after the deploy,success,448
+step-00834,trace-0210,1,check_change_window,Check the change window for cart-service,success,220
+step-00835,trace-0210,2,recall_memory,Recall facts about cart-service,success,241
+step-00836,trace-0210,3,get_metrics,Get the error rate of cart-service before the deploy,success,813
+step-00837,trace-0210,4,deploy_service,Deploy 3.23.8 of cart-service,success,131354
+step-00838,trace-0210,5,run_smoke_tests,Run smoke tests on cart-service,success,28316
+step-00839,trace-0211,1,check_change_window,Check the change window for order-state-service,success,290
+step-00840,trace-0211,2,recall_memory,Recall facts about order-state-service,success,119
+step-00841,trace-0211,3,deploy_service,Deploy 2.7.4 of order-state-service,timeout,120000
+step-00842,trace-0212,1,describe_component,Describe what order-state-service needs from orders-db-replica,success,378
+step-00843,trace-0212,2,get_metrics,Get error and latency metrics for orders-db-replica,success,992
+step-00844,trace-0213,1,recall_memory,Recall facts about customer-db,success,42
+step-00845,trace-0213,2,query_logs,Query logs for customer-db,success,1258
+step-00846,trace-0213,3,get_metrics,Get error and latency metrics for customer-db,success,568
+step-00847,trace-0213,4,describe_component,Describe the dependencies of customer-db,success,321
+step-00848,trace-0214,1,restart_pod,Restart pods of customer-db,timeout,120000
+step-00849,trace-0215,1,check_change_window,Check the change window for stock-sync-worker,success,165
+step-00850,trace-0215,2,recall_memory,Recall facts about stock-sync-worker,success,164
+step-00851,trace-0215,3,describe_component,Describe the dependencies of stock-sync-worker,success,534
+step-00852,trace-0215,4,get_metrics,Get the error rate of stock-sync-worker before the deploy,success,266
+step-00853,trace-0215,5,deploy_service,Deploy 5.25.8 of stock-sync-worker,success,341318
+step-00854,trace-0215,6,run_smoke_tests,Run smoke tests on stock-sync-worker,success,112789
+step-00855,trace-0216,1,recall_memory,Recall facts about config-service,success,192
+step-00856,trace-0216,2,query_logs,Query logs for config-service,success,759
+step-00857,trace-0216,3,get_metrics,Get error and latency metrics for config-service,success,441
+step-00858,trace-0216,4,query_logs,"Query logs for rate-limit-cache, which config-service depends on",success,1592
+step-00859,trace-0216,5,page_oncall,Page platform-team on-call about config-service,success,954
+step-00860,trace-0216,6,update_incident,Add findings for config-service to INC-1016,success,288
+step-00861,trace-0217,1,recall_memory,Recall facts about identity-db,success,202
+step-00862,trace-0217,2,page_oncall,Page platform-team on-call about restarting identity-db,success,1246
+step-00863,trace-0217,3,restart_pod,Restart pods of identity-db,timeout,120000
+step-00864,trace-0218,1,recall_memory,Recall facts about search-index,success,333
+step-00865,trace-0218,2,query_logs,Query logs for search-index,success,784
+step-00866,trace-0218,3,get_metrics,Get error and latency metrics for search-index,success,845
+step-00867,trace-0218,4,describe_component,Describe the dependencies of search-index,success,384
+step-00868,trace-0218,5,page_oncall,Page search-team on-call about search-index,success,339
+step-00869,trace-0218,6,update_incident,Add findings for search-index to INC-1017,success,508
+step-00870,trace-0219,1,restart_pod,Restart pods of search-index,timeout,120000
+step-00871,trace-0220,1,recall_memory,Recall facts about config-service,success,48
+step-00872,trace-0220,2,query_logs,Query logs for config-service,success,1878
+step-00873,trace-0220,3,get_metrics,Get error and latency metrics for config-service,success,1078
+step-00874,trace-0220,4,query_logs,"Query logs for identity-db, which config-service depends on",success,935
+step-00875,trace-0220,5,page_oncall,Page platform-team on-call about config-service,failure,1283
+step-00876,trace-0221,1,list_incidents,List open incidents for config-service: INC-1016,success,304
+step-00877,trace-0221,2,query_logs,Query logs for config-service,success,2369
+step-00878,trace-0221,3,get_metrics,Get error and latency metrics for config-service,error,318
+step-00879,trace-0222,1,get_metrics,Get error and latency metrics for identity-db,success,248
+step-00880,trace-0222,2,query_logs,Query logs for calls from config-service to identity-db,success,459
+step-00881,trace-0223,1,recall_memory,Recall facts about rate-limit-cache,success,97
+step-00882,trace-0223,2,restart_pod,Restart pods of rate-limit-cache,success,67124
+step-00883,trace-0223,3,get_metrics,Check rate-limit-cache metrics after the restart,success,369
+step-00884,trace-0223,4,update_incident,Record the rate-limit-cache restart in INC-1016,success,625
+step-00885,trace-0224,1,recall_memory,Recall facts about search-index,success,361
+step-00886,trace-0224,2,list_incidents,List open incidents for search-index: INC-1017,success,434
+step-00887,trace-0224,3,query_logs,Query logs for search-index,success,2423
+step-00888,trace-0224,4,get_metrics,Get error and latency metrics for search-index,failure,463
+step-00889,trace-0225,1,recall_memory,Recall facts about identity-db,success,264
+step-00890,trace-0225,2,restart_pod,Restart pods of identity-db,error,41783
+step-00891,trace-0226,1,recall_memory,Recall facts about search-index,success,204
+step-00892,trace-0226,2,restart_pod,Restart pods of search-index,failure,73669
+step-00893,trace-0227,1,check_change_window,Check the change window for pricing-service,success,306
+step-00894,trace-0227,2,get_metrics,Get the error rate of pricing-service before the deploy,success,632
+step-00895,trace-0227,3,deploy_service,Deploy 1.23.0 of pricing-service,success,74527
+step-00896,trace-0227,4,run_smoke_tests,Run smoke tests on pricing-service,success,69376
+step-00897,trace-0227,5,get_metrics,Check pricing-service error rate after the deploy,success,468
+step-00898,trace-0228,1,recall_memory,Recall facts about stock-sync-worker,success,207
+step-00899,trace-0228,2,query_logs,Query logs for stock-sync-worker,success,1269
+step-00900,trace-0228,3,get_metrics,Get error and latency metrics for stock-sync-worker,success,1420
+step-00901,trace-0228,4,query_logs,"Query logs for fulfilment-queue, which stock-sync-worker depends on",success,602
+step-00902,trace-0228,5,describe_component,Describe the dependencies of stock-sync-worker,success,407
+step-00903,trace-0229,1,get_metrics,Get error and latency metrics for fulfilment-queue,success,428
+step-00904,trace-0229,2,query_logs,Query logs for calls from stock-sync-worker to fulfilment-queue,success,1737
+step-00905,trace-0230,1,recall_memory,Recall facts about orders-db,success,150
+step-00906,trace-0230,2,restart_pod,Restart pods of orders-db,timeout,120000
+step-00907,trace-0231,1,check_change_window,Check the change window for secrets-service,success,112
+step-00908,trace-0231,2,recall_memory,Recall facts about secrets-service,success,222
+step-00909,trace-0231,3,describe_component,Describe the dependencies of secrets-service,success,351
+step-00910,trace-0231,4,get_metrics,Get the error rate of secrets-service before the deploy,success,968
+step-00911,trace-0231,5,deploy_service,Deploy 7.18.3 of secrets-service,success,150144
+step-00912,trace-0231,6,run_smoke_tests,Run smoke tests on secrets-service,success,23726
+step-00913,trace-0231,7,get_metrics,Check secrets-service error rate after the deploy,success,285
+step-00914,trace-0232,1,recall_memory,Recall facts about shipping-service,success,125
+step-00915,trace-0232,2,query_logs,Query logs for shipping-service,success,1987
+step-00916,trace-0232,3,get_metrics,Get error and latency metrics for shipping-service,success,1076
+step-00917,trace-0232,4,query_logs,"Query logs for inventory-service, which shipping-service depends on",success,2453
+step-00918,trace-0232,5,describe_component,Describe the dependencies of shipping-service,success,319
+step-00919,trace-0233,1,recall_memory,Recall facts about shipping-service,success,155
+step-00920,trace-0233,2,restart_pod,Restart pods of shipping-service,success,66138
+step-00921,trace-0233,3,get_metrics,Check shipping-service metrics after the restart,success,1091
+step-00922,trace-0234,1,list_incidents,List open incidents for payout-worker: INC-1018,success,465
+step-00923,trace-0234,2,query_logs,Query logs for payout-worker,success,2183
+step-00924,trace-0234,3,get_metrics,Get error and latency metrics for payout-worker,success,262
+step-00925,trace-0234,4,query_logs,"Query logs for payments-queue, which payout-worker depends on",success,1438
+step-00926,trace-0234,5,page_oncall,Page payments-team on-call about payout-worker,success,884
+step-00927,trace-0234,6,update_incident,Add findings for payout-worker to INC-1018,success,523
+step-00928,trace-0235,1,recall_memory,Recall facts about ledger-db,success,282
+step-00929,trace-0235,2,page_oncall,Page payments-team on-call about restarting ledger-db,success,1072
+step-00930,trace-0235,3,restart_pod,Restart pods of ledger-db,success,63403
+step-00931,trace-0235,4,get_metrics,Check ledger-db metrics after the restart,success,1309
+step-00932,trace-0235,5,update_incident,Record the ledger-db restart in INC-1018,success,189
+step-00933,trace-0236,1,check_change_window,Check the change window for autocomplete-service,success,311
+step-00934,trace-0236,2,describe_component,Describe the dependencies of autocomplete-service,success,557
+step-00935,trace-0236,3,get_metrics,Get the error rate of autocomplete-service before the deploy,success,574
+step-00936,trace-0236,4,deploy_service,Deploy 5.23.4 of autocomplete-service,success,217123
+step-00937,trace-0236,5,run_smoke_tests,Run smoke tests on autocomplete-service,success,108762
+step-00938,trace-0236,6,get_metrics,Check autocomplete-service error rate after the deploy,success,624
+step-00939,trace-0237,1,recall_memory,Recall facts about payments-queue,success,349
+step-00940,trace-0237,2,query_logs,Query logs for payments-queue,success,994
+step-00941,trace-0237,3,get_metrics,Get error and latency metrics for payments-queue,success,1486
+step-00942,trace-0237,4,describe_component,Describe the dependencies of payments-queue,success,139
+step-00943,trace-0237,5,page_oncall,Page payments-team on-call about payments-queue,success,1388
+step-00944,trace-0237,6,update_incident,Add findings for payments-queue to INC-1018,success,628
+step-00945,trace-0238,1,recall_memory,Recall facts about payments-queue,success,205
+step-00946,trace-0238,2,query_logs,Query logs for payments-queue,success,1567
+step-00947,trace-0238,3,get_metrics,Get error and latency metrics for payments-queue,success,371
+step-00948,trace-0238,4,describe_component,Describe the dependencies of payments-queue,success,470
+step-00949,trace-0238,5,page_oncall,Page payments-team on-call about payments-queue,success,1450
+step-00950,trace-0238,6,update_incident,Add findings for payments-queue to INC-1018,success,489
+step-00951,trace-0239,1,query_logs,Query logs for inventory-service,success,759
+step-00952,trace-0240,1,recall_memory,Recall facts about payments-queue,success,168
+step-00953,trace-0240,2,restart_pod,Restart pods of payments-queue,success,79669
+step-00954,trace-0240,3,get_metrics,Check payments-queue metrics after the restart,success,434
+step-00955,trace-0240,4,update_incident,Record the payments-queue restart in INC-1018,success,227
+step-00956,trace-0241,1,check_change_window,Check the change window for ranking-service,success,287
+step-00957,trace-0241,2,recall_memory,Recall facts about ranking-service,success,332
+step-00958,trace-0241,3,describe_component,Describe the dependencies of ranking-service,success,141
+step-00959,trace-0241,4,get_metrics,Get the error rate of ranking-service before the deploy,success,862
+step-00960,trace-0241,5,deploy_service,Deploy 7.20.7 of ranking-service,success,276152
+step-00961,trace-0241,6,run_smoke_tests,Run smoke tests on ranking-service,success,40788
+step-00962,trace-0242,1,recall_memory,Recall facts about order-service,success,352
+step-00963,trace-0242,2,query_logs,Query logs for order-service,success,985
+step-00964,trace-0242,3,get_metrics,Get error and latency metrics for order-service,success,1037
+step-00965,trace-0242,4,query_logs,"Query logs for order-state-service, which order-service depends on",success,637
+step-00966,trace-0243,1,restart_pod,Restart pods of order-service,success,83709
+step-00967,trace-0243,2,get_metrics,Check order-service metrics after the restart,success,552
+step-00968,trace-0244,1,check_change_window,Check the change window for inventory-service,success,161
+step-00969,trace-0244,2,recall_memory,Recall facts about inventory-service,success,73
+step-00970,trace-0244,3,describe_component,Describe the dependencies of inventory-service,success,300
+step-00971,trace-0244,4,deploy_service,Deploy 4.19.3 of inventory-service,success,369471
+step-00972,trace-0244,5,run_smoke_tests,Run smoke tests on inventory-service,timeout,120000
+step-00973,trace-0244,6,rollback_deploy,Roll back inventory-service to 4.19.2,success,46948
+step-00974,trace-0245,1,check_change_window,Check the change window for feature-flag-service,success,360
+step-00975,trace-0245,2,recall_memory,Recall facts about feature-flag-service,success,173
+step-00976,trace-0245,3,get_metrics,Get the error rate of feature-flag-service before the deploy,success,431
+step-00977,trace-0245,4,deploy_service,Deploy 4.23.6 of feature-flag-service,success,115690
+step-00978,trace-0245,5,run_smoke_tests,Run smoke tests on feature-flag-service,success,59955
+step-00979,trace-0246,1,recall_memory,Recall facts about loyalty-service,success,308
+step-00980,trace-0246,2,query_logs,Query logs for loyalty-service,success,1677
+step-00981,trace-0246,3,get_metrics,Get error and latency metrics for loyalty-service,success,1090
+step-00982,trace-0246,4,query_logs,"Query logs for loyalty-engine, which loyalty-service depends on",success,2191
+step-00983,trace-0246,5,describe_component,Describe the dependencies of loyalty-service,success,552
+step-00984,trace-0246,6,update_incident,Add findings for loyalty-service to INC-1019,success,388
+step-00985,trace-0247,1,recall_memory,Recall facts about loyalty-service,success,147
+step-00986,trace-0247,2,query_logs,Query logs for loyalty-service,success,940
+step-00987,trace-0247,3,get_metrics,Get error and latency metrics for loyalty-service,success,497
+step-00988,trace-0247,4,query_logs,"Query logs for promotions-db, which loyalty-service depends on",success,1164
+step-00989,trace-0247,5,describe_component,Describe the dependencies of loyalty-service,success,368
+step-00990,trace-0247,6,update_incident,Add findings for loyalty-service to INC-1019,success,520
+step-00991,trace-0248,1,recall_memory,Recall facts about mobile-bff,success,159
+step-00992,trace-0248,2,list_incidents,List open incidents for mobile-bff: INC-1019,success,682
+step-00993,trace-0248,3,query_logs,Query logs for mobile-bff,success,1500
+step-00994,trace-0248,4,get_metrics,Get error and latency metrics for mobile-bff,success,612
+step-00995,trace-0248,5,query_logs,"Query logs for cart-service, which mobile-bff depends on",success,1912
+step-00996,trace-0248,6,page_oncall,Page storefront-team on-call about mobile-bff,success,794
+step-00997,trace-0248,7,update_incident,Add findings for mobile-bff to INC-1019,success,755
+step-00998,trace-0249,1,get_metrics,Get error and latency metrics for cart-service,success,669
+step-00999,trace-0249,2,query_logs,Query logs for calls from mobile-bff to cart-service,success,815
+step-01000,trace-0250,1,restart_pod,Restart pods of promotions-db,success,88810
+step-01001,trace-0250,2,get_metrics,Check promotions-db metrics after the restart,success,944
+step-01002,trace-0250,3,update_incident,Record the promotions-db restart in INC-1019,success,389
+step-01003,trace-0251,1,recall_memory,Recall facts about ledger-db,success,224
+step-01004,trace-0251,2,query_logs,Query logs for ledger-db,success,994
+step-01005,trace-0251,3,get_metrics,Get error and latency metrics for ledger-db,success,830
+step-01006,trace-0251,4,describe_component,Describe the dependencies of ledger-db,success,455
+step-01007,trace-0251,5,update_incident,Add findings for ledger-db to INC-1020,success,202
+step-01008,trace-0252,1,recall_memory,Recall facts about ledger-db,success,280
+step-01009,trace-0252,2,page_oncall,Page payments-team on-call about restarting ledger-db,success,998
+step-01010,trace-0252,3,restart_pod,Restart pods of ledger-db,success,38731
+step-01011,trace-0252,4,get_metrics,Check ledger-db metrics after the restart,success,964
+step-01012,trace-0252,5,update_incident,Record the ledger-db restart in INC-1020,success,340
+step-01013,trace-0253,1,recall_memory,Recall facts about ledger-db,success,354
+step-01014,trace-0253,2,list_incidents,List open incidents for ledger-db: INC-1020,success,521
+step-01015,trace-0253,3,query_logs,Query logs for ledger-db,success,942
+step-01016,trace-0253,4,get_metrics,Get error and latency metrics for ledger-db,success,1152
+step-01017,trace-0253,5,describe_component,Describe the dependencies of ledger-db,success,422
+step-01018,trace-0253,6,update_incident,Add findings for ledger-db to INC-1020,success,449
+step-01019,trace-0254,1,recall_memory,Recall facts about ledger-db,success,182
+step-01020,trace-0254,2,restart_pod,Restart pods of ledger-db,success,23616
+step-01021,trace-0254,3,get_metrics,Check ledger-db metrics after the restart,success,1146
+step-01022,trace-0254,4,update_incident,Record the ledger-db restart in INC-1020,success,413
+step-01023,trace-0255,1,recall_memory,Recall facts about cart-events-queue,success,146
+step-01024,trace-0255,2,get_metrics,Get error and latency metrics for cart-events-queue,success,548
+step-01025,trace-0255,3,query_logs,Query recent warnings for cart-events-queue,success,1183
+step-01026,trace-0255,4,list_incidents,List open incidents for cart-events-queue,success,244
+step-01027,trace-0256,1,check_change_window,Check the change window for account-api,success,148
+step-01028,trace-0256,2,recall_memory,Recall facts about account-api,success,173
+step-01029,trace-0256,3,deploy_service,Deploy 8.25.0 of account-api,success,124944
+step-01030,trace-0256,4,run_smoke_tests,Run smoke tests on account-api,success,70078
+step-01031,trace-0257,1,check_change_window,Check the change window for autocomplete-service,success,367
+step-01032,trace-0257,2,recall_memory,Recall facts about autocomplete-service,success,371
+step-01033,trace-0257,3,describe_component,Describe the dependencies of autocomplete-service,success,332
+step-01034,trace-0257,4,get_metrics,Get the error rate of autocomplete-service before the deploy,success,883
+step-01035,trace-0257,5,deploy_service,Deploy 9.22.7 of autocomplete-service,success,209094
+step-01036,trace-0257,6,run_smoke_tests,Run smoke tests on autocomplete-service,success,96118
+step-01037,trace-0257,7,get_metrics,Check autocomplete-service error rate after the deploy,success,1071
+step-01038,trace-0258,1,check_change_window,Check the change window for pricing-service,success,271
+step-01039,trace-0258,2,recall_memory,Recall facts about pricing-service,success,61
+step-01040,trace-0258,3,get_metrics,Get the error rate of pricing-service before the deploy,success,1183
+step-01041,trace-0258,4,deploy_service,Deploy 3.2.7 of pricing-service,success,243033
+step-01042,trace-0258,5,run_smoke_tests,Run smoke tests on pricing-service,error,101585
+step-01043,trace-0258,6,rollback_deploy,Roll back pricing-service to 3.2.6,success,157587
+step-01044,trace-0259,1,query_logs,Query logs for warehouse-service,success,2366
+step-01045,trace-0259,2,get_metrics,Get error and latency metrics for warehouse-service,success,1456
+step-01046,trace-0259,3,query_logs,"Query logs for orders-db, which warehouse-service depends on",success,1689
+step-01047,trace-0259,4,describe_component,Describe the dependencies of warehouse-service,success,549
+step-01048,trace-0260,1,restart_pod,Restart pods of warehouse-service,success,21758
+step-01049,trace-0260,2,get_metrics,Check warehouse-service metrics after the restart,success,262
+step-01050,trace-0261,1,check_change_window,Check the change window for event-collector,success,99
+step-01051,trace-0261,2,recall_memory,Recall facts about event-collector,success,89
+step-01052,trace-0261,3,describe_component,Describe the dependencies of event-collector,success,242
+step-01053,trace-0261,4,get_metrics,Get the error rate of event-collector before the deploy,success,1054
+step-01054,trace-0261,5,deploy_service,Deploy 7.20.2 of event-collector,success,379106
+step-01055,trace-0261,6,run_smoke_tests,Run smoke tests on event-collector,success,87301
+step-01056,trace-0262,1,check_change_window,Check the change window for payment-processor,success,126
+step-01057,trace-0262,2,recall_memory,Recall facts about payment-processor and payments-db,success,67
+step-01058,trace-0262,3,deploy_service,Deploy 3.8.4 of payment-processor,success,271134
+step-01059,trace-0262,4,run_smoke_tests,Run smoke tests on payment-processor,success,63501
+step-01060,trace-0263,1,get_metrics,"Get memory, hit-rate and eviction metrics for session-cache",success,1009
+step-01061,trace-0264,1,check_change_window,Check the change window for catalog-api,success,228
+step-01062,trace-0264,2,recall_memory,Recall facts about catalog-api,success,176
+step-01063,trace-0264,3,get_metrics,Get the error rate of catalog-api before the deploy,success,663
+step-01064,trace-0264,4,deploy_service,Deploy 9.17.3 of catalog-api,success,198624
+step-01065,trace-0264,5,run_smoke_tests,Run smoke tests on catalog-api,success,43432
+step-01066,trace-0265,1,recall_memory,Recall facts about promotions-service,success,231
+step-01067,trace-0265,2,get_metrics,Get error and latency metrics for promotions-service,success,635
+step-01068,trace-0265,3,list_incidents,List open incidents for promotions-service,success,494
+step-01069,trace-0266,1,recall_memory,Recall facts about payments-db-replica,success,217
+step-01070,trace-0266,2,query_logs,Query logs for payments-db-replica,success,911
+step-01071,trace-0266,3,get_metrics,Get error and latency metrics for payments-db-replica,success,1338
+step-01072,trace-0267,1,query_logs,Query logs for loyalty-engine,success,1021
+step-01073,trace-0267,2,get_metrics,Get error and latency metrics for loyalty-engine,success,892
+step-01074,trace-0268,1,get_metrics,Get error and latency metrics for promotions-service,success,576
+step-01075,trace-0268,2,query_logs,Query logs for calls from loyalty-engine to promotions-service,success,681
+step-01076,trace-0269,1,page_oncall,Page storefront-team on-call about restarting loyalty-engine,success,729
+step-01077,trace-0269,2,restart_pod,Restart pods of loyalty-engine,success,84722
+step-01078,trace-0269,3,get_metrics,Check loyalty-engine metrics after the restart,success,680
+step-01079,trace-0270,1,recall_memory,Recall facts about payout-worker,success,56
+step-01080,trace-0270,2,get_metrics,Get error and latency metrics for payout-worker,success,1047
+step-01081,trace-0270,3,query_logs,Query recent warnings for payout-worker,success,1787
+step-01082,trace-0270,4,list_incidents,List open incidents for payout-worker,success,500
+step-01083,trace-0271,1,check_change_window,Check the change window for checkout-api,success,108
+step-01084,trace-0271,2,recall_memory,Recall facts about checkout-api,success,375
+step-01085,trace-0271,3,deploy_service,Deploy 5.13.2 of checkout-api to k8s-cluster-a,success,93268
+step-01086,trace-0271,4,run_smoke_tests,Run smoke tests on checkout-api,success,106955
+step-01087,trace-0272,1,recall_memory,Recall facts about rate-limit-cache,success,212
+step-01088,trace-0272,2,query_logs,Query logs for rate-limit-cache,success,1280
+step-01089,trace-0272,3,get_metrics,Get error and latency metrics for rate-limit-cache,success,271
+step-01090,trace-0272,4,describe_component,Describe the dependencies of rate-limit-cache,error,203
+step-01091,trace-0273,1,recall_memory,Recall facts about payments-db-replica,success,212
+step-01092,trace-0273,2,query_logs,Query logs for payments-db-replica,success,1712
+step-01093,trace-0273,3,get_metrics,Get error and latency metrics for payments-db-replica,success,1317
+step-01094,trace-0274,1,recall_memory,Recall facts about payments-db-replica,success,358
+step-01095,trace-0274,2,restart_pod,Restart pods of payments-db-replica,failure,60707
+step-01096,trace-0275,1,recall_memory,Recall facts about secrets-service,success,160
+step-01097,trace-0275,2,query_logs,Query logs for secrets-service,success,519
+step-01098,trace-0275,3,get_metrics,Get error and latency metrics for secrets-service,success,238
+step-01099,trace-0275,4,describe_component,Describe the dependencies of secrets-service,success,366
+step-01100,trace-0276,1,get_metrics,Get error and latency metrics for email-queue,success,1265
+step-01101,trace-0276,2,query_logs,Query logs for calls from secrets-service to email-queue,success,1538
+step-01102,trace-0277,1,check_change_window,Check the change window for experiment-service,success,221
+step-01103,trace-0277,2,get_metrics,Get the error rate of experiment-service before the deploy,success,1402
+step-01104,trace-0277,3,deploy_service,Deploy 5.8.7 of experiment-service,success,196701
+step-01105,trace-0277,4,run_smoke_tests,Run smoke tests on experiment-service,success,76111
+step-01106,trace-0278,1,check_change_window,Check the change window for ledger-service,success,306
+step-01107,trace-0278,2,recall_memory,Recall facts about ledger-service,success,392
+step-01108,trace-0278,3,deploy_service,Deploy 2.10.3 of ledger-service,success,373758
+step-01109,trace-0278,4,run_smoke_tests,Run smoke tests on ledger-service,timeout,120000
+step-01110,trace-0278,5,rollback_deploy,Roll back ledger-service to 2.10.2,failure,90879
+step-01111,trace-0279,1,recall_memory,Recall facts about payments-db and payments-api,success,62
+step-01112,trace-0279,2,describe_component,Describe the read path of payments-api,success,396
+step-01113,trace-0279,3,query_logs,Query logs for payments-db in eu-west-1,failure,381
+step-01114,trace-0280,1,recall_memory,Recall facts about order-service,success,285
+step-01115,trace-0280,2,get_metrics,Get error and latency metrics for order-service,success,419
+step-01116,trace-0280,3,list_incidents,List open incidents for order-service,success,689
+step-01117,trace-0281,1,check_change_window,Check the change window for order-service,success,347
+step-01118,trace-0281,2,recall_memory,Recall facts about order-service,success,270
+step-01119,trace-0281,3,describe_component,Describe the dependencies of order-service,success,319
+step-01120,trace-0281,4,get_metrics,Get the error rate of order-service before the deploy,success,1084
+step-01121,trace-0281,5,deploy_service,Deploy 1.14.6 of order-service,success,215191
+step-01122,trace-0281,6,run_smoke_tests,Run smoke tests on order-service,success,58949
+step-01123,trace-0281,7,get_metrics,Check order-service error rate after the deploy,success,1368
+step-01124,trace-0282,1,get_metrics,Get error and latency metrics for partner-portal,success,1205
+step-01125,trace-0282,2,list_incidents,List open incidents for partner-portal,success,427
+step-01126,trace-0283,1,check_change_window,Check the change window for search-indexer,success,200
+step-01127,trace-0283,2,recall_memory,Recall facts about search-indexer,success,112
+step-01128,trace-0283,3,deploy_service,Deploy 2.16.4 of search-indexer,success,98927
+step-01129,trace-0283,4,run_smoke_tests,Run smoke tests on search-indexer,failure,94940
+step-01130,trace-0283,5,rollback_deploy,Roll back search-indexer to 2.16.3,success,121929
+step-01131,trace-0284,1,recall_memory,Recall facts about account-api,success,81
+step-01132,trace-0284,2,get_metrics,Get error and latency metrics for account-api,success,339
+step-01133,trace-0284,3,query_logs,Query recent warnings for account-api,success,566
+step-01134,trace-0284,4,list_incidents,List open incidents for account-api,success,693
+step-01135,trace-0285,1,check_change_window,Check the change window for research-api,success,368
+step-01136,trace-0285,2,recall_memory,Recall facts about research-api,success,165
+step-01137,trace-0285,3,deploy_service,Deploy 3.21.2 of research-api,success,279080
+step-01138,trace-0285,4,run_smoke_tests,Run smoke tests on research-api,timeout,120000
+step-01139,trace-0285,5,rollback_deploy,Roll back research-api to 3.21.1,success,70141
+step-01140,trace-0286,1,describe_component,Describe what research-api needs from experiment-service,success,211
+step-01141,trace-0286,2,get_metrics,Get error and latency metrics for experiment-service,success,517
+step-01142,trace-0287,1,check_change_window,Check the change window for etl-worker,success,157
+step-01143,trace-0287,2,recall_memory,Recall facts about etl-worker,success,52
+step-01144,trace-0287,3,describe_component,Describe the dependencies of etl-worker,error,365
+step-01145,trace-0288,1,check_change_window,Check the change window for catalog-api,success,251
+step-01146,trace-0288,2,recall_memory,Recall facts about catalog-api,success,336
+step-01147,trace-0288,3,describe_component,Describe the dependencies of catalog-api,success,187
+step-01148,trace-0288,4,deploy_service,Deploy 3.16.3 of catalog-api,success,73777
+step-01149,trace-0288,5,run_smoke_tests,Run smoke tests on catalog-api,success,97498
+step-01150,trace-0288,6,get_metrics,Check catalog-api error rate after the deploy,success,1138
+step-01151,trace-0289,1,recall_memory,Recall facts about payments-queue,success,145
+step-01152,trace-0289,2,get_metrics,Get error and latency metrics for payments-queue,success,526
+step-01153,trace-0289,3,list_incidents,List open incidents for payments-queue,success,322
+step-01154,trace-0290,1,check_change_window,Check the change window for search-indexer,success,367
+step-01155,trace-0290,2,recall_memory,Recall facts about search-indexer,success,102
+step-01156,trace-0290,3,describe_component,Describe the dependencies of search-indexer,success,280
+step-01157,trace-0290,4,deploy_service,Deploy 2.22.3 of search-indexer,success,356572
+step-01158,trace-0290,5,run_smoke_tests,Run smoke tests on search-indexer,success,46455
+step-01159,trace-0290,6,get_metrics,Check search-indexer error rate after the deploy,success,709
+step-01160,trace-0291,1,query_logs,Query logs for payments-api,success,1827
+step-01161,trace-0291,2,get_metrics,Get error metrics for payments-api,success,217
+step-01162,trace-0292,1,check_change_window,Check the change window for order-service,success,268
+step-01163,trace-0292,2,recall_memory,Recall facts about order-service,success,360
+step-01164,trace-0292,3,get_metrics,Get the error rate of order-service before the deploy,success,278
+step-01165,trace-0292,4,deploy_service,Deploy 3.23.7 of order-service,success,399964
+step-01166,trace-0292,5,run_smoke_tests,Run smoke tests on order-service,success,89057
+step-01167,trace-0293,1,recall_memory,Recall facts about product-page-service,success,88
+step-01168,trace-0293,2,list_incidents,List open incidents for product-page-service: INC-1021,success,257
+step-01169,trace-0293,3,query_logs,Query logs for product-page-service,success,2270
+step-01170,trace-0293,4,get_metrics,Get error and latency metrics for product-page-service,success,637
+step-01171,trace-0293,5,query_logs,"Query logs for promotions-service, which product-page-service depends on",success,313
+step-01172,trace-0293,6,describe_component,Describe the dependencies of product-page-service,success,494
+step-01173,trace-0293,7,update_incident,Add findings for product-page-service to INC-1021,success,243
+step-01174,trace-0294,1,page_oncall,Page storefront-team on-call about restarting product-page-service,success,1425
+step-01175,trace-0294,2,restart_pod,Restart pods of product-page-service,success,49758
+step-01176,trace-0294,3,get_metrics,Check product-page-service metrics after the restart,success,1041
+step-01177,trace-0294,4,update_incident,Record the product-page-service restart in INC-1021,success,629
+step-01178,trace-0295,1,recall_memory,Recall facts about product-page-service,success,170
+step-01179,trace-0295,2,list_incidents,List open incidents for product-page-service: INC-1021,success,362
+step-01180,trace-0295,3,query_logs,Query logs for product-page-service,success,806
+step-01181,trace-0295,4,get_metrics,Get error and latency metrics for product-page-service,success,1474
+step-01182,trace-0295,5,query_logs,"Query logs for cart-events-queue, which product-page-service depends on",success,2082
+step-01183,trace-0295,6,describe_component,Describe the dependencies of product-page-service,success,554
+step-01184,trace-0295,7,page_oncall,Page storefront-team on-call about product-page-service,success,406
+step-01185,trace-0295,8,update_incident,Add findings for product-page-service to INC-1021,success,860
+step-01186,trace-0296,1,recall_memory,Recall facts about product-page-service,success,261
+step-01187,trace-0296,2,restart_pod,Restart pods of product-page-service,success,68875
+step-01188,trace-0296,3,get_metrics,Check product-page-service metrics after the restart,success,395
+step-01189,trace-0296,4,update_incident,Record the product-page-service restart in INC-1021,success,835
+step-01190,trace-0297,1,recall_memory,Recall facts about product-page-service,success,220
+step-01191,trace-0297,2,query_logs,Query logs for product-page-service,success,2257
+step-01192,trace-0297,3,get_metrics,Get error and latency metrics for product-page-service,success,1034
+step-01193,trace-0297,4,query_logs,"Query logs for cart-events-queue, which product-page-service depends on",success,818
+step-01194,trace-0297,5,describe_component,Describe the dependencies of product-page-service,success,109
+step-01195,trace-0297,6,page_oncall,Page storefront-team on-call about product-page-service,success,1086
+step-01196,trace-0297,7,update_incident,Add findings for product-page-service to INC-1021,success,428
+step-01197,trace-0298,1,page_oncall,Page storefront-team on-call about restarting product-page-service,success,527
+step-01198,trace-0298,2,restart_pod,Restart pods of product-page-service,success,85260
+step-01199,trace-0298,3,get_metrics,Check product-page-service metrics after the restart,success,226
+step-01200,trace-0298,4,update_incident,Record the product-page-service restart in INC-1021,success,658
+step-01201,trace-0299,1,check_change_window,Check the change window for order-service,success,322
+step-01202,trace-0299,2,recall_memory,Recall facts about order-service,success,68
+step-01203,trace-0299,3,get_metrics,Get the error rate of order-service before the deploy,success,1305
+step-01204,trace-0299,4,deploy_service,Deploy 7.17.5 of order-service,success,283334
+step-01205,trace-0299,5,run_smoke_tests,Run smoke tests on order-service,success,23464
+step-01206,trace-0300,1,recall_memory,Recall facts about search-index,success,276
+step-01207,trace-0300,2,query_logs,Query logs for search-index,success,647
+step-01208,trace-0300,3,get_metrics,Get error and latency metrics for search-index,success,1354
+step-01209,trace-0300,4,describe_component,Describe the dependencies of search-index,success,360
+step-01210,trace-0301,1,page_oncall,Page search-team on-call about restarting search-index,success,392
+step-01211,trace-0301,2,restart_pod,Restart pods of search-index,success,57516
+step-01212,trace-0301,3,get_metrics,Check search-index metrics after the restart,success,615
+step-01213,trace-0302,1,check_change_window,Check the change window for cart-service,success,299
+step-01214,trace-0302,2,recall_memory,Recall facts about cart-service,success,161
+step-01215,trace-0302,3,describe_component,Describe the dependencies of cart-service,success,361
+step-01216,trace-0302,4,get_metrics,Get the error rate of cart-service before the deploy,success,1166
+step-01217,trace-0302,5,deploy_service,Deploy 3.12.5 of cart-service,success,334206
+step-01218,trace-0302,6,run_smoke_tests,Run smoke tests on cart-service,success,112288
+step-01219,trace-0303,1,recall_memory,Recall facts about shipping-rates-cache,success,133
+step-01220,trace-0303,2,get_metrics,Get error and latency metrics for shipping-rates-cache,success,329
+step-01221,trace-0303,3,list_incidents,List open incidents for shipping-rates-cache,success,652
+step-01222,trace-0304,1,check_change_window,Check the change window for customer-profile-service,success,292
+step-01223,trace-0304,2,recall_memory,Recall facts about customer-profile-service,success,233
+step-01224,trace-0304,3,describe_component,Describe the dependencies of customer-profile-service,success,535
+step-01225,trace-0304,4,get_metrics,Get the error rate of customer-profile-service before the deploy,success,816
+step-01226,trace-0304,5,deploy_service,Deploy 2.18.9 of customer-profile-service,success,62717
+step-01227,trace-0304,6,run_smoke_tests,Run smoke tests on customer-profile-service,success,66072
+step-01228,trace-0305,1,describe_component,Describe what customer-profile-service needs from etl-worker,success,548
+step-01229,trace-0305,2,get_metrics,Get error and latency metrics for etl-worker,success,1303
+step-01230,trace-0306,1,check_change_window,Check the change window for payout-worker,success,364
+step-01231,trace-0306,2,recall_memory,Recall facts about payout-worker and payments-db,success,87
+step-01232,trace-0306,3,deploy_service,Deploy 2.1.0 of payout-worker,success,249151
+step-01233,trace-0306,4,run_smoke_tests,Run smoke tests on payout-worker,success,27104
+step-01234,trace-0307,1,check_change_window,Check the change window for stock-sync-worker,success,253
+step-01235,trace-0307,2,recall_memory,Recall facts about stock-sync-worker,success,270
+step-01236,trace-0307,3,get_metrics,Get the error rate of stock-sync-worker before the deploy,success,939
+step-01237,trace-0307,4,deploy_service,Deploy 1.17.4 of stock-sync-worker,error,273260
+step-01238,trace-0308,1,recall_memory,Recall facts about customer-profile-service,success,289
+step-01239,trace-0308,2,query_logs,Query logs for customer-profile-service,success,1237
+step-01240,trace-0308,3,get_metrics,Get error and latency metrics for customer-profile-service,success,1379
+step-01241,trace-0308,4,query_logs,"Query logs for event-collector, which customer-profile-service depends on",success,1049
+step-01242,trace-0309,1,check_change_window,Check the change window for cart-service,success,246
+step-01243,trace-0309,2,recall_memory,Recall facts about cart-service,success,335
+step-01244,trace-0309,3,deploy_service,Deploy 8.30.7 of cart-service,success,393105
+step-01245,trace-0309,4,run_smoke_tests,Run smoke tests on cart-service,success,83449
+step-01246,trace-0309,5,get_metrics,Check cart-service error rate after the deploy,success,721
+step-01247,trace-0310,1,recall_memory,Recall facts about pricing-service,success,102
+step-01248,trace-0310,2,query_logs,Query logs for pricing-service,success,467
+step-01249,trace-0310,3,get_metrics,Get error and latency metrics for pricing-service,success,974
+step-01250,trace-0310,4,query_logs,"Query logs for orders-db-replica, which pricing-service depends on",success,561
+step-01251,trace-0311,1,get_metrics,Get error and latency metrics for orders-db-replica,success,1337
+step-01252,trace-0311,2,query_logs,Query logs for calls from pricing-service to orders-db-replica,success,1182
+step-01253,trace-0312,1,recall_memory,Recall facts about orders-db-replica,success,75
+step-01254,trace-0312,2,page_oncall,Page fulfilment-team on-call about restarting orders-db-replica,success,1013
+step-01255,trace-0312,3,restart_pod,Restart pods of orders-db-replica,failure,75685
+step-01256,trace-0313,1,check_change_window,Check the change window for autocomplete-service,success,127
+step-01257,trace-0313,2,recall_memory,Recall facts about autocomplete-service,success,376
+step-01258,trace-0313,3,describe_component,Describe the dependencies of autocomplete-service,success,579
+step-01259,trace-0313,4,deploy_service,Deploy 1.10.2 of autocomplete-service,success,181467
+step-01260,trace-0313,5,run_smoke_tests,Run smoke tests on autocomplete-service,success,25581
+step-01261,trace-0313,6,get_metrics,Check autocomplete-service error rate after the deploy,success,1235
+step-01262,trace-0314,1,check_change_window,Check the change window for inventory-service,success,177
+step-01263,trace-0314,2,recall_memory,Recall facts about inventory-service,success,327
+step-01264,trace-0314,3,describe_component,Describe the dependencies of inventory-service,success,369
+step-01265,trace-0314,4,deploy_service,Deploy 6.5.3 of inventory-service,error,327947
+step-01266,trace-0315,1,check_change_window,Check the change window for checkout-api,success,317
+step-01267,trace-0315,2,recall_memory,Recall facts about checkout-api,success,225
+step-01268,trace-0315,3,deploy_service,Deploy 5.14.0 of checkout-api to k8s-cluster-a,failure,346674
+step-01269,trace-0316,1,check_change_window,Check the change window for payments-api,success,141
+step-01270,trace-0317,1,recall_memory,Recall facts about mobile-bff,success,138
+step-01271,trace-0317,2,get_metrics,Get error and latency metrics for mobile-bff,success,916
+step-01272,trace-0317,3,query_logs,Query recent warnings for mobile-bff,success,2003
+step-01273,trace-0317,4,list_incidents,List open incidents for mobile-bff,success,488
+step-01274,trace-0318,1,get_metrics,Get error and latency metrics for promotions-db,success,553
+step-01275,trace-0318,2,list_incidents,List open incidents for promotions-db,success,156
+step-01276,trace-0319,1,recall_memory,Recall facts about search-index,success,167
+step-01277,trace-0319,2,query_logs,Query logs for search-index,success,1207
+step-01278,trace-0319,3,get_metrics,Get error and latency metrics for search-index,success,799
+step-01279,trace-0320,1,recall_memory,Recall facts about search-index,success,140
+step-01280,trace-0320,2,restart_pod,Restart pods of search-index,error,87603
+step-01281,trace-0321,1,recall_memory,Recall facts about shipping-rates-cache,success,341
+step-01282,trace-0321,2,get_metrics,Get error and latency metrics for shipping-rates-cache,success,842
+step-01283,trace-0321,3,list_incidents,List open incidents for shipping-rates-cache,success,618
+step-01284,trace-0322,1,recall_memory,Recall facts about payments-db,success,145
+step-01285,trace-0322,2,query_logs,Query logs for payments-db,success,1161
+step-01286,trace-0322,3,get_metrics,Get error and latency metrics for payments-db,success,913
+step-01287,trace-0322,4,describe_component,Describe the dependencies of payments-db,success,583
+step-01288,trace-0323,1,recall_memory,Recall facts about payments-db,success,252
+step-01289,trace-0323,2,page_oncall,Page payments-team on-call about restarting payments-db,success,696
+step-01290,trace-0323,3,restart_pod,Restart pods of payments-db,success,20344
+step-01291,trace-0323,4,get_metrics,Check payments-db metrics after the restart,success,512
+step-01292,trace-0324,1,check_change_window,Check the change window for stock-sync-worker,success,267
+step-01293,trace-0324,2,recall_memory,Recall facts about stock-sync-worker,success,179
+step-01294,trace-0324,3,get_metrics,Get the error rate of stock-sync-worker before the deploy,success,762
+step-01295,trace-0324,4,deploy_service,Deploy 5.8.2 of stock-sync-worker,success,143997
+step-01296,trace-0324,5,run_smoke_tests,Run smoke tests on stock-sync-worker,success,114428
+step-01297,trace-0324,6,get_metrics,Check stock-sync-worker error rate after the deploy,cancelled,367
+step-01298,trace-0325,1,check_change_window,Check the change window for payouts-api,success,383
+step-01299,trace-0325,2,get_metrics,Get the error rate of payouts-api before the deploy,success,345
+step-01300,trace-0325,3,deploy_service,Deploy 8.25.7 of payouts-api,success,113027
+step-01301,trace-0325,4,run_smoke_tests,Run smoke tests on payouts-api,success,109048
+step-01302,trace-0326,1,query_logs,Query logs for checkout-api,success,2079
+step-01303,trace-0326,2,get_metrics,Get error and latency metrics for checkout-api,success,1348
+step-01304,trace-0326,3,update_incident,Link this run to INC-1022 for checkout-api,success,797
+step-01305,trace-0326,4,restart_pod,Restart pods of checkout-api,error,71161
+step-01306,trace-0327,1,query_logs,Query logs for cart-service,success,412
+step-01307,trace-0327,2,get_metrics,Get error and latency metrics for cart-service,success,527
+step-01308,trace-0327,3,update_incident,Link this run to INC-1023 for cart-service,success,684
+step-01309,trace-0327,4,restart_pod,Restart pods of cart-service,timeout,120000
+step-01310,trace-0328,1,query_logs,Query logs for order-service,success,2443
+step-01311,trace-0328,2,get_metrics,Get error and latency metrics for order-service,success,467
+step-01312,trace-0328,3,update_incident,Link this run to INC-1024 for order-service,success,605
+step-01313,trace-0328,4,restart_pod,Restart pods of order-service,error,71531
+step-01314,trace-0329,1,query_logs,Query logs for session-cache,success,717
+step-01315,trace-0329,2,get_metrics,Get memory and eviction metrics for session-cache,success,225
+step-01316,trace-0329,3,restart_pod,Restart pods of session-cache,success,41250
+step-01317,trace-0329,4,get_metrics,Check session-cache metrics after the restart,success,1070
+step-01318,trace-0330,1,check_change_window,Check the change window for payment-processor,success,183
+step-01319,trace-0330,2,recall_memory,Recall facts about payment-processor,success,342
+step-01320,trace-0330,3,describe_component,Describe the dependencies of payment-processor,success,344
+step-01321,trace-0330,4,deploy_service,Deploy 1.6.1 of payment-processor,success,218214
+step-01322,trace-0330,5,run_smoke_tests,Run smoke tests on payment-processor,success,26186
+step-01323,trace-0330,6,get_metrics,Check payment-processor error rate after the deploy,success,774
+step-01324,trace-0331,1,check_change_window,Check the change window for inventory-service,success,273
+step-01325,trace-0331,2,recall_memory,Recall facts about inventory-service,success,42
+step-01326,trace-0331,3,deploy_service,Deploy 4.1.3 of inventory-service,success,63803
+step-01327,trace-0331,4,run_smoke_tests,Run smoke tests on inventory-service,success,25044
+step-01328,trace-0332,1,check_change_window,Check the change window for ledger-service,success,373
+step-01329,trace-0332,2,recall_memory,Recall facts about ledger-service,success,365
+step-01330,trace-0332,3,describe_component,Describe the dependencies of ledger-service,success,148
+step-01331,trace-0332,4,get_metrics,Get the error rate of ledger-service before the deploy,success,668
+step-01332,trace-0332,5,deploy_service,Deploy 3.15.8 of ledger-service,success,113412
+step-01333,trace-0332,6,run_smoke_tests,Run smoke tests on ledger-service,success,44748
+step-01334,trace-0332,7,get_metrics,Check ledger-service error rate after the deploy,success,1249
+step-01335,trace-0333,1,describe_component,Describe what ledger-service needs from payments-db-replica,success,591
+step-01336,trace-0333,2,get_metrics,Get error and latency metrics for payments-db-replica,success,269
+step-01337,trace-0334,1,check_change_window,Check the change window for reporting-service,success,124
+step-01338,trace-0334,2,recall_memory,Recall facts about reporting-service,success,274
+step-01339,trace-0334,3,get_metrics,Get the error rate of reporting-service before the deploy,success,495
+step-01340,trace-0334,4,deploy_service,Deploy 8.15.4 of reporting-service,success,162540
+step-01341,trace-0334,5,run_smoke_tests,Run smoke tests on reporting-service,timeout,120000
+step-01342,trace-0334,6,rollback_deploy,Roll back reporting-service to 8.15.3,success,177953
+step-01343,trace-0335,1,check_change_window,Check the change window for shipping-service,success,111
+step-01344,trace-0335,2,recall_memory,Recall facts about shipping-service,success,389
+step-01345,trace-0335,3,get_metrics,Get the error rate of shipping-service before the deploy,success,1437
+step-01346,trace-0335,4,deploy_service,Deploy 4.27.8 of shipping-service,success,387244
+step-01347,trace-0335,5,run_smoke_tests,Run smoke tests on shipping-service,success,67724
+step-01348,trace-0336,1,check_change_window,Check the change window for carrier-gateway,success,378
+step-01349,trace-0336,2,recall_memory,Recall facts about carrier-gateway,success,239
+step-01350,trace-0336,3,describe_component,Describe the dependencies of carrier-gateway,success,119
+step-01351,trace-0336,4,get_metrics,Get the error rate of carrier-gateway before the deploy,success,322
+step-01352,trace-0336,5,deploy_service,Deploy 9.1.5 of carrier-gateway,success,148015
+step-01353,trace-0336,6,run_smoke_tests,Run smoke tests on carrier-gateway,success,52445
+step-01354,trace-0336,7,get_metrics,Check carrier-gateway error rate after the deploy,success,988
+step-01355,trace-0337,1,check_change_window,Check the change window for session-store-service,success,179
+step-01356,trace-0337,2,get_metrics,Get the error rate of session-store-service before the deploy,success,619
+step-01357,trace-0337,3,deploy_service,Deploy 1.2.3 of session-store-service,success,105239
+step-01358,trace-0337,4,run_smoke_tests,Run smoke tests on session-store-service,success,84289
+step-01359,trace-0337,5,get_metrics,Check session-store-service error rate after the deploy,success,600
+step-01360,trace-0338,1,query_logs,Query logs for payments-db,success,1721
+step-01361,trace-0338,2,get_metrics,Get error and latency metrics for payments-db,success,1156
+step-01362,trace-0338,3,describe_component,Describe the dependencies of payments-db,success,465
+step-01363,trace-0338,4,update_incident,Add findings for payments-db to INC-1025,success,841
+step-01364,trace-0339,1,recall_memory,Recall facts about payments-db,success,250
+step-01365,trace-0339,2,restart_pod,Restart pods of payments-db,success,52876
+step-01366,trace-0339,3,get_metrics,Check payments-db metrics after the restart,success,1314
+step-01367,trace-0339,4,update_incident,Record the payments-db restart in INC-1025,success,636
+step-01368,trace-0340,1,recall_memory,Recall facts about payments-db,success,107
+step-01369,trace-0340,2,list_incidents,List open incidents for payments-db: INC-1025,success,186
+step-01370,trace-0340,3,query_logs,Query logs for payments-db,success,1269
+step-01371,trace-0340,4,get_metrics,Get error and latency metrics for payments-db,success,233
+step-01372,trace-0340,5,update_incident,Add findings for payments-db to INC-1025,success,360
+step-01373,trace-0341,1,recall_memory,Recall facts about payments-db,success,109
+step-01374,trace-0341,2,restart_pod,Restart pods of payments-db,timeout,120000
+step-01375,trace-0342,1,recall_memory,Recall facts about payout-worker,success,337
+step-01376,trace-0342,2,query_logs,Query logs for payout-worker,success,2175
+step-01377,trace-0342,3,get_metrics,Get error and latency metrics for payout-worker,success,1069
+step-01378,trace-0342,4,query_logs,"Query logs for payments-queue, which payout-worker depends on",success,2258
+step-01379,trace-0342,5,describe_component,Describe the dependencies of payout-worker,success,104
+step-01380,trace-0343,1,recall_memory,Recall facts about identity-db,success,265
+step-01381,trace-0343,2,get_metrics,Get error and latency metrics for identity-db,success,589
+step-01382,trace-0343,3,list_incidents,List open incidents for identity-db,success,126
+step-01383,trace-0344,1,check_change_window,Check the change window for search-api,success,350
+step-01384,trace-0344,2,recall_memory,Recall facts about search-api,success,54
+step-01385,trace-0344,3,get_metrics,Get the error rate of search-api before the deploy,success,496
+step-01386,trace-0344,4,deploy_service,Deploy 5.28.6 of search-api,error,223777
+step-01387,trace-0345,1,recall_memory,Recall facts about ledger-db,success,236
+step-01388,trace-0345,2,list_incidents,List open incidents for ledger-db: INC-1026,success,356
+step-01389,trace-0345,3,query_logs,Query logs for ledger-db,success,1369
+step-01390,trace-0345,4,get_metrics,Get error and latency metrics for ledger-db,success,1018
+step-01391,trace-0345,5,update_incident,Add findings for ledger-db to INC-1026,success,846
+step-01392,trace-0346,1,restart_pod,Restart pods of ledger-db,error,83218
+step-01393,trace-0347,1,list_incidents,List open incidents for ledger-db: INC-1026,success,486
+step-01394,trace-0347,2,query_logs,Query logs for ledger-db,success,2208
+step-01395,trace-0347,3,get_metrics,Get error and latency metrics for ledger-db,failure,1425
+step-01396,trace-0348,1,recall_memory,Recall facts about ledger-db,success,302
+step-01397,trace-0348,2,query_logs,Query logs for ledger-db,success,444
+step-01398,trace-0348,3,get_metrics,Get error and latency metrics for ledger-db,success,651
+step-01399,trace-0348,4,update_incident,Add findings for ledger-db to INC-1026,success,540
+step-01400,trace-0349,1,recall_memory,Recall facts about ledger-db,success,266
+step-01401,trace-0349,2,restart_pod,Restart pods of ledger-db,error,79386
+step-01402,trace-0350,1,check_change_window,Check the change window for secrets-service,success,292
+step-01403,trace-0350,2,recall_memory,Recall facts about secrets-service,success,251
+step-01404,trace-0350,3,deploy_service,Deploy 5.19.8 of secrets-service,success,68837
+step-01405,trace-0350,4,run_smoke_tests,Run smoke tests on secrets-service,success,98012
+step-01406,trace-0350,5,get_metrics,Check secrets-service error rate after the deploy,success,1237
+step-01407,trace-0351,1,query_logs,Query logs for product-page-service,success,1419
+step-01408,trace-0351,2,get_metrics,Get error and latency metrics for product-page-service,success,911
+step-01409,trace-0351,3,query_logs,"Query logs for promotions-db, which product-page-service depends on",success,1021
+step-01410,trace-0352,1,restart_pod,Restart pods of cart-events-queue,success,56718
+step-01411,trace-0352,2,get_metrics,Check cart-events-queue metrics after the restart,success,1376
+step-01412,trace-0353,1,check_change_window,Check the change window for order-service,success,152
+step-01413,trace-0353,2,recall_memory,Recall facts about order-service,success,274
+step-01414,trace-0353,3,get_metrics,Get the error rate of order-service before the deploy,success,1481
+step-01415,trace-0353,4,deploy_service,Deploy 4.20.0 of order-service,success,358908
+step-01416,trace-0353,5,run_smoke_tests,Run smoke tests on order-service,success,76335
+step-01417,trace-0353,6,get_metrics,Check order-service error rate after the deploy,success,288
+step-01418,trace-0354,1,recall_memory,Recall facts about payments-db,success,304
+step-01419,trace-0354,2,query_logs,Query logs for payments-db,success,423
+step-01420,trace-0354,3,get_metrics,Get error and latency metrics for payments-db,success,1230
+step-01421,trace-0354,4,page_oncall,Page payments-team on-call about payments-db,success,370
+step-01422,trace-0354,5,update_incident,Add findings for payments-db to INC-1027,success,879
+step-01423,trace-0355,1,recall_memory,Recall facts about payments-db,success,69
+step-01424,trace-0355,2,restart_pod,Restart pods of payments-db,success,71592
+step-01425,trace-0355,3,get_metrics,Check payments-db metrics after the restart,success,1475
+step-01426,trace-0355,4,update_incident,Record the payments-db restart in INC-1027,success,727
+step-01427,trace-0356,1,check_change_window,Check the change window for warehouse-service,success,286
+step-01428,trace-0356,2,recall_memory,Recall facts about warehouse-service,success,336
+step-01429,trace-0356,3,get_metrics,Get the error rate of warehouse-service before the deploy,success,1116
+step-01430,trace-0356,4,deploy_service,Deploy 2.6.9 of warehouse-service,success,227130
+step-01431,trace-0356,5,run_smoke_tests,Run smoke tests on warehouse-service,success,73559
+step-01432,trace-0357,1,recall_memory,Recall facts about payments-db,success,271
+step-01433,trace-0357,2,list_incidents,List open incidents for payments-db: INC-1027,success,520
+step-01434,trace-0357,3,query_logs,Query logs for payments-db,success,434
+step-01435,trace-0357,4,get_metrics,Get error and latency metrics for payments-db,success,1313
+step-01436,trace-0357,5,describe_component,Describe the dependencies of payments-db,success,499
+step-01437,trace-0357,6,page_oncall,Page payments-team on-call about payments-db,success,974
+step-01438,trace-0357,7,update_incident,Add findings for payments-db to INC-1027,success,766
+step-01439,trace-0358,1,page_oncall,Page payments-team on-call about restarting payments-db,success,890
+step-01440,trace-0358,2,restart_pod,Restart pods of payments-db,success,46797
+step-01441,trace-0358,3,get_metrics,Check payments-db metrics after the restart,success,1271
+step-01442,trace-0358,4,update_incident,Record the payments-db restart in INC-1027,success,728
+step-01443,trace-0359,1,check_change_window,Check the change window for order-state-service,success,271
+step-01444,trace-0359,2,recall_memory,Recall facts about order-state-service,success,97
+step-01445,trace-0359,3,deploy_service,Deploy 1.6.5 of order-state-service,timeout,120000
+step-01446,trace-0360,1,describe_component,Describe what order-state-service needs from session-store-service,success,290
+step-01447,trace-0360,2,get_metrics,Get error and latency metrics for session-store-service,success,1045
+step-01448,trace-0361,1,recall_memory,Recall facts about admin-portal,success,86
+step-01449,trace-0361,2,query_logs,Query logs for admin-portal,success,1508
+step-01450,trace-0361,3,get_metrics,Get error and latency metrics for admin-portal,success,1218
+step-01451,trace-0361,4,query_logs,"Query logs for config-service, which admin-portal depends on",success,1234
+step-01452,trace-0361,5,update_incident,Add findings for admin-portal to INC-1028,success,669
+step-01453,trace-0362,1,recall_memory,Recall facts about admin-portal,success,68
+step-01454,trace-0362,2,restart_pod,Restart pods of admin-portal,success,54932
+step-01455,trace-0362,3,get_metrics,Check admin-portal metrics after the restart,success,1219
+step-01456,trace-0362,4,update_incident,Record the admin-portal restart in INC-1028,success,569
+step-01457,trace-0363,1,recall_memory,Recall facts about admin-portal,success,140
+step-01458,trace-0363,2,query_logs,Query logs for admin-portal,success,1303
+step-01459,trace-0363,3,get_metrics,Get error and latency metrics for admin-portal,success,1245
+step-01460,trace-0363,4,query_logs,"Query logs for config-service, which admin-portal depends on",success,1555
+step-01461,trace-0363,5,describe_component,Describe the dependencies of admin-portal,success,573
+step-01462,trace-0363,6,update_incident,Add findings for admin-portal to INC-1028,success,554
+step-01463,trace-0364,1,recall_memory,Recall facts about admin-portal,success,243
+step-01464,trace-0364,2,page_oncall,Page platform-team on-call about restarting admin-portal,success,664
+step-01465,trace-0364,3,restart_pod,Restart pods of admin-portal,success,56633
+step-01466,trace-0364,4,get_metrics,Check admin-portal metrics after the restart,timeout,120000
+step-01467,trace-0365,1,recall_memory,Recall facts about admin-portal,success,44
+step-01468,trace-0365,2,query_logs,Query logs for admin-portal,success,1758
+step-01469,trace-0365,3,get_metrics,Get error and latency metrics for admin-portal,success,883
+step-01470,trace-0365,4,query_logs,"Query logs for config-service, which admin-portal depends on",success,451
+step-01471,trace-0365,5,describe_component,Describe the dependencies of admin-portal,success,160
+step-01472,trace-0365,6,page_oncall,Page platform-team on-call about admin-portal,success,1016
+step-01473,trace-0365,7,update_incident,Add findings for admin-portal to INC-1028,success,189
+step-01474,trace-0366,1,recall_memory,Recall facts about admin-portal,success,299
+step-01475,trace-0366,2,restart_pod,Restart pods of admin-portal,success,25313
+step-01476,trace-0366,3,get_metrics,Check admin-portal metrics after the restart,success,868
+step-01477,trace-0366,4,update_incident,Record the admin-portal restart in INC-1028,success,269
+step-01478,trace-0367,1,check_change_window,Check the change window for order-state-service,success,276
+step-01479,trace-0367,2,recall_memory,Recall facts about order-state-service,success,306
+step-01480,trace-0367,3,get_metrics,Get the error rate of order-state-service before the deploy,success,1231
+step-01481,trace-0367,4,deploy_service,Deploy 8.4.0 of order-state-service,success,145757
+step-01482,trace-0367,5,run_smoke_tests,Run smoke tests on order-state-service,success,33081
+step-01483,trace-0368,1,recall_memory,Recall facts about analytics-warehouse,success,217
+step-01484,trace-0368,2,query_logs,Query logs for analytics-warehouse,success,2353
+step-01485,trace-0368,3,get_metrics,Get error and latency metrics for analytics-warehouse,success,989
+step-01486,trace-0369,1,restart_pod,Restart pods of analytics-warehouse,success,54530
+step-01487,trace-0369,2,get_metrics,Check analytics-warehouse metrics after the restart,success,1181
+step-01488,trace-0370,1,get_metrics,"Get memory, hit-rate and eviction metrics for session-cache",success,489
+step-01489,trace-0371,1,check_change_window,Check the change window for stock-sync-worker,success,355
+step-01490,trace-0371,2,recall_memory,Recall facts about stock-sync-worker,success,99
+step-01491,trace-0371,3,describe_component,Describe the dependencies of stock-sync-worker,success,323
+step-01492,trace-0371,4,get_metrics,Get the error rate of stock-sync-worker before the deploy,success,823
+step-01493,trace-0371,5,deploy_service,Deploy 8.24.4 of stock-sync-worker,success,238661
+step-01494,trace-0371,6,run_smoke_tests,Run smoke tests on stock-sync-worker,success,51976
+step-01495,trace-0371,7,get_metrics,Check stock-sync-worker error rate after the deploy,success,380
+step-01496,trace-0372,1,check_change_window,Check the change window for etl-worker,success,322
+step-01497,trace-0372,2,recall_memory,Recall facts about etl-worker,success,135
+step-01498,trace-0372,3,describe_component,Describe the dependencies of etl-worker,success,217
+step-01499,trace-0372,4,deploy_service,Deploy 5.14.5 of etl-worker,success,145446
+step-01500,trace-0372,5,run_smoke_tests,Run smoke tests on etl-worker,success,59792
+step-01501,trace-0373,1,check_change_window,Check the change window for reporting-service,success,291
+step-01502,trace-0373,2,recall_memory,Recall facts about reporting-service,success,97
+step-01503,trace-0373,3,describe_component,Describe the dependencies of reporting-service,success,437
+step-01504,trace-0373,4,get_metrics,Get the error rate of reporting-service before the deploy,success,235
+step-01505,trace-0373,5,deploy_service,Deploy 7.18.3 of reporting-service,success,153020
+step-01506,trace-0373,6,run_smoke_tests,Run smoke tests on reporting-service,timeout,120000
+step-01507,trace-0373,7,rollback_deploy,Roll back reporting-service to 7.18.2,success,66707
+step-01508,trace-0374,1,check_change_window,Check the change window for etl-worker,success,250
+step-01509,trace-0374,2,recall_memory,Recall facts about etl-worker,success,320
+step-01510,trace-0374,3,describe_component,Describe the dependencies of etl-worker,success,205
+step-01511,trace-0374,4,deploy_service,Deploy 2.26.8 of etl-worker,success,251270
+step-01512,trace-0374,5,run_smoke_tests,Run smoke tests on etl-worker,success,97425
+step-01513,trace-0374,6,get_metrics,Check etl-worker error rate after the deploy,success,502
+step-01514,trace-0375,1,describe_component,Describe what etl-worker needs from analytics-warehouse,success,228
+step-01515,trace-0375,2,get_metrics,Get error and latency metrics for analytics-warehouse,success,323
+step-01516,trace-0376,1,query_logs,Query logs for payments-api,success,1072
+step-01517,trace-0376,2,get_metrics,Get error metrics for payments-api,success,219
+step-01518,trace-0377,1,get_metrics,Get error and latency metrics for etl-worker,success,1095
+step-01519,trace-0377,2,list_incidents,List open incidents for etl-worker,success,564
+step-01520,trace-0378,1,check_change_window,Check the change window for auth-service,success,294
+step-01521,trace-0378,2,recall_memory,Recall facts about auth-service,success,193
+step-01522,trace-0378,3,describe_component,Describe the dependencies of auth-service,success,479
+step-01523,trace-0378,4,deploy_service,Deploy 8.5.5 of auth-service,success,383402
+step-01524,trace-0378,5,run_smoke_tests,Run smoke tests on auth-service,success,76695
+step-01525,trace-0378,6,get_metrics,Check auth-service error rate after the deploy,success,350
+step-01526,trace-0379,1,check_change_window,Check the change window for search-indexer,success,169
+step-01527,trace-0379,2,recall_memory,Recall facts about search-indexer,success,72
+step-01528,trace-0379,3,deploy_service,Deploy 6.25.5 of search-indexer,timeout,120000
+step-01529,trace-0380,1,recall_memory,Recall facts about inventory-service,success,371
+step-01530,trace-0380,2,get_metrics,Get error and latency metrics for inventory-service,success,464
+step-01531,trace-0380,3,list_incidents,List open incidents for inventory-service,success,686
+step-01532,trace-0381,1,check_change_window,Check the change window for auth-service,success,200
+step-01533,trace-0381,2,recall_memory,Recall facts about auth-service,success,310
+step-01534,trace-0381,3,describe_component,Describe the dependencies of auth-service,success,450
+step-01535,trace-0381,4,get_metrics,Get the error rate of auth-service before the deploy,success,415
+step-01536,trace-0381,5,deploy_service,Deploy 9.8.4 of auth-service,success,298744
+step-01537,trace-0381,6,run_smoke_tests,Run smoke tests on auth-service,success,108536
+step-01538,trace-0381,7,get_metrics,Check auth-service error rate after the deploy,success,1174
+step-01539,trace-0382,1,describe_component,Describe what auth-service needs from rate-limit-cache,success,191
+step-01540,trace-0382,2,get_metrics,Get error and latency metrics for rate-limit-cache,success,710
+step-01541,trace-0383,1,recall_memory,Recall facts about rate-limiter-service,success,163
+step-01542,trace-0383,2,query_logs,Query logs for rate-limiter-service,success,1731
+step-01543,trace-0383,3,get_metrics,Get error and latency metrics for rate-limiter-service,success,844
+step-01544,trace-0384,1,get_metrics,Get error and latency metrics for identity-db,success,1498
+step-01545,trace-0384,2,query_logs,Query logs for calls from rate-limiter-service to identity-db,success,1393
+step-01546,trace-0385,1,recall_memory,Recall facts about rate-limit-cache,success,353
+step-01547,trace-0385,2,restart_pod,Restart pods of rate-limit-cache,success,32700
+step-01548,trace-0385,3,get_metrics,Check rate-limit-cache metrics after the restart,success,541
+step-01549,trace-0386,1,check_change_window,Check the change window for inventory-service,success,205
+step-01550,trace-0386,2,recall_memory,Recall facts about inventory-service,success,305
+step-01551,trace-0386,3,deploy_service,Deploy 4.2.0 of inventory-service to k8s-cluster-c,success,310478
+step-01552,trace-0386,4,run_smoke_tests,Run smoke tests on inventory-service,success,83649
+step-01553,trace-0387,1,recall_memory,Recall facts about catalog-api,success,123
+step-01554,trace-0387,2,get_metrics,Get error and latency metrics for catalog-api,success,1334
+step-01555,trace-0387,3,query_logs,Query recent warnings for catalog-api,success,868
+step-01556,trace-0387,4,list_incidents,List open incidents for catalog-api,success,398
+step-01557,trace-0388,1,check_change_window,Check the change window for loyalty-service,success,129
+step-01558,trace-0388,2,recall_memory,Recall facts about loyalty-service,success,213
+step-01559,trace-0388,3,get_metrics,Get the error rate of loyalty-service before the deploy,success,255
+step-01560,trace-0388,4,deploy_service,Deploy 2.29.4 of loyalty-service,success,60576
+step-01561,trace-0388,5,run_smoke_tests,Run smoke tests on loyalty-service,success,91981
+step-01562,trace-0388,6,get_metrics,Check loyalty-service error rate after the deploy,success,932
+step-01563,trace-0389,1,recall_memory,Recall facts about promotions-db,success,46
+step-01564,trace-0389,2,get_metrics,Get error and latency metrics for promotions-db,success,805
+step-01565,trace-0389,3,query_logs,Query recent warnings for promotions-db,success,2114
+step-01566,trace-0389,4,list_incidents,List open incidents for promotions-db,success,496
+step-01567,trace-0390,1,recall_memory,Recall facts about order-state-service,success,351
+step-01568,trace-0390,2,get_metrics,Get error and latency metrics for order-state-service,success,819
+step-01569,trace-0390,3,list_incidents,List open incidents for order-state-service,success,456
+step-01570,trace-0391,1,check_change_window,Check the change window for event-collector,success,230
+step-01571,trace-0391,2,recall_memory,Recall facts about event-collector,success,371
+step-01572,trace-0391,3,describe_component,Describe the dependencies of event-collector,success,498
+step-01573,trace-0391,4,deploy_service,Deploy 7.7.4 of event-collector,success,315810
+step-01574,trace-0391,5,run_smoke_tests,Run smoke tests on event-collector,success,27710
+step-01575,trace-0392,1,check_change_window,Check the change window for shipping-service,success,357
+step-01576,trace-0392,2,recall_memory,Recall facts about shipping-service,success,387
+step-01577,trace-0392,3,describe_component,Describe the dependencies of shipping-service,success,174
+step-01578,trace-0392,4,get_metrics,Get the error rate of shipping-service before the deploy,timeout,120000
+step-01579,trace-0393,1,describe_component,Describe what shipping-service needs from carrier-gateway,success,141
+step-01580,trace-0393,2,get_metrics,Get error and latency metrics for carrier-gateway,success,1172
+step-01581,trace-0394,1,check_change_window,Check the change window for billing-service,success,184
+step-01582,trace-0394,2,recall_memory,Recall facts about billing-service,success,255
+step-01583,trace-0394,3,deploy_service,Deploy 7.18.6 of billing-service,success,300843
+step-01584,trace-0394,4,run_smoke_tests,Run smoke tests on billing-service,success,80652
+step-01585,trace-0394,5,get_metrics,Check billing-service error rate after the deploy,success,711
+step-01586,trace-0395,1,recall_memory,Recall facts about pricing-service,success,112
+step-01587,trace-0395,2,query_logs,Query logs for pricing-service,success,463
+step-01588,trace-0395,3,get_metrics,Get error and latency metrics for pricing-service,success,354
+step-01589,trace-0395,4,describe_component,Describe the dependencies of pricing-service,success,529
+step-01590,trace-0396,1,restart_pod,Restart pods of orders-db-replica,timeout,120000
+step-01591,trace-0397,1,check_change_window,Check the change window for refund-service,success,315
+step-01592,trace-0397,2,describe_component,Describe the dependencies of refund-service,success,301
+step-01593,trace-0397,3,deploy_service,Deploy 6.10.3 of refund-service,success,123580
+step-01594,trace-0397,4,run_smoke_tests,Run smoke tests on refund-service,success,84455
+step-01595,trace-0398,1,query_logs,Query logs for warehouse-service,success,1197
+step-01596,trace-0398,2,get_metrics,Get error and latency metrics for warehouse-service,success,528
+step-01597,trace-0398,3,query_logs,"Query logs for fulfilment-queue, which warehouse-service depends on",success,847
+step-01598,trace-0399,1,restart_pod,Restart pods of inventory-db,error,50443
+step-01599,trace-0400,1,query_logs,Query logs for search-api,success,2454
+step-01600,trace-0401,1,recall_memory,Recall facts about promotions-db,success,212
+step-01601,trace-0401,2,query_logs,Query logs for promotions-db,success,2050
+step-01602,trace-0401,3,get_metrics,Get error and latency metrics for promotions-db,success,1081
+step-01603,trace-0401,4,describe_component,Describe the dependencies of promotions-db,success,313
+step-01604,trace-0402,1,recall_memory,Recall facts about promotions-db,success,104
+step-01605,trace-0402,2,restart_pod,Restart pods of promotions-db,error,43946
+step-01606,trace-0403,1,query_logs,Query logs for rate-limit-cache,success,471
+step-01607,trace-0403,2,get_metrics,Get error and latency metrics for rate-limit-cache,success,642
+step-01608,trace-0404,1,recall_memory,Recall facts about rate-limit-cache,success,282
+step-01609,trace-0404,2,restart_pod,Restart pods of rate-limit-cache,success,64393
+step-01610,trace-0404,3,get_metrics,Check rate-limit-cache metrics after the restart,success,964
+step-01611,trace-0405,1,check_change_window,Check the change window for order-service,success,279
+step-01612,trace-0405,2,recall_memory,Recall facts about order-service,success,339
+step-01613,trace-0405,3,describe_component,Describe the dependencies of order-service,success,599
+step-01614,trace-0405,4,deploy_service,Deploy 7.30.2 of order-service,success,271801
+step-01615,trace-0405,5,run_smoke_tests,Run smoke tests on order-service,success,36105
+step-01616,trace-0405,6,get_metrics,Check order-service error rate after the deploy,success,615
+step-01617,trace-0406,1,check_change_window,Check the change window for payments-api,success,191
+step-01618,trace-0406,2,describe_component,Describe the dependencies of payments-api,success,138
+step-01619,trace-0406,3,get_metrics,Get the error rate of payments-api before the deploy,success,286
+step-01620,trace-0406,4,deploy_service,Deploy 1.18.5 of payments-api,success,126062
+step-01621,trace-0406,5,run_smoke_tests,Run smoke tests on payments-api,error,21167
+step-01622,trace-0406,6,rollback_deploy,Roll back payments-api to 1.18.4,success,171266
+step-01623,trace-0407,1,query_logs,Query logs for storefront-web,success,1487
+step-01624,trace-0407,2,get_metrics,Get error and latency metrics for storefront-web,success,732
+step-01625,trace-0407,3,describe_component,Describe the dependencies of storefront-web,success,372
+step-01626,trace-0407,4,update_incident,Add findings for storefront-web to INC-1029,success,463
+step-01627,trace-0408,1,restart_pod,Restart pods of storefront-web,success,35066
+step-01628,trace-0408,2,get_metrics,Check storefront-web metrics after the restart,success,268
+step-01629,trace-0408,3,update_incident,Record the storefront-web restart in INC-1029,success,267
+step-01630,trace-0409,1,recall_memory,Recall facts about storefront-web,success,47
+step-01631,trace-0409,2,query_logs,Query logs for storefront-web,success,1681
+step-01632,trace-0409,3,get_metrics,Get error and latency metrics for storefront-web,success,389
+step-01633,trace-0409,4,describe_component,Describe the dependencies of storefront-web,success,199
+step-01634,trace-0409,5,page_oncall,Page storefront-team on-call about storefront-web,success,1344
+step-01635,trace-0409,6,update_incident,Add findings for storefront-web to INC-1029,success,332
+step-01636,trace-0410,1,page_oncall,Page storefront-team on-call about restarting storefront-web,success,1101
+step-01637,trace-0410,2,restart_pod,Restart pods of storefront-web,success,58715
+step-01638,trace-0410,3,get_metrics,Check storefront-web metrics after the restart,success,740
+step-01639,trace-0410,4,update_incident,Record the storefront-web restart in INC-1029,success,600
+step-01640,trace-0411,1,check_change_window,Check the change window for reporting-service,success,105
+step-01641,trace-0411,2,recall_memory,Recall facts about reporting-service,success,397
+step-01642,trace-0411,3,describe_component,Describe the dependencies of reporting-service,success,304
+step-01643,trace-0411,4,deploy_service,Deploy 9.10.5 of reporting-service,success,172377
+step-01644,trace-0411,5,run_smoke_tests,Run smoke tests on reporting-service,success,104950
+step-01645,trace-0411,6,get_metrics,Check reporting-service error rate after the deploy,success,353
+step-01646,trace-0412,1,describe_component,Describe what reporting-service needs from event-collector,success,492
+step-01647,trace-0412,2,get_metrics,Get error and latency metrics for event-collector,success,1456
+step-01648,trace-0413,1,check_change_window,Check the change window for etl-worker,success,271
+step-01649,trace-0413,2,recall_memory,Recall facts about etl-worker,success,263
+step-01650,trace-0413,3,describe_component,Describe the dependencies of etl-worker,success,391
+step-01651,trace-0413,4,deploy_service,Deploy 7.2.2 of etl-worker,success,282027
+step-01652,trace-0413,5,run_smoke_tests,Run smoke tests on etl-worker,success,116042
+step-01653,trace-0414,1,recall_memory,Recall facts about config-service,success,306
+step-01654,trace-0414,2,get_metrics,Get error and latency metrics for config-service,success,520
+step-01655,trace-0414,3,list_incidents,List open incidents for config-service,success,553
+step-01656,trace-0415,1,check_change_window,Check the change window for cart-service,success,98
+step-01657,trace-0415,2,recall_memory,Recall facts about cart-service,success,352
+step-01658,trace-0415,3,get_metrics,Get the error rate of cart-service before the deploy,success,961
+step-01659,trace-0415,4,deploy_service,Deploy 3.22.9 of cart-service,success,66168
+step-01660,trace-0415,5,run_smoke_tests,Run smoke tests on cart-service,error,65555
+step-01661,trace-0415,6,rollback_deploy,Roll back cart-service to 3.22.8,success,53354
+step-01662,trace-0416,1,recall_memory,Recall facts about loyalty-service,success,270
+step-01663,trace-0416,2,query_logs,Query logs for loyalty-service,success,2064
+step-01664,trace-0416,3,get_metrics,Get error and latency metrics for loyalty-service,success,1293
+step-01665,trace-0416,4,query_logs,"Query logs for promotions-db, which loyalty-service depends on",success,2035
+step-01666,trace-0416,5,describe_component,Describe the dependencies of loyalty-service,success,234
+step-01667,trace-0417,1,check_change_window,Check the change window for pricing-service,success,331
+step-01668,trace-0417,2,recall_memory,Recall facts about pricing-service,success,149
+step-01669,trace-0417,3,describe_component,Describe the dependencies of pricing-service,success,429
+step-01670,trace-0417,4,get_metrics,Get the error rate of pricing-service before the deploy,failure,460
+step-01671,trace-0418,1,recall_memory,Recall facts about fraud-feature-store,success,182
+step-01672,trace-0418,2,query_logs,Query logs for fraud-feature-store,success,1370
+step-01673,trace-0418,3,get_metrics,Get error and latency metrics for fraud-feature-store,error,509
+step-01674,trace-0419,1,restart_pod,Restart pods of fraud-feature-store,success,15459
+step-01675,trace-0419,2,get_metrics,Check fraud-feature-store metrics after the restart,success,538
+step-01676,trace-0420,1,recall_memory,Recall facts about search-index,success,397
+step-01677,trace-0420,2,get_metrics,Get error and latency metrics for search-index,success,704
+step-01678,trace-0420,3,list_incidents,List open incidents for search-index,success,287
+step-01679,trace-0421,1,recall_memory,Recall facts about checkout-api,success,348
+step-01680,trace-0421,2,get_metrics,Get error and latency metrics for checkout-api,success,1360
+step-01681,trace-0421,3,query_logs,Query recent warnings for checkout-api,success,1036
+step-01682,trace-0421,4,list_incidents,List open incidents for checkout-api,success,148
+step-01683,trace-0422,1,recall_memory,Recall facts about metrics-store,success,388
+step-01684,trace-0422,2,query_logs,Query logs for metrics-store,success,1423
+step-01685,trace-0422,3,get_metrics,Get error and latency metrics for metrics-store,success,906
+step-01686,trace-0422,4,describe_component,Describe the dependencies of metrics-store,success,188
+step-01687,trace-0423,1,recall_memory,Recall facts about metrics-store,success,220
+step-01688,trace-0423,2,restart_pod,Restart pods of metrics-store,success,60669
+step-01689,trace-0423,3,get_metrics,Check metrics-store metrics after the restart,success,1230
+step-01690,trace-0424,1,get_metrics,"Get memory, hit-rate and eviction metrics for session-cache",success,793
+step-01691,trace-0425,1,recall_memory,Recall facts about stock-sync-worker,success,200
+step-01692,trace-0425,2,query_logs,Query logs for stock-sync-worker,success,1719
+step-01693,trace-0425,3,get_metrics,Get error and latency metrics for stock-sync-worker,success,1417
+step-01694,trace-0425,4,query_logs,"Query logs for inventory-db, which stock-sync-worker depends on",success,2434
+step-01695,trace-0425,5,describe_component,Describe the dependencies of stock-sync-worker,success,503
+step-01696,trace-0426,1,recall_memory,Recall facts about stock-sync-worker,success,114
+step-01697,trace-0426,2,page_oncall,Page fulfilment-team on-call about restarting stock-sync-worker,success,857
+step-01698,trace-0426,3,restart_pod,Restart pods of stock-sync-worker,success,68228
+step-01699,trace-0426,4,get_metrics,Check stock-sync-worker metrics after the restart,success,798
+step-01700,trace-0427,1,check_change_window,Check the change window for auth-service,success,333
+step-01701,trace-0427,2,recall_memory,Recall facts about auth-service,success,219
+step-01702,trace-0427,3,describe_component,Describe the dependencies of auth-service,error,257
+step-01703,trace-0428,1,describe_component,Describe what auth-service needs from identity-db,success,470
+step-01704,trace-0428,2,get_metrics,Get error and latency metrics for identity-db,success,776
+step-01705,trace-0429,1,recall_memory,Recall facts about inventory-service,success,396
+step-01706,trace-0429,2,list_incidents,List open incidents for inventory-service: INC-1030,success,262
+step-01707,trace-0429,3,query_logs,Query logs for inventory-service,success,970
+step-01708,trace-0429,4,get_metrics,Get error and latency metrics for inventory-service,success,1258
+step-01709,trace-0429,5,query_logs,"Query logs for shipping-rates-cache, which inventory-service depends on",success,2167
+step-01710,trace-0429,6,page_oncall,Page fulfilment-team on-call about inventory-service,success,1298
+step-01711,trace-0429,7,update_incident,Add findings for inventory-service to INC-1030,success,530
+step-01712,trace-0430,1,get_metrics,Get error and latency metrics for shipping-rates-cache,success,799
+step-01713,trace-0430,2,query_logs,Query logs for calls from inventory-service to shipping-rates-cache,success,1406
+step-01714,trace-0431,1,recall_memory,Recall facts about inventory-service,success,180
+step-01715,trace-0431,2,restart_pod,Restart pods of inventory-service,success,58025
+step-01716,trace-0431,3,get_metrics,Check inventory-service metrics after the restart,success,393
+step-01717,trace-0431,4,update_incident,Record the inventory-service restart in INC-1030,success,172
+step-01718,trace-0432,1,query_logs,Query logs for inventory-service,success,2421
+step-01719,trace-0432,2,get_metrics,Get error and latency metrics for inventory-service,success,746
+step-01720,trace-0432,3,query_logs,"Query logs for shipping-rates-cache, which inventory-service depends on",success,1764
+step-01721,trace-0432,4,page_oncall,Page fulfilment-team on-call about inventory-service,success,395
+step-01722,trace-0432,5,update_incident,Add findings for inventory-service to INC-1030,success,586
+step-01723,trace-0433,1,check_change_window,Check the change window for pricing-service,success,97
+step-01724,trace-0433,2,recall_memory,Recall facts about pricing-service,success,177
+step-01725,trace-0433,3,describe_component,Describe the dependencies of pricing-service,timeout,120000
+step-01726,trace-0434,1,restart_pod,Restart pods of shipping-rates-cache,timeout,120000
+step-01727,trace-0435,1,check_change_window,Check the change window for partner-portal,success,368
+step-01728,trace-0435,2,recall_memory,Recall facts about partner-portal,success,243
+step-01729,trace-0435,3,deploy_service,Deploy 2.25.3 of partner-portal,success,367846
+step-01730,trace-0435,4,run_smoke_tests,Run smoke tests on partner-portal,success,41049
+step-01731,trace-0436,1,describe_component,Describe what partner-portal needs from payouts-api,success,414
+step-01732,trace-0436,2,get_metrics,Get error and latency metrics for payouts-api,success,288

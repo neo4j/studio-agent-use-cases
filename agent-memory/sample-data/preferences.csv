@@ -1,0 +1,60 @@
+id,user_identifier,component_id,category,preference,valid_from,valid_until
+pref-001,u-oskar-nieminen,component:default/search-index,tooling,Check logs before metrics when triaging search-index.,2026-09-07T12:15:15Z,
+pref-002,u-sofia-rossi,component:default/research-api,change_management,Ask for a second approver before deploying research-api.,2026-09-07T16:09:49Z,2026-09-16T16:09:49Z
+pref-003,u-sofia-rossi,component:default/notification-service,change_management,Ask for a second approver before deploying notification-service.,2026-09-07T16:11:18Z,
+pref-004,u-femi-adeyemi,,tooling,Link the dashboard rather than pasting raw numbers.,2026-09-08T07:46:42Z,
+pref-005,u-rosa-delgado,component:default/session-store-service,tooling,"Use rolling restarts for session-store-service, never a full restart.",2026-09-08T10:00:00Z,2026-10-01T09:00:00Z
+pref-006,u-nadia-petrova,,communication,Keep incident updates under five lines.,2026-09-09T08:20:19Z,
+pref-007,u-nadia-petrova,,change_management,Hold all deploys while a SEV1 is open.,2026-09-09T08:21:16Z,
+pref-008,u-marco-bianchi,component:default/payouts-api,paging,Page payments-team on-call before restarting payouts-api.,2026-09-09T13:40:19Z,
+pref-009,u-elif-yilmaz,component:default/clickstream-queue,change_management,No deploys to clickstream-queue on Fridays.,2026-09-11T08:58:54Z,
+pref-010,u-callum-reid,component:default/customer-db,change_management,Ask for a second approver before deploying customer-db.,2026-09-11T09:38:30Z,2026-10-05T09:38:30Z
+pref-011,u-callum-reid,component:default/reporting-service,tooling,"Use rolling restarts for reporting-service, never a full restart.",2026-09-11T09:39:16Z,
+pref-012,u-sofia-rossi,,tooling,Link the dashboard rather than pasting raw numbers.,2026-09-11T10:42:30Z,
+pref-013,u-luis-ortega,component:default/product-page-service,tooling,"Use rolling restarts for product-page-service, never a full restart.",2026-09-11T13:32:32Z,
+pref-014,u-leila-haddad,component:default/payments-api,change_management,Ask for a second approver before deploying payments-api.,2026-09-12T10:00:00Z,
+pref-015,u-ingrid-solberg,component:default/session-cache,paging,Page platform-team on-call before restarting session-cache.,2026-09-15T09:00:00Z,
+pref-016,u-grace-liu,component:default/search-indexer,tooling,"Use rolling restarts for search-indexer, never a full restart.",2026-09-15T10:38:20Z,
+pref-017,u-sun-hee-park,,communication,Keep incident updates under five lines.,2026-09-16T09:39:53Z,2026-10-09T09:39:53Z
+pref-018,u-femi-adeyemi,component:default/orders-db,communication,Explain orders-db findings in plain language for the support desk.,2026-09-17T07:27:07Z,2026-10-10T07:27:07Z
+pref-019,u-sun-hee-park,component:default/ledger-db,communication,Explain ledger-db findings in plain language for the support desk.,2026-09-17T13:33:54Z,
+pref-020,u-tomas-lindqvist,component:default/cart-events-queue,paging,Always page the owning team when cart-events-queue has a SEV2 or worse.,2026-09-17T17:22:45Z,
+pref-021,u-leila-haddad,,change_management,Hold all deploys while a SEV1 is open.,2026-09-17T18:00:06Z,
+pref-022,u-kwame-mensah,component:default/rate-limiter-service,paging,Page platform-team on-call before restarting rate-limiter-service.,2026-09-17T19:22:23Z,
+pref-023,u-leila-haddad,component:default/query-cache,tooling,Check logs before metrics when triaging query-cache.,2026-09-17T20:11:56Z,
+pref-024,u-hamid-karimi,component:default/session-cache-replica,change_management,Never fail over to session-cache-replica during the evening peak.,2026-09-18T12:00:00Z,
+pref-025,u-chloe-martin,component:default/carrier-gateway,paging,Always page the owning team when carrier-gateway has a SEV2 or worse.,2026-09-18T14:24:14Z,
+pref-026,u-arjun-mehta,,communication,Post a summary in the team channel after every restart.,2026-09-18T18:56:11Z,2026-10-06T18:56:11Z
+pref-027,u-tomas-lindqvist,component:default/loyalty-engine,change_management,Ask for a second approver before deploying loyalty-engine.,2026-09-21T08:22:12Z,
+pref-028,u-yuki-tanaka,component:default/returns-service,tooling,Check logs before metrics when triaging returns-service.,2026-09-21T16:31:43Z,2026-10-06T16:31:43Z
+pref-029,u-dmitri-volkov,component:default/partner-portal,tooling,Check logs before metrics when triaging partner-portal.,2026-09-22T09:47:30Z,
+pref-030,u-priya-raman,,paging,Don't page me between 22:00 and 07:00 UTC; use the team channel.,2026-09-22T16:35:26Z,2026-10-02T16:35:26Z
+pref-031,u-callum-reid,,communication,Post a summary in the team channel after every restart.,2026-09-23T07:26:54Z,
+pref-032,u-luis-ortega,component:default/search-indexer,tooling,Check logs before metrics when triaging search-indexer.,2026-09-24T07:32:32Z,
+pref-033,u-nadia-petrova,component:default/catalog-db,communication,Explain catalog-db findings in plain language for the support desk.,2026-09-24T11:08:39Z,
+pref-034,u-ingrid-solberg,component:default/admin-portal,paging,Always page the owning team when admin-portal has a SEV2 or worse.,2026-09-24T14:02:36Z,
+pref-035,u-kwame-mensah,component:default/admin-portal,paging,Always page the owning team when admin-portal has a SEV2 or worse.,2026-09-25T16:09:20Z,2026-10-16T16:09:20Z
+pref-036,u-kwame-mensah,,communication,Keep incident updates under five lines.,2026-09-25T16:11:50Z,
+pref-037,u-dmitri-volkov,component:default/refund-service,communication,Explain refund-service findings in plain language for the support desk.,2026-09-25T16:58:43Z,
+pref-038,u-yuki-tanaka,component:default/fulfilment-queue,tooling,"Use rolling restarts for fulfilment-queue, never a full restart.",2026-09-28T16:29:51Z,
+pref-039,u-grace-liu,component:default/search-api,paging,Page search-team on-call before restarting search-api.,2026-09-29T10:41:24Z,
+pref-040,u-oskar-nieminen,component:default/catalog-api,change_management,Ask for a second approver before deploying catalog-api.,2026-09-29T11:43:33Z,
+pref-041,u-marco-bianchi,,communication,Post a summary in the team channel after every restart.,2026-09-30T18:44:45Z,
+pref-042,u-jonah-feld,component:default/loyalty-engine,tooling,Check logs before metrics when triaging loyalty-engine.,2026-10-01T14:25:37Z,2026-10-11T14:25:37Z
+pref-043,u-amara-osei,,tooling,Link the dashboard rather than pasting raw numbers.,2026-10-05T07:49:13Z,
+pref-044,u-amara-osei,component:default/promotions-service,change_management,No deploys to promotions-service on Fridays.,2026-10-05T07:51:13Z,2026-10-20T07:51:13Z
+pref-045,u-jonah-feld,,communication,Post a summary in the team channel after every restart.,2026-10-05T13:34:21Z,
+pref-046,u-arjun-mehta,,change_management,Hold all deploys while a SEV1 is open.,2026-10-07T14:11:23Z,
+pref-047,u-priya-raman,,change_management,Hold all deploys while a SEV1 is open.,2026-10-09T16:26:43Z,
+pref-048,u-oskar-nieminen,component:default/catalog-events-queue,change_management,Ask for a second approver before deploying catalog-events-queue.,2026-10-19T10:42:32Z,
+pref-049,u-sun-hee-park,component:default/payments-api,tooling,Check logs before metrics when triaging payments-api.,2026-10-20T09:28:01Z,
+pref-050,u-hamid-karimi,,change_management,Hold all deploys while a SEV1 is open.,2026-10-20T15:03:55Z,
+pref-051,u-hamid-karimi,component:default/admin-portal,tooling,"Use rolling restarts for admin-portal, never a full restart.",2026-10-20T15:07:58Z,
+pref-052,u-rosa-delgado,component:default/auth-service,change_management,No deploys to auth-service on Fridays.,2026-10-21T09:25:14Z,2026-10-30T09:25:14Z
+pref-053,u-rosa-delgado,,tooling,Link the dashboard rather than pasting raw numbers.,2026-10-21T09:26:26Z,
+pref-054,u-chloe-martin,,communication,Keep incident updates under five lines.,2026-10-21T10:23:56Z,
+pref-055,u-elif-yilmaz,,paging,Don't page me between 22:00 and 07:00 UTC; use the team channel.,2026-10-21T15:08:55Z,
+pref-056,u-ben-okafor,component:default/catalog-db,tooling,Check logs before metrics when triaging catalog-db.,2026-10-21T17:22:40Z,
+pref-057,u-ben-okafor,,communication,Keep incident updates under five lines.,2026-10-21T17:24:35Z,
+pref-058,u-chloe-martin,component:default/search-indexer,paging,Always page the owning team when search-indexer has a SEV2 or worse.,2026-10-22T18:10:06Z,
+pref-059,u-ingrid-solberg,component:default/secrets-service,paging,Page platform-team on-call before restarting secrets-service.,2026-10-22T18:48:54Z,

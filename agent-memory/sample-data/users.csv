@@ -1,0 +1,25 @@
+identifier,name,team_id
+u-amara-osei,Amara Osei,group:default/storefront-team
+u-tomas-lindqvist,Tomas Lindqvist,group:default/storefront-team
+u-priya-raman,Priya Raman,group:default/storefront-team
+u-jonah-feld,Jonah Feld,group:default/storefront-team
+u-leila-haddad,Leila Haddad,group:default/payments-team
+u-marco-bianchi,Marco Bianchi,group:default/payments-team
+u-sun-hee-park,Sun-hee Park,group:default/payments-team
+u-dmitri-volkov,Dmitri Volkov,group:default/payments-team
+u-ingrid-solberg,Ingrid Solberg,group:default/platform-team
+u-kwame-mensah,Kwame Mensah,group:default/platform-team
+u-rosa-delgado,Rosa Delgado,group:default/platform-team
+u-hamid-karimi,Hamid Karimi,group:default/platform-team
+u-chloe-martin,Chloe Martin,group:default/fulfilment-team
+u-femi-adeyemi,Femi Adeyemi,group:default/fulfilment-team
+u-yuki-tanaka,Yuki Tanaka,group:default/fulfilment-team
+u-ben-okafor,Ben Okafor,group:default/fulfilment-team
+u-nadia-petrova,Nadia Petrova,group:default/search-team
+u-luis-ortega,Luis Ortega,group:default/search-team
+u-grace-liu,Grace Liu,group:default/search-team
+u-oskar-nieminen,Oskar Nieminen,group:default/search-team
+u-elif-yilmaz,Elif Yilmaz,group:default/data-team
+u-arjun-mehta,Arjun Mehta,group:default/data-team
+u-sofia-rossi,Sofia Rossi,group:default/data-team
+u-callum-reid,Callum Reid,group:default/data-team
