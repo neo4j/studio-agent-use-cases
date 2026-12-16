@@ -1,0 +1,1120 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "data-usage-policy",
+  "version": "1",
+  "name": "Data Usage Policies",
+  "description": "Usage policies over data products and other content, built on the W3C ODRL Information Model 2.2: the permissions, prohibitions and duties each policy holds, the parties that issue and receive them, the assets they target, the conditions and refinements that narrow them, and the policy inheritance, asset collections and party collections through which a rule reaches a particular party and asset. Answers through which policy, inheritance, asset collection and party collection a party may perform an action on an asset; which assets carry both a permission and a prohibition for the same party and action, and how the policies' conflict strategies settle the collision; what a policy holds and inherits; the conditions, duties, remedies and consequences attached to a rule; and which policies inherit a policy and so change when it changes.",
+  "nodes": {
+    "Policy": {
+      "label": "Policy",
+      "description": "A named body of usage rules for data and content, issued by one party and, when it is an agreement, privacy policy or request, addressed to another. A policy can take over every rule of one or more parent policies through INHERITS_FROM, and it states which side wins when a permission and a prohibition collide. ODRL's Policy class; the ODRL subclass (set, offer, agreement and the others) is held in `kind` rather than as extra labels. Offers, requests and assertions grant nothing: an offer or a request describes terms nobody holds yet, and an assertion only records a party's claim.",
+      "aliases": [
+        "Usage policy"
+      ],
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#policy",
+      "properties": {
+        "policyId": {
+          "type": "STRING",
+          "description": "Unique identifier of the policy, stable for its lifetime; the ODRL uid, which ODRL expects to be an IRI but any stable identifier works. e.g. `POL-0094`.",
+          "key": true,
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-uid"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Title of the policy as its owners refer to it. Not an ODRL property: added so people can find a policy by name. e.g. `Customer data domain terms`.",
+          "must_exist": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "ODRL policy subclass, in lower case. set: a plain collection of rules, and ODRL's default. offer: terms an assigner puts forward for others to take up; it grants nothing by itself. agreement: terms granted by an assigner to a named assignee. ticket: terms granted to whoever holds the ticket, who is not named, so a ticket has no assignee. request: terms a party asks to be granted; it grants nothing. privacy: terms over an asset holding personal information about the assignee, with duties on the assigner for handling it. assertion: a party's own record of terms it says it holds; it grants nothing. The last four come from the ODRL Common Vocabulary; an ODRL profile can add further subclasses, and the list should be extended when it does. e.g. `agreement`.",
+          "must_exist": true,
+          "one_of": [
+            "set",
+            "offer",
+            "agreement",
+            "assertion",
+            "privacy",
+            "request",
+            "ticket"
+          ],
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#policy"
+        },
+        "conflict": {
+          "type": "STRING",
+          "description": "Conflict strategy: which rule wins when a permission and a prohibition of this policy cover the same action, asset and party. perm: the permission wins. prohibit: the prohibition wins. invalid: the policy is void wherever they collide. Left empty when the policy states none, which ODRL reads as invalid. A policy also carries the strategies of every policy it inherits from; when the strategies in force disagree, ODRL treats a collision as voiding the policy. e.g. `prohibit`.",
+          "one_of": [
+            "perm",
+            "prohibit",
+            "invalid"
+          ],
+          "aliases": [
+            "Conflict strategy"
+          ],
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-conflict"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    },
+    "Rule": {
+      "label": "Rule",
+      "description": "A single statement inside a policy: a permission (the action may be done), a prohibition (the action must not be done) or a duty (the action must be done). Permissions and prohibitions are about exactly one target asset; a duty may name one. A duty held directly by a policy is an obligation; a duty can also hang off another rule as a pre-condition, a remedy or a consequence, and is then held by no policy. ODRL's Permission, Prohibition and Duty classes, flattened into `kind`.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#rule",
+      "properties": {
+        "ruleId": {
+          "type": "STRING",
+          "description": "Unique identifier of the rule, stable for its lifetime; the ODRL uid. e.g. `RUL-0094`.",
+          "key": true,
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-uid"
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "ODRL rule subclass, in lower case: permission, prohibition or duty. The part a duty plays (obligation, pre-condition, remedy or consequence) follows from the relationship that reaches it, not from this value. e.g. `permission`.",
+          "must_exist": true,
+          "one_of": [
+            "permission",
+            "prohibition",
+            "duty"
+          ],
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#rule"
+        },
+        "action": {
+          "type": "STRING",
+          "description": "The act the rule allows, bars or requires, as the local name of an ODRL action term with its capitalisation kept, such as read, derive, aggregate, distribute, reproduce, sell, delete, inform, compensate or obtainConsent; a profile may add its own. Compared exactly: ODRL arranges actions in a hierarchy under use and transfer, and this ontology does not encode it, so a rule about use is not found by a search for read. e.g. `read`.",
+          "must_exist": true,
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-action"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "Asset": {
+      "label": "Asset",
+      "description": "Something rules are written about: a table, dataset, report, dashboard, feature set, model or API, or a collection of such things, such as a data product, a data domain, or a classification like personal data. An asset can sit in several collections through PART_OF, and a rule aimed at a collection reaches every asset inside it, at any depth. ODRL's Asset and AssetCollection classes, flattened into `kind`.",
+      "aliases": [
+        "Data asset"
+      ],
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#asset",
+      "properties": {
+        "assetId": {
+          "type": "STRING",
+          "description": "Unique identifier of the asset, stable for its lifetime; the ODRL uid. e.g. `AST-0271`.",
+          "key": true,
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-uid"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the asset as people know it. Not an ODRL property: added so people can find an asset by name. e.g. `Customer churn features`.",
+          "must_exist": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "Whether this is a single asset (asset) or a collection of assets (collection). Only a collection has members through PART_OF. e.g. `collection`.",
+          "must_exist": true,
+          "one_of": [
+            "asset",
+            "collection"
+          ],
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-AssetCollection"
+        },
+        "assetType": {
+          "type": "STRING",
+          "description": "The sort of asset or collection in the organisation's own catalogue terms, such as table, dataset, report, dashboard, feature set, model, API, data product, data domain, classification or catalogue. Not an ODRL property: added for data governance, and the list is open. e.g. `feature set`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "Party": {
+      "label": "Party",
+      "description": "A person, team, department, organisation, service account or other group that issues rules or is addressed by them. A party can sit in several collections through MEMBER_OF, and a rule addressed to a collection reaches every member, at any depth. ODRL's Party and PartyCollection classes, flattened into `kind`. Membership is taken from the organisation's own records; accounts, credentials and system entitlements are outside this ontology.",
+      "aliases": [
+        "Stakeholder"
+      ],
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#party",
+      "properties": {
+        "partyId": {
+          "type": "STRING",
+          "description": "Unique identifier of the party, stable for its lifetime; the ODRL uid. e.g. `PTY-0132`.",
+          "key": true,
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-uid"
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the party as people know it. Not an ODRL property: added so people can find a party by name. e.g. `Ines Moreau`.",
+          "must_exist": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "Whether this is a single party (party) or a collection of parties (collection). Only a collection has members through MEMBER_OF. e.g. `party`.",
+          "must_exist": true,
+          "one_of": [
+            "party",
+            "collection"
+          ],
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-PartyCollection"
+        },
+        "partyType": {
+          "type": "STRING",
+          "description": "The sort of party in the organisation's own terms, such as person, service account, partner organisation, team, department, organisation or segment. Not an ODRL property: added for data governance, and the list is open. e.g. `person`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -65,
+          "y": -115
+        }
+      }
+    },
+    "Constraint": {
+      "label": "Constraint",
+      "description": "A comparison that limits a rule: a left operand, an operator and a right operand, such as purpose eq marketing or dateTime lteq 2027-06-30. Reached through HAS_CONSTRAINT it is a condition on the whole rule, which applies only while every such condition holds; reached through HAS_REFINEMENT it narrows the rule's action, target or assignee. ODRL's Constraint class; ODRL's logical constraints, which combine constraints with and, or, xone or andSequence, are not modelled.",
+      "aliases": [
+        "Condition"
+      ],
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#constraint-class",
+      "properties": {
+        "constraintId": {
+          "type": "STRING",
+          "description": "Unique identifier of the constraint, stable for its lifetime; the ODRL uid. e.g. `CON-0001`.",
+          "key": true,
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-uid"
+        },
+        "leftOperand": {
+          "type": "STRING",
+          "description": "What is tested, as the local name of an ODRL left-operand term with its capitalisation kept, such as purpose, dateTime, spatial, payAmount, count, elapsedTime, delayPeriod, fileFormat or systemDevice; a profile may add its own. e.g. `purpose`.",
+          "must_exist": true,
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-leftOperand"
+        },
+        "operator": {
+          "type": "STRING",
+          "description": "How the left operand is compared with the right operand, as an ODRL operator term: eq, neq, gt, gteq, lt and lteq compare single values; isA, hasPart and isPartOf test class and part relations; isAllOf, isAnyOf and isNoneOf test sets. e.g. `eq`.",
+          "must_exist": true,
+          "one_of": [
+            "eq",
+            "neq",
+            "gt",
+            "gteq",
+            "lt",
+            "lteq",
+            "isA",
+            "hasPart",
+            "isPartOf",
+            "isAllOf",
+            "isAnyOf",
+            "isNoneOf"
+          ],
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-operator"
+        },
+        "rightOperand": {
+          "type": "STRING",
+          "description": "The value the left operand is compared with, held as text: an ISO 8601 date (YYYY-MM-DD) for dateTime, an ISO 8601 duration such as P30D for elapsedTime and delayPeriod, a decimal number for payAmount and count, and otherwise a term such as a purpose, region or file format. For the set operators, members are separated by semicolons. e.g. `marketing`.",
+          "must_exist": true,
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-rightOperand"
+        },
+        "unit": {
+          "type": "STRING",
+          "description": "Unit of the right operand when it is a quantity, such as an ISO 4217 currency code for payAmount. Empty when the value needs none. e.g. `EUR`.",
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-unit"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 130
+        }
+      }
+    }
+  },
+  "relationships": {
+    "policyInheritsFrom": {
+      "type": "INHERITS_FROM",
+      "description": "States that the from-policy inherits from the to-policy: it holds every rule of the parent, and of the parent's own parents, as if they were its own, and is bound by their conflict strategies too. The inherited rules are not copied in the graph; walk INHERITS_FROM to reach them. A policy may inherit from several parents and be inherited by many; inheritance must not loop.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-inheritFrom",
+      "from": {
+        "node": "Policy"
+      },
+      "to": {
+        "node": "Policy"
+      }
+    },
+    "policyHasRule": {
+      "type": "HAS_RULE",
+      "description": "Links a policy to a rule it holds directly: a permission, a prohibition, or a duty, which the policy's assignee must meet in any case (an obligation). A policy may hold many rules, or none of its own when it only inherits. Each rule is held by at most one policy; a duty that hangs off another rule as a pre-condition, remedy or consequence is held by none.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#policy",
+      "from": {
+        "node": "Policy"
+      },
+      "to": {
+        "node": "Rule",
+        "max_count": 1
+      }
+    },
+    "policyAssigner": {
+      "type": "ASSIGNER",
+      "description": "Links a policy to the party that issues its rules, usually the owner of the assets they cover. A policy has at most one assigner; a party may issue many policies, or none.",
+      "aliases": [
+        "Issuer"
+      ],
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-assigner",
+      "from": {
+        "node": "Policy",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Party"
+      }
+    },
+    "policyAssignee": {
+      "type": "ASSIGNEE",
+      "description": "Links a policy to the party it is granted to or requested by, such as the receiving party of an agreement or privacy policy, or the party making a request; a ticket has none. It applies to every rule the policy holds or inherits that names no assignee of its own; a rule's own ASSIGNEE takes precedence. This is ODRL's compact-policy shorthand. A policy usually has at most one; a party may be the assignee of many policies.",
+      "aliases": [
+        "Recipient"
+      ],
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#composition-compact",
+      "from": {
+        "node": "Policy"
+      },
+      "to": {
+        "node": "Party"
+      }
+    },
+    "ruleAssignee": {
+      "type": "ASSIGNEE",
+      "description": "Links a rule to the party it is addressed to: the party allowed to act, barred from acting or required to act. When that party is a collection, the rule reaches every member through MEMBER_OF. A rule has at most one assignee of its own; a rule without one takes the policy-level assignee of the policy that holds or inherits it. A party may be the assignee of many rules.",
+      "aliases": [
+        "Recipient"
+      ],
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-assignee",
+      "from": {
+        "node": "Rule",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Party"
+      }
+    },
+    "ruleTargets": {
+      "type": "TARGETS",
+      "description": "Links a rule to the asset it is about. Every permission and prohibition has exactly one target and a duty has at most one. When the target is a collection, the rule reaches every member asset through PART_OF. An asset may be the target of many rules, or none.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-target",
+      "from": {
+        "node": "Rule",
+        "max_count": 1
+      },
+      "to": {
+        "node": "Asset"
+      }
+    },
+    "ruleHasDuty": {
+      "type": "HAS_DUTY",
+      "description": "Links a permission to a duty that must be met before the permission may be used, such as attributing the source or paying a fee. A permission may have any number of duties; a duty normally serves one permission.",
+      "aliases": [
+        "Pre-condition"
+      ],
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-duty",
+      "from": {
+        "node": "Rule"
+      },
+      "to": {
+        "node": "Rule"
+      }
+    },
+    "ruleHasRemedy": {
+      "type": "HAS_REMEDY",
+      "description": "Links a prohibition to a duty that falls due if the prohibition is broken, such as deleting what was copied. A prohibition may have any number of remedies; a remedy normally serves one prohibition and never has a consequence of its own.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-remedy",
+      "from": {
+        "node": "Rule"
+      },
+      "to": {
+        "node": "Rule"
+      }
+    },
+    "dutyHasConsequence": {
+      "type": "HAS_CONSEQUENCE",
+      "description": "Links a duty to a further duty that falls due if the first is not met, such as paying a penalty. Only a pre-condition duty or an obligation has consequences; a remedy or a consequence never does, so a chain from a permission is at most two steps long. A duty may have any number of consequences.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-consequence",
+      "from": {
+        "node": "Rule"
+      },
+      "to": {
+        "node": "Rule"
+      }
+    },
+    "ruleHasConstraint": {
+      "type": "HAS_CONSTRAINT",
+      "description": "Links a rule to a condition on the whole rule, such as a purpose or an end date; the rule applies only while all of its conditions hold. A rule may have any number of conditions; a constraint normally belongs to one rule.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-constraint",
+      "from": {
+        "node": "Rule"
+      },
+      "to": {
+        "node": "Constraint"
+      }
+    },
+    "ruleHasRefinement": {
+      "type": "HAS_REFINEMENT",
+      "description": "Links a rule to a constraint that narrows one part of it rather than the rule as a whole: its action (compensate by paying a set amount), its target collection (only the members in a given file format) or its assignee collection (only the members in a given region). appliesTo says which part. A rule may have any number of refinements; a constraint normally belongs to one rule.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-vocab-20180215/#term-refinement",
+      "from": {
+        "node": "Rule"
+      },
+      "to": {
+        "node": "Constraint"
+      },
+      "properties": {
+        "appliesTo": {
+          "type": "STRING",
+          "description": "Which part of the rule the refinement narrows: action, target (the target collection) or assignee (the assignee collection). Set on every HAS_REFINEMENT relationship. e.g. `action`.",
+          "must_exist": true,
+          "one_of": [
+            "action",
+            "target",
+            "assignee"
+          ],
+          "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#constraint"
+        }
+      }
+    },
+    "assetPartOf": {
+      "type": "PART_OF",
+      "description": "States that the from-asset is a member of the to-collection: a table in a data product, a data product in a data domain, or a dataset in a classification such as personal data. An asset may sit in several collections and a collection may have many members. Membership carries through: a rule on a collection reaches the members of its members. A collection must not contain itself.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#asset-partof",
+      "from": {
+        "node": "Asset"
+      },
+      "to": {
+        "node": "Asset"
+      }
+    },
+    "partyMemberOf": {
+      "type": "MEMBER_OF",
+      "description": "States that the from-party is a member of the to-collection: a person in a team, a team in a department, or a person in a segment such as contractors. A party may sit in several collections and a collection may have many members. Membership carries through: a rule addressed to a collection reaches the members of its members. A collection must not contain itself.",
+      "reference": "https://www.w3.org/TR/2018/REC-odrl-model-20180215/#party-partof",
+      "from": {
+        "node": "Party"
+      },
+      "to": {
+        "node": "Party"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "parties.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "partyId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "partyType",
+            "type": "string"
+          }
+        ]
+      },
+      "party_membership.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "partyId",
+            "type": "string"
+          },
+          {
+            "name": "collectionId",
+            "type": "string"
+          }
+        ]
+      },
+      "assets.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "assetId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "assetType",
+            "type": "string"
+          }
+        ]
+      },
+      "asset_membership.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "assetId",
+            "type": "string"
+          },
+          {
+            "name": "collectionId",
+            "type": "string"
+          }
+        ]
+      },
+      "policies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "policyId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "conflict",
+            "type": "string"
+          }
+        ]
+      },
+      "policy_inheritance.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "policyId",
+            "type": "string"
+          },
+          {
+            "name": "parentPolicyId",
+            "type": "string"
+          }
+        ]
+      },
+      "policy_assigners.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "policyId",
+            "type": "string"
+          },
+          {
+            "name": "partyId",
+            "type": "string"
+          }
+        ]
+      },
+      "policy_assignees.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "policyId",
+            "type": "string"
+          },
+          {
+            "name": "partyId",
+            "type": "string"
+          }
+        ]
+      },
+      "rules.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "action",
+            "type": "string"
+          }
+        ]
+      },
+      "policy_rules.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "policyId",
+            "type": "string"
+          },
+          {
+            "name": "ruleId",
+            "type": "string"
+          }
+        ]
+      },
+      "rule_targets.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "assetId",
+            "type": "string"
+          }
+        ]
+      },
+      "rule_assignees.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "partyId",
+            "type": "string"
+          }
+        ]
+      },
+      "rule_duties.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "dutyId",
+            "type": "string"
+          }
+        ]
+      },
+      "rule_remedies.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "remedyId",
+            "type": "string"
+          }
+        ]
+      },
+      "duty_consequences.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "dutyId",
+            "type": "string"
+          },
+          {
+            "name": "consequenceId",
+            "type": "string"
+          }
+        ]
+      },
+      "constraints.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "constraintId",
+            "type": "string"
+          },
+          {
+            "name": "leftOperand",
+            "type": "string"
+          },
+          {
+            "name": "operator",
+            "type": "string"
+          },
+          {
+            "name": "rightOperand",
+            "type": "string"
+          },
+          {
+            "name": "unit",
+            "type": "string"
+          }
+        ]
+      },
+      "rule_constraints.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "constraintId",
+            "type": "string"
+          }
+        ]
+      },
+      "rule_refinements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "ruleId",
+            "type": "string"
+          },
+          {
+            "name": "constraintId",
+            "type": "string"
+          },
+          {
+            "name": "appliesTo",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Policy",
+          "table": "policies.csv",
+          "mode": "MERGE",
+          "key": [
+            "policyId"
+          ],
+          "properties": {
+            "policyId": {
+              "column": "policyId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "conflict": {
+              "column": "conflict"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Rule",
+          "table": "rules.csv",
+          "mode": "MERGE",
+          "key": [
+            "ruleId"
+          ],
+          "properties": {
+            "ruleId": {
+              "column": "ruleId"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "action": {
+              "column": "action"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Asset",
+          "table": "assets.csv",
+          "mode": "MERGE",
+          "key": [
+            "assetId"
+          ],
+          "properties": {
+            "assetId": {
+              "column": "assetId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "assetType": {
+              "column": "assetType"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Party",
+          "table": "parties.csv",
+          "mode": "MERGE",
+          "key": [
+            "partyId"
+          ],
+          "properties": {
+            "partyId": {
+              "column": "partyId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "partyType": {
+              "column": "partyType"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Constraint",
+          "table": "constraints.csv",
+          "mode": "MERGE",
+          "key": [
+            "constraintId"
+          ],
+          "properties": {
+            "constraintId": {
+              "column": "constraintId"
+            },
+            "leftOperand": {
+              "column": "leftOperand"
+            },
+            "operator": {
+              "column": "operator"
+            },
+            "rightOperand": {
+              "column": "rightOperand"
+            },
+            "unit": {
+              "column": "unit"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "policyInheritsFrom",
+          "table": "policy_inheritance.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Policy",
+            "properties": {
+              "policyId": {
+                "column": "policyId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Policy",
+            "properties": {
+              "policyId": {
+                "column": "parentPolicyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "policyHasRule",
+          "table": "policy_rules.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Policy",
+            "properties": {
+              "policyId": {
+                "column": "policyId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "ruleId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "policyAssigner",
+          "table": "policy_assigners.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Policy",
+            "properties": {
+              "policyId": {
+                "column": "policyId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Party",
+            "properties": {
+              "partyId": {
+                "column": "partyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "policyAssignee",
+          "table": "policy_assignees.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Policy",
+            "properties": {
+              "policyId": {
+                "column": "policyId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Party",
+            "properties": {
+              "partyId": {
+                "column": "partyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ruleAssignee",
+          "table": "rule_assignees.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "ruleId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Party",
+            "properties": {
+              "partyId": {
+                "column": "partyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ruleTargets",
+          "table": "rule_targets.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "ruleId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Asset",
+            "properties": {
+              "assetId": {
+                "column": "assetId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ruleHasDuty",
+          "table": "rule_duties.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "ruleId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "dutyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ruleHasRemedy",
+          "table": "rule_remedies.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "ruleId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "remedyId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "dutyHasConsequence",
+          "table": "duty_consequences.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "dutyId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "consequenceId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ruleHasConstraint",
+          "table": "rule_constraints.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "ruleId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Constraint",
+            "properties": {
+              "constraintId": {
+                "column": "constraintId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "ruleHasRefinement",
+          "table": "rule_refinements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Rule",
+            "properties": {
+              "ruleId": {
+                "column": "ruleId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Constraint",
+            "properties": {
+              "constraintId": {
+                "column": "constraintId"
+              }
+            }
+          },
+          "properties": {
+            "appliesTo": {
+              "column": "appliesTo"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "assetPartOf",
+          "table": "asset_membership.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Asset",
+            "properties": {
+              "assetId": {
+                "column": "assetId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Asset",
+            "properties": {
+              "assetId": {
+                "column": "collectionId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "partyMemberOf",
+          "table": "party_membership.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Party",
+            "properties": {
+              "partyId": {
+                "column": "partyId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Party",
+            "properties": {
+              "partyId": {
+                "column": "collectionId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

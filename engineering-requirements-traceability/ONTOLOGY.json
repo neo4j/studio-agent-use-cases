@@ -1,0 +1,856 @@
+{
+  "schema": "https://neo4j.com/docs/ontology-graph-spec/1.0.0/schema.json",
+  "id": "engineering-requirements-traceability",
+  "version": "1",
+  "name": "Engineering Traceability: Requirements to Test and Change",
+  "description": "Reference ontology for the engineering digital thread of a product: stakeholder requirements and the system, subsystem and component requirements derived from them, the design elements that satisfy requirements and the parts that realise those designs, the test cases that validate requirements and the results of running them, and the change requests that affect requirements or are raised against test results. Requirements, test cases, test results and change requests, and the links between them, follow the OSLC Requirements Management 2.1, Quality Management 2.1 and Change Management 3.0 vocabularies; design elements, parts and the link between them are added for the engineering side of the thread. It answers what a requirement change reaches, which requirements have no passing test below them, which stakeholder needs a failed test puts at risk, and which design elements trace to no requirement.",
+  "nodes": {
+    "Requirement": {
+      "label": "Requirement",
+      "description": "A statement of need the product must meet, at any level of the requirements hierarchy: a stakeholder requirement recording a customer, user or regulatory need, or a system, subsystem or component requirement derived from a higher one. Derived requirements chain through DERIVES_FROM up to the stakeholder requirements they serve; design elements satisfy requirements, test cases validate them and change requests affect them.",
+      "reference": "http://open-services.net/ns/rm#Requirement",
+      "properties": {
+        "requirementId": {
+          "type": "STRING",
+          "description": "Identifier of the requirement as engineers see it in the requirements management tool: unique across the requirement set and unchanged when the requirement's text is revised. e.g. `CMP-0009`.",
+          "key": true,
+          "reference": "http://open-services.net/ns/core#shortId"
+        },
+        "title": {
+          "type": "STRING",
+          "description": "Short name of the requirement, as listed in the requirements management tool. e.g. `Drive shaft mass budget`.",
+          "must_exist": true
+        },
+        "description": {
+          "type": "STRING",
+          "description": "The requirement statement itself, normally a single shall sentence carrying the measurable criterion that verification has to show is met. e.g. `The brake fluid reservoir shall withstand the vehicle vibration profile for 283 hours without degradation.`."
+        },
+        "level": {
+          "type": "STRING",
+          "description": "Level of the requirements hierarchy the requirement sits at: stakeholder (a customer, user or regulatory need, the top of a derivation chain), system (the product as a whole), subsystem (one subsystem) or component (a single component). A requirement normally derives from requirements one level above it. e.g. `component`.",
+          "must_exist": true,
+          "one_of": [
+            "stakeholder",
+            "system",
+            "subsystem",
+            "component"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    },
+    "DesignElement": {
+      "label": "DesignElement",
+      "description": "An element of the product's design or architecture, such as a mechanical assembly, an electronic circuit or a software component, that is intended to satisfy one or more requirements and is realised by parts. It is where a requirement meets the engineering that answers it, before and alongside the parts that build it.",
+      "aliases": [
+        "Model element",
+        "Architecture element",
+        "Design"
+      ],
+      "properties": {
+        "designElementId": {
+          "type": "STRING",
+          "description": "Identifier of the design element in the design or modelling tool, unique and stable across revisions of the design. e.g. `DE-0008`.",
+          "key": true
+        },
+        "name": {
+          "type": "STRING",
+          "description": "Name of the design element as engineers know it. e.g. `On-board charger module circuit design, long-wheelbase variant`.",
+          "must_exist": true
+        },
+        "discipline": {
+          "type": "STRING",
+          "description": "Engineering discipline that owns the design element, as a lower-case discipline name such as mechanical, electrical or software. e.g. `electrical`."
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 0
+        }
+      }
+    },
+    "Part": {
+      "label": "Part",
+      "description": "A procured or manufactured component, identified by its part number in the engineering catalog and not decomposed further in this reference ontology. Parts realise design elements; one part may realise several design elements, so a change to a part reaches every requirement those design elements satisfy.",
+      "aliases": [
+        "Component",
+        "Item"
+      ],
+      "properties": {
+        "partId": {
+          "type": "STRING",
+          "description": "Unique identifier for the part in the engineering catalog, its part number. Expected to be stable across revisions. e.g. `PN-105014`.",
+          "key": true
+        },
+        "description": {
+          "type": "STRING",
+          "description": "Human-readable name or specification of the part, as an engineer would recognise it on a drawing or in a catalog. e.g. `Brake disc bracket, long-wheelbase variant`.",
+          "must_exist": true
+        },
+        "cost": {
+          "type": "FLOAT",
+          "description": "Purchase cost of one unit of the part, in the catalog's base currency. Per unit, not per design element. Zero for a software part, which has no unit cost. e.g. `39.20`.",
+          "must_exist": true
+        },
+        "weight": {
+          "type": "FLOAT",
+          "description": "Mass of one unit of the part in kilograms. Per unit, not per design element. Zero for a software part. e.g. `0.686`.",
+          "must_exist": true
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 130,
+          "y": 130
+        }
+      }
+    },
+    "TestCase": {
+      "label": "TestCase",
+      "description": "A defined verification activity (a test, an analysis, an inspection or a demonstration) that shows whether the requirements it validates are met. Each execution of it is recorded as a TestResult; a test case that has never been run has none.",
+      "reference": "http://open-services.net/ns/qm#TestCase",
+      "aliases": [
+        "Verification case",
+        "Test procedure"
+      ],
+      "properties": {
+        "testCaseId": {
+          "type": "STRING",
+          "description": "Identifier of the test case as engineers see it in the test or quality management tool, unique and stable. e.g. `TC-0008`.",
+          "key": true,
+          "reference": "http://open-services.net/ns/core#shortId"
+        },
+        "title": {
+          "type": "STRING",
+          "description": "Short name of the test case. e.g. `Front suspension functional performance rig test`.",
+          "must_exist": true
+        },
+        "method": {
+          "type": "STRING",
+          "description": "Verification method the test case uses: test (measured on the product, a rig or a bench), analysis (calculation or simulation), inspection (examination against drawings or standards) or demonstration (operating the product to show the function works). e.g. `test`.",
+          "one_of": [
+            "test",
+            "analysis",
+            "inspection",
+            "demonstration"
+          ]
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": 0,
+          "y": 130
+        }
+      }
+    },
+    "TestResult": {
+      "label": "TestResult",
+      "description": "The outcome of one execution of a test case at a point in time. A test case collects a result each time it is run; its latest result, the one with the greatest executedAt, says whether the test passes now. Change requests raised against a result, typically defects from a failure, link to it through AFFECTED_BY.",
+      "reference": "http://open-services.net/ns/qm#TestResult",
+      "aliases": [
+        "Execution result",
+        "Test run"
+      ],
+      "properties": {
+        "testResultId": {
+          "type": "STRING",
+          "description": "Identifier of the test result in the test or quality management tool, unique and stable. e.g. `TR-00008`.",
+          "key": true,
+          "reference": "http://open-services.net/ns/core#shortId"
+        },
+        "status": {
+          "type": "STRING",
+          "description": "Verdict of the execution, as a lower-case verdict: passed (the acceptance criteria were met), failed (they were not), blocked (the execution could not go ahead), inconclusive (it ran but the outcome could not be judged) or error (the set-up or tooling failed). Only passed counts as evidence that a requirement is met. e.g. `blocked`.",
+          "must_exist": true,
+          "one_of": [
+            "passed",
+            "failed",
+            "blocked",
+            "inconclusive",
+            "error"
+          ],
+          "reference": "http://open-services.net/ns/qm#status"
+        },
+        "executedAt": {
+          "type": "ZONED DATETIME",
+          "description": "When the execution finished, as an ISO 8601 instant in UTC. A test case's latest result is the one with the greatest executedAt. e.g. `2026-01-07T09:11:00Z`.",
+          "must_exist": true
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 130
+        }
+      }
+    },
+    "ChangeRequest": {
+      "label": "ChangeRequest",
+      "description": "A request to change the product or its requirements, or a report of a problem to fix: an engineering change, a defect raised against a failed test result, or a task. It affects requirements through AFFECTS, and test results point to it through AFFECTED_BY. A change request is open until its state is closed or verified.",
+      "reference": "http://open-services.net/ns/cm#ChangeRequest",
+      "aliases": [
+        "Engineering change request",
+        "ECR",
+        "Issue"
+      ],
+      "properties": {
+        "changeRequestId": {
+          "type": "STRING",
+          "description": "Identifier of the change request as engineers see it in the change management tool, unique and stable. e.g. `CR-0008`.",
+          "key": true,
+          "reference": "http://open-services.net/ns/core#shortId"
+        },
+        "title": {
+          "type": "STRING",
+          "description": "Short summary of the change or problem. e.g. `Change to Charge port actuator ingress protection: supplier change`.",
+          "must_exist": true
+        },
+        "kind": {
+          "type": "STRING",
+          "description": "Kind of change request, named as the change management vocabulary names its specialisations: Defect (a product defect), Enhancement (new or changed function), Task (a trackable piece of work), ReviewTask (a change to make and then review) or ChangeNotice (notice that a change has been assigned). Empty for a change request of no particular kind. e.g. `Enhancement`.",
+          "one_of": [
+            "Defect",
+            "Enhancement",
+            "Task",
+            "ReviewTask",
+            "ChangeNotice"
+          ]
+        },
+        "state": {
+          "type": "STRING",
+          "description": "Where the change request is in its lifecycle, using the change management vocabulary's state values: approved, reviewed, inprogress (work is under way), fixed, verified (the fix has been confirmed) or closed (no further work intended). Empty for a change request that has been submitted but not yet triaged. Open means any state other than closed or verified, including empty. e.g. `approved`.",
+          "one_of": [
+            "approved",
+            "reviewed",
+            "inprogress",
+            "fixed",
+            "verified",
+            "closed"
+          ],
+          "reference": "http://open-services.net/ns/cm#state"
+        },
+        "priority": {
+          "type": "STRING",
+          "description": "Relative importance of the change request, using the change management vocabulary's priority values: High, Medium, Low, or PriorityUnassigned when the priority has deliberately been left unset. e.g. `Medium`.",
+          "one_of": [
+            "High",
+            "Medium",
+            "Low",
+            "PriorityUnassigned"
+          ],
+          "reference": "http://open-services.net/ns/cm#priority"
+        }
+      },
+      "extensions": {
+        "display": {
+          "x": -130,
+          "y": 0
+        }
+      }
+    }
+  },
+  "relationships": {
+    "derivesFrom": {
+      "type": "DERIVES_FROM",
+      "description": "Links a derived requirement to a higher-level requirement it was derived from: the derived requirement decomposes or refines the parent, so meeting it contributes to meeting the parent. Followed forwards, the chain climbs to the stakeholder requirements; followed backwards, it fans out to everything a requirement flows down to. A requirement may derive from several parents and may have many derived requirements; a stakeholder requirement derives from none. The chain is expected to be acyclic. Tools that record a system requirement as satisfying a stakeholder requirement express the same flow-down.",
+      "reference": "http://open-services.net/ns/rm#decomposes",
+      "aliases": [
+        "Decomposes",
+        "Refines",
+        "Flows down from"
+      ],
+      "from": {
+        "node": "Requirement"
+      },
+      "to": {
+        "node": "Requirement"
+      }
+    },
+    "satisfies": {
+      "type": "SATISFIES",
+      "description": "States that the design element is intended to meet the requirement. A design element may satisfy several requirements; one that satisfies none has no requirement behind it. A requirement may be satisfied by many design elements, or by none, as a stakeholder requirement usually is, being met through the requirements derived from it.",
+      "reference": "http://open-services.net/ns/rm#satisfies",
+      "aliases": [
+        "Implements"
+      ],
+      "from": {
+        "node": "DesignElement"
+      },
+      "to": {
+        "node": "Requirement"
+      }
+    },
+    "realisedBy": {
+      "type": "REALISED_BY",
+      "description": "Links a design element to a part that realises it, physically or as released software. A design element may be realised by several parts, or by none yet; a part may realise several design elements.",
+      "from": {
+        "node": "DesignElement"
+      },
+      "to": {
+        "node": "Part"
+      }
+    },
+    "validates": {
+      "type": "VALIDATES",
+      "description": "States that the test case provides evidence for the requirement: a passed latest result counts toward the requirement being verified. A test case may validate several requirements; a requirement may be validated by many test cases, or by none.",
+      "reference": "http://open-services.net/ns/qm#validatesRequirement",
+      "aliases": [
+        "Verifies",
+        "Tests"
+      ],
+      "from": {
+        "node": "TestCase"
+      },
+      "to": {
+        "node": "Requirement"
+      }
+    },
+    "reportsOn": {
+      "type": "REPORTS_ON",
+      "description": "Links a test result to the test case whose execution it records. Every test result reports on exactly one test case; a test case may have many results, or none if it has never been run.",
+      "reference": "http://open-services.net/ns/qm#reportsOnTestCase",
+      "from": {
+        "node": "TestResult",
+        "count": 1
+      },
+      "to": {
+        "node": "TestCase"
+      }
+    },
+    "affects": {
+      "type": "AFFECTS",
+      "description": "States that the change request proposes to change, or otherwise affects, the requirement, so the change reaches everything derived from, satisfying or validating it. A change request may affect several requirements, or none when it is raised against a test result instead; a requirement may be affected by many change requests, or by none.",
+      "reference": "http://open-services.net/ns/cm#affectsRequirement",
+      "aliases": [
+        "Impacts"
+      ],
+      "from": {
+        "node": "ChangeRequest"
+      },
+      "to": {
+        "node": "Requirement"
+      }
+    },
+    "affectedBy": {
+      "type": "AFFECTED_BY",
+      "description": "Links a test result to a change request raised against it, typically a defect reported from a failed execution. A test result may carry several change requests, or none; a change request may be linked from several results, such as repeated failures of the same test case.",
+      "reference": "http://open-services.net/ns/qm#affectedByChangeRequest",
+      "aliases": [
+        "Linked defect"
+      ],
+      "from": {
+        "node": "TestResult"
+      },
+      "to": {
+        "node": "ChangeRequest"
+      }
+    }
+  },
+  "extensions": {
+    "data_source_tables": {
+      "change_request_requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "changeRequestId",
+            "type": "string"
+          },
+          {
+            "name": "requirementId",
+            "type": "string"
+          }
+        ]
+      },
+      "change_requests.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "changeRequestId",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "kind",
+            "type": "string"
+          },
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "priority",
+            "type": "string"
+          }
+        ]
+      },
+      "design_element_parts.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "designElementId",
+            "type": "string"
+          },
+          {
+            "name": "partId",
+            "type": "string"
+          }
+        ]
+      },
+      "design_element_requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "designElementId",
+            "type": "string"
+          },
+          {
+            "name": "requirementId",
+            "type": "string"
+          }
+        ]
+      },
+      "design_elements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "designElementId",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "discipline",
+            "type": "string"
+          }
+        ]
+      },
+      "parts.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "partId",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "cost",
+            "type": "string"
+          },
+          {
+            "name": "weight",
+            "type": "string"
+          }
+        ]
+      },
+      "requirement_derivations.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "requirementId",
+            "type": "string"
+          },
+          {
+            "name": "parentRequirementId",
+            "type": "string"
+          }
+        ]
+      },
+      "requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "requirementId",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          },
+          {
+            "name": "level",
+            "type": "string"
+          }
+        ]
+      },
+      "test_case_requirements.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "testCaseId",
+            "type": "string"
+          },
+          {
+            "name": "requirementId",
+            "type": "string"
+          }
+        ]
+      },
+      "test_cases.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "testCaseId",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "method",
+            "type": "string"
+          }
+        ]
+      },
+      "test_result_change_requests.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "testResultId",
+            "type": "string"
+          },
+          {
+            "name": "changeRequestId",
+            "type": "string"
+          }
+        ]
+      },
+      "test_results.csv": {
+        "source": "local",
+        "columns": [
+          {
+            "name": "testResultId",
+            "type": "string"
+          },
+          {
+            "name": "testCaseId",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "executedAt",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    "data_source_mappings": {
+      "mapping0": [
+        {
+          "type": "NODE",
+          "node": "Requirement",
+          "table": "requirements.csv",
+          "mode": "MERGE",
+          "key": [
+            "requirementId"
+          ],
+          "properties": {
+            "requirementId": {
+              "column": "requirementId"
+            },
+            "title": {
+              "column": "title"
+            },
+            "description": {
+              "column": "description"
+            },
+            "level": {
+              "column": "level"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "DesignElement",
+          "table": "design_elements.csv",
+          "mode": "MERGE",
+          "key": [
+            "designElementId"
+          ],
+          "properties": {
+            "designElementId": {
+              "column": "designElementId"
+            },
+            "name": {
+              "column": "name"
+            },
+            "discipline": {
+              "column": "discipline"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "Part",
+          "table": "parts.csv",
+          "mode": "MERGE",
+          "key": [
+            "partId"
+          ],
+          "properties": {
+            "partId": {
+              "column": "partId"
+            },
+            "description": {
+              "column": "description"
+            },
+            "cost": {
+              "column": "cost"
+            },
+            "weight": {
+              "column": "weight"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "TestCase",
+          "table": "test_cases.csv",
+          "mode": "MERGE",
+          "key": [
+            "testCaseId"
+          ],
+          "properties": {
+            "testCaseId": {
+              "column": "testCaseId"
+            },
+            "title": {
+              "column": "title"
+            },
+            "method": {
+              "column": "method"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "TestResult",
+          "table": "test_results.csv",
+          "mode": "MERGE",
+          "key": [
+            "testResultId"
+          ],
+          "properties": {
+            "testResultId": {
+              "column": "testResultId"
+            },
+            "status": {
+              "column": "status"
+            },
+            "executedAt": {
+              "column": "executedAt"
+            }
+          }
+        },
+        {
+          "type": "NODE",
+          "node": "ChangeRequest",
+          "table": "change_requests.csv",
+          "mode": "MERGE",
+          "key": [
+            "changeRequestId"
+          ],
+          "properties": {
+            "changeRequestId": {
+              "column": "changeRequestId"
+            },
+            "title": {
+              "column": "title"
+            },
+            "kind": {
+              "column": "kind"
+            },
+            "state": {
+              "column": "state"
+            },
+            "priority": {
+              "column": "priority"
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "derivesFrom",
+          "table": "requirement_derivations.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "Requirement",
+            "properties": {
+              "requirementId": {
+                "column": "requirementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Requirement",
+            "properties": {
+              "requirementId": {
+                "column": "parentRequirementId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "satisfies",
+          "table": "design_element_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "DesignElement",
+            "properties": {
+              "designElementId": {
+                "column": "designElementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Requirement",
+            "properties": {
+              "requirementId": {
+                "column": "requirementId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "realisedBy",
+          "table": "design_element_parts.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "DesignElement",
+            "properties": {
+              "designElementId": {
+                "column": "designElementId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Part",
+            "properties": {
+              "partId": {
+                "column": "partId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "validates",
+          "table": "test_case_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "TestCase",
+            "properties": {
+              "testCaseId": {
+                "column": "testCaseId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Requirement",
+            "properties": {
+              "requirementId": {
+                "column": "requirementId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "reportsOn",
+          "table": "test_results.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "TestResult",
+            "properties": {
+              "testResultId": {
+                "column": "testResultId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "TestCase",
+            "properties": {
+              "testCaseId": {
+                "column": "testCaseId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "affects",
+          "table": "change_request_requirements.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "ChangeRequest",
+            "properties": {
+              "changeRequestId": {
+                "column": "changeRequestId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "Requirement",
+            "properties": {
+              "requirementId": {
+                "column": "requirementId"
+              }
+            }
+          }
+        },
+        {
+          "type": "RELATIONSHIP",
+          "relationship": "affectedBy",
+          "table": "test_result_change_requests.csv",
+          "mode": "MERGE",
+          "key": [],
+          "from_node": {
+            "label": "TestResult",
+            "properties": {
+              "testResultId": {
+                "column": "testResultId"
+              }
+            }
+          },
+          "to_node": {
+            "label": "ChangeRequest",
+            "properties": {
+              "changeRequestId": {
+                "column": "changeRequestId"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

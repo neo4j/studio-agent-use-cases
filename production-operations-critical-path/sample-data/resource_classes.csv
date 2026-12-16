@@ -1,0 +1,43 @@
+resourceClassId,description,kind
+EC-DISP,Dispensing station for weighing major raw materials,EquipmentClass
+EC-DISP-MIN,Booth for weighing minor ingredients,EquipmentClass
+EC-DISP-CONT,Contained dispensing booth for allergen-containing ingredients,EquipmentClass
+EC-PBLEND,Powder blender,EquipmentClass
+EC-JV1000,"Jacketed vessel, 1000 L",EquipmentClass
+EC-JV500,"Jacketed vessel, 500 L",EquipmentClass
+EC-HSM,High-shear mixer for emulsions,EquipmentClass
+EC-MIX-2000,"Mixer, 2000 L working volume",EquipmentClass
+EC-MIX-5000,"Mixer, 5000 L working volume",EquipmentClass
+EC-MIXER,"Mixer of any size, for maintenance work",EquipmentClass
+EC-HOMOG,Homogeniser,EquipmentClass
+EC-PHE,Plate heat exchanger,EquipmentClass
+EC-PAST,Pasteuriser,EquipmentClass
+EC-DEAER,De-aerator,EquipmentClass
+EC-FILTER,Bag filter housing,EquipmentClass
+EC-MILL,Bead mill for pigment paste,EquipmentClass
+EC-STOR,"Bulk storage tank, 10000 L",EquipmentClass
+EC-PUMP,Transfer pump skid,EquipmentClass
+EC-CIP,Clean-in-place skid,EquipmentClass
+EC-LAB,Laboratory analyser,EquipmentClass
+EC-STAB,Stability chamber,EquipmentClass
+EC-MICRO,Microbiology incubator,EquipmentClass
+EC-BLINE,"Bottle filling line (fill, cap and label)",EquipmentClass
+EC-TLINE,"Tube filling line (fill, seal and code)",EquipmentClass
+EC-JLINE,"Jar filling line (fill, lid and label)",EquipmentClass
+EC-PLINE,Pouch filling line (fill and seal),EquipmentClass
+EC-DFILL,Drum filling station,EquipmentClass
+EC-CASE,Case packer,EquipmentClass
+EC-PALLET,Palletiser and stretch wrapper,EquipmentClass
+EC-SLEEVE,Shrink sleever,EquipmentClass
+EC-BUNDLE,Multipack bundler,EquipmentClass
+EC-FORK,Forklift truck,EquipmentClass
+EC-PILOT,Pilot-scale mixer for development batches,EquipmentClass
+PC-DISP,Dispensing operator,PersonnelClass
+PC-ALLERGEN,Dispensing operator certified to handle allergen-containing ingredients,PersonnelClass
+PC-PROC,Process operator,PersonnelClass
+PC-FILL,Packaging line operator,PersonnelClass
+PC-CIP,Sanitation technician,PersonnelClass
+PC-QC,Quality control analyst,PersonnelClass
+PC-QA,Quality assurance release officer,PersonnelClass
+PC-MAINT,Maintenance technician,PersonnelClass
+PC-WH,Warehouse operator,PersonnelClass
