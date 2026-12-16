@@ -1,0 +1,601 @@
+designElementId,name,discipline
+DE-0001,"Defrost system design, right-hand-drive variant",mechanical
+DE-0002,"Battery chiller layout, high-payload variant",mechanical
+DE-0003,Electric power steering layout,mechanical
+DE-0004,"Cabin temperature sensor electronics, high-payload variant",electrical
+DE-0005,Motor coolant pump electronics,electrical
+DE-0006,"Hydraulic modulator design, long-wheelbase variant",mechanical
+DE-0007,"Front suspension design, right-hand-drive variant",mechanical
+DE-0008,"On-board charger module circuit design, long-wheelbase variant",electrical
+DE-0009,"Side sliding door design, long-wheelbase variant",mechanical
+DE-0010,"Motor stator circuit design, long-wheelbase variant",electrical
+DE-0011,"HVAC module electronics, high-payload variant",electrical
+DE-0012,"Central locking layout, high-payload variant",mechanical
+DE-0013,Wheel speed sensor circuit design,electrical
+DE-0014,"Hydraulic modulator design, high-payload variant",mechanical
+DE-0015,Ride height sensor electronics,electrical
+DE-0016,"HVAC module circuit design, long-wheelbase variant",electrical
+DE-0017,Expansion valve assembly,mechanical
+DE-0018,Anti-roll bar assembly,mechanical
+DE-0019,DC fast-charge interface circuit design,electrical
+DE-0020,"Brake pedal module electronics, cold-climate variant",electrical
+DE-0021,"Charge port design, long-wheelbase variant",mechanical
+DE-0022,"Front camera electronics, chassis-cab variant",electrical
+DE-0023,"Parking assistance design, chassis-cab variant",mechanical
+DE-0024,"Air distribution flap layout, high-payload variant",mechanical
+DE-0025,"Battery chiller layout, cold-climate variant",mechanical
+DE-0026,"Ride height sensor electronics, long-wheelbase variant",electrical
+DE-0027,Door check strap layout,mechanical
+DE-0028,"Leaf spring layout, long-wheelbase variant",mechanical
+DE-0029,"Inverter layout, right-hand-drive variant",mechanical
+DE-0030,"Central locking layout, chassis-cab variant",mechanical
+DE-0031,"PTC heater circuit design, right-hand-drive variant",electrical
+DE-0032,Electric power steering assembly,mechanical
+DE-0033,"Rotor position sensor circuit design, long-wheelbase variant",electrical
+DE-0034,"Heat pump circuit design, right-hand-drive variant",electrical
+DE-0035,"Drive motor electronics, high-payload variant",electrical
+DE-0036,"DC fast-charge interface circuit design, long-wheelbase variant",electrical
+DE-0037,Lamp control module software,software
+DE-0038,Steering column assembly,mechanical
+DE-0039,"Blower motor circuit design, right-hand-drive variant",electrical
+DE-0040,"On-board charger circuit design, cold-climate variant",electrical
+DE-0041,"Air distribution flap assembly, right-hand-drive variant",mechanical
+DE-0042,Charge port lid layout,mechanical
+DE-0043,Rear suspension layout,mechanical
+DE-0044,"Charge port actuator electronics, long-wheelbase variant",electrical
+DE-0045,"Cabin temperature sensor circuit design, cold-climate variant",electrical
+DE-0046,"Rear suspension layout, high-payload variant",mechanical
+DE-0047,"Ride height control assembly, long-wheelbase variant",mechanical
+DE-0048,Interior and cargo lighting assembly,mechanical
+DE-0049,"High-voltage disconnect layout, long-wheelbase variant",mechanical
+DE-0050,"Rear lamps circuit design, long-wheelbase variant",electrical
+DE-0051,"Inverter power module electronics, cold-climate variant",electrical
+DE-0052,"Battery chiller assembly, right-hand-drive variant",mechanical
+DE-0053,Central locking design,mechanical
+DE-0054,Radar sensing electronics,electrical
+DE-0055,"Headlamps electronics, long-wheelbase variant",electrical
+DE-0056,"Defrost system assembly, right-hand-drive variant",mechanical
+DE-0057,"Air distribution flap assembly, chassis-cab variant",mechanical
+DE-0058,"Charge port assembly, long-wheelbase variant",mechanical
+DE-0059,"On-board charger electronics, cold-climate variant",electrical
+DE-0060,Drive shaft assembly,mechanical
+DE-0061,"Brake caliper layout, long-wheelbase variant",mechanical
+DE-0062,Ride height control design,mechanical
+DE-0063,Rear doors assembly,mechanical
+DE-0064,Front suspension assembly,mechanical
+DE-0065,Inverter layout,mechanical
+DE-0066,"Forward camera circuit design, cold-climate variant",electrical
+DE-0067,"Defrost system layout, long-wheelbase variant",mechanical
+DE-0068,"Brake pedal module electronics, right-hand-drive variant",electrical
+DE-0069,"DC fast-charge interface circuit design, high-payload variant",electrical
+DE-0070,"HVAC control panel electronics, long-wheelbase variant",electrical
+DE-0071,Steering rack assembly,mechanical
+DE-0072,Heat pump circuit design,electrical
+DE-0073,Cargo area lamp circuit design,electrical
+DE-0074,"Headlamp module circuit design, long-wheelbase variant",electrical
+DE-0075,"Front camera circuit design, long-wheelbase variant",electrical
+DE-0076,"Rear doors assembly, long-wheelbase variant",mechanical
+DE-0077,"Front camera electronics, long-wheelbase variant",electrical
+DE-0078,"On-board charger circuit design, high-payload variant",electrical
+DE-0079,"Driver assistance controller circuit design, long-wheelbase variant",electrical
+DE-0080,Diagnostic interface circuit design,electrical
+DE-0081,"Inverter power module circuit design, long-wheelbase variant",electrical
+DE-0082,Leaf spring design,mechanical
+DE-0083,"Cabin heater electronics, long-wheelbase variant",electrical
+DE-0084,Blower motor circuit design,electrical
+DE-0085,Rear brake caliper assembly,mechanical
+DE-0086,Front suspension design,mechanical
+DE-0087,"Brake disc layout, long-wheelbase variant",mechanical
+DE-0088,"Parking brake design, right-hand-drive variant",mechanical
+DE-0089,"Ride height control layout, long-wheelbase variant",mechanical
+DE-0090,Battery chiller design,mechanical
+DE-0091,"Headlamps circuit design, long-wheelbase variant",electrical
+DE-0092,"Rear doors assembly, right-hand-drive variant",mechanical
+DE-0093,"Side sliding door assembly, long-wheelbase variant",mechanical
+DE-0094,Reduction gearbox design,mechanical
+DE-0095,Steering rack design,mechanical
+DE-0096,"Parking brake layout, long-wheelbase variant",mechanical
+DE-0097,"Air distribution flap design, cold-climate variant",mechanical
+DE-0098,Rear doors layout,mechanical
+DE-0099,"HVAC module electronics, high-payload variant",electrical
+DE-0100,"Ride height control design, cold-climate variant",mechanical
+DE-0101,"Parking assistance assembly, cold-climate variant",mechanical
+DE-0102,"HVAC module electronics, long-wheelbase variant",electrical
+DE-0103,"HVAC control panel electronics, right-hand-drive variant",electrical
+DE-0104,Cellular antenna circuit design,electrical
+DE-0105,"Drive motor circuit design, high-payload variant",electrical
+DE-0106,"Air distribution flap assembly, cold-climate variant",mechanical
+DE-0107,"Battery chiller layout, long-wheelbase variant",mechanical
+DE-0108,Rack housing layout,mechanical
+DE-0109,Steering torque sensor circuit design,electrical
+DE-0110,Tail lamp electronics,electrical
+DE-0111,"Update manager electronics, long-wheelbase variant",electrical
+DE-0112,"Ride height control assembly, cold-climate variant",mechanical
+DE-0113,"Charge port actuator electronics, right-hand-drive variant",electrical
+DE-0114,DC fast-charge interface electronics,electrical
+DE-0115,HVAC control panel electronics,electrical
+DE-0116,Hydraulic brake circuit assembly,mechanical
+DE-0117,"Anti-roll bar assembly, right-hand-drive variant",mechanical
+DE-0118,Update manager electronics,electrical
+DE-0119,Wheel speed sensing electronics,electrical
+DE-0120,Brake caliper layout,mechanical
+DE-0121,Inverter design,mechanical
+DE-0122,Steering column lock layout,mechanical
+DE-0123,Motor coolant pump circuit design,electrical
+DE-0124,"Defrost system design, right-hand-drive variant",mechanical
+DE-0125,"Telematics unit software, long-wheelbase variant",software
+DE-0126,Air distribution flap assembly,mechanical
+DE-0127,"Brake pedal module electronics, high-payload variant",electrical
+DE-0128,"Front suspension design, cold-climate variant",mechanical
+DE-0129,Inverter power module circuit design,electrical
+DE-0130,Door hinge layout,mechanical
+DE-0131,"Ride height control design, high-payload variant",mechanical
+DE-0132,"Rear doors assembly, high-payload variant",mechanical
+DE-0133,Main contactor circuit design,electrical
+DE-0134,"Hydraulic brake circuit design, right-hand-drive variant",mechanical
+DE-0135,"Charge inlet electronics, high-payload variant",electrical
+DE-0136,"Door hinge assembly, right-hand-drive variant",mechanical
+DE-0137,Defrost system assembly,mechanical
+DE-0138,"Reduction gearbox layout, long-wheelbase variant",mechanical
+DE-0139,"Electric power steering design, right-hand-drive variant",mechanical
+DE-0140,"Cellular antenna electronics, long-wheelbase variant",electrical
+DE-0141,"Gearbox housing layout, long-wheelbase variant",mechanical
+DE-0142,Cabin heater circuit design,electrical
+DE-0143,Rear-view camera circuit design,electrical
+DE-0144,"Reduction gearbox assembly, cold-climate variant",mechanical
+DE-0145,"HVAC module electronics, chassis-cab variant",electrical
+DE-0146,Heat pump compressor electronics,electrical
+DE-0147,Steering torque sensor electronics,electrical
+DE-0148,Charge port assembly,mechanical
+DE-0149,Defrost system layout,mechanical
+DE-0150,"Defrost system layout, long-wheelbase variant",mechanical
+DE-0151,Reduction gearbox assembly,mechanical
+DE-0152,"DC fast-charge interface circuit design, cold-climate variant",electrical
+DE-0153,Brake control unit control software,software
+DE-0154,"Door hinge layout, long-wheelbase variant",mechanical
+DE-0155,"Gearbox housing assembly, right-hand-drive variant",mechanical
+DE-0156,HVAC module circuit design,electrical
+DE-0157,"Door check strap assembly, long-wheelbase variant",mechanical
+DE-0158,Rear doors design,mechanical
+DE-0159,"Front camera electronics, right-hand-drive variant",electrical
+DE-0160,Blower motor electronics,electrical
+DE-0161,"Electric power steering design, cold-climate variant",mechanical
+DE-0162,"Defrost system design, high-payload variant",mechanical
+DE-0163,"Door hinge design, right-hand-drive variant",mechanical
+DE-0164,Ultrasonic sensor electronics,electrical
+DE-0165,"On-board charger module electronics, high-payload variant",electrical
+DE-0166,Brake control unit electronics,electrical
+DE-0167,"Battery chiller design, right-hand-drive variant",mechanical
+DE-0168,"Charge port layout, long-wheelbase variant",mechanical
+DE-0169,Parking assistance assembly,mechanical
+DE-0170,"Brake control unit electronics, long-wheelbase variant",electrical
+DE-0171,PTC heater circuit design,electrical
+DE-0172,"Inverter design, long-wheelbase variant",mechanical
+DE-0173,"Coil spring layout, right-hand-drive variant",mechanical
+DE-0174,"Coil spring assembly, long-wheelbase variant",mechanical
+DE-0175,"HVAC control panel electronics, cold-climate variant",electrical
+DE-0176,"Reduction gearbox design, right-hand-drive variant",mechanical
+DE-0177,"Defrost system layout, high-payload variant",mechanical
+DE-0178,Steering assist motor electronics,electrical
+DE-0179,"Defrost system design, cold-climate variant",mechanical
+DE-0180,"Radar sensing electronics, right-hand-drive variant",electrical
+DE-0181,"Charge inlet electronics, right-hand-drive variant",electrical
+DE-0182,Control arm assembly,mechanical
+DE-0183,Reduction gearbox layout,mechanical
+DE-0184,Gateway electronics,electrical
+DE-0185,"Steering assist motor electronics, long-wheelbase variant",electrical
+DE-0186,"Control arm assembly, long-wheelbase variant",mechanical
+DE-0187,"Reduction gearbox layout, right-hand-drive variant",mechanical
+DE-0188,"Radar sensing circuit design, long-wheelbase variant",electrical
+DE-0189,"Parking assistance design, long-wheelbase variant",mechanical
+DE-0190,"Front suspension assembly, long-wheelbase variant",mechanical
+DE-0191,"PTC heater circuit design, high-payload variant",electrical
+DE-0192,Gateway circuit design,electrical
+DE-0193,"Air distribution flap assembly, long-wheelbase variant",mechanical
+DE-0194,"Side sliding door design, high-payload variant",mechanical
+DE-0195,Air distribution flap layout,mechanical
+DE-0196,"Reduction gearbox assembly, long-wheelbase variant",mechanical
+DE-0197,"Parking assistance layout, right-hand-drive variant",mechanical
+DE-0198,"Motor coolant pump circuit design, cold-climate variant",electrical
+DE-0199,Anti-roll bar design,mechanical
+DE-0200,"Drive motor circuit design, cold-climate variant",electrical
+DE-0201,"Door hinge assembly, long-wheelbase variant",mechanical
+DE-0202,"Steering rack design, long-wheelbase variant",mechanical
+DE-0203,"Brake pedal module circuit design, long-wheelbase variant",electrical
+DE-0204,"Blower motor circuit design, long-wheelbase variant",electrical
+DE-0205,"Parking assistance design, high-payload variant",mechanical
+DE-0206,Door check strap assembly,mechanical
+DE-0207,Damper assembly,mechanical
+DE-0208,Pedal travel sensor electronics,electrical
+DE-0209,Control arm layout,mechanical
+DE-0210,"Telematics unit software, right-hand-drive variant",software
+DE-0211,Battery chiller layout,mechanical
+DE-0212,Drive shaft layout,mechanical
+DE-0213,Telematics unit control software,software
+DE-0214,Busbar electronics,electrical
+DE-0215,"Steering column assembly, right-hand-drive variant",mechanical
+DE-0216,"Battery chiller design, long-wheelbase variant",mechanical
+DE-0217,"Tie rod layout, long-wheelbase variant",mechanical
+DE-0218,Door latch layout,mechanical
+DE-0219,"Anti-roll bar design, long-wheelbase variant",mechanical
+DE-0220,"Control arm design, right-hand-drive variant",mechanical
+DE-0221,Ultrasonic sensor circuit design,electrical
+DE-0222,Leaf spring layout,mechanical
+DE-0223,"Control arm design, cold-climate variant",mechanical
+DE-0224,"Central locking layout, cold-climate variant",mechanical
+DE-0225,Door latch assembly,mechanical
+DE-0226,"Side sliding door layout, right-hand-drive variant",mechanical
+DE-0227,"Tie rod assembly, cold-climate variant",mechanical
+DE-0228,"Steering rack assembly, right-hand-drive variant",mechanical
+DE-0229,Front camera circuit design,electrical
+DE-0230,"Charge port lid assembly, long-wheelbase variant",mechanical
+DE-0231,Charge port lid design,mechanical
+DE-0232,"Tie rod layout, right-hand-drive variant",mechanical
+DE-0233,Forward camera circuit design,electrical
+DE-0234,"On-board charger module circuit design, cold-climate variant",electrical
+DE-0235,"Inverter layout, cold-climate variant",mechanical
+DE-0236,"Air distribution flap layout, chassis-cab variant",mechanical
+DE-0237,Parking assistance design,mechanical
+DE-0238,"Ride height control layout, chassis-cab variant",mechanical
+DE-0239,On-board charger module electronics,electrical
+DE-0240,"Forward camera electronics, right-hand-drive variant",electrical
+DE-0241,Central gateway control software,software
+DE-0242,Drive motor electronics,electrical
+DE-0243,"Rack housing layout, long-wheelbase variant",mechanical
+DE-0244,"Rear doors layout, high-payload variant",mechanical
+DE-0245,"HVAC module circuit design, high-payload variant",electrical
+DE-0246,Brake pedal module assembly,mechanical
+DE-0247,Coolant circuit design,mechanical
+DE-0248,High-voltage disconnect design,mechanical
+DE-0249,"Drive motor electronics, long-wheelbase variant",electrical
+DE-0250,"Inverter layout, long-wheelbase variant",mechanical
+DE-0251,"Air distribution flap assembly, high-payload variant",mechanical
+DE-0252,Front suspension layout,mechanical
+DE-0253,"Inverter assembly, cold-climate variant",mechanical
+DE-0254,"DC fast-charge interface electronics, right-hand-drive variant",electrical
+DE-0255,Update manager software,software
+DE-0256,"DC fast-charge interface electronics, long-wheelbase variant",electrical
+DE-0257,"Charge port assembly, cold-climate variant",mechanical
+DE-0258,Air distribution flap design,mechanical
+DE-0259,"Side sliding door design, cold-climate variant",mechanical
+DE-0260,"Inverter assembly, long-wheelbase variant",mechanical
+DE-0261,"Steering rack design, right-hand-drive variant",mechanical
+DE-0262,"Steering torque sensor electronics, long-wheelbase variant",electrical
+DE-0263,"Reduction gearbox layout, cold-climate variant",mechanical
+DE-0264,"Rear suspension assembly, long-wheelbase variant",mechanical
+DE-0265,"Door handle layout, cold-climate variant",mechanical
+DE-0266,"Drive motor electronics, chassis-cab variant",electrical
+DE-0267,"Parking assistance assembly, right-hand-drive variant",mechanical
+DE-0268,"HVAC module electronics, right-hand-drive variant",electrical
+DE-0269,"Anti-roll bar assembly, long-wheelbase variant",mechanical
+DE-0270,Regenerative blending control software,software
+DE-0271,Rear-view camera electronics,electrical
+DE-0272,"Front suspension design, long-wheelbase variant",mechanical
+DE-0273,"Rear suspension layout, long-wheelbase variant",mechanical
+DE-0274,"Air distribution flap design, high-payload variant",mechanical
+DE-0275,"Ride height control design, long-wheelbase variant",mechanical
+DE-0276,Damper layout,mechanical
+DE-0277,Battery chiller assembly,mechanical
+DE-0278,"Drive motor circuit design, high-payload variant",electrical
+DE-0279,Headlamps electronics,electrical
+DE-0280,Radar sensing circuit design,electrical
+DE-0281,"Cabin temperature sensor electronics, cold-climate variant",electrical
+DE-0282,"Diagnostic interface circuit design, right-hand-drive variant",electrical
+DE-0283,"Battery chiller assembly, cold-climate variant",mechanical
+DE-0284,"Brake control unit control software, long-wheelbase variant",software
+DE-0285,On-board charger module circuit design,electrical
+DE-0286,"Ride height control layout, high-payload variant",mechanical
+DE-0287,Door check strap design,mechanical
+DE-0288,"Air distribution flap design, right-hand-drive variant",mechanical
+DE-0289,"On-board charger module electronics, long-wheelbase variant",electrical
+DE-0290,Ride height control assembly,mechanical
+DE-0291,"Defrost system assembly, cold-climate variant",mechanical
+DE-0292,Inverter power module electronics,electrical
+DE-0293,Front brake caliper assembly,mechanical
+DE-0294,"Door check strap assembly, right-hand-drive variant",mechanical
+DE-0295,"Reduction gearbox design, long-wheelbase variant",mechanical
+DE-0296,"Rear doors layout, chassis-cab variant",mechanical
+DE-0297,Rotor position sensor circuit design,electrical
+DE-0298,"Coolant temperature sensor electronics, cold-climate variant",electrical
+DE-0299,"Charge port design, right-hand-drive variant",mechanical
+DE-0300,"Parking assistance layout, cold-climate variant",mechanical
+DE-0301,Door handle design,mechanical
+DE-0302,"Motor coolant pump circuit design, long-wheelbase variant",electrical
+DE-0303,"Cabin temperature sensor electronics, long-wheelbase variant",electrical
+DE-0304,"On-board charger circuit design, long-wheelbase variant",electrical
+DE-0305,"Tie rod assembly, right-hand-drive variant",mechanical
+DE-0306,"Cabin heater circuit design, long-wheelbase variant",electrical
+DE-0307,"On-board charger electronics, right-hand-drive variant",electrical
+DE-0308,Brake fluid reservoir assembly,mechanical
+DE-0309,"Defrost system design, long-wheelbase variant",mechanical
+DE-0310,"On-board charger module electronics, cold-climate variant",electrical
+DE-0311,"Front suspension design, high-payload variant",mechanical
+DE-0312,"Front suspension assembly, chassis-cab variant",mechanical
+DE-0313,"Front suspension design, chassis-cab variant",mechanical
+DE-0314,"Brake fluid reservoir design, long-wheelbase variant",mechanical
+DE-0315,Trailer lamp control software,software
+DE-0316,Tie rod assembly,mechanical
+DE-0317,"Brake pedal module electronics, long-wheelbase variant",electrical
+DE-0318,"Hydraulic brake circuit layout, cold-climate variant",mechanical
+DE-0319,Brake caliper design,mechanical
+DE-0320,"Rear doors layout, right-hand-drive variant",mechanical
+DE-0321,"Electric power steering layout, right-hand-drive variant",mechanical
+DE-0322,"Coil spring assembly, right-hand-drive variant",mechanical
+DE-0323,"Parking assistance design, cold-climate variant",mechanical
+DE-0324,"Air distribution flap layout, long-wheelbase variant",mechanical
+DE-0325,"Central locking design, right-hand-drive variant",mechanical
+DE-0326,Cargo area roof hatch assembly,mechanical
+DE-0327,"Parking assistance layout, long-wheelbase variant",mechanical
+DE-0328,"Diagnostic interface circuit design, long-wheelbase variant",electrical
+DE-0329,"Door check strap assembly, cold-climate variant",mechanical
+DE-0330,"Central locking assembly, long-wheelbase variant",mechanical
+DE-0331,On-board charger circuit design,electrical
+DE-0332,Heat pump electronics,electrical
+DE-0333,Cabin heater electronics,electrical
+DE-0334,"Tie rod layout, cold-climate variant",mechanical
+DE-0335,Hydraulic modulator design,mechanical
+DE-0336,"Drive motor electronics, right-hand-drive variant",electrical
+DE-0337,Leaf spring assembly,mechanical
+DE-0338,Seat heater circuit design,electrical
+DE-0339,"Ride height control assembly, high-payload variant",mechanical
+DE-0340,Central locking layout,mechanical
+DE-0341,Telematics unit software,software
+DE-0342,"Ride height control design, right-hand-drive variant",mechanical
+DE-0343,"Front suspension assembly, right-hand-drive variant",mechanical
+DE-0344,"Wheel speed sensor circuit design, long-wheelbase variant",electrical
+DE-0345,"Charge port actuator electronics, cold-climate variant",electrical
+DE-0346,"Door hinge layout, right-hand-drive variant",mechanical
+DE-0347,"Cabin temperature sensor circuit design, chassis-cab variant",electrical
+DE-0348,On-board charger electronics,electrical
+DE-0349,"Defrost system layout, chassis-cab variant",mechanical
+DE-0350,Side sliding door layout,mechanical
+DE-0351,Brake control unit mounting bracket (superseded),mechanical
+DE-0352,"Steering rack assembly, long-wheelbase variant",mechanical
+DE-0353,"Forward camera circuit design, long-wheelbase variant",electrical
+DE-0354,Charge inlet circuit design,electrical
+DE-0355,"Parking brake assembly, right-hand-drive variant",mechanical
+DE-0356,"Front suspension assembly, high-payload variant",mechanical
+DE-0357,"Rear doors layout, long-wheelbase variant",mechanical
+DE-0358,Parking brake actuator electronics,electrical
+DE-0359,High-voltage disconnect layout,mechanical
+DE-0360,HVAC control panel circuit design,electrical
+DE-0361,"Cabin heater circuit design, cold-climate variant",electrical
+DE-0362,"Telematics unit control software, right-hand-drive variant",software
+DE-0363,"Parking assistance assembly, high-payload variant",mechanical
+DE-0364,"Headlamps circuit design, right-hand-drive variant",electrical
+DE-0365,"Reduction gearbox layout, chassis-cab variant",mechanical
+DE-0366,Charge port actuator electronics,electrical
+DE-0367,"Inverter assembly, high-payload variant",mechanical
+DE-0368,Rotor position sensor electronics,electrical
+DE-0369,"Radiator assembly, long-wheelbase variant",mechanical
+DE-0370,Central gateway circuit design,electrical
+DE-0371,"Air distribution flap assembly, cold-climate variant",mechanical
+DE-0372,"Steering rack design, high-payload variant",mechanical
+DE-0373,"HVAC module circuit design, cold-climate variant",electrical
+DE-0374,"Coil spring layout, long-wheelbase variant",mechanical
+DE-0375,"Charge inlet electronics, cold-climate variant",electrical
+DE-0376,"On-board charger circuit design, right-hand-drive variant",electrical
+DE-0377,"Hydraulic brake circuit design, long-wheelbase variant",mechanical
+DE-0378,"Rear suspension assembly, right-hand-drive variant",mechanical
+DE-0379,"Rear doors layout, high-payload variant",mechanical
+DE-0380,"HVAC module electronics, cold-climate variant",electrical
+DE-0381,Radiator assembly,mechanical
+DE-0382,Charge port design,mechanical
+DE-0383,"Charge inlet circuit design, long-wheelbase variant",electrical
+DE-0384,Drive motor circuit design,electrical
+DE-0385,"Steering rack layout, long-wheelbase variant",mechanical
+DE-0386,Cabin temperature sensor circuit design,electrical
+DE-0387,Rear lamps circuit design,electrical
+DE-0388,"HVAC module electronics, right-hand-drive variant",electrical
+DE-0389,"Brake pad set assembly, long-wheelbase variant",mechanical
+DE-0390,Ride height control layout,mechanical
+DE-0391,Cellular antenna electronics,electrical
+DE-0392,"Steering rack assembly, cold-climate variant",mechanical
+DE-0393,Steering column lock design,mechanical
+DE-0394,"Inverter power module electronics, long-wheelbase variant",electrical
+DE-0395,"Cabin temperature sensor circuit design, right-hand-drive variant",electrical
+DE-0396,"Gearbox housing assembly, long-wheelbase variant",mechanical
+DE-0397,"Drive motor circuit design, long-wheelbase variant",electrical
+DE-0398,"Air distribution flap design, long-wheelbase variant",mechanical
+DE-0399,Cabin temperature sensor electronics,electrical
+DE-0400,"Tie rod assembly, long-wheelbase variant",mechanical
+DE-0401,"On-board charger module circuit design, high-payload variant",electrical
+DE-0402,"Rear suspension layout, chassis-cab variant",mechanical
+DE-0403,"Door check strap layout, long-wheelbase variant",mechanical
+DE-0404,Parking brake assembly,mechanical
+DE-0405,"HVAC module electronics, chassis-cab variant",electrical
+DE-0406,"Front suspension layout, cold-climate variant",mechanical
+DE-0407,Forward camera electronics,electrical
+DE-0408,"Parking brake design, long-wheelbase variant",mechanical
+DE-0409,Interior and cargo lighting design,mechanical
+DE-0410,"Ride height control layout, right-hand-drive variant",mechanical
+DE-0411,Driver assistance controller circuit design,electrical
+DE-0412,Gearbox housing layout,mechanical
+DE-0413,"Rear doors assembly, cold-climate variant",mechanical
+DE-0414,Coil spring assembly,mechanical
+DE-0415,Drive shaft design,mechanical
+DE-0416,"Gearbox housing assembly, cold-climate variant",mechanical
+DE-0417,Ride height sensor circuit design,electrical
+DE-0418,"Coolant circuit layout, long-wheelbase variant",mechanical
+DE-0419,"Air distribution flap design, chassis-cab variant",mechanical
+DE-0420,"HVAC module electronics, high-payload variant",electrical
+DE-0421,"Front camera electronics, high-payload variant",electrical
+DE-0422,Tie rod layout,mechanical
+DE-0423,"Electric power steering design, long-wheelbase variant",mechanical
+DE-0424,"Air distribution flap layout, cold-climate variant",mechanical
+DE-0425,"Telematics unit control software, long-wheelbase variant",software
+DE-0426,"Hydraulic modulator design, right-hand-drive variant",mechanical
+DE-0427,Charge inlet electronics,electrical
+DE-0428,"Charge port assembly, right-hand-drive variant",mechanical
+DE-0429,Front camera electronics,electrical
+DE-0430,Electric power steering electronics,electrical
+DE-0431,"Front suspension design, right-hand-drive variant",mechanical
+DE-0432,"On-board charger electronics, long-wheelbase variant",electrical
+DE-0433,"Electric power steering layout, cold-climate variant",mechanical
+DE-0434,"Central locking layout, long-wheelbase variant",mechanical
+DE-0435,Charge port layout,mechanical
+DE-0436,"Cabin heater circuit design, right-hand-drive variant",electrical
+DE-0437,"Reduction gearbox layout, high-payload variant",mechanical
+DE-0438,"Battery chiller design, cold-climate variant",mechanical
+DE-0439,Headlamps circuit design,electrical
+DE-0440,"Inverter power module electronics, right-hand-drive variant",electrical
+DE-0441,"Inverter power module circuit design, right-hand-drive variant",electrical
+DE-0442,"Parking brake layout, right-hand-drive variant",mechanical
+DE-0443,"Front camera electronics, cold-climate variant",electrical
+DE-0444,"Rear doors assembly, chassis-cab variant",mechanical
+DE-0445,Hydraulic modulator layout,mechanical
+DE-0446,"Gearbox housing layout, right-hand-drive variant",mechanical
+DE-0447,"DC fast-charge interface circuit design, right-hand-drive variant",electrical
+DE-0448,Central gateway software,software
+DE-0449,"Cabin temperature sensor electronics, right-hand-drive variant",electrical
+DE-0450,"Door seal assembly, long-wheelbase variant",mechanical
+DE-0451,"PTC heater circuit design, cold-climate variant",electrical
+DE-0452,"Forward camera electronics, long-wheelbase variant",electrical
+DE-0453,"Drive motor circuit design, right-hand-drive variant",electrical
+DE-0454,Gearbox housing assembly,mechanical
+DE-0455,"Brake pedal module electronics, cold-climate variant",electrical
+DE-0456,"Electric power steering layout, long-wheelbase variant",mechanical
+DE-0457,"Heat pump electronics, long-wheelbase variant",electrical
+DE-0458,Brake control unit software,software
+DE-0459,"Door check strap design, long-wheelbase variant",mechanical
+DE-0460,HVAC module electronics,electrical
+DE-0461,"Coil spring layout, cold-climate variant",mechanical
+DE-0462,Motor stator circuit design,electrical
+DE-0463,"HVAC module circuit design, right-hand-drive variant",electrical
+DE-0464,"Brake pedal module circuit design, right-hand-drive variant",electrical
+DE-0465,"Steering rack layout, high-payload variant",mechanical
+DE-0466,"Rear doors layout, right-hand-drive variant",mechanical
+DE-0467,Defrost system design,mechanical
+DE-0468,"Front suspension assembly, cold-climate variant",mechanical
+DE-0469,Drive motor electromagnetic design,electrical
+DE-0470,Brake disc layout,mechanical
+DE-0471,"Battery chiller assembly, long-wheelbase variant",mechanical
+DE-0472,Hydraulic brake circuit design,mechanical
+DE-0473,Rack housing assembly,mechanical
+DE-0474,Side sliding door design,mechanical
+DE-0475,"Radar sensing electronics, long-wheelbase variant",electrical
+DE-0476,"Steering rack design, cold-climate variant",mechanical
+DE-0477,Charge port lid assembly,mechanical
+DE-0478,"Defrost system assembly, long-wheelbase variant",mechanical
+DE-0479,"Door check strap design, right-hand-drive variant",mechanical
+DE-0480,"On-board charger module electronics, right-hand-drive variant",electrical
+DE-0481,"Rotor position sensor circuit design, right-hand-drive variant",electrical
+DE-0482,"Parking assistance assembly, long-wheelbase variant",mechanical
+DE-0483,"Steering rack assembly, high-payload variant",mechanical
+DE-0484,"Door seal assembly, right-hand-drive variant",mechanical
+DE-0485,Steering column layout,mechanical
+DE-0486,"Ride height control assembly, right-hand-drive variant",mechanical
+DE-0487,Control arm design,mechanical
+DE-0488,"Drive motor electronics, cold-climate variant",electrical
+DE-0489,Rear suspension assembly,mechanical
+DE-0490,"HVAC module electronics, right-hand-drive variant",electrical
+DE-0491,"Control arm design, long-wheelbase variant",mechanical
+DE-0492,"Expansion valve assembly, long-wheelbase variant",mechanical
+DE-0493,"Motor coolant pump circuit design, right-hand-drive variant",electrical
+DE-0494,Coil spring layout,mechanical
+DE-0495,Brake disc assembly,mechanical
+DE-0496,"Central locking layout, right-hand-drive variant",mechanical
+DE-0497,Door hinge assembly,mechanical
+DE-0498,"Hydraulic modulator design, cold-climate variant",mechanical
+DE-0499,Door handle layout,mechanical
+DE-0500,Pedal travel sensor circuit design,electrical
+DE-0501,"Front suspension layout, long-wheelbase variant",mechanical
+DE-0502,Driver assistance controller control software,software
+DE-0503,Headlamp module electronics,electrical
+DE-0504,"Rear doors layout, high-payload variant",mechanical
+DE-0505,Gateway control software,software
+DE-0506,"Central locking design, long-wheelbase variant",mechanical
+DE-0507,"Side sliding door design, right-hand-drive variant",mechanical
+DE-0508,"Rear doors layout, cold-climate variant",mechanical
+DE-0509,"Drive motor circuit design, right-hand-drive variant",electrical
+DE-0510,Door seal layout,mechanical
+DE-0511,"Parking assistance design, right-hand-drive variant",mechanical
+DE-0512,Parking brake layout,mechanical
+DE-0513,"Coolant temperature sensor electronics, long-wheelbase variant",electrical
+DE-0514,Motor stator electronics,electrical
+DE-0515,"Steering rack layout, right-hand-drive variant",mechanical
+DE-0516,Coolant circuit layout,mechanical
+DE-0517,"Drive motor circuit design, chassis-cab variant",electrical
+DE-0518,Radiator layout,mechanical
+DE-0519,"Steering rack layout, cold-climate variant",mechanical
+DE-0520,"Cellular antenna circuit design, long-wheelbase variant",electrical
+DE-0521,Door hinge design,mechanical
+DE-0522,"Pedal travel sensor circuit design, long-wheelbase variant",electrical
+DE-0523,"Cabin temperature sensor circuit design, long-wheelbase variant",electrical
+DE-0524,"Door handle layout, long-wheelbase variant",mechanical
+DE-0525,"Charge port assembly, high-payload variant",mechanical
+DE-0526,Pack current sensing electronics,electrical
+DE-0527,"Cabin temperature sensor circuit design, high-payload variant",electrical
+DE-0528,"Side sliding door layout, long-wheelbase variant",mechanical
+DE-0529,"Hydraulic brake circuit layout, long-wheelbase variant",mechanical
+DE-0530,Battery management controller electronics,electrical
+DE-0531,"Parking brake actuator electronics, long-wheelbase variant",electrical
+DE-0532,Wheel speed sensor electronics,electrical
+DE-0533,Inverter assembly,mechanical
+DE-0534,Brake pedal module electronics,electrical
+DE-0535,"Front suspension layout, right-hand-drive variant",mechanical
+DE-0536,"HVAC module circuit design, long-wheelbase variant",electrical
+DE-0537,"Parking brake design, cold-climate variant",mechanical
+DE-0538,"Steering column layout, long-wheelbase variant",mechanical
+DE-0539,"Defrost system design, chassis-cab variant",mechanical
+DE-0540,Battery management controller control software,software
+DE-0541,Parking assistance layout,mechanical
+DE-0542,Update manager software architecture,electrical
+DE-0543,"Drive motor circuit design, high-payload variant",electrical
+DE-0544,"Hydraulic brake circuit layout, right-hand-drive variant",mechanical
+DE-0545,Diagnostic interface electronics,electrical
+DE-0546,"Reduction gearbox assembly, right-hand-drive variant",mechanical
+DE-0547,"Front suspension design, chassis-cab variant",mechanical
+DE-0548,"Charge inlet electronics, long-wheelbase variant",electrical
+DE-0549,Hydraulic brake circuit layout,mechanical
+DE-0550,"Steering column assembly, long-wheelbase variant",mechanical
+DE-0551,Current sensor circuit design,electrical
+DE-0552,Side sliding door assembly,mechanical
+DE-0553,"Forward camera circuit design, right-hand-drive variant",electrical
+DE-0554,"Door hinge design, long-wheelbase variant",mechanical
+DE-0555,"On-board charger module circuit design, right-hand-drive variant",electrical
+DE-0556,"Coolant temperature sensor electronics, right-hand-drive variant",electrical
+DE-0557,"On-board charger electronics, high-payload variant",electrical
+DE-0558,Central gateway electronics,electrical
+DE-0559,Coolant temperature sensor circuit design,electrical
+DE-0560,"Central locking assembly, right-hand-drive variant",mechanical
+DE-0561,"Heat pump circuit design, long-wheelbase variant",electrical
+DE-0562,"Rotor position sensor electronics, right-hand-drive variant",electrical
+DE-0563,"Front suspension design, long-wheelbase variant",mechanical
+DE-0564,Brake fluid reservoir design,mechanical
+DE-0565,Parking brake design,mechanical
+DE-0566,"Radar sensing electronics, cold-climate variant",electrical
+DE-0567,"Door handle layout, right-hand-drive variant",mechanical
+DE-0568,"Tail lamp electronics, long-wheelbase variant",electrical
+DE-0569,Telematics control unit circuit design,electrical
+DE-0570,"HVAC module electronics, long-wheelbase variant",electrical
+DE-0571,"Front suspension design, long-wheelbase variant",mechanical
+DE-0572,"Rear suspension layout, right-hand-drive variant",mechanical
+DE-0573,Steering rack layout,mechanical
+DE-0574,"Rear suspension layout, cold-climate variant",mechanical
+DE-0575,Headlamp module circuit design,electrical
+DE-0576,"Parking brake assembly, long-wheelbase variant",mechanical
+DE-0577,Electric power steering design,mechanical
+DE-0578,"Ride height control layout, cold-climate variant",mechanical
+DE-0579,"Battery chiller layout, right-hand-drive variant",mechanical
+DE-0580,"HVAC module circuit design, chassis-cab variant",electrical
+DE-0581,Coil spring design,mechanical
+DE-0582,Battery pack assembly,mechanical
+DE-0583,Coolant temperature sensor electronics,electrical
+DE-0584,"Brake pedal module electronics, chassis-cab variant",electrical
+DE-0585,"Central locking layout, cold-climate variant",mechanical
+DE-0586,Brake pad set assembly,mechanical
+DE-0587,"PTC heater circuit design, long-wheelbase variant",electrical
+DE-0588,"Defrost system layout, cold-climate variant",mechanical
+DE-0589,Central locking assembly,mechanical
+DE-0590,"Inverter assembly, right-hand-drive variant",mechanical
+DE-0591,"Front camera circuit design, right-hand-drive variant",electrical
+DE-0592,"Rotor position sensor electronics, long-wheelbase variant",electrical
+DE-0593,"Air distribution flap layout, right-hand-drive variant",mechanical
+DE-0594,"Hydraulic brake circuit design, cold-climate variant",mechanical
+DE-0595,Brake pedal module circuit design,electrical
+DE-0596,"Leaf spring layout, right-hand-drive variant",mechanical
+DE-0597,"Telematics unit control software, cold-climate variant",software
+DE-0598,"Cellular antenna electronics, right-hand-drive variant",electrical
+DE-0599,"Defrost system layout, right-hand-drive variant",mechanical
+DE-0600,Door seal assembly,mechanical

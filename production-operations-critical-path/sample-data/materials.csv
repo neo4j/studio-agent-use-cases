@@ -1,0 +1,301 @@
+materialId,description
+RM-1001,Purified water
+RM-1002,Glycerin
+RM-1003,Propylene glycol
+RM-1004,Cetearyl alcohol
+RM-1005,Glyceryl stearate
+RM-1006,Sodium laureth sulfate solution
+RM-1007,Cocamidopropyl betaine
+RM-1008,Sodium chloride
+RM-1009,Citric acid
+RM-1010,Sodium benzoate
+RM-1011,Phenoxyethanol
+RM-1012,Xanthan gum
+RM-1013,Carbomer
+RM-1014,Hydroxyethylcellulose
+RM-1015,Sunflower seed oil
+RM-1016,Mineral oil
+RM-1017,Caprylic/capric triglyceride
+RM-1018,Shea butter
+RM-1019,Cocoa butter
+RM-1020,Dimethicone
+RM-1021,Cyclopentasiloxane
+RM-1022,Panthenol
+RM-1023,Tocopheryl acetate
+RM-1024,Allantoin
+RM-1025,Sorbitol
+RM-1026,Lactic acid
+RM-1027,Sodium hydroxide solution
+RM-1028,Triethanolamine
+RM-1029,Polysorbate 20
+RM-1030,Polysorbate 80
+RM-1031,Cetyl alcohol
+RM-1032,Stearic acid
+RM-1033,Isopropyl myristate
+RM-1034,Behentrimonium chloride
+RM-1035,Guar hydroxypropyltrimonium chloride
+RM-1036,Decyl glucoside
+RM-1037,Coco-glucoside
+RM-1038,Disodium EDTA
+RM-1039,Titanium dioxide
+RM-1040,Iron oxide red
+RM-1041,Iron oxide yellow
+RM-1042,Iron oxide black
+RM-1043,Zinc oxide
+RM-1044,Aloe vera juice
+RM-1045,Menthol
+RM-1046,Urea
+RM-1047,Lanolin
+RM-1048,Beeswax
+RM-1049,Ethylhexyl methoxycinnamate
+RM-1050,Octocrylene
+RM-1051,Avobenzone
+RM-1052,Bisabolol
+RM-1053,Fragrance compound 001
+RM-1054,Fragrance compound 002
+RM-1055,Fragrance compound 003
+RM-1056,Fragrance compound 004
+RM-1057,Fragrance compound 005
+RM-1058,Fragrance compound 006
+RM-1059,Fragrance compound 007
+RM-1060,Fragrance compound 008
+RM-1061,Fragrance compound 009
+RM-1062,Fragrance compound 010
+RM-1063,Fragrance compound 011
+RM-1064,Fragrance compound 012
+RM-1065,Fragrance compound 013
+RM-1066,Fragrance compound 014
+RM-1067,Fragrance compound 015
+RM-1068,Fragrance compound 016
+RM-1069,Fragrance compound 017
+RM-1070,Fragrance compound 018
+RM-1071,Fragrance compound 019
+RM-1072,Fragrance compound 020
+RM-1073,Fragrance compound 021
+RM-1074,Fragrance compound 022
+RM-1075,Fragrance compound 023
+RM-1076,Fragrance compound 024
+RM-1077,Fragrance compound 025
+RM-1078,Fragrance compound 026
+RM-1079,Fragrance compound 027
+RM-1080,Fragrance compound 028
+RM-1081,Fragrance compound 029
+RM-1082,Fragrance compound 030
+RM-1083,Fragrance compound 031
+RM-1084,Fragrance compound 032
+RM-1085,Fragrance compound 033
+RM-1086,Fragrance compound 034
+RM-1087,Fragrance compound 035
+RM-1088,Fragrance compound 036
+RM-1089,Fragrance compound 037
+RM-1090,Fragrance compound 038
+RM-1091,Fragrance compound 039
+RM-1092,Fragrance compound 040
+RM-1093,Fragrance compound 041
+RM-1094,Fragrance compound 042
+RM-1095,Fragrance compound 043
+RM-1096,Fragrance compound 044
+RM-1097,Fragrance compound 045
+RM-1098,Colour solution 01
+RM-1099,Colour solution 02
+RM-1100,Colour solution 03
+RM-1101,Colour solution 04
+RM-1102,Colour solution 05
+RM-1103,Colour solution 06
+RM-1104,Colour solution 07
+RM-1105,Colour solution 08
+RM-1106,Colour solution 09
+RM-1107,Colour solution 10
+RM-1108,Colour solution 11
+RM-1109,Colour solution 12
+RM-1110,Colour solution 13
+RM-1111,Colour solution 14
+RM-1112,Colour solution 15
+RM-1113,Colour solution 16
+RM-1114,Colour solution 17
+RM-1115,Colour solution 18
+RM-1116,Colour solution 19
+RM-1117,Colour solution 20
+RM-1118,Colour solution 21
+RM-1119,Colour solution 22
+RM-1120,Colour solution 23
+RM-1121,Colour solution 24
+RM-1122,Colour solution 25
+RM-1123,Colour solution 26
+RM-1124,Colour solution 27
+RM-1125,Colour solution 28
+RM-1126,Colour solution 29
+RM-1127,Colour solution 30
+RM-1128,Sweet almond oil
+RM-1129,Almond butter
+RM-1130,Peanut oil
+IM-3001,Body lotion bulk
+IM-3002,Hand lotion bulk
+IM-3003,Sun lotion SPF 30 bulk
+IM-3004,After-sun lotion bulk
+IM-3005,Baby lotion bulk
+IM-3006,Hand cream bulk
+IM-3007,Foot cream bulk
+IM-3008,Face cream bulk
+IM-3009,Barrier cream bulk
+IM-3010,Liquid hand soap bulk
+IM-3011,Shower gel bulk
+IM-3012,Shampoo bulk
+IM-3013,Bubble bath bulk
+IM-3014,Body wash bulk
+IM-3015,Hair gel bulk
+IM-3016,Aloe gel bulk
+IM-3017,Styling gel bulk
+IM-3018,Liquid soap concentrate bulk
+IM-3019,Shampoo base bulk
+IM-3020,Hand wash refill bulk
+IM-3021,Hand soap refill bulk
+IM-3022,Body wash refill bulk
+IM-3023,Conditioner 400 bulk
+IM-3024,Conditioner 250 bulk
+IM-3025,Detangling conditioner 300 bulk
+IM-3026,Almond body balm bulk
+IM-3027,Almond lip balm bulk
+IM-3028,Nut-oil body butter bulk
+IM-3029,Tinted day cream bulk
+IM-3030,Tinted moisturiser bulk
+IM-3031,Colour-correcting cream bulk
+IM-3032,Development bulk 02
+IM-3033,Development bulk 03
+IM-3034,Development bulk 04
+IM-3035,Development bulk 05
+IM-3036,Development bulk 06
+IM-3037,Development bulk 07
+IM-3038,Development bulk 08
+IM-3039,Development bulk 09
+IM-3040,Development bulk 10
+PK-2001,"Bottle 400 mL, HDPE"
+PK-2002,Pump dispenser for 400 mL bottle
+PK-2003,Label set: Body lotion 400 mL bottle
+PK-2004,"Bottle 250 mL, HDPE"
+PK-2005,Flip-top cap for 250 mL bottle
+PK-2006,Label set: Hand lotion 250 mL bottle
+PK-2007,"Bottle 200 mL, HDPE"
+PK-2008,Flip-top cap for 200 mL bottle
+PK-2009,Label set: Sun lotion SPF 30 200 mL bottle
+PK-2010,Label set: After-sun lotion 200 mL bottle
+PK-2011,"Bottle 300 mL, HDPE"
+PK-2012,Flip-top cap for 300 mL bottle
+PK-2013,Label set: Baby lotion 300 mL bottle
+PK-2014,"Laminate tube 75 mL, printed blank"
+PK-2015,Tube cap for 75 mL tube
+PK-2016,"Laminate tube 100 mL, printed blank"
+PK-2017,Tube cap for 100 mL tube
+PK-2018,"Laminate tube 50 mL, printed blank"
+PK-2019,Tube cap for 50 mL tube
+PK-2020,"Laminate tube 30 mL, printed blank"
+PK-2021,Tube cap for 30 mL tube
+PK-2022,"Bottle 500 mL, HDPE"
+PK-2023,Pump dispenser for 500 mL bottle
+PK-2024,Label set: Liquid hand soap 500 mL bottle
+PK-2025,Label set: Shower gel 250 mL bottle
+PK-2026,Label set: Shower gel 500 mL bottle
+PK-2027,Label set: Shampoo 400 mL bottle
+PK-2028,Label set: Bubble bath 500 mL bottle
+PK-2029,"Bottle 750 mL, HDPE"
+PK-2030,Pump dispenser for 750 mL bottle
+PK-2031,Label set: Body wash 750 mL bottle
+PK-2032,"Jar 150 mL, PP"
+PK-2033,Jar lid for 150 mL jar
+PK-2034,Label set: Hair gel 150 mL jar
+PK-2035,"Jar 200 mL, PP"
+PK-2036,Jar lid for 200 mL jar
+PK-2037,Label set: Aloe gel 200 mL jar
+PK-2038,"Jar 250 mL, PP"
+PK-2039,Jar lid for 250 mL jar
+PK-2040,Label set: Styling gel 250 mL jar
+PK-2041,"Drum 200 L, HDPE"
+PK-2042,"Jerrican 25 L, HDPE"
+PK-2043,"Stand-up pouch 1000 mL, printed"
+PK-2044,"Stand-up pouch 750 mL, printed"
+PK-2045,Label set: Conditioner 400 mL sleeved bottle
+PK-2046,Shrink sleeve: Conditioner 400 mL sleeved bottle
+PK-2047,"Label set: Conditioner 250 mL bottle, 3-pack"
+PK-2048,"Shrink sleeve: Conditioner 250 mL bottle, 3-pack"
+PK-2049,Label set: Detangling conditioner 300 mL sleeved bottle
+PK-2050,Shrink sleeve: Detangling conditioner 300 mL sleeved bottle
+PK-2051,"Jar 100 mL, PP"
+PK-2052,Jar lid for 100 mL jar
+PK-2053,Label set: Almond body balm 100 mL jar
+PK-2054,"Jar 15 mL, PP"
+PK-2055,Jar lid for 15 mL jar
+PK-2056,Label set: Almond lip balm 15 mL pot
+PK-2057,Label set: Nut-oil body butter 200 mL jar
+PK-2058,"Laminate tube 40 mL, printed blank"
+PK-2059,Tube cap for 40 mL tube
+PK-2060,"Shipper carton, size A"
+PK-2061,"Shipper carton, size B"
+PK-2062,"Shipper carton, size C"
+PK-2063,"Shipper carton, size D"
+PK-2064,"Shipper carton, size E"
+PK-2065,"Shipper carton, size F"
+PK-2066,"Shipper carton, size G"
+PK-2067,"Shipper carton, size H"
+PK-2068,"Shipper carton, size I"
+PK-2069,"Shipper carton, size J"
+PK-2070,"Wooden pallet, 1200 x 1000"
+PK-2071,"Plastic pallet, 1200 x 1000"
+PK-2072,Stretch film
+PK-2073,Multipack bundling film
+PK-2074,Promotional neck collar 03
+PK-2075,Promotional neck collar 04
+PK-2076,Promotional neck collar 05
+PK-2077,Promotional neck collar 06
+PK-2078,Promotional neck collar 07
+PK-2079,Promotional neck collar 08
+PK-2080,Promotional neck collar 09
+PK-2081,Promotional neck collar 10
+PK-2082,Promotional neck collar 11
+PK-2083,Promotional neck collar 12
+PK-2084,Promotional neck collar 13
+PK-2085,Promotional neck collar 14
+PK-2086,Promotional neck collar 15
+PK-2087,Promotional neck collar 16
+PK-2088,Promotional neck collar 17
+PK-2089,Promotional neck collar 18
+PK-2090,Promotional neck collar 19
+FG-4001,Body lotion 400 mL bottle
+FG-4002,Hand lotion 250 mL bottle
+FG-4003,Sun lotion SPF 30 200 mL bottle
+FG-4004,After-sun lotion 200 mL bottle
+FG-4005,Baby lotion 300 mL bottle
+FG-4006,Hand cream 75 mL tube
+FG-4007,Foot cream 100 mL tube
+FG-4008,Face cream 50 mL tube
+FG-4009,Barrier cream 100 mL tube
+FG-4010,Hand cream 30 mL tube
+FG-4011,Liquid hand soap 500 mL bottle
+FG-4012,Shower gel 250 mL bottle
+FG-4013,Shower gel 500 mL bottle
+FG-4014,Shampoo 400 mL bottle
+FG-4015,Bubble bath 500 mL bottle
+FG-4016,Body wash 750 mL bottle
+FG-4017,Hair gel 150 mL jar
+FG-4018,Aloe gel 200 mL jar
+FG-4019,Styling gel 250 mL jar
+FG-4020,Liquid soap concentrate 200 L drum
+FG-4021,Shampoo base 200 L drum
+FG-4022,Hand wash refill 25 L drum
+FG-4023,Hand soap refill 1 L pouch
+FG-4024,Shower gel refill 750 mL pouch
+FG-4025,Shampoo refill 1 L pouch
+FG-4026,Body wash refill 1 L pouch
+FG-4027,Conditioner 400 mL sleeved bottle
+FG-4028,"Conditioner 250 mL bottle, 3-pack"
+FG-4029,Detangling conditioner 300 mL sleeved bottle
+FG-4030,Almond body balm 100 mL jar
+FG-4031,Almond lip balm 15 mL pot
+FG-4032,Nut-oil body butter 200 mL jar
+FG-4033,Tinted day cream 50 mL tube
+FG-4034,Tinted moisturiser 30 mL tube
+FG-4035,Colour-correcting cream 40 mL tube
+CL-5001,Alkaline CIP detergent
+CL-5002,Acid CIP rinse
+CL-5003,Peracetic acid sanitiser
+CL-5004,Hot-water rinse additive
+CL-5005,Isopropyl alcohol 70 per cent

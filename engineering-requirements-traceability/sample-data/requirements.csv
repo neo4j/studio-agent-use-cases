@@ -1,0 +1,801 @@
+requirementId,title,description,level
+CMP-0001,Heat pump compressor functional performance,The heat pump compressor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0002,Ultrasonic sensor functional performance,The ultrasonic sensor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0003,Lamp control module response time,The lamp control module shall respond to a valid command within 175 ms.,component
+CMP-0004,Cargo area lamp power consumption,The cargo area lamp shall draw no more than 76 W in normal operation.,component
+CMP-0005,Coolant temperature sensor measurement accuracy,The coolant temperature sensor shall measure within plus or minus 2 percent of the reference value.,component
+CMP-0006,Brake controller software cycle time,The brake controller software shall complete its control loop every 5 ms.,component
+CMP-0007,Driver assistance controller service life,"The driver assistance controller shall remain within specification for 269,000 km of delivery duty.",component
+CMP-0008,Coil spring service life,"The coil spring shall remain within specification for 227,000 km of delivery duty.",component
+CMP-0009,Drive shaft mass budget,The drive shaft shall not exceed a mass of 7 kg.,component
+CMP-0010,Tie rod functional performance,The tie rod shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0011,Steering assist motor service life,"The steering assist motor shall remain within specification for 388,000 km of delivery duty.",component
+CMP-0012,Brake fluid reservoir vibration resistance,The brake fluid reservoir shall withstand the vehicle vibration profile for 283 hours without degradation.,component
+CMP-0013,Cellular antenna operating temperature range,The cellular antenna shall meet its performance requirements from -25 °C to +85 °C ambient.,component
+CMP-0014,Steering column lock service life,"The steering column lock shall remain within specification for 221,000 km of delivery duty.",component
+CMP-0015,Telematics control unit response time,The telematics control unit shall respond to a valid command within 65 ms.,component
+CMP-0016,Ride height sensor measurement accuracy,The ride height sensor shall measure within plus or minus 4 percent of the reference value.,component
+CMP-0017,Driver assistance controller vibration resistance,The driver assistance controller shall withstand the vehicle vibration profile for 277 hours without degradation.,component
+CMP-0018,Door hinge vibration resistance,The door hinge shall withstand the vehicle vibration profile for 117 hours without degradation.,component
+CMP-0019,Motor stator electromagnetic compatibility,The motor stator shall meet the vehicle EMC limits at field strengths up to 86 V/m.,component
+CMP-0020,Door hinge functional performance,The door hinge shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0021,Gearbox housing service life,"The gearbox housing shall remain within specification for 201,000 km of delivery duty.",component
+CMP-0022,HVAC control panel functional performance,The HVAC control panel shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0023,Air distribution flap corrosion resistance,The air distribution flap shall show no functional corrosion after 614 hours of neutral salt spray.,component
+CMP-0024,Control arm vibration resistance,The control arm shall withstand the vehicle vibration profile for 159 hours without degradation.,component
+CMP-0025,Ride height sensor operating temperature range,The ride height sensor shall meet its performance requirements from -24 °C to +85 °C ambient.,component
+CMP-0026,Hydraulic modulator vibration resistance,The hydraulic modulator shall withstand the vehicle vibration profile for 183 hours without degradation.,component
+CMP-0027,Door check strap mass budget,The door check strap shall not exceed a mass of 6 kg.,component
+CMP-0028,Door latch corrosion resistance,The door latch shall show no functional corrosion after 531 hours of neutral salt spray.,component
+CMP-0029,Door check strap functional performance,The door check strap shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0030,Central gateway fault reaction,The central gateway shall enter its safe state within 55 ms of a detected fault.,component
+CMP-0031,Door seal vibration resistance,The door seal shall withstand the vehicle vibration profile for 180 hours without degradation.,component
+CMP-0032,Rotor position sensor ingress protection,The rotor position sensor shall withstand dust and water jets to rating IP67.,component
+CMP-0033,Tie rod vibration resistance,The tie rod shall withstand the vehicle vibration profile for 113 hours without degradation.,component
+CMP-0034,Air distribution flap mass budget,The air distribution flap shall not exceed a mass of 2 kg.,component
+CMP-0035,HVAC control panel service life,"The HVAC control panel shall remain within specification for 250,000 km of delivery duty.",component
+CMP-0036,Rack housing mass budget,The rack housing shall not exceed a mass of 2 kg.,component
+CMP-0037,Ride height sensor fault reaction,The ride height sensor shall enter its safe state within 25 ms of a detected fault.,component
+CMP-0038,Hydraulic modulator corrosion resistance,The hydraulic modulator shall show no functional corrosion after 347 hours of neutral salt spray.,component
+CMP-0039,Charge port lid noise emission,The charge port lid shall emit no more than 50 dB(A) at 1 m in normal operation.,component
+CMP-0040,Anti-roll bar vibration resistance,The anti-roll bar shall withstand the vehicle vibration profile for 229 hours without degradation.,component
+CMP-0041,HVAC control panel mass budget,The HVAC control panel shall not exceed a mass of 4 kg.,component
+CMP-0042,Motor coolant pump service life,"The motor coolant pump shall remain within specification for 242,000 km of delivery duty.",component
+CMP-0043,Wheel speed sensor mass budget,The wheel speed sensor shall not exceed a mass of 3 kg.,component
+CMP-0044,Anti-roll bar operating temperature range,The anti-roll bar shall meet its performance requirements from -40 °C to +85 °C ambient.,component
+CMP-0045,Door latch vibration resistance,The door latch shall withstand the vehicle vibration profile for 178 hours without degradation.,component
+CMP-0046,Coolant pump power consumption,The coolant pump shall draw no more than 67 W in normal operation.,component
+CMP-0047,Coolant temperature sensor fault reaction,The coolant temperature sensor shall enter its safe state within 111 ms of a detected fault.,component
+CMP-0048,Air distribution flap noise emission,The air distribution flap shall emit no more than 58 dB(A) at 1 m in normal operation.,component
+CMP-0049,Control arm corrosion resistance,The control arm shall show no functional corrosion after 715 hours of neutral salt spray.,component
+CMP-0050,Heat pump compressor ingress protection,The heat pump compressor shall withstand dust and water jets to rating IP66.,component
+CMP-0051,Brake fluid reservoir mass budget,The brake fluid reservoir shall not exceed a mass of 12 kg.,component
+CMP-0052,Steering column lock vibration resistance,The steering column lock shall withstand the vehicle vibration profile for 56 hours without degradation.,component
+CMP-0053,Lock actuator response time,The lock actuator shall complete its stroke within 400 ms.,component
+CMP-0054,Tie rod mass budget,The tie rod shall not exceed a mass of 8 kg.,component
+CMP-0055,Charge port lid corrosion resistance,The charge port lid shall show no functional corrosion after 519 hours of neutral salt spray.,component
+CMP-0056,Update manager software diagnostic coverage,The update manager software shall detect and report at least 98 percent of its single-point faults.,component
+CMP-0057,Coil spring operating temperature range,The coil spring shall meet its performance requirements from -34 °C to +85 °C ambient.,component
+CMP-0058,Steering torque sensor service life,"The steering torque sensor shall remain within specification for 210,000 km of delivery duty.",component
+CMP-0059,Central gateway response time,The central gateway shall respond to a valid command within 65 ms.,component
+CMP-0060,Air distribution flap operating temperature range,The air distribution flap shall meet its performance requirements from -37 °C to +85 °C ambient.,component
+CMP-0061,Charge port actuator ingress protection,The charge port actuator shall withstand dust and water jets to rating IP65.,component
+CMP-0062,Ultrasonic sensor diagnostic coverage,The ultrasonic sensor shall detect and report at least 99 percent of its single-point faults.,component
+CMP-0063,Coil spring mass budget,The coil spring shall not exceed a mass of 12 kg.,component
+CMP-0064,Air distribution flap functional performance,The air distribution flap shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0065,Blower motor fault reaction,The blower motor shall enter its safe state within 157 ms of a detected fault.,component
+CMP-0066,Brake disc corrosion resistance,The brake disc shall show no functional corrosion after 301 hours of neutral salt spray.,component
+CMP-0067,Damper mass budget,The damper shall not exceed a mass of 10 kg.,component
+CMP-0068,Leaf spring corrosion resistance,The leaf spring shall show no functional corrosion after 350 hours of neutral salt spray.,component
+CMP-0069,Coolant temperature sensor electromagnetic compatibility,The coolant temperature sensor shall meet the vehicle EMC limits at field strengths up to 64 V/m.,component
+CMP-0070,Door hinge mass budget,The door hinge shall not exceed a mass of 6 kg.,component
+CMP-0071,Brake disc vibration resistance,The brake disc shall withstand the vehicle vibration profile for 247 hours without degradation.,component
+CMP-0072,On-board charger module functional performance,The on-board charger module shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0073,Ride height sensor ingress protection,The ride height sensor shall withstand dust and water jets to rating IP67.,component
+CMP-0074,Front camera operating temperature range,The front camera shall meet its performance requirements from -30 °C to +85 °C ambient.,component
+CMP-0075,Anti-roll bar corrosion resistance,The anti-roll bar shall show no functional corrosion after 953 hours of neutral salt spray.,component
+CMP-0076,Expansion valve service life,"The expansion valve shall remain within specification for 294,000 km of delivery duty.",component
+CMP-0077,Charge port actuator power consumption,The charge port actuator shall draw no more than 44 W in normal operation.,component
+CMP-0078,Brake fluid reservoir operating temperature range,The brake fluid reservoir shall meet its performance requirements from -34 °C to +85 °C ambient.,component
+CMP-0079,Driver assistance controller functional performance,The driver assistance controller shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0080,Charge communication controller electromagnetic compatibility,The charge communication controller shall meet the vehicle EMC limits at field strengths up to 53 V/m.,component
+CMP-0081,PTC heater mass budget,The PTC heater shall not exceed a mass of 4 kg.,component
+CMP-0082,Front camera mass budget,The front camera shall not exceed a mass of 1 kg.,component
+CMP-0083,Ride height sensor electromagnetic compatibility,The ride height sensor shall meet the vehicle EMC limits at field strengths up to 143 V/m.,component
+CMP-0084,Lock actuator service life,"The lock actuator shall remain within specification for 396,000 km of delivery duty.",component
+CMP-0085,Cabin temperature sensor fault reaction,The cabin temperature sensor shall enter its safe state within 87 ms of a detected fault.,component
+CMP-0086,Door handle corrosion resistance,The door handle shall show no functional corrosion after 601 hours of neutral salt spray.,component
+CMP-0087,Air distribution flap vibration resistance,The air distribution flap shall withstand the vehicle vibration profile for 192 hours without degradation.,component
+CMP-0088,Anti-roll bar functional performance,The anti-roll bar shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0089,Coolant temperature sensor measurement accuracy,The coolant temperature sensor shall measure within plus or minus 1.5 °C.,component
+CMP-0090,HVAC control panel fault reaction,The HVAC control panel shall enter its safe state within 163 ms of a detected fault.,component
+CMP-0091,Expansion valve functional performance,The expansion valve shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0092,Steering torque sensor power consumption,The steering torque sensor shall draw no more than 140 W in normal operation.,component
+CMP-0093,Anti-roll bar mass budget,The anti-roll bar shall not exceed a mass of 12 kg.,component
+CMP-0094,Air distribution flap noise emission,The air distribution flap shall emit no more than 41 dB(A) at 1 m in normal operation.,component
+CMP-0095,Motor stator mass budget,The motor stator shall not exceed a mass of 4 kg.,component
+CMP-0096,Brake disc mass budget,The brake disc shall not exceed a mass of 7 kg.,component
+CMP-0097,Air distribution flap corrosion resistance,The air distribution flap shall show no functional corrosion after 380 hours of neutral salt spray.,component
+CMP-0098,Wheel speed sensor response time,The wheel speed sensor shall respond to a valid command within 45 ms.,component
+CMP-0099,Steering torque sensor operating temperature range,The steering torque sensor shall meet its performance requirements from -32 °C to +85 °C ambient.,component
+CMP-0100,Steering torque sensor measurement accuracy,The steering torque sensor shall measure within plus or minus 1 percent of the reference value.,component
+CMP-0101,Cellular antenna electromagnetic compatibility,The cellular antenna shall meet the vehicle EMC limits at field strengths up to 175 V/m.,component
+CMP-0102,Coolant temperature sensor ingress protection,The coolant temperature sensor shall withstand dust and water jets to rating IP66.,component
+CMP-0103,Rotor position sensor vibration resistance,The rotor position sensor shall withstand the vehicle vibration profile for 58 hours without degradation.,component
+CMP-0104,Air distribution flap operating temperature range,The air distribution flap shall meet its performance requirements from -25 °C to +85 °C ambient.,component
+CMP-0105,Control arm noise emission,The control arm shall emit no more than 47 dB(A) at 1 m in normal operation.,component
+CMP-0106,On-board charger module power consumption,The on-board charger module shall draw no more than 86 W in normal operation.,component
+CMP-0107,Central gateway service life,"The central gateway shall remain within specification for 279,000 km of delivery duty.",component
+CMP-0108,Current sensor measurement accuracy,The current sensor shall measure within plus or minus 2 percent of the reference value.,component
+CMP-0109,Door handle vibration resistance,The door handle shall withstand the vehicle vibration profile for 94 hours without degradation.,component
+CMP-0110,Air distribution flap functional performance,The air distribution flap shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0111,Diagnostic interface electromagnetic compatibility,The diagnostic interface shall meet the vehicle EMC limits at field strengths up to 58 V/m.,component
+CMP-0112,Door hinge operating temperature range,The door hinge shall meet its performance requirements from -33 °C to +85 °C ambient.,component
+CMP-0113,Door seal functional performance,The door seal shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0114,Air distribution flap vibration resistance,The air distribution flap shall withstand the vehicle vibration profile for 199 hours without degradation.,component
+CMP-0115,Ride height sensor functional performance,The ride height sensor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0116,Rotor position sensor mass budget,The rotor position sensor shall not exceed a mass of 8 kg.,component
+CMP-0117,HVAC control panel electromagnetic compatibility,The HVAC control panel shall meet the vehicle EMC limits at field strengths up to 51 V/m.,component
+CMP-0118,Air distribution flap operating temperature range,The air distribution flap shall meet its performance requirements from -26 °C to +85 °C ambient.,component
+CMP-0119,Drive shaft vibration resistance,The drive shaft shall withstand the vehicle vibration profile for 90 hours without degradation.,component
+CMP-0120,Blower motor functional performance,The blower motor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0121,Update manager software response time,The update manager software shall respond to a valid command within 191 ms.,component
+CMP-0122,Central gateway functional performance,The central gateway shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0123,On-board charger module fault reaction,The on-board charger module shall enter its safe state within 43 ms of a detected fault.,component
+CMP-0124,Damper corrosion resistance,The damper shall show no functional corrosion after 953 hours of neutral salt spray.,component
+CMP-0125,Control arm mass budget,The control arm shall not exceed a mass of 11 kg.,component
+CMP-0126,Charge inlet operating temperature range,The charge inlet shall meet its performance requirements from -33 °C to +85 °C ambient.,component
+CMP-0127,Front camera vibration resistance,The front camera shall withstand the vehicle vibration profile for 147 hours without degradation.,component
+CMP-0128,Wheel speed sensor measurement accuracy,The wheel speed sensor shall measure within plus or minus 4 percent of the reference value.,component
+CMP-0129,HVAC control panel vibration resistance,The HVAC control panel shall withstand the vehicle vibration profile for 67 hours without degradation.,component
+CMP-0130,Motor stator diagnostic coverage,The motor stator shall detect and report at least 91 percent of its single-point faults.,component
+CMP-0131,Rotor position sensor response time,The rotor position sensor shall respond to a valid command within 177 ms.,component
+CMP-0132,Steering assist motor noise emission,The steering assist motor shall emit no more than 54 dB(A) at 1 m in normal operation.,component
+CMP-0133,Inverter power module diagnostic coverage,The inverter power module shall detect and report at least 92 percent of its single-point faults.,component
+CMP-0134,Cell temperature sensor measurement accuracy,The cell temperature sensor shall measure within plus or minus 1 °C between -30 °C and +70 °C.,component
+CMP-0135,Inverter power module power consumption,The inverter power module shall draw no more than 51 W in normal operation.,component
+CMP-0136,Front camera electromagnetic compatibility,The front camera shall meet the vehicle EMC limits at field strengths up to 198 V/m.,component
+CMP-0137,Motor coolant pump diagnostic coverage,The motor coolant pump shall detect and report at least 90 percent of its single-point faults.,component
+CMP-0138,Ultrasonic sensor response time,The ultrasonic sensor shall respond to a valid command within 71 ms.,component
+CMP-0139,Blower motor operating temperature range,The blower motor shall meet its performance requirements from -38 °C to +85 °C ambient.,component
+CMP-0140,Front camera measurement accuracy,The front camera shall measure within plus or minus 4 percent of the reference value.,component
+CMP-0141,Battery management controller service life,"The battery management controller shall remain within specification for 233,000 km of delivery duty.",component
+CMP-0142,Brake pad set noise emission,The brake pad set shall emit no more than 53 dB(A) at 1 m in normal operation.,component
+CMP-0143,Coil spring noise emission,The coil spring shall emit no more than 47 dB(A) at 1 m in normal operation.,component
+CMP-0144,Inverter power module operating temperature range,The inverter power module shall meet its performance requirements from -24 °C to +85 °C ambient.,component
+CMP-0145,Damper operating temperature range,The damper shall meet its performance requirements from -22 °C to +85 °C ambient.,component
+CMP-0146,Steering assist motor response time,The steering assist motor shall respond to a valid command within 211 ms.,component
+CMP-0147,Brake pad set service life,"The brake pad set shall remain within specification for 343,000 km of delivery duty.",component
+CMP-0148,Steering assist motor power consumption,The steering assist motor shall draw no more than 72 W in normal operation.,component
+CMP-0149,Wheel speed sensor electromagnetic compatibility,The wheel speed sensor shall meet the vehicle EMC limits at field strengths up to 85 V/m.,component
+CMP-0150,Air distribution flap service life,"The air distribution flap shall remain within specification for 151,000 km of delivery duty.",component
+CMP-0151,Radiator mass budget,The radiator shall not exceed a mass of 5 kg.,component
+CMP-0152,Drive shaft noise emission,The drive shaft shall emit no more than 53 dB(A) at 1 m in normal operation.,component
+CMP-0153,Charge port lid mass budget,The charge port lid shall not exceed a mass of 10 kg.,component
+CMP-0154,Brake caliper vibration resistance,The brake caliper shall withstand the vehicle vibration profile for 285 hours without degradation.,component
+CMP-0155,HVAC control panel operating temperature range,The HVAC control panel shall meet its performance requirements from -35 °C to +85 °C ambient.,component
+CMP-0156,Diagnostic interface mass budget,The diagnostic interface shall not exceed a mass of 3 kg.,component
+CMP-0157,Brake fluid reservoir functional performance,The brake fluid reservoir shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0158,Leaf spring noise emission,The leaf spring shall emit no more than 49 dB(A) at 1 m in normal operation.,component
+CMP-0159,Headlamp module response time,The headlamp module shall respond to a valid command within 223 ms.,component
+CMP-0160,Charge port actuator functional performance,The charge port actuator shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0161,Pedal travel sensor electromagnetic compatibility,The pedal travel sensor shall meet the vehicle EMC limits at field strengths up to 195 V/m.,component
+CMP-0162,Lamp control module fault reaction,The lamp control module shall enter its safe state within 28 ms of a detected fault.,component
+CMP-0163,Motor coolant pump electromagnetic compatibility,The motor coolant pump shall meet the vehicle EMC limits at field strengths up to 178 V/m.,component
+CMP-0164,Coil spring corrosion resistance,The coil spring shall show no functional corrosion after 625 hours of neutral salt spray.,component
+CMP-0165,Brake caliper clamping force,Each brake caliper shall deliver at least 32 kN clamping force at 120 bar.,component
+CMP-0166,Tail lamp diagnostic coverage,The tail lamp shall detect and report at least 97 percent of its single-point faults.,component
+CMP-0167,Steering angle sensor fault reaction,The steering angle sensor shall enter its safe state within 192 ms of a detected fault.,component
+CMP-0168,Air distribution flap service life,"The air distribution flap shall remain within specification for 321,000 km of delivery duty.",component
+CMP-0169,Headlamp levelling motor response time,The headlamp levelling motor shall reach its commanded position within 2 seconds.,component
+CMP-0170,Radiator vibration resistance,The radiator shall withstand the vehicle vibration profile for 258 hours without degradation.,component
+CMP-0171,Cabin temperature sensor service life,"The cabin temperature sensor shall remain within specification for 252,000 km of delivery duty.",component
+CMP-0172,Door check strap corrosion resistance,The door check strap shall show no functional corrosion after 303 hours of neutral salt spray.,component
+CMP-0173,Charge port actuator mass budget,The charge port actuator shall not exceed a mass of 4 kg.,component
+CMP-0174,Brake caliper functional performance,The brake caliper shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0175,PTC heater functional performance,The PTC heater shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0176,Wheel speed sensor measurement accuracy,The wheel speed sensor shall measure within plus or minus 1 percent above 3 km/h.,component
+CMP-0177,Wheel speed sensor fault reaction,The wheel speed sensor shall enter its safe state within 167 ms of a detected fault.,component
+CMP-0178,Battery management controller mass budget,The battery management controller shall not exceed a mass of 5 kg.,component
+CMP-0179,Cabin temperature sensor vibration resistance,The cabin temperature sensor shall withstand the vehicle vibration profile for 69 hours without degradation.,component
+CMP-0180,Driver assistance controller mass budget,The driver assistance controller shall not exceed a mass of 2 kg.,component
+CMP-0181,Door check strap vibration resistance,The door check strap shall withstand the vehicle vibration profile for 247 hours without degradation.,component
+CMP-0182,Leaf spring vibration resistance,The leaf spring shall withstand the vehicle vibration profile for 140 hours without degradation.,component
+CMP-0183,Motor coolant pump operating temperature range,The motor coolant pump shall meet its performance requirements from -23 °C to +85 °C ambient.,component
+CMP-0184,Steering angle sensor functional performance,The steering angle sensor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0185,Radiator corrosion resistance,The radiator shall show no functional corrosion after 720 hours of neutral salt spray.,component
+CMP-0186,Door check strap service life,"The door check strap shall remain within specification for 297,000 km of delivery duty.",component
+CMP-0187,Gearbox housing vibration resistance,The gearbox housing shall withstand the vehicle vibration profile for 53 hours without degradation.,component
+CMP-0188,Door hinge service life,"The door hinge shall remain within specification for 305,000 km of delivery duty.",component
+CMP-0189,Cabin temperature sensor power consumption,The cabin temperature sensor shall draw no more than 112 W in normal operation.,component
+CMP-0190,Anti-roll bar noise emission,The anti-roll bar shall emit no more than 46 dB(A) at 1 m in normal operation.,component
+CMP-0191,Coil spring functional performance,The coil spring shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0192,Cabin temperature sensor operating temperature range,The cabin temperature sensor shall meet its performance requirements from -27 °C to +85 °C ambient.,component
+CMP-0193,Diagnostic interface functional performance,The diagnostic interface shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0194,Cabin temperature sensor diagnostic coverage,The cabin temperature sensor shall detect and report at least 98 percent of its single-point faults.,component
+CMP-0195,Tie rod noise emission,The tie rod shall emit no more than 35 dB(A) at 1 m in normal operation.,component
+CMP-0196,Main contactor response time,The main contactor shall respond to a valid command within 248 ms.,component
+CMP-0197,Air distribution flap corrosion resistance,The air distribution flap shall show no functional corrosion after 890 hours of neutral salt spray.,component
+CMP-0198,Inverter power module response time,The inverter power module shall respond to a valid command within 178 ms.,component
+CMP-0199,Motor coolant pump noise emission,The motor coolant pump shall emit no more than 37 dB(A) at 1 m in normal operation.,component
+CMP-0200,HVAC control panel response time,The HVAC control panel shall respond to a valid command within 223 ms.,component
+CMP-0201,PTC heater ingress protection,The PTC heater shall withstand dust and water jets to rating IP66.,component
+CMP-0202,Gearbox housing corrosion resistance,The gearbox housing shall show no functional corrosion after 986 hours of neutral salt spray.,component
+CMP-0203,Steering torque sensor measurement accuracy,The steering torque sensor shall measure within plus or minus 0.1 N·m.,component
+CMP-0204,Motor coolant pump power consumption,The motor coolant pump shall draw no more than 87 W in normal operation.,component
+CMP-0205,PTC heater electromagnetic compatibility,The PTC heater shall meet the vehicle EMC limits at field strengths up to 54 V/m.,component
+CMP-0206,Charge port actuator response time,The charge port actuator shall respond to a valid command within 197 ms.,component
+CMP-0207,Charge port actuator operating temperature range,The charge port actuator shall meet its performance requirements from -32 °C to +85 °C ambient.,component
+CMP-0208,Hydraulic modulator functional performance,The hydraulic modulator shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0209,Headlamp module fault reaction,The headlamp module shall enter its safe state within 194 ms of a detected fault.,component
+CMP-0210,Charge port actuator fault reaction,The charge port actuator shall enter its safe state within 35 ms of a detected fault.,component
+CMP-0211,On-board charger module mass budget,The on-board charger module shall not exceed a mass of 9 kg.,component
+CMP-0212,Headlamp levelling motor service life,"The headlamp levelling motor shall remain within specification for 352,000 km of delivery duty.",component
+CMP-0213,Headlamp module operating temperature range,The headlamp module shall meet its photometry from -40 °C to +85 °C ambient.,component
+CMP-0214,Air distribution flap mass budget,The air distribution flap shall not exceed a mass of 11 kg.,component
+CMP-0215,Hydraulic modulator noise emission,The hydraulic modulator shall emit no more than 58 dB(A) at 1 m in normal operation.,component
+CMP-0216,Door seal corrosion resistance,The door seal shall show no functional corrosion after 518 hours of neutral salt spray.,component
+CMP-0217,Coolant pump electromagnetic compatibility,The coolant pump shall meet the vehicle EMC limits at field strengths up to 64 V/m.,component
+CMP-0218,Drive shaft corrosion resistance,The drive shaft shall show no functional corrosion after 548 hours of neutral salt spray.,component
+CMP-0219,Headlamp module electromagnetic compatibility,The headlamp module shall meet the vehicle EMC limits at field strengths up to 156 V/m.,component
+CMP-0220,Door latch noise emission,The door latch shall emit no more than 59 dB(A) at 1 m in normal operation.,component
+CMP-0221,Cabin temperature sensor mass budget,The cabin temperature sensor shall not exceed a mass of 2 kg.,component
+CMP-0222,Tail lamp electromagnetic compatibility,The tail lamp shall meet the vehicle EMC limits at field strengths up to 97 V/m.,component
+CMP-0223,Brake pad set mass budget,The brake pad set shall not exceed a mass of 12 kg.,component
+CMP-0224,Motor coolant pump fault reaction,The motor coolant pump shall enter its safe state within 35 ms of a detected fault.,component
+CMP-0225,Front camera power consumption,The front camera shall draw no more than 77 W in normal operation.,component
+CMP-0226,Ride height sensor mass budget,The ride height sensor shall not exceed a mass of 8 kg.,component
+CMP-0227,Rotor position sensor functional performance,The rotor position sensor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0228,Door hinge noise emission,The door hinge shall emit no more than 58 dB(A) at 1 m in normal operation.,component
+CMP-0229,Pack enclosure corrosion resistance,The pack enclosure shall show no functional corrosion after 822 hours of neutral salt spray.,component
+CMP-0230,Driver assistance controller electromagnetic compatibility,The driver assistance controller shall meet the vehicle EMC limits at field strengths up to 142 V/m.,component
+CMP-0231,Current sensor measurement accuracy,The pack current sensor shall measure within plus or minus 0.5 percent of full scale.,component
+CMP-0232,Pedal travel sensor functional performance,The pedal travel sensor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0233,Balancing circuit power dissipation,Each balancing circuit shall dissipate no more than 1.5 W.,component
+CMP-0234,Rotor position sensor power consumption,The rotor position sensor shall draw no more than 20 W in normal operation.,component
+CMP-0235,Diagnostic interface fault reaction,The diagnostic interface shall enter its safe state within 175 ms of a detected fault.,component
+CMP-0236,Front camera fault reaction,The front camera shall enter its safe state within 45 ms of a detected fault.,component
+CMP-0237,Drive shaft service life,"The drive shaft shall remain within specification for 292,000 km of delivery duty.",component
+CMP-0238,Anti-roll bar service life,"The anti-roll bar shall remain within specification for 264,000 km of delivery duty.",component
+CMP-0239,Gearbox housing operating temperature range,The gearbox housing shall meet its performance requirements from -34 °C to +85 °C ambient.,component
+CMP-0240,Door hinge corrosion resistance,The door hinge shall show no functional corrosion after 377 hours of neutral salt spray.,component
+CMP-0241,Charge communication controller mass budget,The charge communication controller shall not exceed a mass of 5 kg.,component
+CMP-0242,Ultrasonic sensor measurement accuracy,The ultrasonic sensor shall measure within plus or minus 5 percent of the reference value.,component
+CMP-0243,Gearbox housing noise emission,The gearbox housing shall emit no more than 51 dB(A) at 1 m in normal operation.,component
+CMP-0244,Leaf spring mass budget,The leaf spring shall not exceed a mass of 3 kg.,component
+CMP-0245,Coolant pump noise emission,The coolant pump shall emit no more than 45 dB(A) at 1 m.,component
+CMP-0246,Charge communication controller ingress protection,The charge communication controller shall withstand dust and water jets to rating IP66.,component
+CMP-0247,Rack housing functional performance,The rack housing shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0248,Brake fluid reservoir noise emission,The brake fluid reservoir shall emit no more than 51 dB(A) at 1 m in normal operation.,component
+CMP-0249,Door latch release force,The door latch shall release with no more than 40 N at the handle.,component
+CMP-0250,Ride height sensor response time,The ride height sensor shall respond to a valid command within 173 ms.,component
+CMP-0251,Blower motor vibration resistance,The blower motor shall withstand the vehicle vibration profile for 51 hours without degradation.,component
+CMP-0252,PTC heater response time,The PTC heater shall respond to a valid command within 113 ms.,component
+CMP-0253,Telematics control unit vibration resistance,The telematics control unit shall withstand the vehicle vibration profile for 171 hours without degradation.,component
+CMP-0254,Coolant pump service life,"The coolant pump shall remain within specification for 374,000 km of delivery duty.",component
+CMP-0255,Rotor position sensor electromagnetic compatibility,The rotor position sensor shall meet the vehicle EMC limits at field strengths up to 50 V/m.,component
+CMP-0256,Ride height sensor diagnostic coverage,The ride height sensor shall detect and report at least 98 percent of its single-point faults.,component
+CMP-0257,Door handle functional performance,The door handle shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0258,Coolant temperature sensor functional performance,The coolant temperature sensor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0259,Control arm functional performance,The control arm shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0260,Radiator corrosion resistance,The radiator shall show no functional corrosion after 489 hours of neutral salt spray.,component
+CMP-0261,Lamp control module diagnostic coverage,The lamp control module shall detect and report at least 95 percent of its single-point faults.,component
+CMP-0262,Control arm service life,"The control arm shall remain within specification for 263,000 km of delivery duty.",component
+CMP-0263,Brake fluid reservoir corrosion resistance,The brake fluid reservoir shall show no functional corrosion after 903 hours of neutral salt spray.,component
+CMP-0264,Parking brake actuator power consumption,The parking brake actuator shall draw no more than 81 W in normal operation.,component
+CMP-0265,Tail lamp fault reaction,The tail lamp shall enter its safe state within 118 ms of a detected fault.,component
+CMP-0266,Cabin temperature sensor functional performance,The cabin temperature sensor shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0267,Coolant temperature sensor operating temperature range,The coolant temperature sensor shall meet its performance requirements from -24 °C to +85 °C ambient.,component
+CMP-0268,Charge port actuator service life,"The charge port actuator shall remain within specification for 176,000 km of delivery duty.",component
+CMP-0269,Parking brake actuator operating temperature range,The parking brake actuator shall meet its performance requirements from -38 °C to +85 °C ambient.,component
+CMP-0270,Steering assist motor fault reaction,The steering assist motor shall ramp assist down within 100 ms of a detected fault.,component
+CMP-0271,Drive shaft functional performance,The drive shaft shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0272,Door seal mass budget,The door seal shall not exceed a mass of 5 kg.,component
+CMP-0273,Expansion valve operating temperature range,The expansion valve shall meet its performance requirements from -28 °C to +85 °C ambient.,component
+CMP-0274,Ultrasonic sensor vibration resistance,The ultrasonic sensor shall withstand the vehicle vibration profile for 292 hours without degradation.,component
+CMP-0275,Charge inlet functional performance,The charge inlet shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0276,Brake caliper corrosion resistance,The brake caliper shall show no functional corrosion after 378 hours of neutral salt spray.,component
+CMP-0277,Rear-view camera mass budget,The rear-view camera shall not exceed a mass of 4 kg.,component
+CMP-0278,Anti-roll bar corrosion resistance,The anti-roll bar shall show no functional corrosion after 647 hours of neutral salt spray.,component
+CMP-0279,Cabin temperature sensor ingress protection,The cabin temperature sensor shall withstand dust and water jets to rating IP66.,component
+CMP-0280,Expansion valve corrosion resistance,The expansion valve shall show no functional corrosion after 963 hours of neutral salt spray.,component
+CMP-0281,Coil spring vibration resistance,The coil spring shall withstand the vehicle vibration profile for 152 hours without degradation.,component
+CMP-0282,Busbar power consumption,The busbar shall draw no more than 69 W in normal operation.,component
+CMP-0283,Cabin temperature sensor response time,The cabin temperature sensor shall respond to a valid command within 249 ms.,component
+CMP-0284,Tie rod operating temperature range,The tie rod shall meet its performance requirements from -37 °C to +85 °C ambient.,component
+CMP-0285,On-board charger module ingress protection,The on-board charger module shall withstand dust and water jets to rating IP67.,component
+CMP-0286,Rear-view camera measurement accuracy,The rear-view camera shall measure within plus or minus 1 percent of the reference value.,component
+CMP-0287,Front radar power consumption,The front radar shall draw no more than 116 W in normal operation.,component
+CMP-0288,Motor coolant pump mass budget,The motor coolant pump shall not exceed a mass of 11 kg.,component
+CMP-0289,Control arm operating temperature range,The control arm shall meet its performance requirements from -33 °C to +85 °C ambient.,component
+CMP-0290,Motor stator fault reaction,The motor stator shall enter its safe state within 20 ms of a detected fault.,component
+CMP-0291,Door hinge vibration resistance,The door hinge shall withstand the vehicle vibration profile for 135 hours without degradation.,component
+CMP-0292,Leaf spring functional performance,The leaf spring shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0293,Telematics control unit mass budget,The telematics control unit shall not exceed a mass of 12 kg.,component
+CMP-0294,Door check strap noise emission,The door check strap shall emit no more than 50 dB(A) at 1 m in normal operation.,component
+CMP-0295,Door check strap operating temperature range,The door check strap shall meet its performance requirements from -21 °C to +85 °C ambient.,component
+CMP-0296,Damper noise emission,The damper shall emit no more than 55 dB(A) at 1 m in normal operation.,component
+CMP-0297,Motor stator noise emission,The motor stator shall emit no more than 53 dB(A) at 1 m in normal operation.,component
+CMP-0298,Front radar vibration resistance,The front radar shall withstand the vehicle vibration profile for 234 hours without degradation.,component
+CMP-0299,Front radar functional performance,The front radar shall deliver its rated function across the full vehicle operating envelope.,component
+CMP-0300,Brake caliper operating temperature range,The brake caliper shall meet its performance requirements from -22 °C to +85 °C ambient.,component
+STK-001,Being seen by other road users,The van shall be clearly visible to other road users in all lighting conditions.,stakeholder
+STK-002,Cabin comfort in cold weather,The cabin shall reach 18 °C within 15 minutes from a -20 °C cold soak.,stakeholder
+STK-003,Overnight depot charging,The van shall fully charge overnight from a depot AC wallbox.,stakeholder
+STK-004,Workshop diagnostics,A workshop shall be able to read and clear fault codes through the diagnostic interface.,stakeholder
+STK-005,Acceleration with full payload,The loaded van shall accelerate from 0 to 50 km/h within 7 seconds.,stakeholder
+STK-006,Corrosion protection for twelve years,The body shall show no perforation corrosion within twelve years.,stakeholder
+STK-007,Safe operation in all climates,The van shall operate safely from -30 °C to +45 °C ambient without a thermal event.,stakeholder
+STK-008,Cabin comfort in hot weather,The cabin shall reach 26 °C within 20 minutes from a +40 °C heat soak.,stakeholder
+STK-009,Low-effort manoeuvring in depots,The driver shall be able to manoeuvre the loaded van at walking pace with low steering effort.,stakeholder
+STK-010,Full-day urban delivery range,The van shall complete a 200 km urban delivery day on one charge with full payload.,stakeholder
+STK-011,Safe handling after a collision,The traction battery shall isolate its high voltage automatically after a collision.,stakeholder
+STK-012,Energy recovery when slowing down,The van shall recover braking energy in normal urban deceleration.,stakeholder
+STK-013,Easy loading through side and rear doors,A courier shall be able to load a standard roll cage through the side or rear door.,stakeholder
+STK-014,Component protection in hot climates,Drive and battery components shall stay within their temperature limits at +45 °C ambient.,stakeholder
+STK-015,Quiet cooling at standstill,Cooling fans shall not exceed 60 dB(A) at 1 m while the van is parked and charging.,stakeholder
+STK-016,Turning circle for urban streets,The van shall turn within an 11.5 m kerb-to-kerb circle.,stakeholder
+STK-017,Lane keeping on long routes,The van shall help the driver stay in lane on marked roads.,stakeholder
+STK-018,Over-the-air software updates,The fleet operator shall be able to update vehicle software over the air without a workshop visit.,stakeholder
+STK-019,Battery life over eight years of delivery use,The traction battery shall retain at least 70 percent of its capacity after eight years of delivery use.,stakeholder
+STK-020,Hill hold when pulling away,The van shall not roll back when the driver moves from brake to accelerator on a slope.,stakeholder
+STK-021,Reversing safely at loading bays,The driver shall be warned of obstacles behind the van when reversing to a loading bay.,stakeholder
+STK-022,Charge at public fast chargers,The van shall charge at public DC fast chargers using the regional connector standard.,stakeholder
+STK-023,Constant ride height under load,The van shall keep its loading-sill height within 40 mm between empty and fully loaded.,stakeholder
+STK-024,Payload stability when cornering,The loaded van shall remain stable in a 0.4 g steady-state corner.,stakeholder
+STK-025,Fleet telematics reporting,"The van shall report position, charge level and faults to the fleet system.",stakeholder
+STK-026,Secure cargo area,The cargo area shall lock automatically and resist forced entry when the driver walks away.,stakeholder
+STK-027,Visibility at night on unlit roads,The driver shall see the road and its edges at least 100 m ahead on an unlit road.,stakeholder
+STK-028,Ride comfort on cobbled streets,Occupants shall not experience discomfort over cobbled urban streets at 30 km/h.,stakeholder
+STK-029,Clear windscreen in winter,The windscreen shall be clear of frost within 10 minutes at -18 °C.,stakeholder
+STK-030,Collision avoidance in city traffic,The van shall warn of and brake for imminent collisions with vehicles and pedestrians in city traffic.,stakeholder
+STK-031,Stopping distance when fully loaded,The van shall stop from 80 km/h within 40 m on dry asphalt when loaded to its rated payload.,stakeholder
+STK-032,Braking on steep depot ramps,The van shall hold and control its speed on a 20 percent ramp when fully loaded.,stakeholder
+STK-033,Efficient heat recovery,The van shall reuse drivetrain waste heat to reduce heating energy.,stakeholder
+STK-034,Quiet operation in residential streets,The van shall not exceed 68 dB(A) at 7.5 m when driving at 30 km/h.,stakeholder
+STK-035,Brake wear between services,Brake pads and discs shall last at least one service interval in urban delivery use.,stakeholder
+STK-036,Doors usable with gloves,Door handles and latches shall be operable while wearing work gloves.,stakeholder
+STK-037,Charge to 80 percent during a lunch break,The van shall charge from 10 to 80 percent within 40 minutes at a public fast charger.,stakeholder
+STK-038,Stable tracking at motorway speed,The van shall hold a straight line at 110 km/h without driver correction on a level road.,stakeholder
+STK-039,Protected charging in bad weather,The van shall charge safely in rain and snow.,stakeholder
+STK-040,Cargo area lighting for night deliveries,The cargo area shall be lit well enough to read parcel labels at night.,stakeholder
+SUB-0001,Rear suspension service life,"The rear suspension shall remain within specification for 242,000 km of delivery duty.",subsystem
+SUB-0002,On-board charger operating temperature range,The on-board charger shall meet its performance requirements from -33 °C to +85 °C ambient.,subsystem
+SUB-0003,Reduction gearbox noise emission,The reduction gearbox shall emit no more than 52 dB(A) at 1 m in normal operation.,subsystem
+SUB-0004,Gateway functional performance,The gateway shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0005,Gateway electromagnetic compatibility,The gateway shall meet the vehicle EMC limits at field strengths up to 71 V/m.,subsystem
+SUB-0006,Charge port vibration resistance,The charge port shall withstand the vehicle vibration profile for 241 hours without degradation.,subsystem
+SUB-0007,Radar sensing electromagnetic compatibility,The radar sensing shall meet the vehicle EMC limits at field strengths up to 162 V/m.,subsystem
+SUB-0008,Charge port functional performance,The charge port shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0009,Interior and cargo lighting power consumption,The interior and cargo lighting shall draw no more than 7 W in normal operation.,subsystem
+SUB-0010,Brake control unit service life,"The brake control unit shall remain within specification for 368,000 km of delivery duty.",subsystem
+SUB-0011,Rear suspension mass budget,The rear suspension shall not exceed a mass of 58 kg.,subsystem
+SUB-0012,On-board charger electromagnetic compatibility,The on-board charger shall meet the vehicle EMC limits at field strengths up to 81 V/m.,subsystem
+SUB-0013,Hydraulic brake circuit service life,"The hydraulic brake circuit shall remain within specification for 234,000 km of delivery duty.",subsystem
+SUB-0014,Electric power steering power consumption,The electric power steering shall draw no more than 31 W in normal operation.,subsystem
+SUB-0015,Parking assistance functional performance,The parking assistance shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0016,Brake control unit vibration resistance,The brake control unit shall withstand the vehicle vibration profile for 300 hours without degradation.,subsystem
+SUB-0017,Battery chiller functional performance,The battery chiller shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0018,Ride height control vibration resistance,The ride height control shall withstand the vehicle vibration profile for 142 hours without degradation.,subsystem
+SUB-0019,Central locking vibration resistance,The central locking shall withstand the vehicle vibration profile for 55 hours without degradation.,subsystem
+SUB-0020,DC fast-charge interface functional performance,The DC fast-charge interface shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0021,DC fast-charge interface operating temperature range,The DC fast-charge interface shall meet its performance requirements from -39 °C to +85 °C ambient.,subsystem
+SUB-0022,HVAC module diagnostic coverage,The HVAC module shall detect and report at least 99 percent of its single-point faults.,subsystem
+SUB-0023,Side sliding door noise emission,The side sliding door shall emit no more than 38 dB(A) at 1 m in normal operation.,subsystem
+SUB-0024,Reduction gearbox mass budget,The reduction gearbox shall not exceed a mass of 43 kg.,subsystem
+SUB-0025,Heat pump noise emission,The heat pump shall emit no more than 35 dB(A) at 1 m in normal operation.,subsystem
+SUB-0026,Electric power steering ingress protection,The electric power steering shall withstand dust and water jets to rating IP67.,subsystem
+SUB-0027,Hydraulic brake circuit mass budget,The hydraulic brake circuit shall not exceed a mass of 6 kg.,subsystem
+SUB-0028,Reduction gearbox corrosion resistance,The reduction gearbox shall show no functional corrosion after 798 hours of neutral salt spray.,subsystem
+SUB-0029,Front suspension mass budget,The front suspension shall not exceed a mass of 41 kg.,subsystem
+SUB-0030,Update manager response time,The update manager shall respond to a valid command within 125 ms.,subsystem
+SUB-0031,On-board charger service life,"The on-board charger shall remain within specification for 203,000 km of delivery duty.",subsystem
+SUB-0032,Ride height control noise emission,The ride height control shall emit no more than 53 dB(A) at 1 m in normal operation.,subsystem
+SUB-0033,Side sliding door service life,"The side sliding door shall remain within specification for 158,000 km of delivery duty.",subsystem
+SUB-0034,Radar sensing mass budget,The radar sensing shall not exceed a mass of 55 kg.,subsystem
+SUB-0035,Central locking noise emission,The central locking shall emit no more than 36 dB(A) at 1 m in normal operation.,subsystem
+SUB-0036,Rear doors mass budget,The rear doors shall not exceed a mass of 32 kg.,subsystem
+SUB-0037,High-voltage disconnect ingress protection,The high-voltage disconnect shall withstand dust and water jets to rating IP65.,subsystem
+SUB-0038,Defrost system functional performance,The defrost system shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0039,On-board charger mass budget,The on-board charger shall not exceed a mass of 31 kg.,subsystem
+SUB-0040,Front suspension service life,"The front suspension shall remain within specification for 237,000 km of delivery duty.",subsystem
+SUB-0041,Hydraulic brake circuit vibration resistance,The hydraulic brake circuit shall withstand the vehicle vibration profile for 183 hours without degradation.,subsystem
+SUB-0042,Drive motor diagnostic coverage,The drive motor shall detect and report at least 96 percent of its single-point faults.,subsystem
+SUB-0043,Ride height control service life,"The ride height control shall remain within specification for 188,000 km of delivery duty.",subsystem
+SUB-0044,Battery chiller operating temperature range,The battery chiller shall meet its performance requirements from -33 °C to +85 °C ambient.,subsystem
+SUB-0045,Side sliding door vibration resistance,The side sliding door shall withstand the vehicle vibration profile for 83 hours without degradation.,subsystem
+SUB-0046,Cabin heater fault reaction,The cabin heater shall enter its safe state within 100 ms of a detected fault.,subsystem
+SUB-0047,Drive motor mass budget,The drive motor shall not exceed a mass of 52 kg.,subsystem
+SUB-0048,Rear suspension noise emission,The rear suspension shall emit no more than 58 dB(A) at 1 m in normal operation.,subsystem
+SUB-0049,HVAC module power consumption,The HVAC module shall draw no more than 82 W in normal operation.,subsystem
+SUB-0050,Headlamp beam aim under load,The headlamps shall keep their beam aim within 0.5 degrees between empty and fully loaded.,subsystem
+SUB-0051,Rear suspension vibration resistance,The rear suspension shall withstand the vehicle vibration profile for 88 hours without degradation.,subsystem
+SUB-0052,Brake pedal module electromagnetic compatibility,The brake pedal module shall meet the vehicle EMC limits at field strengths up to 132 V/m.,subsystem
+SUB-0053,Battery thermal monitoring,Battery management shall monitor every cell module's temperature at least once per second.,subsystem
+SUB-0054,HVAC module mass budget,The HVAC module shall not exceed a mass of 27 kg.,subsystem
+SUB-0055,Steering column mass budget,The steering column shall not exceed a mass of 7 kg.,subsystem
+SUB-0056,Charge port service life,"The charge port shall remain within specification for 337,000 km of delivery duty.",subsystem
+SUB-0057,Rear doors service life,"The rear doors shall remain within specification for 245,000 km of delivery duty.",subsystem
+SUB-0058,Coolant circuit mass budget,The coolant circuit shall not exceed a mass of 17 kg.,subsystem
+SUB-0059,Headlamps electromagnetic compatibility,The headlamps shall meet the vehicle EMC limits at field strengths up to 189 V/m.,subsystem
+SUB-0060,Reduction gearbox operating temperature range,The reduction gearbox shall meet its performance requirements from -39 °C to +85 °C ambient.,subsystem
+SUB-0061,Battery chiller mass budget,The battery chiller shall not exceed a mass of 34 kg.,subsystem
+SUB-0062,HVAC module vibration resistance,The HVAC module shall withstand the vehicle vibration profile for 180 hours without degradation.,subsystem
+SUB-0063,Electric power steering fault reaction,The electric power steering shall enter its safe state within 100 ms of a detected fault.,subsystem
+SUB-0064,Parking assistance corrosion resistance,The parking assistance shall show no functional corrosion after 895 hours of neutral salt spray.,subsystem
+SUB-0065,Defrost system corrosion resistance,The defrost system shall show no functional corrosion after 658 hours of neutral salt spray.,subsystem
+SUB-0066,Electric power steering operating temperature range,The electric power steering shall meet its performance requirements from -37 °C to +85 °C ambient.,subsystem
+SUB-0067,Brake pedal module response time,The brake pedal module shall respond to a valid command within 20 ms.,subsystem
+SUB-0068,Ride height control noise emission,The ride height control shall emit no more than 49 dB(A) at 1 m in normal operation.,subsystem
+SUB-0069,Cell balancing,Battery management shall balance cell voltages to within 10 mV at the end of each charge.,subsystem
+SUB-0070,Heat pump power consumption,The heat pump shall draw no more than 75 W in normal operation.,subsystem
+SUB-0071,Drive motor service life,"The drive motor shall remain within specification for 344,000 km of delivery duty.",subsystem
+SUB-0072,Side sliding door latching,The side sliding door shall latch fully from a closing speed of 0.6 m/s.,subsystem
+SUB-0073,Forward camera diagnostic coverage,The forward camera shall detect and report at least 99 percent of its single-point faults.,subsystem
+SUB-0074,Steering column noise emission,The steering column shall emit no more than 42 dB(A) at 1 m in normal operation.,subsystem
+SUB-0075,Rear doors vibration resistance,The rear doors shall withstand the vehicle vibration profile for 82 hours without degradation.,subsystem
+SUB-0076,Brake pedal module operating temperature range,The brake pedal module shall meet its performance requirements from -36 °C to +85 °C ambient.,subsystem
+SUB-0077,Battery chiller noise emission,The battery chiller shall emit no more than 57 dB(A) at 1 m in normal operation.,subsystem
+SUB-0078,Electric power steering electromagnetic compatibility,The electric power steering shall meet the vehicle EMC limits at field strengths up to 79 V/m.,subsystem
+SUB-0079,Heat pump service life,"The heat pump shall remain within specification for 253,000 km of delivery duty.",subsystem
+SUB-0080,Steering column corrosion resistance,The steering column shall show no functional corrosion after 769 hours of neutral salt spray.,subsystem
+SUB-0081,Telematics unit electromagnetic compatibility,The telematics unit shall meet the vehicle EMC limits at field strengths up to 88 V/m.,subsystem
+SUB-0082,Front suspension service life,"The front suspension shall remain within specification for 250,000 km of delivery duty.",subsystem
+SUB-0083,Defrost system mass budget,The defrost system shall not exceed a mass of 27 kg.,subsystem
+SUB-0084,Drive motor service life,"The drive motor shall remain within specification for 345,000 km of delivery duty.",subsystem
+SUB-0085,Headlamps ingress protection,The headlamps shall withstand dust and water jets to rating IP66.,subsystem
+SUB-0086,Electric power steering mass budget,The electric power steering shall not exceed a mass of 14 kg.,subsystem
+SUB-0087,Central locking operating temperature range,The central locking shall meet its performance requirements from -39 °C to +85 °C ambient.,subsystem
+SUB-0088,Gateway power consumption,The gateway shall draw no more than 74 W in normal operation.,subsystem
+SUB-0089,Reduction gearbox vibration resistance,The reduction gearbox shall withstand the vehicle vibration profile for 129 hours without degradation.,subsystem
+SUB-0090,Battery chiller vibration resistance,The battery chiller shall withstand the vehicle vibration profile for 296 hours without degradation.,subsystem
+SUB-0091,Gateway service life,"The gateway shall remain within specification for 239,000 km of delivery duty.",subsystem
+SUB-0092,Rear suspension functional performance,The rear suspension shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0093,Inverter service life,"The inverter shall remain within specification for 312,000 km of delivery duty.",subsystem
+SUB-0094,Rear doors functional performance,The rear doors shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0095,On-board charger power consumption,The on-board charger shall draw no more than 126 W in normal operation.,subsystem
+SUB-0096,Headlamps functional performance,The headlamps shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0097,HVAC module operating temperature range,The HVAC module shall meet its performance requirements from -33 °C to +85 °C ambient.,subsystem
+SUB-0098,Reduction gearbox service life,"The reduction gearbox shall remain within specification for 262,000 km of delivery duty.",subsystem
+SUB-0099,Gateway diagnostic coverage,The gateway shall detect and report at least 94 percent of its single-point faults.,subsystem
+SUB-0100,Drive motor response time,The drive motor shall respond to a valid command within 197 ms.,subsystem
+SUB-0101,Telematics unit ingress protection,The telematics unit shall withstand dust and water jets to rating IP67.,subsystem
+SUB-0102,Parking assistance operating temperature range,The parking assistance shall meet its performance requirements from -35 °C to +85 °C ambient.,subsystem
+SUB-0103,DC fast-charge interface electromagnetic compatibility,The DC fast-charge interface shall meet the vehicle EMC limits at field strengths up to 180 V/m.,subsystem
+SUB-0104,Electric power steering response time,The electric power steering shall respond to a valid command within 41 ms.,subsystem
+SUB-0105,HVAC module fault reaction,The HVAC module shall enter its safe state within 180 ms of a detected fault.,subsystem
+SUB-0106,Parking assistance operating temperature range,The parking assistance shall meet its performance requirements from -39 °C to +85 °C ambient.,subsystem
+SUB-0107,Cabin heater functional performance,The cabin heater shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0108,Headlamps vibration resistance,The headlamps shall withstand the vehicle vibration profile for 300 hours without degradation.,subsystem
+SUB-0109,Charge port service life,"The charge port shall remain within specification for 247,000 km of delivery duty.",subsystem
+SUB-0110,Electric power steering diagnostic coverage,The electric power steering shall detect and report at least 91 percent of its single-point faults.,subsystem
+SUB-0111,Rear suspension corrosion resistance,The rear suspension shall show no functional corrosion after 379 hours of neutral salt spray.,subsystem
+SUB-0112,Gateway ingress protection,The gateway shall withstand dust and water jets to rating IP67.,subsystem
+SUB-0113,Central locking service life,"The central locking shall remain within specification for 230,000 km of delivery duty.",subsystem
+SUB-0114,Forward camera measurement accuracy,The forward camera shall measure within plus or minus 3 percent of the reference value.,subsystem
+SUB-0115,DC fast-charge interface mass budget,The DC fast-charge interface shall not exceed a mass of 47 kg.,subsystem
+SUB-0116,Steering rack vibration resistance,The steering rack shall withstand the vehicle vibration profile for 124 hours without degradation.,subsystem
+SUB-0117,Rear doors service life,"The rear doors shall remain within specification for 224,000 km of delivery duty.",subsystem
+SUB-0118,Radar sensing vibration resistance,The radar sensing shall withstand the vehicle vibration profile for 201 hours without degradation.,subsystem
+SUB-0119,Battery chiller mass budget,The battery chiller shall not exceed a mass of 48 kg.,subsystem
+SUB-0120,Drive motor fault reaction,The drive motor shall enter its safe state within 179 ms of a detected fault.,subsystem
+SUB-0121,Reduction gearbox service life,"The reduction gearbox shall remain within specification for 207,000 km of delivery duty.",subsystem
+SUB-0122,High-voltage disconnect diagnostic coverage,The high-voltage disconnect shall detect and report at least 97 percent of its single-point faults.,subsystem
+SUB-0123,Cabin heater operating temperature range,The cabin heater shall meet its performance requirements from -25 °C to +85 °C ambient.,subsystem
+SUB-0124,Defrost system operating temperature range,The defrost system shall meet its performance requirements from -25 °C to +85 °C ambient.,subsystem
+SUB-0125,Rear doors mass budget,The rear doors shall not exceed a mass of 9 kg.,subsystem
+SUB-0126,Interior and cargo lighting vibration resistance,The interior and cargo lighting shall withstand the vehicle vibration profile for 69 hours without degradation.,subsystem
+SUB-0127,Defrost system vibration resistance,The defrost system shall withstand the vehicle vibration profile for 265 hours without degradation.,subsystem
+SUB-0128,Drive motor power consumption,The drive motor shall draw no more than 43 W in normal operation.,subsystem
+SUB-0129,Inverter response time,The inverter shall respond to a valid command within 225 ms.,subsystem
+SUB-0130,Defrost system operating temperature range,The defrost system shall meet its performance requirements from -31 °C to +85 °C ambient.,subsystem
+SUB-0131,Brake pedal module fault reaction,The brake pedal module shall enter its safe state within 176 ms of a detected fault.,subsystem
+SUB-0132,Brake pedal module vibration resistance,The brake pedal module shall withstand the vehicle vibration profile for 255 hours without degradation.,subsystem
+SUB-0133,Ride height control operating temperature range,The ride height control shall meet its performance requirements from -39 °C to +85 °C ambient.,subsystem
+SUB-0134,Rear doors vibration resistance,The rear doors shall withstand the vehicle vibration profile for 268 hours without degradation.,subsystem
+SUB-0135,Central locking corrosion resistance,The central locking shall show no functional corrosion after 863 hours of neutral salt spray.,subsystem
+SUB-0136,Side sliding door operating temperature range,The side sliding door shall meet its performance requirements from -37 °C to +85 °C ambient.,subsystem
+SUB-0137,Inverter fault reaction,The inverter shall enter its safe state within 74 ms of a detected fault.,subsystem
+SUB-0138,HVAC module operating temperature range,The HVAC module shall meet its performance requirements from -37 °C to +85 °C ambient.,subsystem
+SUB-0139,Heat pump response time,The heat pump shall respond to a valid command within 186 ms.,subsystem
+SUB-0140,Ride height control vibration resistance,The ride height control shall withstand the vehicle vibration profile for 99 hours without degradation.,subsystem
+SUB-0141,HVAC module electromagnetic compatibility,The HVAC module shall meet the vehicle EMC limits at field strengths up to 90 V/m.,subsystem
+SUB-0142,Forward camera functional performance,The forward camera shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0143,On-board charger diagnostic coverage,The on-board charger shall detect and report at least 93 percent of its single-point faults.,subsystem
+SUB-0144,Gateway operating temperature range,The gateway shall meet its performance requirements from -30 °C to +85 °C ambient.,subsystem
+SUB-0145,Battery chiller functional performance,The battery chiller shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0146,Electric power steering service life,"The electric power steering shall remain within specification for 354,000 km of delivery duty.",subsystem
+SUB-0147,Charge port mass budget,The charge port shall not exceed a mass of 56 kg.,subsystem
+SUB-0148,HVAC module fault reaction,The HVAC module shall enter its safe state within 14 ms of a detected fault.,subsystem
+SUB-0149,Ride height control corrosion resistance,The ride height control shall show no functional corrosion after 595 hours of neutral salt spray.,subsystem
+SUB-0150,Rear doors corrosion resistance,The rear doors shall show no functional corrosion after 473 hours of neutral salt spray.,subsystem
+SUB-0151,Parking brake service life,"The parking brake shall remain within specification for 224,000 km of delivery duty.",subsystem
+SUB-0152,Drive motor ingress protection,The drive motor shall withstand dust and water jets to rating IP66.,subsystem
+SUB-0153,On-board charger ingress protection,The on-board charger shall withstand dust and water jets to rating IP66.,subsystem
+SUB-0154,Inverter mass budget,The inverter shall not exceed a mass of 50 kg.,subsystem
+SUB-0155,Rear lamps functional performance,The rear lamps shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0156,Parking assistance mass budget,The parking assistance shall not exceed a mass of 9 kg.,subsystem
+SUB-0157,Steering rack corrosion resistance,The steering rack shall show no functional corrosion after 616 hours of neutral salt spray.,subsystem
+SUB-0158,Steering column service life,"The steering column shall remain within specification for 387,000 km of delivery duty.",subsystem
+SUB-0159,Electric power steering assist torque,Electric power steering shall provide up to 60 N·m of assist torque at the rack pinion.,subsystem
+SUB-0160,Defrost system vibration resistance,The defrost system shall withstand the vehicle vibration profile for 72 hours without degradation.,subsystem
+SUB-0161,Brake pedal module service life,"The brake pedal module shall remain within specification for 303,000 km of delivery duty.",subsystem
+SUB-0162,Cell module diagnostic coverage,The cell module shall detect and report at least 94 percent of its single-point faults.,subsystem
+SUB-0163,Ride height control functional performance,The ride height control shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0164,Brake control unit fault reaction,The brake control unit shall enter its safe state within 174 ms of a detected fault.,subsystem
+SUB-0165,Steering rack corrosion resistance,The steering rack shall show no functional corrosion after 891 hours of neutral salt spray.,subsystem
+SUB-0166,Charge port corrosion resistance,The charge port shall show no functional corrosion after 863 hours of neutral salt spray.,subsystem
+SUB-0167,Battery state estimation,Battery management shall estimate state of charge and state of health from cell measurements.,subsystem
+SUB-0168,Steering column functional performance,The steering column shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0169,Central locking functional performance,The central locking shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0170,Battery chiller corrosion resistance,The battery chiller shall show no functional corrosion after 798 hours of neutral salt spray.,subsystem
+SUB-0171,Front suspension operating temperature range,The front suspension shall meet its performance requirements from -39 °C to +85 °C ambient.,subsystem
+SUB-0172,Rear lamps power consumption,The rear lamps shall draw no more than 58 W in normal operation.,subsystem
+SUB-0173,Parking brake corrosion resistance,The parking brake shall show no functional corrosion after 245 hours of neutral salt spray.,subsystem
+SUB-0174,Defrost system corrosion resistance,The defrost system shall show no functional corrosion after 404 hours of neutral salt spray.,subsystem
+SUB-0175,Side sliding door corrosion resistance,The side sliding door shall show no functional corrosion after 816 hours of neutral salt spray.,subsystem
+SUB-0176,Heat pump functional performance,The heat pump shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0177,Steering rack service life,"The steering rack shall remain within specification for 202,000 km of delivery duty.",subsystem
+SUB-0178,Parking brake vibration resistance,The parking brake shall withstand the vehicle vibration profile for 278 hours without degradation.,subsystem
+SUB-0179,Hydraulic brake circuit noise emission,The hydraulic brake circuit shall emit no more than 37 dB(A) at 1 m in normal operation.,subsystem
+SUB-0180,Central locking functional performance,The central locking shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0181,Defrost system noise emission,The defrost system shall emit no more than 38 dB(A) at 1 m in normal operation.,subsystem
+SUB-0182,Steering column operating temperature range,The steering column shall meet its performance requirements from -26 °C to +85 °C ambient.,subsystem
+SUB-0183,Battery chiller service life,"The battery chiller shall remain within specification for 344,000 km of delivery duty.",subsystem
+SUB-0184,Rear doors functional performance,The rear doors shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0185,Hydraulic brake circuit functional performance,The hydraulic brake circuit shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0186,Rear suspension functional performance,The rear suspension shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0187,DC fast-charge interface response time,The DC fast-charge interface shall respond to a valid command within 68 ms.,subsystem
+SUB-0188,Steering rack service life,"The steering rack shall remain within specification for 265,000 km of delivery duty.",subsystem
+SUB-0189,Defrost system service life,"The defrost system shall remain within specification for 337,000 km of delivery duty.",subsystem
+SUB-0190,Rear suspension operating temperature range,The rear suspension shall meet its performance requirements from -40 °C to +85 °C ambient.,subsystem
+SUB-0191,Defrost system noise emission,The defrost system shall emit no more than 35 dB(A) at 1 m in normal operation.,subsystem
+SUB-0192,Rear doors operating temperature range,The rear doors shall meet its performance requirements from -25 °C to +85 °C ambient.,subsystem
+SUB-0193,Parking brake operating temperature range,The parking brake shall meet its performance requirements from -33 °C to +85 °C ambient.,subsystem
+SUB-0194,On-board charger fault reaction,The on-board charger shall enter its safe state within 172 ms of a detected fault.,subsystem
+SUB-0195,Defrost system noise emission,The defrost system shall emit no more than 55 dB(A) at 1 m in normal operation.,subsystem
+SUB-0196,Front suspension operating temperature range,The front suspension shall meet its performance requirements from -29 °C to +85 °C ambient.,subsystem
+SUB-0197,Inverter ingress protection,The inverter shall withstand dust and water jets to rating IP67.,subsystem
+SUB-0198,HVAC module response time,The HVAC module shall respond to a valid command within 238 ms.,subsystem
+SUB-0199,Front suspension corrosion resistance,The front suspension shall show no functional corrosion after 704 hours of neutral salt spray.,subsystem
+SUB-0200,Radar sensing functional performance,The radar sensing shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0201,Radar sensing diagnostic coverage,The radar sensing shall detect and report at least 90 percent of its single-point faults.,subsystem
+SUB-0202,Drive motor functional performance,The drive motor shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0203,Parking assistance operating temperature range,The parking assistance shall meet its performance requirements from -32 °C to +85 °C ambient.,subsystem
+SUB-0204,Front suspension corrosion resistance,The front suspension shall show no functional corrosion after 402 hours of neutral salt spray.,subsystem
+SUB-0205,Gateway vibration resistance,The gateway shall withstand the vehicle vibration profile for 162 hours without degradation.,subsystem
+SUB-0206,Drive motor operating temperature range,The drive motor shall meet its performance requirements from -31 °C to +85 °C ambient.,subsystem
+SUB-0207,Central locking mass budget,The central locking shall not exceed a mass of 23 kg.,subsystem
+SUB-0208,Central locking corrosion resistance,The central locking shall show no functional corrosion after 420 hours of neutral salt spray.,subsystem
+SUB-0209,Cabin heater service life,"The cabin heater shall remain within specification for 183,000 km of delivery duty.",subsystem
+SUB-0210,Front suspension operating temperature range,The front suspension shall meet its performance requirements from -28 °C to +85 °C ambient.,subsystem
+SUB-0211,Inverter vibration resistance,The inverter shall withstand the vehicle vibration profile for 210 hours without degradation.,subsystem
+SUB-0212,Brake control unit response time,The brake control unit shall respond to a deceleration request within 20 ms.,subsystem
+SUB-0213,Drive motor vibration resistance,The drive motor shall withstand the vehicle vibration profile for 226 hours without degradation.,subsystem
+SUB-0214,Side sliding door mass budget,The side sliding door shall not exceed a mass of 55 kg.,subsystem
+SUB-0215,Rear doors noise emission,The rear doors shall emit no more than 58 dB(A) at 1 m in normal operation.,subsystem
+SUB-0216,Steering rack operating temperature range,The steering rack shall meet its performance requirements from -36 °C to +85 °C ambient.,subsystem
+SUB-0217,Drive motor vibration resistance,The drive motor shall withstand the vehicle vibration profile for 207 hours without degradation.,subsystem
+SUB-0218,Coolant circuit service life,"The coolant circuit shall remain within specification for 319,000 km of delivery duty.",subsystem
+SUB-0219,Hydraulic brake circuit operating temperature range,The hydraulic brake circuit shall meet its performance requirements from -38 °C to +85 °C ambient.,subsystem
+SUB-0220,Charge port noise emission,The charge port shall emit no more than 36 dB(A) at 1 m in normal operation.,subsystem
+SUB-0221,Inverter diagnostic coverage,The inverter shall detect and report at least 90 percent of its single-point faults.,subsystem
+SUB-0222,Rear suspension operating temperature range,The rear suspension shall meet its performance requirements from -30 °C to +85 °C ambient.,subsystem
+SUB-0223,Front suspension vibration resistance,The front suspension shall withstand the vehicle vibration profile for 257 hours without degradation.,subsystem
+SUB-0224,Steering rack functional performance,The steering rack shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0225,HVAC module service life,"The HVAC module shall remain within specification for 335,000 km of delivery duty.",subsystem
+SUB-0226,Defrost system corrosion resistance,The defrost system shall show no functional corrosion after 969 hours of neutral salt spray.,subsystem
+SUB-0227,Central locking mass budget,The central locking shall not exceed a mass of 44 kg.,subsystem
+SUB-0228,Electric power steering functional performance,The electric power steering shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0229,Side sliding door operating temperature range,The side sliding door shall meet its performance requirements from -40 °C to +85 °C ambient.,subsystem
+SUB-0230,Reduction gearbox functional performance,The reduction gearbox shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0231,Brake pedal module ingress protection,The brake pedal module shall withstand dust and water jets to rating IP67.,subsystem
+SUB-0232,Front suspension service life,"The front suspension shall remain within specification for 161,000 km of delivery duty.",subsystem
+SUB-0233,Inverter functional performance,The inverter shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0234,Rear suspension corrosion resistance,The rear suspension shall show no functional corrosion after 734 hours of neutral salt spray.,subsystem
+SUB-0235,Update manager diagnostic coverage,The update manager shall detect and report at least 98 percent of its single-point faults.,subsystem
+SUB-0236,Radar sensing power consumption,The radar sensing shall draw no more than 6 W in normal operation.,subsystem
+SUB-0237,Defrost system corrosion resistance,The defrost system shall show no functional corrosion after 979 hours of neutral salt spray.,subsystem
+SUB-0238,Rear doors mass budget,The rear doors shall not exceed a mass of 5 kg.,subsystem
+SUB-0239,Electric power steering vibration resistance,The electric power steering shall withstand the vehicle vibration profile for 56 hours without degradation.,subsystem
+SUB-0240,Gateway mass budget,The gateway shall not exceed a mass of 57 kg.,subsystem
+SUB-0241,Drive motor continuous power,The drive motor shall deliver 70 kW continuously at 45 °C coolant temperature.,subsystem
+SUB-0242,Side sliding door functional performance,The side sliding door shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0243,Update manager functional performance,The update manager shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0244,Cabin heater electromagnetic compatibility,The cabin heater shall meet the vehicle EMC limits at field strengths up to 169 V/m.,subsystem
+SUB-0245,Parking brake mass budget,The parking brake shall not exceed a mass of 40 kg.,subsystem
+SUB-0246,Interior and cargo lighting service life,"The interior and cargo lighting shall remain within specification for 356,000 km of delivery duty.",subsystem
+SUB-0247,Defrost system service life,"The defrost system shall remain within specification for 255,000 km of delivery duty.",subsystem
+SUB-0248,Brake control unit ingress protection,The brake control unit shall withstand dust and water jets to rating IP67.,subsystem
+SUB-0249,Ride height control noise emission,The ride height control shall emit no more than 45 dB(A) at 1 m in normal operation.,subsystem
+SUB-0250,Telematics unit response time,The telematics unit shall respond to a valid command within 153 ms.,subsystem
+SUB-0251,Regenerative torque request limits,The brake control unit shall limit regenerative torque requests to the inverter's rated envelope.,subsystem
+SUB-0252,Brake pedal module mass budget,The brake pedal module shall not exceed a mass of 23 kg.,subsystem
+SUB-0253,Ride height control mass budget,The ride height control shall not exceed a mass of 31 kg.,subsystem
+SUB-0254,Front suspension functional performance,The front suspension shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0255,Parking brake noise emission,The parking brake shall emit no more than 38 dB(A) at 1 m in normal operation.,subsystem
+SUB-0256,Parking assistance vibration resistance,The parking assistance shall withstand the vehicle vibration profile for 217 hours without degradation.,subsystem
+SUB-0257,Steering column vibration resistance,The steering column shall withstand the vehicle vibration profile for 170 hours without degradation.,subsystem
+SUB-0258,Drive motor noise emission,The drive motor shall emit no more than 53 dB(A) at 1 m in normal operation.,subsystem
+SUB-0259,HVAC module diagnostic coverage,The HVAC module shall detect and report at least 96 percent of its single-point faults.,subsystem
+SUB-0260,Rear doors noise emission,The rear doors shall emit no more than 51 dB(A) at 1 m in normal operation.,subsystem
+SUB-0261,Hydraulic brake circuit pressure,The hydraulic brake circuit shall reach 120 bar line pressure within 150 ms.,subsystem
+SUB-0262,Brake pedal module functional performance,The brake pedal module shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0263,Coolant circuit flow rate,The coolant circuit shall deliver at least 20 l/min to the drive unit.,subsystem
+SUB-0264,Drive motor electromagnetic compatibility,The drive motor shall meet the vehicle EMC limits at field strengths up to 179 V/m.,subsystem
+SUB-0265,Forward camera service life,"The forward camera shall remain within specification for 400,000 km of delivery duty.",subsystem
+SUB-0266,Charge port noise emission,The charge port shall emit no more than 44 dB(A) at 1 m in normal operation.,subsystem
+SUB-0267,Defrost system noise emission,The defrost system shall emit no more than 58 dB(A) at 1 m in normal operation.,subsystem
+SUB-0268,Telematics unit service life,"The telematics unit shall remain within specification for 159,000 km of delivery duty.",subsystem
+SUB-0269,Steering rack noise emission,The steering rack shall emit no more than 51 dB(A) at 1 m in normal operation.,subsystem
+SUB-0270,Parking assistance service life,"The parking assistance shall remain within specification for 153,000 km of delivery duty.",subsystem
+SUB-0271,HVAC module functional performance,The HVAC module shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0272,Telematics unit diagnostic coverage,The telematics unit shall detect and report at least 99 percent of its single-point faults.,subsystem
+SUB-0273,Headlamps power consumption,The headlamps shall draw no more than 37 W in normal operation.,subsystem
+SUB-0274,Heat pump fault reaction,The heat pump shall enter its safe state within 153 ms of a detected fault.,subsystem
+SUB-0275,Brake control unit power consumption,The brake control unit shall draw no more than 9 W in normal operation.,subsystem
+SUB-0276,Reduction gearbox vibration resistance,The reduction gearbox shall withstand the vehicle vibration profile for 212 hours without degradation.,subsystem
+SUB-0277,High-voltage disconnect mass budget,The high-voltage disconnect shall not exceed a mass of 20 kg.,subsystem
+SUB-0278,Gateway fault reaction,The gateway shall enter its safe state within 47 ms of a detected fault.,subsystem
+SUB-0279,Headlamps service life,"The headlamps shall remain within specification for 158,000 km of delivery duty.",subsystem
+SUB-0280,On-board charger functional performance,The on-board charger shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0281,Central locking service life,"The central locking shall remain within specification for 255,000 km of delivery duty.",subsystem
+SUB-0282,Front suspension noise emission,The front suspension shall emit no more than 36 dB(A) at 1 m in normal operation.,subsystem
+SUB-0283,HVAC module ingress protection,The HVAC module shall withstand dust and water jets to rating IP67.,subsystem
+SUB-0284,Charge port operating temperature range,The charge port shall meet its performance requirements from -39 °C to +85 °C ambient.,subsystem
+SUB-0285,On-board charger response time,The on-board charger shall respond to a valid command within 160 ms.,subsystem
+SUB-0286,Parking assistance noise emission,The parking assistance shall emit no more than 46 dB(A) at 1 m in normal operation.,subsystem
+SUB-0287,Brake pedal module diagnostic coverage,The brake pedal module shall detect and report at least 98 percent of its single-point faults.,subsystem
+SUB-0288,Side sliding door noise emission,The side sliding door shall emit no more than 38 dB(A) at 1 m in normal operation.,subsystem
+SUB-0289,Forward camera electromagnetic compatibility,The forward camera shall meet the vehicle EMC limits at field strengths up to 147 V/m.,subsystem
+SUB-0290,Defrost system corrosion resistance,The defrost system shall show no functional corrosion after 273 hours of neutral salt spray.,subsystem
+SUB-0291,Electric power steering functional performance,The electric power steering shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0292,Ride height control vibration resistance,The ride height control shall withstand the vehicle vibration profile for 140 hours without degradation.,subsystem
+SUB-0293,Front suspension operating temperature range,The front suspension shall meet its performance requirements from -34 °C to +85 °C ambient.,subsystem
+SUB-0294,Steering rack mass budget,The steering rack shall not exceed a mass of 14 kg.,subsystem
+SUB-0295,Telematics unit fault reaction,The telematics unit shall enter its safe state within 137 ms of a detected fault.,subsystem
+SUB-0296,Rear doors noise emission,The rear doors shall emit no more than 37 dB(A) at 1 m in normal operation.,subsystem
+SUB-0297,Steering rack mass budget,The steering rack shall not exceed a mass of 15 kg.,subsystem
+SUB-0298,Parking brake functional performance,The parking brake shall deliver its rated function across the full vehicle operating envelope.,subsystem
+SUB-0299,Front suspension vibration resistance,The front suspension shall withstand the vehicle vibration profile for 231 hours without degradation.,subsystem
+SUB-0300,HVAC module fault reaction,The HVAC module shall enter its safe state within 65 ms of a detected fault.,subsystem
+SYS-0001,Vehicle software system diagnostic coverage,The vehicle software system shall detect and report at least 96 percent of its single-point faults.,system
+SYS-0002,Steering system vibration resistance,The steering system shall withstand the vehicle vibration profile for 166 hours without degradation.,system
+SYS-0003,Suspension system power consumption,The suspension system shall draw no more than 127 W in normal operation.,system
+SYS-0004,Driver assistance system corrosion resistance,The driver assistance system shall show no functional corrosion after 832 hours of neutral salt spray.,system
+SYS-0005,Body and closures system mass budget,The body and closures system shall not exceed a mass of 385 kg.,system
+SYS-0006,Electric drive system operating temperature range,The electric drive system shall meet its performance requirements from -39 °C to +85 °C ambient.,system
+SYS-0007,Thermal management system power consumption,The thermal management system shall draw no more than 91 W in normal operation.,system
+SYS-0008,Driver assistance system functional performance,The driver assistance system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0009,Braking system service life,"The braking system shall remain within specification for 374,000 km of delivery duty.",system
+SYS-0010,Charging system noise emission,The charging system shall emit no more than 56 dB(A) at 1 m in normal operation.,system
+SYS-0011,Electric drive system fault reaction,The electric drive system shall enter its safe state within 72 ms of a detected fault.,system
+SYS-0012,Thermal management system service life,"The thermal management system shall remain within specification for 259,000 km of delivery duty.",system
+SYS-0013,Charging system operating temperature range,The charging system shall meet its performance requirements from -24 °C to +85 °C ambient.,system
+SYS-0014,Body and closures system corrosion resistance,The body and closures system shall show no functional corrosion after 648 hours of neutral salt spray.,system
+SYS-0015,Body and closures system power consumption,The body and closures system shall draw no more than 63 W in normal operation.,system
+SYS-0016,Thermal management system vibration resistance,The thermal management system shall withstand the vehicle vibration profile for 274 hours without degradation.,system
+SYS-0017,Electric drive system vibration resistance,The electric drive system shall withstand the vehicle vibration profile for 258 hours without degradation.,system
+SYS-0018,Steering system fault reaction,The steering system shall enter its safe state within 142 ms of a detected fault.,system
+SYS-0019,Driver assistance system fault reaction,The driver assistance system shall enter its safe state within 101 ms of a detected fault.,system
+SYS-0020,Drive unit coolant temperature limit,The thermal system shall keep drive unit coolant below 65 °C at +45 °C ambient.,system
+SYS-0021,Driver assistance system service life,"The driver assistance system shall remain within specification for 197,000 km of delivery duty.",system
+SYS-0022,Charging system corrosion resistance,The charging system shall show no functional corrosion after 946 hours of neutral salt spray.,system
+SYS-0023,Cabin climate system diagnostic coverage,The cabin climate system shall detect and report at least 94 percent of its single-point faults.,system
+SYS-0024,Steering system mass budget,The steering system shall not exceed a mass of 247 kg.,system
+SYS-0025,Suspension system response time,The suspension system shall respond to a valid command within 77 ms.,system
+SYS-0026,Vehicle software system response time,The vehicle software system shall respond to a valid command within 97 ms.,system
+SYS-0027,Body and closures system power consumption,The body and closures system shall draw no more than 3 W in normal operation.,system
+SYS-0028,Vehicle software system fault reaction,The vehicle software system shall enter its safe state within 48 ms of a detected fault.,system
+SYS-0029,Braking system response time,The braking system shall respond to a valid command within 236 ms.,system
+SYS-0030,Body and closures system vibration resistance,The body and closures system shall withstand the vehicle vibration profile for 214 hours without degradation.,system
+SYS-0031,Steering system functional performance,The steering system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0032,Lighting system mass budget,The lighting system shall not exceed a mass of 165 kg.,system
+SYS-0033,Lighting system fault reaction,The lighting system shall enter its safe state within 12 ms of a detected fault.,system
+SYS-0034,Cabin climate system mass budget,The cabin climate system shall not exceed a mass of 165 kg.,system
+SYS-0035,Driver assistance system response time,The driver assistance system shall respond to a valid command within 66 ms.,system
+SYS-0036,Thermal management system operating temperature range,The thermal management system shall meet its performance requirements from -20 °C to +85 °C ambient.,system
+SYS-0037,Suspension system operating temperature range,The suspension system shall meet its performance requirements from -34 °C to +85 °C ambient.,system
+SYS-0038,Driver assistance system mass budget,The driver assistance system shall not exceed a mass of 220 kg.,system
+SYS-0039,Thermal management system ingress protection,The thermal management system shall withstand dust and water jets to rating IP67.,system
+SYS-0040,Electric drive system functional performance,The electric drive system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0041,Steering system ingress protection,The steering system shall withstand dust and water jets to rating IP66.,system
+SYS-0042,Vehicle software system response time,The vehicle software system shall respond to a valid command within 236 ms.,system
+SYS-0043,Braking system ingress protection,The braking system shall withstand dust and water jets to rating IP65.,system
+SYS-0044,Cabin climate system fault reaction,The cabin climate system shall enter its safe state within 186 ms of a detected fault.,system
+SYS-0045,Thermal management system electromagnetic compatibility,The thermal management system shall meet the vehicle EMC limits at field strengths up to 70 V/m.,system
+SYS-0046,Steering system ingress protection,The steering system shall withstand dust and water jets to rating IP66.,system
+SYS-0047,Charging system vibration resistance,The charging system shall withstand the vehicle vibration profile for 146 hours without degradation.,system
+SYS-0048,Driver assistance system operating temperature range,The driver assistance system shall meet its performance requirements from -29 °C to +85 °C ambient.,system
+SYS-0049,Electric drive system diagnostic coverage,The electric drive system shall detect and report at least 99 percent of its single-point faults.,system
+SYS-0050,Driver assistance system power consumption,The driver assistance system shall draw no more than 6 W in normal operation.,system
+SYS-0051,Cabin climate system corrosion resistance,The cabin climate system shall show no functional corrosion after 951 hours of neutral salt spray.,system
+SYS-0052,Body and closures system service life,"The body and closures system shall remain within specification for 273,000 km of delivery duty.",system
+SYS-0053,Suspension system functional performance,The suspension system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0054,Central locking of the cargo area,The body system shall lock all cargo doors within 2 seconds of a lock command.,system
+SYS-0055,Electric drive system response time,The electric drive system shall respond to a valid command within 210 ms.,system
+SYS-0056,Body and closures system operating temperature range,The body and closures system shall meet its performance requirements from -22 °C to +85 °C ambient.,system
+SYS-0057,Suspension system vibration resistance,The suspension system shall withstand the vehicle vibration profile for 113 hours without degradation.,system
+SYS-0058,Cabin climate system noise emission,The cabin climate system shall emit no more than 52 dB(A) at 1 m in normal operation.,system
+SYS-0059,Electric drive system electromagnetic compatibility,The electric drive system shall meet the vehicle EMC limits at field strengths up to 92 V/m.,system
+SYS-0060,Body and closures system noise emission,The body and closures system shall emit no more than 57 dB(A) at 1 m in normal operation.,system
+SYS-0061,Braking system vibration resistance,The braking system shall withstand the vehicle vibration profile for 183 hours without degradation.,system
+SYS-0062,Braking system mass budget,The braking system shall not exceed a mass of 307 kg.,system
+SYS-0063,Steering system response time,The steering system shall respond to a valid command within 146 ms.,system
+SYS-0064,Cabin climate system power consumption,The cabin climate system shall draw no more than 58 W in normal operation.,system
+SYS-0065,Lighting system ingress protection,The lighting system shall withstand dust and water jets to rating IP67.,system
+SYS-0066,Steering system service life,"The steering system shall remain within specification for 215,000 km of delivery duty.",system
+SYS-0067,Driver assistance system electromagnetic compatibility,The driver assistance system shall meet the vehicle EMC limits at field strengths up to 147 V/m.,system
+SYS-0068,Cabin climate system ingress protection,The cabin climate system shall withstand dust and water jets to rating IP67.,system
+SYS-0069,Suspension system corrosion resistance,The suspension system shall show no functional corrosion after 754 hours of neutral salt spray.,system
+SYS-0070,Steering system diagnostic coverage,The steering system shall detect and report at least 91 percent of its single-point faults.,system
+SYS-0071,Suspension system service life,"The suspension system shall remain within specification for 210,000 km of delivery duty.",system
+SYS-0072,Vehicle software system functional performance,The vehicle software system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0073,Steering system operating temperature range,The steering system shall meet its performance requirements from -27 °C to +85 °C ambient.,system
+SYS-0074,Driver assistance system diagnostic coverage,The driver assistance system shall detect and report at least 96 percent of its single-point faults.,system
+SYS-0075,Electric drive system ingress protection,The electric drive system shall withstand dust and water jets to rating IP66.,system
+SYS-0076,Service brake deceleration,The braking system shall deliver at least 7 m/s² deceleration with full payload.,system
+SYS-0077,Braking system fault reaction,The braking system shall enter its safe state within 28 ms of a detected fault.,system
+SYS-0078,Cabin climate system response time,The cabin climate system shall respond to a valid command within 99 ms.,system
+SYS-0079,Suspension system fault reaction,The suspension system shall enter its safe state within 16 ms of a detected fault.,system
+SYS-0080,Charging system power consumption,The charging system shall draw no more than 52 W in normal operation.,system
+SYS-0081,Driver assistance system ingress protection,The driver assistance system shall withstand dust and water jets to rating IP67.,system
+SYS-0082,Suspension system electromagnetic compatibility,The suspension system shall meet the vehicle EMC limits at field strengths up to 149 V/m.,system
+SYS-0083,Charging system functional performance,The charging system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0084,Charging system electromagnetic compatibility,The charging system shall meet the vehicle EMC limits at field strengths up to 103 V/m.,system
+SYS-0085,Braking system corrosion resistance,The braking system shall show no functional corrosion after 712 hours of neutral salt spray.,system
+SYS-0086,Steering effort at low speed,The steering system shall need no more than 4 N·m at the wheel below 10 km/h.,system
+SYS-0087,Battery system operating temperature range,The battery system shall meet its performance requirements from -25 °C to +85 °C ambient.,system
+SYS-0088,Charging system mass budget,The charging system shall not exceed a mass of 378 kg.,system
+SYS-0089,Vehicle software system diagnostic coverage,The vehicle software system shall detect and report at least 92 percent of its single-point faults.,system
+SYS-0090,Body and closures system diagnostic coverage,The body and closures system shall detect and report at least 95 percent of its single-point faults.,system
+SYS-0091,Suspension system mass budget,The suspension system shall not exceed a mass of 117 kg.,system
+SYS-0092,Body and closures system fault reaction,The body and closures system shall enter its safe state within 30 ms of a detected fault.,system
+SYS-0093,Charging system ingress protection,The charging system shall withstand dust and water jets to rating IP67.,system
+SYS-0094,Drive motor efficiency in the urban cycle,The electric drive shall convert at least 90 percent of battery energy to wheel torque in the urban delivery cycle.,system
+SYS-0095,Body and closures system functional performance,The body and closures system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0096,Lighting system vibration resistance,The lighting system shall withstand the vehicle vibration profile for 156 hours without degradation.,system
+SYS-0097,Suspension system noise emission,The suspension system shall emit no more than 52 dB(A) at 1 m in normal operation.,system
+SYS-0098,Range estimation accuracy,The battery system shall estimate remaining range within plus or minus 5 percent.,system
+SYS-0099,Driver assistance system noise emission,The driver assistance system shall emit no more than 60 dB(A) at 1 m in normal operation.,system
+SYS-0100,Body and closures system operating temperature range,The body and closures system shall meet its performance requirements from -39 °C to +85 °C ambient.,system
+SYS-0101,Cabin climate system operating temperature range,The cabin climate system shall meet its performance requirements from -22 °C to +85 °C ambient.,system
+SYS-0102,Battery system functional performance,The battery system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0103,Charging system diagnostic coverage,The charging system shall detect and report at least 91 percent of its single-point faults.,system
+SYS-0104,Dipped beam pattern,The lighting system shall light the road edge at least 60 m ahead on dipped beam.,system
+SYS-0105,Electric drive system mass budget,The electric drive system shall not exceed a mass of 339 kg.,system
+SYS-0106,Charging system fault reaction,The charging system shall enter its safe state within 96 ms of a detected fault.,system
+SYS-0107,Thermal management system response time,The thermal management system shall respond to a valid command within 217 ms.,system
+SYS-0108,Steering system power consumption,The steering system shall draw no more than 71 W in normal operation.,system
+SYS-0109,Battery system service life,"The battery system shall remain within specification for 271,000 km of delivery duty.",system
+SYS-0110,Thermal management system mass budget,The thermal management system shall not exceed a mass of 116 kg.,system
+SYS-0111,Braking system electromagnetic compatibility,The braking system shall meet the vehicle EMC limits at field strengths up to 46 V/m.,system
+SYS-0112,Battery thermal protection,The battery system shall keep every cell between -20 °C and +55 °C in all operating modes.,system
+SYS-0113,Body and closures system vibration resistance,The body and closures system shall withstand the vehicle vibration profile for 139 hours without degradation.,system
+SYS-0114,Cabin climate system diagnostic coverage,The cabin climate system shall detect and report at least 95 percent of its single-point faults.,system
+SYS-0115,Cabin climate system diagnostic coverage,The cabin climate system shall detect and report at least 90 percent of its single-point faults.,system
+SYS-0116,Electric drive system corrosion resistance,The electric drive system shall show no functional corrosion after 306 hours of neutral salt spray.,system
+SYS-0117,Suspension system ingress protection,The suspension system shall withstand dust and water jets to rating IP67.,system
+SYS-0118,Thermal management system noise emission,The thermal management system shall emit no more than 59 dB(A) at 1 m in normal operation.,system
+SYS-0119,Suspension system diagnostic coverage,The suspension system shall detect and report at least 95 percent of its single-point faults.,system
+SYS-0120,Cabin climate system ingress protection,The cabin climate system shall withstand dust and water jets to rating IP67.,system
+SYS-0121,Body and closures system mass budget,The body and closures system shall not exceed a mass of 240 kg.,system
+SYS-0122,Regenerative braking blending,The braking system shall blend regenerative and friction braking without a perceptible change in deceleration.,system
+SYS-0123,Battery charge acceptance,The battery system shall accept 150 kW charging power between 10 and 50 percent state of charge.,system
+SYS-0124,Braking system functional performance,The braking system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0125,Brake pedal feel and response,The braking system shall build deceleration within 300 ms of pedal application with a consistent pedal feel.,system
+SYS-0126,Lighting system response time,The lighting system shall respond to a valid command within 71 ms.,system
+SYS-0127,Thermal management system fault reaction,The thermal management system shall enter its safe state within 127 ms of a detected fault.,system
+SYS-0128,Lighting system service life,"The lighting system shall remain within specification for 185,000 km of delivery duty.",system
+SYS-0129,Suspension system diagnostic coverage,The suspension system shall detect and report at least 93 percent of its single-point faults.,system
+SYS-0130,Suspension system noise emission,The suspension system shall emit no more than 54 dB(A) at 1 m in normal operation.,system
+SYS-0131,Braking system diagnostic coverage,The braking system shall detect and report at least 94 percent of its single-point faults.,system
+SYS-0132,Braking system operating temperature range,The braking system shall meet its performance requirements from -35 °C to +85 °C ambient.,system
+SYS-0133,Body and closures system electromagnetic compatibility,The body and closures system shall meet the vehicle EMC limits at field strengths up to 196 V/m.,system
+SYS-0134,Braking system response time,The braking system shall respond to a valid command within 225 ms.,system
+SYS-0135,Body and closures system response time,The body and closures system shall respond to a valid command within 176 ms.,system
+SYS-0136,Braking system noise emission,The braking system shall emit no more than 48 dB(A) at 1 m in normal operation.,system
+SYS-0137,Steering system corrosion resistance,The steering system shall show no functional corrosion after 465 hours of neutral salt spray.,system
+SYS-0138,Cabin climate system electromagnetic compatibility,The cabin climate system shall meet the vehicle EMC limits at field strengths up to 195 V/m.,system
+SYS-0139,Cabin climate system service life,"The cabin climate system shall remain within specification for 312,000 km of delivery duty.",system
+SYS-0140,Electric drive system service life,"The electric drive system shall remain within specification for 362,000 km of delivery duty.",system
+SYS-0141,Cabin climate system noise emission,The cabin climate system shall emit no more than 51 dB(A) at 1 m in normal operation.,system
+SYS-0142,Cabin climate system fault reaction,The cabin climate system shall enter its safe state within 189 ms of a detected fault.,system
+SYS-0143,Driver assistance system vibration resistance,The driver assistance system shall withstand the vehicle vibration profile for 90 hours without degradation.,system
+SYS-0144,Vehicle software system response time,The vehicle software system shall respond to a valid command within 133 ms.,system
+SYS-0145,Suspension system corrosion resistance,The suspension system shall show no functional corrosion after 609 hours of neutral salt spray.,system
+SYS-0146,Electric drive system power consumption,The electric drive system shall draw no more than 8 W in normal operation.,system
+SYS-0147,Braking system power consumption,The braking system shall draw no more than 142 W in normal operation.,system
+SYS-0148,Cabin climate system vibration resistance,The cabin climate system shall withstand the vehicle vibration profile for 63 hours without degradation.,system
+SYS-0149,Charging system response time,The charging system shall respond to a valid command within 182 ms.,system
+SYS-0150,Thermal management system diagnostic coverage,The thermal management system shall detect and report at least 93 percent of its single-point faults.,system
+SYS-0151,Steering system electromagnetic compatibility,The steering system shall meet the vehicle EMC limits at field strengths up to 196 V/m.,system
+SYS-0152,Body and closures system ingress protection,The body and closures system shall withstand dust and water jets to rating IP67.,system
+SYS-0153,Vehicle software system diagnostic coverage,The vehicle software system shall detect and report at least 90 percent of its single-point faults.,system
+SYS-0154,Electric drive system noise emission,The electric drive system shall emit no more than 42 dB(A) at 1 m in normal operation.,system
+SYS-0155,Thermal management system functional performance,The thermal management system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0156,Cabin climate system functional performance,The cabin climate system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0157,Lighting system power consumption,The lighting system shall draw no more than 84 W in normal operation.,system
+SYS-0158,Cabin climate system power consumption,The cabin climate system shall draw no more than 125 W in normal operation.,system
+SYS-0159,Vehicle software system functional performance,The vehicle software system shall deliver its rated function across the full vehicle operating envelope.,system
+SYS-0160,Steering system noise emission,The steering system shall emit no more than 51 dB(A) at 1 m in normal operation.,system
