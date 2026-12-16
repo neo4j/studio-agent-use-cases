@@ -1,0 +1,686 @@
+product,topic,sourceChunk
+AB-530 valve block,Altis obsolescence plan,b0e9845f-b4d3-4ffe-b201-7d78f53eb6ab
+AB-730 battery pack,Altis field failure investigation,165ff4a3-d26a-469f-8dc9-3384fdcae652
+AB-730 battery pack,Altis field failure investigation,90673864-9000-44e6-847e-aa2eccad1fbc
+AB-730 display unit,Altis cost reduction programme,71ef21b6-ac6b-4da0-907b-bafbc61a1877
+AB-730 display unit,Altis cost reduction programme,f22e81c4-5df9-4e14-a90d-31e73130b5db
+AB-730 display unit,Altis obsolescence plan,7af2b87b-8aa8-4cd9-999f-c0bbfb94f941
+AB-850 display unit,Altis certification renewal,2494a45b-71d7-4e34-8846-d993fb3d6815
+AB-850 display unit,Altis cost reduction programme,99983005-4bb9-4021-8273-675f1f930e05
+AV-320 valve block,Aster warranty claims review,a8577f30-da01-40aa-9e4c-c8f0f5f6e0d9
+AV-320 valve block,Aster warranty claims review,d2813929-491b-4b9d-bf84-91cf2ebbebb2
+AV-80 firmware package,Aster firmware recall,0836ea96-ad75-4627-93bd-bd3a233cc94b
+AV-860 filter cartridge,Aster warranty claims review,a1f2ec1e-d333-4b05-8ffa-97f8930f188e
+AV-860 filter cartridge,Aster warranty claims review,ccb9426b-629c-43b8-a308-45a854df2fe0
+AV-860 signal board,Aster certification renewal,0456a70a-d42c-4185-9a7e-2c908791aa95
+AV-960 antenna module,Aster certification renewal,bf1c5dd3-d6f1-43f3-97c8-e72e5a3c25da
+AV-960 antenna module,Aster firmware recall,1a1d77e1-d4d3-4218-810f-aaa744beb177
+AV-960 antenna module,Aster firmware recall,7cb48d35-f21d-4adb-a580-6089b04c5d4b
+AV-960 display unit,Aster design refresh,0e20cefa-2adb-4fed-b63b-4c5ce7d659ba
+AV-960 display unit,Aster design refresh,96f063de-fd76-4cdb-93ac-9db188bc18c8
+Altis AB-350 meter,Altis certification renewal,b950e8f9-2b1c-4373-b8f7-bab017773812
+Altis AB-350 meter,Altis certification renewal,bfc6f68b-0ada-4c7f-89de-7278be986793
+Altis AB-530 transmitter,Altis field failure investigation,b06c537d-8728-4e33-bae4-d47b45c11afe
+Altis AB-530 transmitter,Altis field failure investigation,df72dcca-ccdf-4af1-85e8-585d608e4ee5
+Altis AB-530 transmitter,Altis field failure investigation,e9daef5c-6a26-412b-89b2-8399c1ed25af
+Altis AB-730 scanner,Altis certification renewal,22545cc7-88d8-454f-bef0-c4b50cbf7876
+Aster AV-320 monitor,Aster design refresh,cb7589f5-1741-4162-9847-0d6993d6e6e8
+Aster AV-320 monitor,Aster design refresh,e9a2ff9a-4569-4d18-bc8a-0fa3453e126c
+Aster AV-320 monitor,Aster firmware recall,836d4a1c-9564-450d-9fcd-e48694f03820
+Aster AV-320 monitor,Aster firmware recall,dd7ef4aa-5503-4d4d-bbaa-0e6aa0a4d153
+Aster AV-860 analyser,Aster design refresh,52f90ed9-6dac-4162-8010-3760152b149a
+Aster AV-860 analyser,Aster design refresh,6340996e-76a2-4799-9281-47b7513acc6d
+BJ-110 battery pack,Brava cost reduction programme,ced70d40-224e-4530-8091-e69189618546
+BJ-110 battery pack,Brava cost reduction programme,fbae1701-2724-4dc5-89ec-3762186b4de5
+BJ-110 battery pack,Brava obsolescence plan,2f5aaa78-f3da-4b85-a6d3-0fb87587654f
+BJ-110 battery pack,Brava obsolescence plan,a579b941-b8ac-4f19-9707-fa3b223135c5
+BJ-110 valve block,Brava cost reduction programme,bf4d7955-f35f-4444-9646-93fab9b6797b
+BJ-360 firmware package,Brava field failure investigation,3b373fc8-2ffb-48df-82ca-291de3783b53
+BJ-360 firmware package,Brava field failure investigation,cc46a14b-96bd-408e-915f-5d5a9abf3a42
+BJ-480 power supply,Brava field failure investigation,4c38c38f-5f46-4930-8907-eebdc5db8e26
+BJ-480 power supply,Brava field failure investigation,78c5d7d7-05ee-471a-86e7-a76dca0ffbbf
+BJ-480 power supply,Brava supplier audit,a2d69cf4-63fb-4007-9a7d-9574a4c6875c
+BJ-480 sensing module,Brava obsolescence plan,5aa30ba4-53a3-483b-9d44-81fb4976af2e
+BJ-480 sensing module,Brava obsolescence plan,d3ad6135-051c-4a15-9ebf-d07c679744a5
+BR-150 filter cartridge,Boreo obsolescence plan,534e2175-c003-44db-b699-cf316959686a
+BR-150 filter cartridge,Boreo obsolescence plan,b5df38da-e6a3-45a9-b8e2-204ec5a73b79
+BR-150 filter cartridge,Boreo obsolescence plan,d8e5359e-dda9-4965-8d48-430764eb40cb
+BR-250 display unit,Boreo capacity expansion,3a980962-dbf3-4a22-b749-ad730cdaea8f
+BR-250 signal board,Boreo certification renewal,a95e7ad1-54bf-4af6-874b-c89cc078d6f0
+BR-250 signal board,Boreo cost reduction programme,33ee6d08-1ebd-443f-85f9-ac93bb4abdb6
+BR-420 enclosure,Boreo cost reduction programme,d1a2eac9-72c0-400f-95db-0b9e52a6100f
+Boreo BR-10 sensor,Boreo certification renewal,3bff48e1-34c0-4147-ac92-37f57cd848fa
+Boreo BR-150 meter,Boreo obsolescence plan,534e2175-c003-44db-b699-cf316959686a
+Boreo BR-250 meter,2025 tariff changes,21d62c98-03e5-4620-9038-80036b0d6441
+Boreo BR-250 meter,2025 tariff changes,4bfc534b-d182-477f-a051-6787761afc77
+Boreo BR-250 meter,Boreo cost reduction programme,02db24bd-1017-4a41-a12c-26a074e6ca13
+Boreo BR-250 meter,Boreo cost reduction programme,d2d42e47-756c-454b-85e7-a8fd14c5db20
+Boreo BR-420 scanner,Boreo capacity expansion,6e759b1c-3e41-42ed-83b7-90fecc74d871
+Brava BJ-110 gateway,Brava field failure investigation,709d02ce-e539-4915-8bf7-a3d9078316ad
+Brava BJ-360 transmitter,Brava obsolescence plan,37d51004-26bc-4cbb-a209-1f9136b6038d
+Brava BJ-360 transmitter,Brava obsolescence plan,66fe0cc3-68c3-4920-ad71-72fb0495ed95
+Brava BJ-360 transmitter,Brava supplier audit,373698a2-4068-40e1-82d7-57070fa0fe76
+Brava BJ-360 transmitter,Brava supplier audit,84f321c4-0a85-4467-8a2e-9f46bec8bf8c
+Brava BJ-920 meter,Brava cost reduction programme,4fd693af-a59a-48c1-992e-c8540f5b5788
+Brava BJ-920 meter,Brava cost reduction programme,8656c2c4-3c46-449d-a32c-d139fbe592ed
+Brava BJ-920 meter,Brava cost reduction programme,a6d3a8bd-f20a-4ea7-8d06-505c116d0673
+CP-230 control board,Cirro export licensing review,78a984fe-1b71-4e58-9008-6bf720105358
+CP-230 control board,Cirro export licensing review,c046aa7b-1aec-4825-a955-6826bf5276ff
+CP-290 signal board,Cirro certification renewal,35133395-8051-4a7b-a869-c6260dde53c8
+CP-290 signal board,Cirro certification renewal,926cac89-750c-491d-8e66-272b8738dea5
+CP-500 battery pack,Cirro field failure investigation,03d40762-3de2-4edd-a49f-2d0ae71a0e7c
+CP-500 battery pack,Cirro field failure investigation,307c7170-ee93-4332-af21-44b5227145d7
+CP-500 battery pack,Cirro field failure investigation,4d803411-21de-4931-9535-f6e7f6fcd575
+CP-500 battery pack,Cirro obsolescence plan,3fd8cb78-ec25-4843-8562-c6fdf4103998
+CP-500 signal board,Cirro obsolescence plan,988199ce-f596-4bc9-a708-2d8180423572
+CP-870 pump assembly,Cirro export licensing review,04312288-75c0-4aec-9601-54aca5ba0864
+CP-870 pump assembly,Cirro export licensing review,a9bd8310-503e-4ca4-a406-fc0d6a04c368
+CP-870 pump assembly,Cirro export licensing review,bcc21cd7-fb26-4400-9dfb-cdde26d5026d
+CP-870 pump assembly,Cirro field failure investigation,b4fbef70-76d9-4893-9f42-eefbbb94c4b9
+CR-200 antenna module,Corvan capacity expansion,2114a8fe-5037-42c3-adf0-bff50b25a040
+CR-200 antenna module,Corvan certification renewal,70b9ce30-12cc-449a-8c36-53c0c88cda63
+CR-200 antenna module,Corvan certification renewal,f462ae1f-005b-469b-b693-878a173868cf
+CR-200 cable harness,Corvan capacity expansion,103fc040-0c4d-47a6-b277-35f610d4fa24
+CR-200 cable harness,Corvan capacity expansion,42ec6d9d-d407-4087-8f36-943f6b1c8efd
+CR-200 cable harness,Corvan capacity expansion,9b8f289a-2729-46ca-aa79-7e16690f0c3b
+CR-270 enclosure,Corvan export licensing review,5588798f-45da-4443-b85e-8343d4634540
+CR-270 power supply,Corvan design refresh,2b215691-6371-4e3e-bdf9-bc194900ac50
+CR-270 power supply,Corvan design refresh,f87e2f11-9681-430a-b985-aafc95ab8002
+CR-560 signal board,Corvan certification renewal,421f643d-3dd7-4d74-a65f-4f6c07ca33c6
+CR-940 signal board,Corvan design refresh,571ae809-01ce-40b9-ac60-c643245909d4
+CR-940 signal board,Corvan design refresh,75bf4e5b-cf3e-4ad3-b3d2-bd3a270a0ea7
+Cirro CP-230 meter,Cirro certification renewal,21c312da-53f5-4a3b-913a-8a86f1474922
+Cirro CP-230 meter,new machinery safety rules,43f9a5a3-7b5f-44a5-8da6-fd6192a15246
+Cirro CP-230 meter,new machinery safety rules,79e62d48-6ccd-4d2f-b205-117eeda640ed
+Cirro CP-870 analyser,Cirro export licensing review,00238f02-fad7-470f-8395-789616f4f421
+Cirro CP-870 analyser,semiconductor shortage,665480ed-c01e-4d53-a107-f7fe0bed3a70
+Cirro CP-870 analyser,semiconductor shortage,aaf785a3-c352-4276-88f5-6ec42fe4b700
+Corvan CR-560 sensor,Corvan export licensing review,200ceca9-6606-4a42-b7ba-24202a9b23b4
+DB-270 filter cartridge,Dunmo field failure investigation,77817919-d1eb-4f23-9dd6-2556fbf17066
+DB-270 filter cartridge,Dunmo field failure investigation,8afe067a-4f2b-4a63-850b-30855d68d241
+DB-270 filter cartridge,Dunmo field failure investigation,f2596b4f-308d-4a72-9759-bcd3d880a16e
+DB-270 sensing module,Dunmo design refresh,1326844f-e992-4aa2-a042-d3494695a80e
+DB-270 sensing module,Dunmo design refresh,a5420be5-1e5e-42ef-a05a-df03b628bdb4
+DB-270 sensing module,Dunmo supplier audit,0f2347a8-bdbf-418c-ae4e-72803036852a
+DB-30 display unit,Dunmo supplier audit,57a5e895-e9be-47e8-9430-21063df5c1e5
+DB-30 display unit,Dunmo supplier audit,cdcd35c8-1753-449b-80b5-ee86230d67c2
+DB-980 cable harness,Dunmo certification renewal,4b793db0-166a-4cf9-8112-d19bde5db91e
+DB-980 cable harness,Dunmo certification renewal,6eb2de4b-d9e5-4428-b181-07e75b54d346
+DB-980 mounting kit,Dunmo design refresh,04a4a3fa-576f-4285-8aa0-556fdbecb99f
+DB-980 mounting kit,Dunmo design refresh,71e8f6d6-b042-40db-b5bd-e46345109262
+DB-980 mounting kit,Dunmo design refresh,8c3d173e-553c-4b3e-b11d-110d3ad31d42
+DD-160 pump assembly,Dorne export licensing review,4f7610ba-1d2a-47e4-8b80-ba336a848e9c
+DD-850 mounting kit,Dorne cost reduction programme,478f98e6-7a9d-46a9-a532-8c53ab872f3d
+DD-850 mounting kit,Dorne cost reduction programme,ecd37f1e-7a82-4ec9-a13b-7592fa87a1c8
+DD-850 mounting kit,Dorne firmware recall,7bf43601-fb81-48de-ab45-5ede6849c5d4
+DD-850 mounting kit,Dorne firmware recall,97ca79cb-860b-46d2-851e-f4a7bb8d80a5
+DD-850 sensing module,Dorne supplier audit,328f7b0c-72c9-41ba-a732-06dcb98c7e54
+DD-850 sensing module,Dorne supplier audit,4fe7b0c2-fc48-4dea-8b17-8ed06be7a786
+DD-850 sensing module,Dorne supplier audit,efe759d0-972a-4a49-9bb4-4347b204e7e2
+DD-860 control board,Dorne cost reduction programme,4736cbda-8b9b-446f-827c-8d05c44d3760
+DD-860 control board,Dorne cost reduction programme,b106c671-8d06-4f5f-9df8-783575d00a29
+DD-860 control board,Dorne cost reduction programme,eba11b59-35f2-41fc-bfed-334b391de737
+DD-860 signal board,Dorne export licensing review,cf2f9a3c-5749-485f-a3d6-d06e193a3184
+DD-890 power supply,Dorne firmware recall,cf2f9a3c-5749-485f-a3d6-d06e193a3184
+DD-890 power supply,Dorne firmware recall,f98af15f-7f97-453d-8ee7-e910f8f3faec
+Dorne DD-850 logger,Dorne supplier audit,2d3a54e3-64bb-4c70-b7eb-d7643f7bcf2a
+Dorne DD-850 logger,Dorne supplier audit,612c4e7f-7c88-4d0f-b346-3eb5c07b569e
+Dorne DD-890 gateway,Dorne cost reduction programme,61caf9c4-0fca-4884-a6a3-0c5940924504
+Dorne DD-890 gateway,Dorne cost reduction programme,878c790d-a936-4875-a697-16fd66ddf834
+Dorne DD-890 gateway,Dorne firmware recall,c106e7d8-b8b2-4c8b-aa36-e0fd9be415de
+Dorne DD-890 gateway,Dorne firmware recall,c65387fa-4778-4615-ad17-56a137c1e4f6
+Dorne DD-890 gateway,group quality audit,0ab4d61a-2c33-4614-bb45-e1c983ef3f8e
+Dorne DD-890 gateway,group quality audit,0f30c3ab-f6aa-49ec-87d8-8d2b03c25a95
+Dunmo DB-110 meter,Dunmo design refresh,83a96c10-a4d4-4631-a512-339eba0993a0
+Dunmo DB-270 detector,Dunmo field failure investigation,63ca8fab-8fbb-4c63-b3c9-f976c22050a2
+Dunmo DB-270 detector,Dunmo field failure investigation,b7837fda-8ca1-4815-92b8-ed7b2389a46d
+Dunmo DB-270 detector,Dunmo supplier audit,80481259-5543-4e35-85cd-fa81a4ca8980
+Dunmo DB-270 detector,Dunmo supplier audit,bed261ae-1c8e-49d0-8c2b-d58e75f1b749
+Dunmo DB-980 meter,Dunmo certification renewal,71bd5636-dea2-4d41-9282-a6f18fe09881
+EP-10 valve block,Echra design refresh,3e8282b6-80d4-477d-ae55-31f85a0a6f70
+EP-10 valve block,Echra design refresh,d822d0ce-1007-4592-b48b-ae1e1782ac00
+EP-320 sensor head,Echra design refresh,cc37d386-e1e6-4548-8999-eafd12fc8a7e
+EP-620 power supply,Echra obsolescence plan,e333953e-0586-4aa2-87ed-cfbc673b5e43
+EP-620 power supply,Echra obsolescence plan,e8251cfb-7329-4a4c-ac84-075b3e0ab6bf
+EP-620 valve block,Echra export licensing review,8402e59c-51aa-4e2b-9b8c-678e8c9476b8
+EP-620 valve block,Echra export licensing review,b188ea6f-c3db-4f54-8fd9-0b790e2ee918
+EP-960 antenna module,Echra obsolescence plan,f0046207-aa7d-401b-b1b7-1056736333bb
+EP-960 signal board,Echra cost reduction programme,82bc1aff-714b-4e80-8f12-2dbb3c11030e
+EP-960 signal board,Echra cost reduction programme,dfc98215-daf2-4c4e-8a77-20b6173ae156
+EW-140 battery pack,Ember obsolescence plan,875b6eec-075a-4465-8719-c49c9f808b3b
+EW-140 battery pack,Ember obsolescence plan,c641bd33-8ae4-4524-bb4d-10f2e7f3c615
+EW-310 enclosure,Ember certification renewal,998351f3-06a9-40e4-84e4-0bbd072677ea
+EW-310 enclosure,Ember certification renewal,c79e6b8a-b0ee-404b-97ff-daa3dac28663
+EW-310 pump assembly,Ember supplier audit,09c15833-952a-4804-9ba7-2129ac351368
+EW-390 firmware package,Ember cost reduction programme,a25b5908-b173-4c25-8507-50e10250a997
+EW-390 firmware package,Ember cost reduction programme,d290941a-566f-4a86-af7b-87c441d9e4c8
+EW-910 signal board,Ember supplier audit,03f9c2e1-df2e-45c8-baad-8e803cbba943
+Echra EP-10 analyser,Echra export licensing review,7ec4a652-881b-4735-bdef-846129b76240
+Echra EP-320 logger,Echra cost reduction programme,0a400d74-000e-4939-af59-59f3655e16b8
+Echra EP-320 logger,Echra cost reduction programme,19f26246-b489-4031-a7d3-762dae5e650b
+Echra EP-320 logger,Echra cost reduction programme,729b1134-f9fd-4a64-9615-243a02838569
+Ember EW-140 logger,Ember cost reduction programme,2e29e6dd-16ea-4280-a469-3b9378a9d822
+Ember EW-310 gateway,Ember certification renewal,1856e245-95ec-44b9-b32a-2ccb1850a16a
+Ember EW-310 gateway,Ember certification renewal,4865accf-6216-45e0-90d4-1386d7ed5980
+Ember EW-310 gateway,Ember certification renewal,f3833a8d-949c-4792-a680-80b84e7dd56d
+Ember EW-310 gateway,Ember obsolescence plan,81edc846-2f18-435d-8885-307e4f77ae15
+Ember EW-310 gateway,Ember obsolescence plan,9f9698c7-d628-4a42-9ad9-64938b99e61e
+Ember EW-910 sensor,Ember obsolescence plan,a11d5ca7-80e6-4c30-8e11-cc85f425adb6
+FF-400 battery pack,Flinto capacity expansion,28def414-3bf9-430b-a69a-87f11686d8c5
+FF-400 valve block,Flinto cost reduction programme,1987f4ca-38bc-4db8-9460-2685a724f9eb
+FF-740 sensing module,Flinto cost reduction programme,62fd595f-b8ca-487d-b9b8-78b50bc2b99f
+FF-740 sensing module,Flinto cost reduction programme,a2a88b9a-2510-4f7e-84bb-63dc320869c7
+FF-740 sensing module,Flinto export licensing review,13d132a8-f275-4eea-a3d5-eff4dcbc676c
+FF-810 battery pack,Flinto export licensing review,599c580b-0a7e-470d-90da-17e872ed9183
+FF-810 mounting kit,Flinto warranty claims review,09c7e1fc-3053-4225-9f06-4f53e8212975
+FH-430 display unit,Fjell design refresh,62d54541-4447-4981-91dd-8b051c42221a
+FH-430 display unit,Fjell design refresh,f9873c28-caca-4061-b3e0-52b955e4aee5
+FH-430 display unit,Fjell obsolescence plan,0461e150-c0fd-4224-b1e1-00209c026838
+FH-430 display unit,Fjell obsolescence plan,20647e73-54ad-4d04-8b07-c40021476c14
+FH-430 display unit,Fjell obsolescence plan,dd2f14fb-2b14-4846-b1b5-8a5f3a27cdb0
+FH-430 power supply,Fjell firmware recall,df6d44f1-08fb-4e33-8217-657f10866bc3
+FH-430 pump assembly,Fjell cost reduction programme,2aacb879-331e-4163-8bac-7426ec8d32e5
+FH-430 pump assembly,Fjell cost reduction programme,952e4b5e-a27a-4d2f-aa0e-64f94696b0fc
+FH-430 pump assembly,Fjell cost reduction programme,bd4d08e1-74ad-44fc-b6c3-d7b9a66de8f8
+FH-810 enclosure,Fjell cost reduction programme,751d8401-6182-4641-8e23-27a2b32455ef
+FH-810 enclosure,Fjell cost reduction programme,b2f2d7f4-1c8e-4a1f-958b-04f5f768733e
+FH-810 enclosure,Fjell firmware recall,e8f39e50-154e-4832-8f9c-703bf1eedbd8
+FH-810 firmware package,Fjell obsolescence plan,58f0a80f-0676-4bfa-8c1b-4e2be4cf4a5d
+Fjell FH-310 gateway,Fjell design refresh,87985e4c-1258-4e30-b316-dd7f4f34922d
+Fjell FH-310 gateway,Fjell design refresh,b902d5dd-537d-414c-bb53-46ff1bef2bad
+Fjell FH-310 gateway,Fjell design refresh,bd2c5f86-9e58-4974-bd08-331841bc7318
+Fjell FH-820 scanner,Fjell cost reduction programme,4b35b482-72de-4246-b7e8-fab820e68fb5
+Fjell FH-820 scanner,Fjell cost reduction programme,f58ebe5a-42a3-4a9d-9b2f-f454e6e8411c
+Flinto FF-740 logger,Flinto capacity expansion,572c2add-ed07-40f8-b42d-ff6b8b0798e3
+Flinto FF-740 logger,Flinto export licensing review,74ee4a03-38f2-4c98-b606-5b16ae1e5a90
+Flinto FF-740 logger,Flinto export licensing review,838541e2-7039-4324-8bdf-5e84607905dc
+Flinto FF-810 monitor,Flinto warranty claims review,7f7d09bf-15ca-4364-b2fa-3772627fff49
+GH-220 antenna module,Galen certification renewal,fc6bc1fa-27c1-438b-b232-78d5188d87aa
+GH-220 control board,Galen certification renewal,ed3f10b1-f4fa-4d64-8ab8-545156fb783d
+GH-220 enclosure,Galen export licensing review,4e8cc28b-f40b-483b-b9ca-aaa4830826c2
+GH-220 enclosure,Galen export licensing review,a0ce534d-44e2-4e91-8869-ef7af56f5c0b
+GH-220 enclosure,Galen export licensing review,d007eb04-a341-4062-82c3-8f27e3d15baf
+GH-320 mounting kit,Galen warranty claims review,fde3e830-f0f9-4939-9618-2602ab5b05e3
+GH-320 signal board,Galen export licensing review,bf2b156c-093b-440e-8889-c36a427ff8b4
+GH-320 signal board,Galen export licensing review,f5eafa19-3bfd-4cc3-9125-07cf940d76d2
+GH-40 power supply,Galen firmware recall,5dfab9b2-73fa-45e4-aa1a-9aba1574b8da
+GH-40 sensor head,Galen export licensing review,83eee661-3176-4842-8079-cf4ee3513033
+GH-40 sensor head,Galen firmware recall,20c1f21f-2f12-4257-bcca-6f94920f3e01
+GH-40 sensor head,Galen firmware recall,45b49a0b-039e-412b-8d95-e50de6479086
+GH-680 control board,Galen warranty claims review,c48676e0-f0d0-423d-b191-8f59052d2c80
+GH-680 control board,Galen warranty claims review,ee1dc03b-6303-4a46-87d0-72bedeb313d7
+GP-310 signal board,Garno export licensing review,4f8a20b8-722e-4b64-a3b4-a299b9dd01d8
+GP-310 signal board,Garno export licensing review,f992e093-46c7-42e8-8859-fe2a84878842
+GP-530 antenna module,Garno design refresh,fd0fc3b0-e0cc-45f4-98f2-78129f920649
+GP-530 antenna module,Garno field failure investigation,32af1bd1-7e8a-4a49-8c84-4a9652b4a300
+GP-530 antenna module,Garno obsolescence plan,21bd4c9e-4daf-4228-bc3b-7a289de37f82
+GP-530 antenna module,Garno obsolescence plan,62911f3c-4ebe-4817-b690-0914d29a061f
+GP-530 antenna module,Garno obsolescence plan,b6468303-44bf-4b7e-9a7e-eb53c7c9edc9
+GP-530 sensing module,Garno field failure investigation,610efaf2-902a-4f27-a738-60832948ab90
+GP-530 sensing module,Garno field failure investigation,fbe07471-862a-4e33-b5da-cee5e0fec6c4
+GP-630 power supply,Garno design refresh,ed140172-dfb5-4a28-951e-1ebc79344975
+GP-630 sensor head,Garno obsolescence plan,0ce80baa-6fd2-4a31-9577-295b3dac8142
+GP-630 sensor head,Garno obsolescence plan,97b48f2b-82ec-4768-9026-ea73c3678f2b
+GP-800 pump assembly,Garno obsolescence plan,0b483804-53de-442f-822b-d9b457bba9d3
+GP-800 pump assembly,Garno obsolescence plan,b6468303-44bf-4b7e-9a7e-eb53c7c9edc9
+Galen GH-320 scanner,Galen certification renewal,b900b19c-36dd-478b-934a-2c84c0bec772
+Galen GH-680 sensor,new machinery safety rules,670fa93b-f6d3-4c0f-93af-1b6b2a3c5924
+Garno GP-310 detector,Garno export licensing review,610efaf2-902a-4f27-a738-60832948ab90
+Garno GP-310 detector,Garno export licensing review,cc82c154-bf85-4143-add5-53808d773bf9
+Garno GP-310 detector,Garno field failure investigation,eaadaf44-671e-4ed9-a886-383390dd8814
+Garno GP-310 detector,group quality audit,2138cc16-3b24-4ae8-aa63-7efbe55fc276
+Garno GP-310 detector,group quality audit,96747da8-0bda-482d-95c8-c2b42a81ab2d
+Garno GP-530 sensor,graduate engineering programme,de8f03e9-5ee5-422d-8034-29d6c115963e
+Garno GP-530 sensor,group cyber-security programme,cdcbc130-ef2d-4457-bc96-52a80ab74c8d
+HH-140 pump assembly,Helvo field failure investigation,3785de40-3936-48ba-9463-486ec6613be4
+HH-310 sensor head,Helvo warranty claims review,a836fddf-73fa-46b9-9540-c666f61e69ba
+HH-310 sensor head,Helvo warranty claims review,fe41ead5-e213-402b-84d0-9fba6bdcf188
+HH-310 valve block,Helvo field failure investigation,39ddcf8b-772a-4550-b3b0-b7bbe10233dc
+HH-610 enclosure,Helvo cost reduction programme,26c9d8c1-fc54-44d9-ae6a-cee6a5554d16
+HH-610 enclosure,Helvo cost reduction programme,4f847adf-1150-4db0-807a-9a913d6cd638
+HH-610 enclosure,Helvo cost reduction programme,9bd510b5-2595-4967-b71e-f114ee210f34
+HH-610 enclosure,Helvo firmware recall,1352c037-ba74-4d82-bf7c-f5a2d519a703
+HH-660 enclosure,Helvo firmware recall,de4cbd28-f0a7-4c81-bcc6-fda220e5783d
+HM-190 enclosure,Halvo firmware recall,50bb1aa3-eae8-4cb2-b03b-3cd721ca6ec8
+HM-190 enclosure,Halvo firmware recall,c58c7d5a-4e9e-4eb8-a5b5-e724fe79c0e3
+HM-580 cable harness,Halvo firmware recall,710ccf14-71f3-4ba0-a36b-1abd2309d9e4
+HM-580 cable harness,Halvo firmware recall,8549c18b-ed3e-420a-a4ce-439287718724
+HM-580 firmware package,Halvo cost reduction programme,1b8bba03-4f15-48d0-93cf-020bebbeaf47
+HM-580 firmware package,Halvo cost reduction programme,3571a6b3-ac51-4dcf-be5b-70734cfcdef6
+HM-580 firmware package,Halvo cost reduction programme,f99cf7e4-b5ce-4318-9ef4-51f9a56f3e00
+HM-580 firmware package,Halvo design refresh,8acae645-3a65-45fa-905c-8996f0c4e931
+HM-580 firmware package,Halvo design refresh,9fe9ef17-5b4c-4fc5-8b9f-5b009de4d675
+HM-640 enclosure,Halvo warranty claims review,84dace43-a0ba-41e4-86a5-3e3cd51f4e18
+HM-640 filter cartridge,Halvo design refresh,77de3733-fd7a-4be7-97e4-d5b210dec6a2
+HM-640 filter cartridge,Halvo design refresh,859e3a4f-2fb8-413b-a216-8261dab360bc
+HM-880 signal board,Halvo design refresh,4b970dcf-7b3e-47cb-a103-abd5fee9ad21
+HM-880 signal board,Halvo design refresh,a76b1234-ee90-4503-98ae-7587f269d577
+Halvo HM-190 sensor,ERP migration,d43df124-eb3a-4382-9c21-f1927de8071f
+Halvo HM-190 sensor,ERP migration,e27dfd94-b6b9-402f-9ce4-0e68f1742e3d
+Halvo HM-190 sensor,Halvo cost reduction programme,d0b772d4-2fcf-4bc0-91bc-6819dc0443c0
+Halvo HM-190 sensor,Halvo warranty claims review,0779ebc6-1edd-4da2-9ebf-dfa06da384ce
+Helvo HH-140 controller,Helvo cost reduction programme,b061e4e6-f4ae-4fa2-81ae-68c752491432
+Helvo HH-310 monitor,Helvo field failure investigation,8b299d69-4fa3-4e89-8d73-4dcb6c2a064d
+Helvo HH-310 monitor,Helvo field failure investigation,cff0bc12-6ed8-4000-b94a-33080b227c43
+Helvo HH-610 scanner,Helvo warranty claims review,adb30c7b-2eb6-4a7b-a5e2-4097c060ef46
+Helvo HH-610 scanner,new machinery safety rules,9fed86c0-77b7-4b60-bab9-90ea4a5bc995
+Helvo HH-610 scanner,new machinery safety rules,aa8e2f2b-5f84-4419-ac31-cbb33984a28d
+IF-630 mounting kit,Indra export licensing review,27ae8a71-66af-440e-8d6e-79e3c4353b6e
+IF-630 mounting kit,Indra export licensing review,9b2a4dbc-18ad-4bbe-be50-e452d0a5a0ca
+IF-950 antenna module,Indra design refresh,f91a8943-aa22-4a26-8ded-76315a0a040e
+IF-950 antenna module,Indra firmware recall,7844ca3a-b56e-4a6a-b4dc-719f352bbcd6
+IF-950 antenna module,Indra firmware recall,e397fb8c-0d14-4563-87c4-d57010bcaba3
+IF-950 cable harness,Indra design refresh,3c721647-bae4-49f7-9d11-0de7a1ccb3dc
+IF-980 enclosure,Indra certification renewal,5ea8644b-3843-41ee-9ee2-1054b0f14912
+IF-980 enclosure,Indra export licensing review,e3a9b413-24df-4066-b380-873dfc595082
+IS-360 antenna module,Irven firmware recall,18b21504-8a6e-4335-be3e-37c3a68038a7
+IS-360 antenna module,Irven firmware recall,9d7402b0-207d-41de-abd8-ba6257fcb717
+IS-450 signal board,Irven firmware recall,36c8b482-4789-4b2d-9785-25a575b02d31
+IS-450 signal board,Irven firmware recall,e8ebb950-9bf3-40d8-9fb9-ceef29a6e923
+IS-450 signal board,Irven firmware recall,fa67291a-3630-4b04-bb86-cb5628c1cce9
+IS-800 antenna module,Irven field failure investigation,2da20528-03a9-411c-a6d8-8df2d05688b8
+IS-870 power supply,Irven cost reduction programme,0b51dcb2-3e55-46aa-afb3-c50797df5e48
+IS-870 power supply,Irven cost reduction programme,548355e0-5594-4820-97d8-dfe091dff644
+IS-870 power supply,Irven field failure investigation,b816a825-ad1f-47ca-b6a5-dfbcb1a5877f
+IS-870 signal board,Irven field failure investigation,78797b28-a5bd-4210-a82b-2247f144e047
+IS-870 signal board,Irven field failure investigation,cd57e9b4-eb35-47a2-b913-b1e110749dc4
+IS-870 signal board,Irven field failure investigation,f61cf905-f31d-4b17-b130-0045d2fec2ea
+Indra IF-630 logger,Indra certification renewal,414b651e-6c92-43d2-bd4e-4e089a5e39f5
+Indra IF-630 logger,Indra certification renewal,b55b9eb0-9936-4097-b82b-705d8917136e
+Indra IF-950 sensor,Indra firmware recall,403c0e21-40a3-4a64-b484-13f3b1be6b32
+Indra IF-950 sensor,graduate engineering programme,ce4dc936-bd6f-43c7-bdcd-cbc330cb3b0b
+Indra IF-980 sensor,group cyber-security programme,aea2ce6c-c04d-4d25-a430-c832beb1d980
+Irven IS-360 meter,Irven obsolescence plan,3a28193c-4b67-4cc2-93f8-15130f7f881b
+Irven IS-360 meter,Irven obsolescence plan,e4218b70-ca10-4ae6-8f3f-be2a5d1b6fcc
+Irven IS-800 analyser,ERP migration,8a68dabe-0788-47b5-96fb-8669f47176fe
+Irven IS-870 analyser,Irven cost reduction programme,76832f2b-610c-45cc-8dfb-a856c23cc7bf
+Irven IS-870 analyser,Irven firmware recall,cb2430c5-4124-4ec2-b593-bbad357dabde
+Irven IS-870 analyser,Irven obsolescence plan,6a18e5ea-8a15-4661-94a3-52ede6981f96
+Irven IS-870 analyser,Irven obsolescence plan,8b8b571e-0933-4546-8a57-060fe168ee2b
+Irven IS-870 analyser,Irven obsolescence plan,c75ebef3-c02d-445b-b05d-5a5ee654f229
+JF-210 mounting kit,Juno field failure investigation,d5491af6-8588-46cf-bb28-0f8c17b7193d
+JF-210 mounting kit,Juno obsolescence plan,3c3cc463-1afd-425d-980a-28a2941873c2
+JF-210 mounting kit,Juno obsolescence plan,3dd62f45-3eb0-4008-acf4-ab0090bbdfa8
+JF-210 mounting kit,Juno obsolescence plan,6f444cd3-91dc-4a40-8563-033eba07ed30
+JF-540 enclosure,Juno warranty claims review,03274b38-3a94-4e3a-9bb7-4e7ad791889c
+JF-540 enclosure,Juno warranty claims review,c5eace23-e326-4af0-a99f-c1818130a4b4
+JF-540 enclosure,Juno warranty claims review,d73ab3d9-7858-4363-b0db-6c9a4bdeb626
+JF-950 firmware package,Juno warranty claims review,d8791112-3ac9-4fc5-bb2d-c1a4eddeb3cd
+JF-950 firmware package,Juno warranty claims review,e94e8b9a-66b6-44fe-9c18-c8734927dda9
+JN-610 firmware package,Jadro design refresh,30239c7d-592d-4b1a-be5e-31662486caf3
+JN-610 firmware package,Jadro design refresh,72e12b33-ebd0-4d0d-87ca-2476c879dc4b
+JN-610 firmware package,Jadro design refresh,7c01a45c-8c4c-4ea3-a98c-f64d867a8e0e
+JN-710 control board,Jadro export licensing review,25f6962b-b9f6-459a-9909-5fe8a05fb7ee
+JN-710 control board,Jadro export licensing review,e46dac62-fd61-4163-875f-a6b32a0ebad4
+JN-710 control board,Jadro export licensing review,f09344a3-6852-4491-8dac-fedb2de9b57e
+JN-850 firmware package,Jadro export licensing review,0059ba22-cd79-4cb9-8e53-976a13d9b160
+JN-850 firmware package,Jadro export licensing review,6c092a40-2620-46cb-b5f0-b288ae7f38dc
+JN-850 firmware package,Jadro export licensing review,ebe08f65-e48d-476b-92dc-8c2bc4af3f4a
+JN-850 signal board,Jadro field failure investigation,140e745a-909f-42bb-8bba-dcc3b14d695f
+Jadro JN-390 analyser,Jadro supplier audit,174d5dd5-3e44-4008-a7c0-be062868ac8d
+Jadro JN-390 analyser,Jadro supplier audit,e46dac62-fd61-4163-875f-a6b32a0ebad4
+Jadro JN-610 controller,Jadro field failure investigation,2c220e66-7582-48f9-ba13-c074a1d03f17
+Jadro JN-610 controller,Jadro field failure investigation,358a803d-241d-4007-a8ac-926902d7ab8a
+Jadro JN-610 controller,Jadro field failure investigation,771efdcf-2727-483d-ba0d-8c7cb542700e
+Jadro JN-710 analyser,Jadro design refresh,9a85ce85-800d-4821-a473-5e8d538159ea
+Jadro JN-850 logger,Jadro supplier audit,16c5e8dc-08e5-416c-9609-0387d809f513
+Jadro JN-850 logger,Jadro supplier audit,fa85c5a7-1ae3-4f3b-b95c-4b50ed3cd001
+Juno JF-210 gateway,Juno design refresh,b290db6e-2008-40d6-924f-48449e60ce2e
+Juno JF-210 gateway,Juno design refresh,c398d557-582a-4821-b352-3adfc4671364
+Juno JF-210 gateway,Juno obsolescence plan,6642fcb9-c74b-4921-84e3-1e4ce0de77ad
+Juno JF-210 gateway,Juno obsolescence plan,8fa6e84a-7d23-4f32-8ea8-bd176bf89f4e
+Juno JF-210 gateway,Juno obsolescence plan,cfddacc4-355a-443e-93e9-cda96eef4ba9
+Juno JF-500 sensor,Juno design refresh,0cec31db-7150-4a7d-9f98-145f692d7b54
+Juno JF-500 sensor,Juno design refresh,4abb7097-b21d-4cd7-bf70-afec35091331
+Juno JF-500 sensor,Juno design refresh,e1d9e692-298e-4f59-8a69-3a78be61afd8
+Juno JF-540 scanner,carbon reporting initiative,8041dd78-a503-4360-9f32-f109a7c2ed3c
+Juno JF-540 scanner,carbon reporting initiative,9b0861b4-37a6-4be3-a78c-f9f778628bef
+Juno JF-950 analyser,Juno field failure investigation,0535511f-be15-4e5b-8a64-1b28b13dce69
+Juno JF-950 analyser,Juno obsolescence plan,b3f7460e-2ea6-4b1a-ac97-b02d4fbb58e2
+KR-150 control board,Kivra design refresh,b8d11b8d-8b84-41b7-b785-36cd9d9fe871
+KR-150 control board,Kivra supplier audit,12c81976-3dab-4561-8cb2-956876c16e68
+KR-150 control board,Kivra supplier audit,6a378179-e083-44e9-8c89-55ebaf9bd188
+KR-60 display unit,Kivra supplier audit,2852f930-2fad-40a8-bd73-797809c00cc2
+KR-60 display unit,Kivra supplier audit,6ca9c319-07f3-41a2-9009-da7c8983d331
+KR-60 signal board,Kivra design refresh,c91ace37-8bcc-4b59-845e-d2f1f96f78ad
+KR-60 signal board,Kivra design refresh,f6098b03-51ce-4819-a3fe-e25bddb8da9b
+KR-640 firmware package,Kivra supplier audit,ec4ef6dd-802f-494a-8a85-a8a2c64f6173
+KR-640 sensing module,Kivra capacity expansion,1cb2aa2e-3b84-4bf9-ae5c-a42255d6f57d
+KR-640 sensing module,Kivra export licensing review,3be50c90-41bb-474b-8b56-f34d33be556b
+KR-640 sensing module,Kivra export licensing review,458c23bd-afc7-450c-a4bc-a4ad7c8bed2f
+KR-640 sensing module,Kivra export licensing review,c91ace37-8bcc-4b59-845e-d2f1f96f78ad
+KX-380 display unit,Kelso capacity expansion,9820d76c-c900-46bb-b0dc-9409e9dcb1f1
+KX-380 display unit,Kelso capacity expansion,c03ea5f6-9f8f-45f7-a97f-b27caba3eac5
+KX-380 display unit,Kelso capacity expansion,f11dbd92-0d33-4007-acd1-2e3aea288abc
+KX-380 display unit,Kelso design refresh,3c196bb1-44e6-4423-8964-59154d7cdd9a
+KX-670 power supply,Kelso supplier audit,2a2a657e-2d74-4fc7-a1ae-08f8f2aa164d
+KX-670 power supply,Kelso supplier audit,36ae22b6-c06b-41bc-870b-c999374e270e
+KX-670 signal board,Kelso warranty claims review,f0d45090-b799-43a0-8196-22ed836d7188
+KX-780 cable harness,Kelso design refresh,20b81cb2-3b0c-43d1-bb81-4f339c47879b
+KX-780 cable harness,Kelso supplier audit,9bff6dca-b55a-49d3-a973-fe712e0da40d
+KX-780 cable harness,Kelso supplier audit,f82d07f6-8b7b-4d53-9ab9-1b1e0450fbf9
+Kelso KX-780 detector,Kelso capacity expansion,1c360305-2c5e-473c-a7c8-162cd59ccdde
+Kelso KX-780 detector,Kelso capacity expansion,d24d39b4-c992-486a-af03-461717d0d843
+Kelso KX-810 controller,Kelso warranty claims review,4ce18946-2919-4b48-96e9-d6d1a93251ee
+Kivra KR-150 gateway,Kivra capacity expansion,45a17e37-f273-4d25-9835-9d44d48640e4
+Kivra KR-60 gateway,Kivra export licensing review,04282bd4-0bc0-4942-8095-1f59e28f641e
+LK-10 battery pack,Lyrra certification renewal,102e0e72-3ac8-4a64-84d8-17663e964c1d
+LK-10 battery pack,Lyrra field failure investigation,0571c91c-38b1-411a-8aed-84011e4aece6
+LK-10 battery pack,Lyrra field failure investigation,33d530a1-0e15-41da-9d3f-79df298adeec
+LK-10 battery pack,Lyrra field failure investigation,48f4ee68-ba3e-4441-af7d-4f0f939915b7
+LK-10 filter cartridge,Lyrra design refresh,4fbd438b-ecd4-4d2d-ba0b-3968451ace86
+LK-10 filter cartridge,Lyrra design refresh,6ce2459f-e122-48cf-8ff4-b33bc57793dd
+LK-10 filter cartridge,Lyrra design refresh,fdeab956-6ffb-4238-9133-017474d92545
+LK-10 pump assembly,Lyrra field failure investigation,0a87b694-9612-431f-9031-9aa2ca78b1fb
+LK-30 display unit,Lyrra certification renewal,6bf5483b-abf9-48b7-b798-026d28518da8
+LK-30 display unit,Lyrra certification renewal,8e5d5512-b6c4-4f5e-8338-790cabd09893
+LK-30 display unit,Lyrra certification renewal,e7e9d4c7-b1de-41d6-a617-3c1b81c8dd7f
+LK-830 signal board,Lyrra obsolescence plan,09beea89-3535-42ee-9087-8785aa3de04e
+LK-830 signal board,Lyrra obsolescence plan,2cd8180a-3edf-4a0b-9502-8262349ce8f5
+LK-830 valve block,Lyrra certification renewal,7553e513-a3aa-4675-81b8-ea60c0b0aeb6
+LK-830 valve block,Lyrra certification renewal,f2596b4f-308d-4a72-9759-bcd3d880a16e
+LK-830 valve block,Lyrra design refresh,64ba2d80-6c2e-4cb9-9706-54b8501f51e5
+LK-830 valve block,Lyrra design refresh,a9a2ea1e-66ab-4384-97cb-ba07aee4f44f
+LK-830 valve block,Lyrra obsolescence plan,412f46c4-cfb9-413c-9a00-5674f5d1d01c
+LR-140 pump assembly,Lumen capacity expansion,511848bd-28fa-49d0-bd4e-b3aa7de8629f
+LR-140 pump assembly,Lumen capacity expansion,f5088cb5-a040-4567-a0eb-dd5639448925
+LR-140 sensing module,Lumen obsolescence plan,38e7a49f-5aff-49ac-a462-a4a515436008
+LR-140 sensing module,Lumen obsolescence plan,7af4edee-4045-4dd5-ab1a-a1b2b45facc6
+LR-140 sensing module,Lumen warranty claims review,ade2501e-e7ef-4046-bd23-35d3f27c5cb2
+LR-140 sensing module,Lumen warranty claims review,db5b5dfb-8351-4900-8f2f-3491b3cbbc55
+LR-480 mounting kit,Lumen obsolescence plan,511848bd-28fa-49d0-bd4e-b3aa7de8629f
+LR-480 mounting kit,Lumen obsolescence plan,b1eca220-c215-41cf-b181-d98aac9b7a27
+LR-500 sensing module,Lumen firmware recall,5757c0c3-b032-4f9f-a83d-1ecea33f5dd6
+LR-810 filter cartridge,Lumen warranty claims review,9bce02ed-7ac1-486b-beac-ebb3784daf3a
+LR-810 filter cartridge,Lumen warranty claims review,e2629313-7cb7-4f3e-866f-7b8e643c0ed6
+Lumen LR-140 meter,Lumen capacity expansion,696bdbc6-30af-4964-a623-927fbbe12743
+Lumen LR-140 meter,Lumen capacity expansion,7af4edee-4045-4dd5-ab1a-a1b2b45facc6
+Lumen LR-480 sensor,Lumen warranty claims review,7b6703d6-5a78-4c41-b045-46e37345c5f6
+Lumen LR-480 sensor,Lumen warranty claims review,7bb75ee6-1fee-4f4d-84fc-206294571c9e
+Lumen LR-500 transmitter,Lumen firmware recall,0858901e-3f10-4a0a-ab8c-1739462d6691
+Lumen LR-500 transmitter,Lumen firmware recall,25313c82-8d16-42f0-92f1-7257b9948c2f
+Lyrra LK-10 sensor,Lyrra obsolescence plan,4741b4f6-c491-462f-93c8-55eeb44a1f12
+Lyrra LK-150 gateway,Lyrra field failure investigation,26a1b9bc-240c-4f1d-986d-d51f74fb90e5
+Lyrra LK-150 gateway,Lyrra field failure investigation,382cdf4e-2f97-478d-b290-9b238155b87f
+Lyrra LK-150 gateway,Lyrra field failure investigation,fe98236e-1aa6-4354-b696-2003fa8ee007
+Lyrra LK-30 monitor,Lyrra design refresh,62ae9d0d-4685-4ce3-8333-22ee1a1b1878
+Lyrra LK-30 monitor,Lyrra design refresh,ba3865aa-6976-4f86-8b1c-fe8b389e952d
+MJ-20 display unit,Mistra capacity expansion,89771853-e5d2-499e-ab7f-d5b4ed9d94d1
+MJ-20 display unit,Mistra capacity expansion,996e439f-569c-4444-9cb3-e34290f21cdb
+MJ-20 display unit,Mistra capacity expansion,d40728de-fda2-4a33-b65f-a0299b1e2830
+MJ-20 display unit,Mistra cost reduction programme,3527a3dd-b02d-4c39-a0ef-82b79ad360db
+MJ-20 display unit,Mistra warranty claims review,7c829d0f-94de-4e67-a90e-2a5e7bfc6252
+MJ-20 display unit,Mistra warranty claims review,9fe078f0-aa30-4dd9-af48-94292488bddb
+MJ-420 antenna module,Mistra warranty claims review,cb7bd86b-3417-4221-aab8-9d5cae67e499
+MJ-900 battery pack,Mistra cost reduction programme,609cbd04-e41c-4671-9602-d030fef3294c
+MJ-900 battery pack,Mistra cost reduction programme,eb3527e9-ae64-450b-8d85-5d3351891e63
+MK-110 control board,Mosca cost reduction programme,8c22433d-3a3a-41eb-b2e0-3502a61f32dd
+MK-110 control board,Mosca field failure investigation,c77435d9-32f0-46e3-9ccb-a92180db7495
+MK-470 firmware package,Mosca cost reduction programme,9187a0cc-00b0-4fda-b07c-494f0f9dca5e
+MK-470 firmware package,Mosca cost reduction programme,a7208b00-416a-4904-b15d-340be7020ace
+MK-470 firmware package,Mosca field failure investigation,1b703cfa-7cbc-40cd-9227-b48c413dbc2c
+MK-470 firmware package,Mosca field failure investigation,b49ed9d6-616c-451a-bccf-86b5c8c26625
+MK-610 antenna module,Mosca firmware recall,a7208b00-416a-4904-b15d-340be7020ace
+MK-610 antenna module,Mosca warranty claims review,25a9f796-406d-49c0-ab80-882ccbf4ef2c
+MK-610 antenna module,Mosca warranty claims review,844f2cd1-5e0e-477f-a6ab-837049083136
+MK-610 enclosure,Mosca warranty claims review,51a5593e-6297-45ec-a144-4f7b4920f026
+MK-610 enclosure,Mosca warranty claims review,e458c2ed-6c76-404d-be90-282d32168d3d
+MK-730 firmware package,Mosca cost reduction programme,6cb9d8e6-150f-4402-b08c-72c657eb93cf
+MK-730 firmware package,Mosca cost reduction programme,ecfffc73-579c-4796-9ab0-48601a47fbd8
+MK-730 valve block,Mosca firmware recall,053ec4cb-ba9e-4c9f-a5ae-202b1470f639
+MK-730 valve block,Mosca firmware recall,3466e9fa-498d-4816-abc6-0e1589959a84
+Mistra MJ-20 scanner,2026 pricing review,1d93ab59-1a07-47ca-9094-b7dfb610ccf9
+Mistra MJ-20 scanner,2026 pricing review,7b84068b-3d6b-4c4d-9ba0-85a61362558a
+Mistra MJ-20 scanner,Mistra export licensing review,6b39761c-2776-4abe-8b93-681cd36dc972
+Mistra MJ-420 meter,Mistra capacity expansion,ff86c029-c88e-41b1-860d-ef76a472f802
+Mistra MJ-420 meter,shipping lane disruption,3a28193c-4b67-4cc2-93f8-15130f7f881b
+Mistra MJ-420 meter,shipping lane disruption,404be093-5d47-4625-a466-257e9a96477e
+Mistra MJ-420 meter,shipping lane disruption,4d79fba4-c522-498d-b8b8-8cde57b39098
+Mistra MJ-650 detector,Mistra export licensing review,e0da5017-fbef-4aa9-beab-807d9434c6b9
+Mistra MJ-650 detector,Mistra export licensing review,fcb8262a-be7c-4448-a911-0285f842fd39
+Mosca MK-730 meter,Mosca firmware recall,e8ebb950-9bf3-40d8-9fb9-ceef29a6e923
+NB-100 power supply,Novra obsolescence plan,0eac64aa-1fd6-4849-a70c-5c68e3cbcfbe
+NB-100 power supply,Novra obsolescence plan,401b1598-a7bf-4cc3-a7a3-e602d652ed44
+NB-100 power supply,Novra obsolescence plan,cf7710bd-404a-47d6-93a1-902732cd4df1
+NB-530 signal board,Novra cost reduction programme,189ba57b-4913-46c5-94c6-090dd8777dda
+NB-530 signal board,Novra cost reduction programme,b9b42770-8024-45bc-9d69-aadc2f432a5c
+NB-880 signal board,Novra warranty claims review,3cebb585-27d0-4f0d-a2fd-e40a8c75fa24
+NB-880 valve block,Novra certification renewal,1d59c5f7-8a02-4c8d-ba20-42e817720458
+NB-880 valve block,Novra certification renewal,3299d909-2d18-4d96-a546-518809f371ec
+NB-880 valve block,Novra certification renewal,4811598e-4774-48e9-b389-3c1782dd5cf9
+ND-110 display unit,Nimbo export licensing review,22b8ff51-a20f-4c57-b8aa-a3b6239fc846
+ND-110 display unit,Nimbo export licensing review,b7d28ea7-35ab-4f35-a692-33576f6c920d
+ND-110 filter cartridge,Nimbo certification renewal,09ecfa3b-c744-4953-9f99-0da37c61a240
+ND-110 filter cartridge,Nimbo certification renewal,a4e0abbd-1e3e-4c2f-855f-330b062bcd62
+ND-110 filter cartridge,Nimbo certification renewal,cf8a9219-35d9-4a9f-b62b-ceb30a2e333d
+ND-330 antenna module,Nimbo field failure investigation,2340abbb-32ff-4e69-b556-eb656d027c89
+ND-330 antenna module,Nimbo field failure investigation,2e0bb851-df95-4480-9952-5f225d7ccda8
+ND-330 antenna module,Nimbo field failure investigation,cf17f2fc-e572-41e2-ad2e-a3b8aa1f765e
+ND-690 signal board,Nimbo export licensing review,7440ea2a-d866-4fd1-9dd7-91c7760b7648
+ND-690 signal board,Nimbo field failure investigation,29623817-b804-4c30-b8b0-36e193a2834d
+ND-690 signal board,Nimbo field failure investigation,464e61cc-20d4-4755-b33b-177168e90f96
+ND-690 signal board,Nimbo field failure investigation,9943a9ac-04a4-4178-923c-ede51410ffdb
+Nimbo ND-110 detector,Nimbo certification renewal,995b9961-2b22-48c1-8f18-1d82df6c1815
+Nimbo ND-110 detector,Nimbo certification renewal,bf5fa3e1-e90d-4255-accd-b50729b87a59
+Nimbo ND-110 detector,Nimbo design refresh,cdc82319-a69f-4913-a65d-d04a27690b21
+Nimbo ND-110 detector,semiconductor shortage,06cbe260-1dd0-43bd-bb6d-a3fd3a9e9f55
+Nimbo ND-110 detector,semiconductor shortage,246ccd55-dd34-4079-a1e7-cfe2088d69ab
+Nimbo ND-220 transmitter,Nimbo design refresh,8baeab23-7886-4111-bc52-28ff3127b414
+Nimbo ND-220 transmitter,Nimbo design refresh,93f36b4f-4f3b-4dd7-b020-0e9746c025d3
+Nimbo ND-220 transmitter,graduate engineering programme,e5067932-2011-485d-bed1-22e24f367d6c
+Nimbo ND-330 sensor,Nimbo design refresh,d17e9441-455f-4e8a-8ec9-a3c4c2e24b2c
+Nimbo ND-330 sensor,Nimbo design refresh,da150144-403e-401e-8da4-20695a7f29d6
+Nimbo ND-690 monitor,ERP migration,f319340c-875e-4ade-a8a5-8a56031d0313
+Novra NB-140 scanner,2025 tariff changes,88969e95-bfbb-45bc-b5b1-380fac33c3a0
+Novra NB-140 scanner,Novra obsolescence plan,4a786e4e-c8fd-428d-b561-d79b0cfa35f6
+Novra NB-140 scanner,Novra obsolescence plan,5579e911-b92f-45ef-a6b1-c031f11ef6d6
+Novra NB-140 scanner,Novra obsolescence plan,6a74cb7c-ac84-4a29-b6f2-a5434a6783f7
+Novra NB-140 scanner,Novra warranty claims review,9e08b3c0-d437-412c-b0f8-c5438b6c3e37
+Novra NB-140 scanner,Novra warranty claims review,a312ff8d-e57c-4848-b6d1-5c56827aacb6
+Novra NB-530 controller,Novra cost reduction programme,ffd8d158-da4d-4145-ac69-8a532742fa67
+Novra NB-880 gateway,Novra certification renewal,09d7ea35-7693-46ec-9fda-618aec4731d0
+Novra NB-880 gateway,Novra warranty claims review,0d138ec1-e702-45ea-8d9c-a45821010fcf
+Novra NB-880 gateway,Novra warranty claims review,77ba4043-e089-4bdd-9287-ff92dd10fd30
+Novra NB-880 gateway,Novra warranty claims review,b770d420-bfb1-4d7a-bb53-12b715686ec4
+OK-770 filter cartridge,Orvik supplier audit,295f765f-75dc-4095-bf34-7c3a94bc928d
+OK-770 filter cartridge,Orvik supplier audit,54eb0bb4-61e8-41ac-80bc-73617a08c2fc
+OK-770 filter cartridge,Orvik warranty claims review,33b7b45c-6057-488f-8b88-7329f49bf208
+OK-770 filter cartridge,Orvik warranty claims review,adf0d19a-b4d4-41e4-9877-53e1914e7143
+OK-770 filter cartridge,Orvik warranty claims review,b4bd4be3-56b9-49db-828a-81f4bd41974e
+OK-770 signal board,Orvik obsolescence plan,e2311e16-06ba-42d0-b2b3-7bd303c86f85
+OK-800 pump assembly,Orvik design refresh,f5e024ae-2cbe-4646-9315-0c16a91f468e
+OK-800 pump assembly,Orvik obsolescence plan,effff8ed-a515-46da-b2ed-e461f3185131
+OK-880 battery pack,Orvik design refresh,543d906c-ef52-4252-827b-cd82eba69105
+OK-880 battery pack,Orvik design refresh,b733e373-a5d7-4ed5-9db5-6d91a9f93d41
+Orvik OK-430 gateway,Orvik obsolescence plan,2740b95c-b2f9-40d9-a123-ba7a6971f42c
+Orvik OK-430 gateway,Orvik obsolescence plan,d7efc995-0c8b-4bd6-9c43-aaf13f80590b
+Orvik OK-770 transmitter,Orvik supplier audit,f5e024ae-2cbe-4646-9315-0c16a91f468e
+Orvik OK-800 controller,Orvik supplier audit,693d1f88-1f12-42fa-9798-558864f77384
+Orvik OK-800 controller,Orvik supplier audit,8135e70c-a86e-402a-86b3-65e7cbe193cd
+Orvik OK-800 controller,Orvik supplier audit,a8a00a10-0254-48b0-a112-d055f62a01f9
+Orvik OK-800 controller,Orvik warranty claims review,395e0d6c-26b9-4c90-8f3e-4b8bf6fd7b8e
+Orvik OK-880 meter,Orvik design refresh,3f042a56-af6b-46a3-a81e-716662c0d476
+Orvik OK-880 meter,Orvik design refresh,6ff61deb-9a64-4284-8e87-976ef28b2e73
+PT-420 signal board,Pulsa firmware recall,b4397bd2-363b-4c6d-8fec-52e715553bc5
+PT-420 signal board,Pulsa supplier audit,8ce79dcd-dcaa-41ea-a141-35931604409c
+PT-600 power supply,Pulsa supplier audit,a5c87723-2f80-402f-ade6-7e192fa99a03
+PT-710 enclosure,Pulsa capacity expansion,6e93c0ff-6105-4631-af55-8a914f5b3ff7
+PT-710 enclosure,Pulsa design refresh,b9857ca5-8e87-4deb-8b82-8d53bd84cc33
+PT-830 valve block,Pulsa design refresh,ba62db82-dca1-43b2-8767-f4640cdba049
+Pulsa PT-600 meter,Pulsa capacity expansion,61b24973-73c7-44d6-88c6-9238402ddcd2
+Pulsa PT-600 meter,Pulsa capacity expansion,76332d08-4dbd-41c2-8e61-d54bc9ac778c
+Pulsa PT-600 meter,Pulsa firmware recall,57604384-e321-4791-abb1-257567876819
+Pulsa PT-600 meter,Pulsa firmware recall,a5c87723-2f80-402f-ade6-7e192fa99a03
+Pulsa PT-830 meter,Pulsa firmware recall,cb47f43d-575f-40f0-b70a-67c46f74f2ae
+QV-420 firmware package,Quorra export licensing review,69e501aa-bdcd-4457-9031-b98d3539050f
+QV-420 firmware package,Quorra export licensing review,e3e6a000-1aee-494a-bf81-4a1f8a7607db
+QV-420 firmware package,Quorra supplier audit,a95abe7f-a5b4-4acc-97ce-5f5fde05f5bb
+QV-420 firmware package,Quorra supplier audit,d9436905-cbb3-4303-b3df-ad73267e8600
+QV-690 cable harness,Quorra certification renewal,6a30ea7b-26bc-4b58-9797-f71f84c12c58
+QV-690 cable harness,Quorra certification renewal,e88ff881-67df-4988-8dc6-9b672e60f6cc
+QV-690 cable harness,Quorra field failure investigation,4330a22e-8657-4390-9856-699612f1c159
+QV-690 cable harness,Quorra field failure investigation,6a9767f2-6239-4219-9caa-51e85967a2bc
+QV-690 cable harness,Quorra field failure investigation,d5932de2-dbc8-450e-ad6d-92c03e3cc486
+QV-690 valve block,Quorra export licensing review,57f55e33-7ff9-4663-af86-e31e2efdc87a
+QV-690 valve block,Quorra export licensing review,f8da1856-cc90-4f4c-abf1-d61fcf1edcb4
+QV-690 valve block,Quorra field failure investigation,44eefa2b-7342-498a-8bd1-af4a5e8f5c59
+QV-940 filter cartridge,Quorra supplier audit,4474b7eb-7ded-45f6-8350-10b1ada1c9c5
+QV-940 filter cartridge,Quorra supplier audit,ce2ca028-a1f0-4d3b-afb9-281313ecd238
+Quorra QV-10 scanner,Quorra certification renewal,a95abe7f-a5b4-4acc-97ce-5f5fde05f5bb
+Quorra QV-10 scanner,Quorra field failure investigation,aa855fc8-9078-4cc2-881e-5813ad354ee8
+Quorra QV-10 scanner,Quorra supplier audit,ad5712db-47f7-4d5b-9011-7d5bc627832c
+Quorra QV-940 gateway,Quorra certification renewal,265ad608-139c-47fe-b025-0a7a8f7b4405
+Quorra QV-940 gateway,Quorra certification renewal,b5a30a89-a5a9-4850-bce6-809e0d951e3a
+Quorra QV-940 gateway,Quorra certification renewal,dc008082-dbce-4f18-a73d-29b04b01a4c4
+RL-20 enclosure,Rhenn certification renewal,78745f0c-efdc-4be1-b19b-4e51afecc63e
+RL-20 enclosure,Rhenn certification renewal,8f8fce95-5614-41f5-adf0-f321bf34ee38
+RL-260 control board,Rhenn capacity expansion,01b10fc0-37d9-48ea-8820-e14a5c638fcb
+RL-260 control board,Rhenn certification renewal,bf084973-e686-48b4-8ec8-324ff51c6d1d
+RL-260 sensing module,Rhenn capacity expansion,848750d1-f69f-477a-9dc9-061cdbf7ecc0
+RL-260 sensing module,Rhenn capacity expansion,c21584d6-90a4-4d40-80ae-885aa05b1808
+RL-260 sensing module,Rhenn firmware recall,0bcc5e5e-5a0c-4448-ad8b-f57e9c67c8eb
+RL-260 sensing module,Rhenn firmware recall,49e360df-9149-4d50-bc72-dd26927a7e18
+RL-660 cable harness,Rhenn field failure investigation,24d40051-e74d-4f96-a0f6-f5f0c8896d14
+RL-660 pump assembly,Rhenn capacity expansion,39c594a4-4030-41f5-ba26-0a8e7efdb0c1
+RL-660 pump assembly,Rhenn field failure investigation,4bbbf8cd-e2b6-46d5-a505-f3b902be310a
+RL-810 sensing module,Rhenn firmware recall,18d8c211-c3f9-4742-8510-f322608370c6
+RL-810 sensing module,Rhenn firmware recall,9becd305-c6d6-4fdb-867c-8e076cdb1bd1
+Rhenn RL-260 sensor,2026 pricing review,a82c6669-5975-465f-a4ac-8f5ac8a297ca
+Rhenn RL-260 sensor,2026 pricing review,e930248a-8f59-47f3-8ec4-939deb295d54
+Rhenn RL-260 sensor,semiconductor shortage,2f924344-8d7b-4eff-937a-70af38015b05
+Rhenn RL-260 sensor,semiconductor shortage,f2cb498c-2030-4e01-a4c8-fce56ade67d8
+SW-350 display unit,Sabel certification renewal,344dd87e-19e4-4519-a517-b18a56638fb1
+SW-350 display unit,Sabel certification renewal,d7e20438-b39a-406e-974d-8e426f6e8190
+SW-350 filter cartridge,Sabel cost reduction programme,e930248a-8f59-47f3-8ec4-939deb295d54
+SW-350 filter cartridge,Sabel cost reduction programme,f94bcc1d-5858-4153-b3b3-400b29a12fed
+SW-380 power supply,Sabel capacity expansion,584a24a7-3459-4740-888a-d65fc09a3f3d
+SW-380 power supply,Sabel design refresh,6a3edf79-290e-4c19-a33d-e6034e79f003
+SW-380 power supply,Sabel design refresh,878ef106-24ad-4811-b49b-22352187fd4b
+SW-430 cable harness,Sabel capacity expansion,37a104b4-e009-4674-bdd3-dc1c1811c195
+SW-430 cable harness,Sabel cost reduction programme,d98d51cd-d6ab-4319-8cdf-5346819d72e3
+SW-430 valve block,Sabel design refresh,bba5aeaa-145e-4b40-ab9f-1130ff153840
+Sabel SW-230 transmitter,Sabel certification renewal,b3a677ec-146e-4cc0-a48c-5eb39af58f8b
+Sabel SW-230 transmitter,Sabel certification renewal,ce461508-8f02-4a96-98f4-bf7278551676
+Sabel SW-230 transmitter,Sabel design refresh,0a74d05c-783a-4d94-aa77-8abde061de1b
+Sabel SW-230 transmitter,Sabel design refresh,fe580bfb-fd4c-488b-9ce2-a473bdfebaf2
+Sabel SW-350 meter,Sabel certification renewal,06599e78-1760-45c0-9948-5e871b34f8d8
+Sabel SW-430 scanner,group cyber-security programme,14878aca-b437-4e76-81d1-a8e301039f5d
+Sabel SW-430 scanner,group cyber-security programme,4fc2b559-0aec-44e2-94f9-fa0587aabb2d
+TP-320 filter cartridge,Talvo obsolescence plan,785aeb3c-b737-41f3-bbe2-72261ff3bfd3
+TP-320 filter cartridge,Talvo obsolescence plan,a4c2903a-efed-4037-9198-437d0ff44967
+TP-320 filter cartridge,Talvo obsolescence plan,b1a55a45-daa8-4119-ba88-41ed0d5c66ae
+TP-320 sensing module,Talvo firmware recall,661b2486-f2af-4e22-8573-b06904b98145
+TP-40 control board,Talvo certification renewal,3b3ccdab-415a-44b8-999f-6062b72acc06
+TP-40 control board,Talvo certification renewal,e952d10c-0510-43c9-b442-4dd641853bbe
+TP-40 firmware package,Talvo firmware recall,41952244-d753-4210-a010-861ae221c046
+TP-40 firmware package,Talvo firmware recall,c6bf4165-45ea-4a9c-83e0-0a23ef09ff27
+TP-40 firmware package,Talvo firmware recall,d7e243a6-8afa-404f-a287-d9bb66c888ca
+TP-400 display unit,Talvo capacity expansion,0d2c5f32-8890-44aa-8a8c-c5498e0bec5b
+TP-950 battery pack,Talvo obsolescence plan,5367f4b5-b4e1-4c32-a7a0-3455ac5544be
+TP-950 battery pack,Talvo obsolescence plan,62a34a21-26a5-4fae-b961-0d8325967d1c
+TP-950 battery pack,Talvo obsolescence plan,6d933b90-3882-49e0-9875-9b98848bb06b
+Talvo TP-320 logger,Talvo certification renewal,075c012c-a0cf-46e2-8e1c-73f8df240c08
+Talvo TP-320 logger,Talvo certification renewal,c9f682bf-789f-46b8-b472-e908afc28b0f
+Talvo TP-320 logger,Talvo certification renewal,faa34b0a-123b-44ad-877d-81e7c7a2a776
+Talvo TP-950 monitor,2026 pricing review,3cb5523d-6ba7-4f2a-92fd-d175cb52d79e
+Talvo TP-950 monitor,Talvo capacity expansion,661b2486-f2af-4e22-8573-b06904b98145
+Talvo TP-950 monitor,Talvo capacity expansion,b3bd435a-8e4c-42f2-b987-9f01a9ad85da
+Talvo TP-950 monitor,Talvo obsolescence plan,a0708339-efb6-4416-a25a-7755d724a0ca
+UV-40 display unit,Umbra firmware recall,e97c3b33-b3f2-496f-ab28-0d779433a995
+UV-40 display unit,Umbra warranty claims review,ed3ec619-48b7-4ce0-a771-4b37dac46ddb
+UV-40 sensing module,Umbra design refresh,f0d45090-b799-43a0-8196-22ed836d7188
+UV-40 sensing module,Umbra export licensing review,561b45c1-3691-48ee-8deb-1d33391abce9
+UV-410 antenna module,Umbra warranty claims review,c764d3b3-2145-4540-99c2-02459dc1079c
+UV-410 antenna module,Umbra warranty claims review,cfe8a693-b727-45b6-8061-b55cf3382dcb
+UV-410 antenna module,Umbra warranty claims review,d2e5a4b1-ce83-4bcf-acdb-aa499cab01f9
+UV-410 filter cartridge,Umbra design refresh,63fbc6b9-6596-4a83-98ea-b7e7d4d14e63
+UV-410 filter cartridge,Umbra design refresh,a180243c-2b9d-4088-bc8c-3a4f7d779d82
+UV-410 filter cartridge,Umbra firmware recall,4eac8e02-4193-42a3-a1a4-66964ac481b0
+UV-670 power supply,Umbra export licensing review,8d98d6d7-f98a-470b-99af-74b3c5fe4860
+Umbra UV-410 scanner,carbon reporting initiative,60bcfda7-b90c-4cab-b0b3-9dfd50b31abc
+Umbra UV-410 scanner,carbon reporting initiative,8df61e21-42b4-4b3b-91a4-cf8675a54f52
+Umbra UV-670 meter,shipping lane disruption,05a4c902-c0ed-4c94-af7d-595272c1bc86
+Umbra UV-710 sensor,Umbra export licensing review,e46b8e87-418f-43ec-b38d-ca1bb71207aa
+VC-170 valve block,Velde certification renewal,c446e723-314e-4bd7-8f8a-88a76805f868
+VC-250 control board,Velde supplier audit,d9950240-3138-4ac9-9593-f11ceead5065
+VC-250 mounting kit,Velde certification renewal,38187875-3784-43cb-83d1-525f3476f67f
+VC-250 mounting kit,Velde certification renewal,de1d082a-f168-477b-bb78-a9bffdee9ec4
+VC-790 filter cartridge,Velde field failure investigation,f36a8616-9a16-486b-8bd2-b344851f302d
+VC-790 sensing module,Velde capacity expansion,913ee34d-ead3-4e80-94ee-977f1c6c9a1d
+VC-830 filter cartridge,Velde supplier audit,0ef3aaed-aee7-4ccb-ab1d-ea5be18740f2
+VC-830 filter cartridge,Velde supplier audit,d7339549-0ee0-4a8a-a177-74dc7373846c
+VX-340 cable harness,Veyra supplier audit,0039f91f-5354-4c53-86ba-6fa5607109cd
+VX-340 cable harness,Veyra supplier audit,3f4d600d-6e94-4c69-82ea-e6484c82e66f
+VX-570 battery pack,Veyra warranty claims review,0ae192e7-d5ac-4ca6-bbb9-ea4060edc3c1
+VX-570 battery pack,Veyra warranty claims review,fe96c6a0-0571-4490-beed-c9411f98983c
+VX-570 firmware package,Veyra warranty claims review,4e0acba4-0822-4a8a-8706-ffda1f959f2a
+VX-90 battery pack,Veyra capacity expansion,b8995eee-30ac-46fa-9d35-8fd0e404987b
+VX-90 battery pack,Veyra capacity expansion,fb70d15e-5ee1-45d7-a6ea-10f25480c28d
+VX-90 battery pack,Veyra obsolescence plan,534c3e35-0e47-41c8-a286-6783525cb91d
+VX-90 cable harness,Veyra supplier audit,de3741d9-8d4b-4a37-938e-9b955622b5f0
+VX-90 optical bench,Veyra capacity expansion,7b0c216b-e0c6-46ed-8f47-0df2fc728300
+VX-90 optical bench,Veyra capacity expansion,7ed9cd7e-d8db-4b6b-80d1-f27eb3c99b09
+VX-90 optical bench,Veyra warranty claims review,11173537-2e99-4e87-9671-9995bddd5352
+Velde VC-250 analyser,Velde field failure investigation,025e9d36-5be9-4d44-a7ca-14a7572a7e39
+Velde VC-250 analyser,Velde field failure investigation,869250fb-564c-4b1c-9c5c-57bea4c2582e
+Velde VC-250 analyser,group quality audit,5de100ad-ad72-4708-8029-71e8eb223c9e
+Velde VC-250 analyser,group quality audit,b965bd0f-1fd7-4d57-b260-e034534b064f
+Velde VC-250 analyser,group quality audit,daaf4335-31d8-4ead-b26e-ed952de4a087
+Velde VC-790 logger,Velde capacity expansion,3c8d97a4-220e-41e7-bcc9-a1a08acb9915
+Velde VC-790 logger,Velde capacity expansion,8510de36-219f-4214-bc31-5e07a7ab2619
+Veyra VX-570 analyser,Veyra capacity expansion,3097cb9c-b683-4a95-8797-486c0485b771
+Veyra VX-570 analyser,Veyra capacity expansion,9baa7ad2-d8a2-4834-84e5-049a3b01d4f9
+Veyra VX-90 gas analyser,Veyra obsolescence plan,eb1e8ac1-e64b-4bdf-837e-d95e1e9bfbe0
+Veyra VX-90 gas analyser,Veyra obsolescence plan,f4c1de5d-27ba-438b-a299-8960c3b17a1f
+Veyra VX-930 transmitter,Veyra obsolescence plan,2c216ef0-4fb6-4970-94e3-621dcde71c14
+Veyra VX-930 transmitter,Veyra obsolescence plan,7c71ff09-56a1-4bd1-bbef-6f8fbbd68106
+WN-250 filter cartridge,Wrenna capacity expansion,2626ee59-2ddf-4d01-a905-fea9b7b6c654
+WN-250 filter cartridge,Wrenna capacity expansion,caa6ab5d-ae03-4d06-b497-f6315d38c6d6
+WN-570 mounting kit,Wrenna cost reduction programme,6eb2de4b-d9e5-4428-b181-07e75b54d346
+WN-570 mounting kit,Wrenna cost reduction programme,8b408a90-38f5-442e-a6bc-dd6f394ff255
+WN-570 mounting kit,Wrenna design refresh,58ea3c2e-a115-401c-bf83-534f30a87f25
+WN-570 sensing module,Wrenna cost reduction programme,a9684037-c5ac-41ac-8abb-4cb62630987d
+WN-570 sensing module,Wrenna cost reduction programme,da3a6c02-fe0b-4b1b-a4a4-bd671f738312
+WN-570 sensing module,Wrenna design refresh,86970ee4-6077-4d26-b2c3-d90b26c980bf
+WN-840 battery pack,Wrenna firmware recall,ae999e96-3476-4c43-847b-91e0857b6295
+WN-90 firmware package,Wrenna capacity expansion,fb74c2f1-7ac0-4960-94bb-7bb6aa22b582
+WN-90 firmware package,Wrenna firmware recall,2cf3c65a-fb5a-49c5-8076-ef16bfcf1abf
+WN-90 firmware package,Wrenna firmware recall,edd3a124-4ce8-41fd-b075-61c44014f436
+Wrenna WN-250 gateway,Wrenna firmware recall,e6529107-959f-4093-8c5e-41a6851a9ad6
+Wrenna WN-570 gateway,2025 tariff changes,80eb588f-e825-491f-bc0b-3a6a5b09fa79
+Wrenna WN-570 gateway,2025 tariff changes,cdf7b434-d195-4410-9bd0-299d823863cf
+Wrenna WN-570 gateway,Wrenna cost reduction programme,6ef2317f-7381-426c-9b38-1dcb5d2d375d
+XL-20 control board,Xandr export licensing review,5dd7270d-4a2a-4385-be35-205d0b4d9493
+XL-20 control board,Xandr export licensing review,ced79bb1-93ed-49bc-9c01-17c6a46f948f
+XL-480 enclosure,Xandr certification renewal,46689c72-d290-42c7-a592-b62309838f2d
+XL-480 enclosure,Xandr certification renewal,b303a644-c08a-4b1b-88b0-271a25f8120b
+XL-480 enclosure,Xandr field failure investigation,4b7bf92a-8e44-4d7e-a16c-8cc7e79b2204
+XL-480 mounting kit,Xandr cost reduction programme,697bd593-841d-4025-b8ed-9cac8db8ba02
+XL-480 mounting kit,Xandr cost reduction programme,74c0edc4-baf0-4cc8-b152-14090e469c19
+XL-480 mounting kit,Xandr field failure investigation,4b7bf92a-8e44-4d7e-a16c-8cc7e79b2204
+XL-480 sensor head,Xandr export licensing review,02a43a36-6133-4978-a916-9ec3c3edaf97
+XL-700 valve block,Xandr export licensing review,5652dd91-3d18-4b13-91d9-e7e14dbc1ad7
+XL-700 valve block,Xandr export licensing review,5da3e293-b36f-40e3-832a-718ac23e89ba
+XL-700 valve block,Xandr export licensing review,99ad9de8-8597-43ab-a8f8-6b23f299895d
+XL-950 mounting kit,Xandr certification renewal,e3373359-83d0-4d90-bd7a-f67732826bcb
+Xandr XL-700 monitor,Xandr cost reduction programme,540a37eb-05b2-4ad8-9f52-3023491f4fd3
+Xandr XL-700 monitor,Xandr cost reduction programme,b8c751be-830a-4030-85c3-accec517a9ff
+Xandr XL-700 monitor,Xandr cost reduction programme,dbb9434d-0b04-45d1-843b-d95640f8409a
+ZS-30 sensing module,Zephra design refresh,a41cc859-4d05-47e5-ac96-d8319f170b24
+ZS-600 enclosure,Zephra certification renewal,91091d41-f16f-4c18-adca-b2f8132b3f33
+ZS-600 enclosure,Zephra certification renewal,fd6d06f7-67aa-4853-a67c-e3068f4604e6
+ZS-690 pump assembly,Zephra design refresh,431bd92b-48f3-483e-9c9a-4ff9aa62560c
+ZS-690 sensing module,Zephra firmware recall,91091d41-f16f-4c18-adca-b2f8132b3f33
+ZS-690 sensing module,Zephra firmware recall,a1af93ad-74be-45dd-99c9-0414facdbf47
+ZS-90 mounting kit,Zephra obsolescence plan,1c0f6eb4-d8e0-4447-ac8b-26fc7f77375d
+ZS-90 mounting kit,Zephra obsolescence plan,da934abe-ac69-4ae1-a368-a8e84f086401
+ZS-90 power supply,Zephra certification renewal,6cef86a8-bd7c-42cc-91d6-1f9c0f72d698
+ZS-90 power supply,Zephra certification renewal,6d5d6e82-6636-4b47-b2e1-e556908db700
+Zephra ZS-600 meter,Zephra firmware recall,ba4b8b70-0ab1-4475-9a11-7fdf210fbdbf
+Zephra ZS-600 meter,Zephra obsolescence plan,1b0269f5-26d0-45cb-b3ab-7e1f0b4fb80f
+Zephra ZS-600 meter,carbon reporting initiative,55b89bea-431e-4961-91f1-3e6aa45f5e4c
+Zephra ZS-600 meter,carbon reporting initiative,997744da-cafc-496a-b15e-bd518e5107ec
+Zephra ZS-600 meter,shipping lane disruption,9692781e-ec86-4ad4-abfb-b9f700d9ecf6
+Zephra ZS-690 logger,Zephra certification renewal,b3dc4c8a-c981-4913-a359-2583e7f4ad41
+Zephra ZS-690 logger,Zephra design refresh,ec1b7ad2-8a4c-4420-a12d-510ea51bfce1
+Zephra ZS-90 gateway,Zephra obsolescence plan,d5e63889-7d80-45b8-89a0-f82ad01620fb
